@@ -1,0 +1,29 @@
+/* BUILD.md section 3. No other colours or fonts without asking. */
+/* "static" keeps tokens that are only used through a variable, such as pin colours. */
+@theme static {
+  --color-*: initial;
+  --color-hull: #17363c;
+  --color-hull-deep: #0e2429;
+  --color-sail: #e4e9e3;
+  --color-ink: #12201f;
+  --color-ink-soft: #42534f;
+  --color-steel: #93a9ad;
+  --color-signal: #f2b632;
+  --color-rust: #f0654a;
+  --color-rust-ink: #a8321f;
+  --color-foam: #8fc1b5;
+  --color-coral: #f59aa8;
+  --color-violet: #b3a4f0;
+  --color-violet-ink: #5140a3;
+  --color-orange: #f08a3c;
+
+  --font-*: initial;
+  --font-title: "Big Shoulders Variable", "Arial Narrow", sans-serif;
+  --font-sign: "Big Shoulders Stencil Variable", "Arial Narrow", sans-serif;
+  --font-read: "Atkinson Hyperlegible Next Variable", Verdana, sans-serif;
+  --font-hero: "Kalam", cursive;
+  --font-girl: "Patrick Hand", cursive;
+
+  --text-label: 0.875rem;
+  --text-label--line-height: 1.35;
+}

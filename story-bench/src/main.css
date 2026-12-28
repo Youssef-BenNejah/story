@@ -1,0 +1,63 @@
+/* The board library brings its own layer. It must come after "base" and before my styles. */
+@layer theme, base, xyflow, components, utilities;
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./time/time.css";
+@import "./objects/objects.css";
+@import "./desk/desk.css";
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+  body {
+    background-color: var(--color-hull);
+    /* Faint plywood grain, under 4 percent contrast. */
+    background-image:
+      repeating-linear-gradient(91deg, rgb(255 255 255 / 0.012) 0 2px, transparent 2px 9px),
+      repeating-linear-gradient(89.4deg, rgb(0 0 0 / 0.03) 0 1px, transparent 1px 23px);
+    color: var(--color-sail);
+    font-family: var(--font-read);
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  /* Yellow alone is too weak on sailcloth (1.5 to 1), so a dark ring sits around it. */
+  :focus-visible { outline: 3px solid var(--color-signal); outline-offset: 2px; box-shadow: 0 0 0 7px var(--color-hull-deep); }
+}
+
+@layer components {
+  .card { position: relative; rotate: var(--tilt, 0deg); padding: 1.5rem 1.25rem 1rem; overflow-wrap: anywhere; }
+  .card, .sheet { background: var(--color-sail); color: var(--color-ink); box-shadow: 0 3px 8px rgb(0 0 0 / 0.28); }
+  .card[data-status="for-now"] { outline: 2px dashed var(--color-ink-soft); outline-offset: -7px; }
+  .card[data-status="proposed"] { background: color-mix(in srgb, var(--color-sail) 80%, transparent); }
+  .card[data-status="open"] { background: none; color: var(--color-sail); border: 2px dashed var(--color-steel); box-shadow: none; }
+  .card[data-status="open"] .soft { color: var(--color-steel); }
+  .card[data-status="open"] .secret { color: var(--color-violet); }
+  /* Engine tag: a hole for the wire. */
+  .card[data-kind="events"] { padding-left: 3.25rem; }
+  .card[data-kind="events"]::before { content: ""; position: absolute; left: 1.1rem; top: 50%; width: 1.1rem; height: 1.1rem; translate: 0 -50%; border-radius: 50%; background: var(--color-hull); box-shadow: 0 0 0 3px var(--color-steel); }
+  /* Chart piece, folded note: one turned corner. */
+  .card:is([data-kind="places"], [data-kind="groups"], [data-kind="chapters"]):not([data-status="open"])::after { content: ""; position: absolute; right: 0; bottom: 0; border: 0.7rem solid; border-color: var(--color-steel) var(--color-hull) var(--color-hull) var(--color-steel); }
+
+  .pin { position: absolute; top: -0.5rem; left: 50%; width: 1rem; height: 1rem; border-radius: 50%; background: var(--pin); box-shadow: inset -2px -2px 0 rgb(0 0 0 / 0.25), 0 2px 2px rgb(0 0 0 / 0.4); }
+  .soft { color: var(--color-ink-soft); }
+  .secret { color: var(--color-violet-ink); }
+
+  .stamp { display: inline-block; rotate: -3deg; padding: 0 0.45rem; font: 800 1rem/1.5 var(--font-title); letter-spacing: 0.05em; white-space: nowrap; border: 2px solid currentColor; }
+  .stamp[data-status="for-now"] { border-style: dashed; }
+  .stamp[data-status="proposed"] { border-color: transparent; box-shadow: inset 0 -2px currentColor; }
+  .stamp[data-status="to-check"] { background: var(--color-signal); color: var(--color-ink); border-color: var(--color-ink); }
+
+  .choice { position: relative; min-height: 2.75rem; padding: 0 0.9rem; display: inline-flex; align-items: center; cursor: pointer; color: var(--color-sail); }
+  .choice:hover { background: var(--color-hull); }
+  .choice:has(:checked) { background: var(--color-sail); color: var(--color-ink); }
+  .choice:has(:focus-visible) { outline: 3px solid var(--color-signal); outline-offset: 2px; }
+}
+
+/* A finger needs 44 px, also on links that are small for a mouse. */
+@layer utilities {
+  @media (pointer: coarse) {
+    .screen, .choice, .tool, .decide, .quiet { min-width: 2.75rem; justify-content: center; }
+    a:is(.tie-link, .name), .name > a { display: inline-flex; align-items: center; min-width: 2.75rem; min-height: 2.75rem; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

@@ -1,0 +1,96 @@
+@layer components {
+  .stage-box { background: var(--color-hull-deep); color: var(--color-sail); }
+  .stage { position: relative; height: clamp(21rem, 60dvh, 42rem); background: var(--color-hull-deep); color: var(--color-sail); overflow: hidden; }
+  .stage[role="status"] { display: grid; place-items: center; }
+  /* On a phone, a finger that moves up or down still scrolls the page. */
+  .stage :is(canvas, div) { touch-action: pan-y !important; }
+  .stage canvas { cursor: grab; } .stage canvas:active { cursor: grabbing; }
+  .pins { position: absolute; inset: 0; pointer-events: none; }
+  .pins:not([data-placed]) { visibility: hidden; }
+  .pins svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .pins path { stroke: var(--color-steel); stroke-width: 1.25; }
+  .pins span { position: absolute; left: 0; top: 0; padding: 0.1rem 0.3rem; font: 700 1.15rem/1.2 var(--font-title); white-space: nowrap; cursor: pointer; pointer-events: auto; }
+  .pins span:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .pins path[data-on="true"] { stroke: var(--color-signal); stroke-width: 2.5; }
+  .pins span[data-on="true"] { background: var(--color-signal); color: var(--color-ink); }
+  .pins[data-mode="under"] span { font-size: 1.35rem; pointer-events: none; }
+  .stage { container-type: inline-size; }
+  @container (width < 40rem) { .pins:not([data-mode="under"]) { display: none; } .pins[data-mode="under"] span { font-size: 1.05rem; } }
+  .apart:has(:disabled) { opacity: 0.45; }
+  @media (width < 48rem) { .sizes .stage { height: 17rem; } }
+  .stage-tools { display: flex; flex-wrap: wrap; justify-content: center; }
+  .stage-flat { background: var(--color-sail); color: var(--color-ink); padding: 1rem; }
+  .figure-drawing { height: 19rem; max-width: 100%; margin-inline: auto; fill: var(--color-steel); stroke: var(--color-ink-soft); stroke-width: 2; }
+  .figure-drawing .limb { fill: none; stroke: var(--color-steel); stroke-width: 15; stroke-linecap: round; }
+  .figure-drawing[data-dark="true"] { fill: var(--color-ink-soft); } .figure-drawing[data-dark="true"] .limb { stroke: var(--color-ink-soft); }
+  .figure-drawing .wet { fill: var(--color-hull-deep); } .figure-drawing[data-thin="true"] .limb { stroke-width: 7; }
+  .figure-drawing .small { fill: var(--color-sail); } .figure-drawing .small .limb { stroke-width: 6; stroke: var(--color-sail); }
+  .figure-drawing .bone { fill: var(--color-sail); stroke: var(--color-ink); }
+
+  .weapon { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; }
+  .weapon[data-status="for-now"] { outline: 2px dashed var(--color-steel); outline-offset: 5px; }
+  .weapon > :is(.weapon-facts, section) { padding: 1.5rem 1.25rem; min-width: 0; }
+  .weapon > section { grid-column: 1 / -1; border-top: 3px solid var(--color-ink); }
+  .weapon section > h3 { font: 800 2rem/1.1 var(--font-title); margin-bottom: 0.75rem; }
+  .weapon .who { font-size: clamp(2.6rem, 4vw, 4rem); margin-bottom: 0.35rem; }
+  .weapon-view { min-width: 0; background: var(--color-hull-deep); color: var(--color-sail); align-self: stretch; }
+  @media (width >= 64rem) { .weapon { grid-template-columns: minmax(0, 1.55fr) minmax(22rem, 1fr); } .weapon:not(:has(.weapon-view > *)) { grid-template-columns: minmax(0, 1fr); } .weapon > :is(.weapon-facts, section) { padding: 2rem 2.25rem; } }
+  .view-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1.5rem; padding: 0.5rem 1rem; border-top: 1px solid var(--color-ink-soft); }
+  .view-tools .choice[aria-pressed="true"] { background: var(--color-sail); color: var(--color-ink); }
+  .view-tools .choice[data-off="true"] { opacity: 0.45; cursor: default; }
+  .apart { display: flex; align-items: center; gap: 0.75rem; flex: 1 1 18rem; max-width: 34rem; min-height: 2.75rem; }
+  .apart input { flex: 1; min-width: 0; height: 2.75rem; accent-color: var(--color-sail); cursor: pointer; }
+  .chosen { padding: 0.6rem 1.25rem 1.25rem; min-height: 4.5rem; max-width: 60rem; }
+
+  .made { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; margin: 0.75rem 0 1rem; }
+  .made dt { font-size: var(--text-label); }
+  :is(.five, .outside, .against) h3 { font: 700 1.3rem/1.3 var(--font-title); }
+  .five li { display: flex; gap: 0.75rem; padding: 0.65rem 0; border-top: 1px solid color-mix(in srgb, var(--color-steel) 75%, transparent); }
+  .five li > svg { flex: none; width: 1.5rem; height: 1.5rem; margin-top: 0.1rem; fill: none; stroke: var(--color-ink-soft); stroke-width: 2; }
+  .five [data-done="true"] > svg { stroke: var(--color-ink); stroke-width: 2.5; }
+  .outside { padding-top: 0.65rem; border-top: 1px solid color-mix(in srgb, var(--color-steel) 75%, transparent); }
+  .motto { font: 700 1.4rem/1.25 var(--font-title); margin: 0.5rem 0 1rem; }
+  .headline { font: 850 clamp(2.4rem, 5vw, 4.5rem)/0.95 var(--font-title); text-wrap: balance; }
+
+  .against > ul:not(.rules) { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 1rem 1.5rem; }
+  .against strong { display: block; font: 800 1.7rem/1.15 var(--font-title); }
+  .against [data-effect="unknown"] strong { color: var(--color-ink-soft); }
+  .against [data-effect="dangerous"] strong { color: var(--color-ink); background: var(--color-signal); width: fit-content; padding: 0 0.5rem; }
+  .rules { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr)); gap: 1rem 2.5rem; }
+
+  .parts table, .animals { width: 100%; text-align: left; border-collapse: collapse; }
+  .parts :is(th, td) { padding: 0.3rem 1rem 0.3rem 0; border-top: 1px solid color-mix(in srgb, var(--color-steel) 75%, transparent); vertical-align: middle; }
+  .parts thead th { border: 0; font: 400 var(--text-label)/1.4 var(--font-read); }
+  .parts button { min-height: 2.75rem; padding: 0 0.6rem; margin-left: -0.6rem; font: 700 1.25rem/1.2 var(--font-title); text-align: left; cursor: pointer; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+  .parts tr[data-on="true"] button { background: var(--color-signal); }
+  @media (width < 48rem) { .parts thead { display: none; } .parts :is(tr, th, td) { display: block; } .parts tr { border-top: 1px solid var(--color-steel); padding: 0.4rem 0; } .parts :is(th, td) { border: 0; } .parts td:not(:empty)::before { content: attr(data-label) ": "; font-size: var(--text-label); color: var(--color-ink-soft); } }
+  .animals th { width: 15rem; font: 700 1.25rem/1.3 var(--font-title); } .animals :is(th, td) { padding: 0.85rem 1.25rem; vertical-align: top; } .animals tr + tr :is(th, td) { border-top: 1px solid var(--color-steel); }
+  @media (width < 48rem) { .animals :is(tbody, tr, th, td) { display: block; width: auto; } .animals td { padding-top: 0; } .animals tr + tr td { border: 0; } }
+
+  .lesson-frame { color-scheme: light; display: block; width: 100%; height: 41rem; border: 0; background: var(--color-sail); }
+  @media (width < 64rem) { .lesson-frame { height: 49rem; } }
+
+  /* The tool wall: every tool has its painted outline. */
+  .tool-wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 3rem 2.5rem; margin-top: 2.5rem; max-width: 90rem; }
+  .tool-wall .soft, .tool-wall .secret { color: var(--color-steel); } .tool-wall .secret { color: var(--color-violet); }
+  .hook { position: relative; display: grid; place-items: center; }
+  .tool-wall .hook { height: 18rem; grid-template-rows: minmax(0, 1fr); padding-top: 1.75rem; margin-bottom: 0.75rem; }
+  .hook::before { content: ""; position: absolute; top: 0.4rem; left: calc(50% - 0.5rem); width: 1rem; height: 1rem; border-radius: 50%; background: var(--color-steel); box-shadow: inset -2px -2px 0 rgb(0 0 0 / 0.3); }
+  .hook.large { min-height: 24rem; height: 100%; padding: 2.5rem 1.5rem; gap: 1.5rem; align-content: center; text-align: center; }
+  .hook.large p { max-width: 24rem; }
+  .hook.large .tool-shape { height: 20rem; }
+  .tool-shape { height: 100%; min-height: 0; max-width: 100%; fill: var(--color-steel); stroke: var(--color-hull-deep); stroke-width: 0.03; }
+  .tool-shape .painted { stroke: var(--color-sail); fill: var(--color-hull-deep); stroke-width: 0.2; stroke-linejoin: round; }
+  .tool-wall [data-lost="true"] .painted { stroke-width: 0.1; }
+  .tool-shape[data-empty="true"] { fill: none; stroke: var(--color-steel); stroke-width: 3; stroke-dasharray: 10 8; }
+  .tool-shape text { font: 850 72px var(--font-title); fill: var(--color-steel); stroke: none; }
+  .notebook { background: var(--color-sail); color: var(--color-ink); padding: 1rem; }
+  .notebook-page { width: 100%; max-height: 60dvh; }
+  .notebook-page .ink { fill: none; stroke: var(--color-hull); stroke-width: 0.045; stroke-linejoin: round; stroke-linecap: round; }
+  .notebook-page .lead { fill: none; stroke: var(--color-ink-soft); stroke-width: 1; }
+  .notebook-page text { font: 400 20px var(--font-hero); fill: var(--color-ink); }
+  .hand-notes { font: 400 1.35rem/1.45 var(--font-hero); margin: 0.5rem 1rem 1rem; }
+  .types { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: 1.25rem; margin-top: 2.5rem; }
+  .types > li { padding: 1.1rem 1.25rem; }
+  .types > li[data-status="for-now"] { outline: 2px dashed var(--color-ink-soft); outline-offset: -7px; }
+}

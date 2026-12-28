@@ -1,0 +1,99 @@
+# Workbench: building rules
+
+- Read BUILD.md for the full specification. Current phase: none. Phases 0 to 9 are approved (28 December 2026).
+- Never invent story facts. Unknown stays "Not decided yet".
+- The story folder belongs to the writer session. Write only in `codex/`, except during SYNC after my yes.
+- `wiki/hints.json` is read-only.
+- All visibility goes through `src/data/visibility.ts`. Never check `reveal` in a component.
+- Use the tokens in BUILD.md section 3. No new colours or fonts without asking.
+- Run `npm run check`, then look at the screen in a browser, before saying "done".
+- Do not use generated images or paid services.
+- At each STOP, show screenshots, list known problems honestly, and wait.
+- Update "Current phase" when I approve.
+
+## Notes from phase 1
+
+- Start the app: `npm run dev`, then http://127.0.0.1:5180. Unit tests: `npm test`. Browser tests: `npm run test:browser` (uses the installed Chrome).
+- Tests never use the real story folder. They make their own copy of Appendix A.
+- `src/data/schema.ts` has more fields than BUILD.md section 8. Each one is marked "added in phase 1".
+- Appendix A in BUILD.md is the original. `scripts/import-appendix.ts` holds the fixes the author approved. Do not import it again.
+- Screens receive the result of `visibleCodex()`, never the full codex.
+
+## Notes from phase 2
+
+- `/` is the wall, `/list` is the list from phase 1. The view is in the address: `?lens=`, `?depth=`, `?focus=`.
+- `src/board/graph.ts` decides what hangs on the wall and what each lens shows. `layout.ts` decides where. `threads.ts` decides how a thread looks. All three are pure and have unit tests.
+- Card positions are saved in `codex/board.json`. The first layout runs only when that file has no positions. Never move a card the author placed.
+- React Flow is version 13: read https://reactflow.dev/learn/troubleshooting/migrate-to-v13 before changing the wall. Most examples online are for older versions.
+
+## Notes from phase 3
+
+- `/people` is the cast, `/people/:id` one person, `/people/compare?a=&b=` two people. Code in `src/people/`, pure rules in `src/data/people.ts`.
+- Every edit goes through `save()` in `src/data/useCodex.ts`. It works from what is in the file now, so newer work is never lost. Do not call the API from a component.
+- A picture has its own `reveal`, and starts hidden. The first picture is the main one. Files stay in `codex/images`, also when a picture is taken off a card.
+- In Reader mode, an empty field is left out completely, because a gap is a hint.
+- Side by side test runs: `TEST_PORT=5197 npx playwright test --project=files --no-deps`.
+- Only facts, names, status, reveal, pictures and story circles can be edited. New relations, groups, states and weapons come from the writer session.
+
+## Notes from phase 4
+- `src/data/time.ts` holds every rule about time. `storyFor` gives the story to a screen: reader `?as=reader&chapter=N`, author at a chapter `?at=N`, no `at` = whole story.
+- The wall can compare (`?compare=on`): two `Hanging` parts share one `pair` ref. The left half never saves and never answers keys pressed in the right half.
+- At a chapter, events without a chapter leave the author's wall and wait in the drawer. Cards never move.
+- Readers never get `for-now`, `proposed` or `to-check`: `visibility.ts` turns them into `confirmed`.
+- A new field needs a default in `schema.ts`; the server writes the missing default into the file at the first edit.
+- Scene pictures live in `src/time/Pictures.tsx`. Draw only what the story says; say in the caption what is open.
+- "Twists and clues" stays visible for the author even when it is empty.
+- Run tests in parts: `--project=reading`, and at the same time `TEST_PORT=5197 ... --project=files --no-deps`; then `--project=alone --no-deps` by itself.
+
+## Notes from phase 5
+- `/weapons` is the tool wall, `/weapons/:id` a weapon, `/creatures` the size line, `/creatures/:id` a type. Pages in `src/objects/`, pure rules in `src/data/objects.ts`, 3D in `src/three/`.
+- 3D is loaded only by these pages (`lazy`). Never import `three` from a normal screen.
+- `Stage.tsx` is the only canvas. It draws on demand: after a change outside React, call `invalidate()`. Names beside the model are plain HTML placed by `Pins`.
+- A weapon needs: `parts` in the data, `model` = a name in `SKETCHES` (flat drawing) and in `MODELS` (`src/three/weapons/`). Same part ids in all three.
+- `lostInEventId` was added to a weapon: from the chapters of that event, only its painted outline hangs on the wall.
+- The demo lamp: `node scripts/add-demo.ts` adds it, "Delete the demo" removes it. `DELETE /api/codex/:id` refuses everything that is not `sample: true`.
+- Figures: `src/three/rig.ts` describes the wooden person as data; `Mannequin` moves it, `StillFigure` and the crowd bake it. The two colossal ones are in `src/three/creatures/`. Animals have a table. What the story does not say (posture, movement, size, places of wounds), the page calls "only a drawing".
+- Style sheets reach the reader too: no names of types, people or events in CSS.
+
+## Notes from phase 6
+- "Knowledge" is `/map`, with a second row of links: `/groups`, `/rules`, `/clues`, `/twists/:id`, `/questions`, `/undecided`, `/decisions`, `/love`, `/distant`, `/notebook`. Screens in `src/knowledge/`, pure rules in `src/data/knowledge.ts`.
+- Clues, twists, undecided and decisions are working papers: `canOpenPapers()` in `visibility.ts` sends a reader to the map.
+- `wiki/hints.json` is only read (`useClues`). Its form is `{ "hints": [...] }`, written by the hint skills.
+- Clues, twists, movements, decisions and distant stories are empty in the story. `tests/knowledge-sample.ts` holds invented ones for the tests only.
+- The coast on the chart is only a drawing. A place without `x` and `y` waits below it.
+- A rule can name the events that use it or may break it (`usedInIds`, `brokenByIds`). Only the author ticks them.
+- A picture can have a `label` and a `note`. Labelled pictures hang in the "Model sheet" (`src/people/Looks.tsx`), the others stay under the portrait. Pictures must have a transparent background.
+- `details` on a character holds what a full character file says beyond the fixed fields. A title without a visible fact is hidden from readers.
+- Class names are shared by all style sheets: search before you use a new one (`.loose` and `.notebook` collided).
+
+## Notes from phase 7
+- A lesson has its source in `lessons/<name>/` (script and drawings), made with the `iso-explainer` skill. Each has a `course.json` (words) and a `drawing.js`; `lessons/figure.js` is the first half of every drawing. `node scripts/build-lesson.mjs <skill folder> [name]` builds them, and `scripts/lesson.mjs` gives them the colours and fonts of the wall, in `public/iso/`.
+- `src/data/lessons.ts` lists the facts each lesson is built from, word for word. A reader sees a lesson only when all of them are visible. When a fact changes in the story, the author sees that the lesson is out of date.
+- Rock is drawn with hard places, not with bone: that fact is still `[CHECK]` in the story.
+- Show me the script of a new lesson before you build it.
+
+## The SYNC job
+Only when I type SYNC. The two "wait" steps are never skipped. Rules: BUILD.md 6.3. Read all of `wiki/` and `<story>/CLAUDE.md` first.
+1. `node scripts/sync.ts edits`: my edits that the wiki does not have. Show me each one with the exact wiki line it changes, old and new. **Wait for my yes.** Write only those lines, then `node scripts/sync.ts applied <ids>`.
+2. Read all wiki files and `wiki/hints.json` (never write it). Copy `codex.json` to a temporary file outside the story folder and bring the facts of the wiki into that copy. Copy, never improve or guess. IDs stay forever. A chapter that is not said is `"unset"`.
+3. `node scripts/sync.ts compare <copy>`: show me a short table of added, changed, removed, and contradictions. **Wait for my yes.**
+4. `node scripts/sync.ts write <copy> <version from step 3>`: backup, write, check. It refuses to remove a card (`--remove <ids>` only after my yes) and to undo an edit that is not in the wiki.
+5. `node scripts/sync.ts open`: tell me what is still "Not decided yet".
+
+## Notes from phase 8
+- `/desk`, `/changes` and `/share` are working papers: a reader goes to the wall. Code in `src/desk/`, pure rules in `src/data/{changes,seen,facts,search,share}.ts`.
+- Yellow pins: `seen.ts` keeps fingerprints and IDs in this browser, never story text. My own edits are not news. The first visit counts everything as seen.
+- The search box and the notes about saving live in `TopBar`, so every screen has them. Search gets the filtered story, clues only for the author.
+- `src/board/picture.ts` draws the wall again as SVG. When a card changes its look in `wall.css` or `cards.tsx`, change it there too.
+- The safe file: my papers are never in it. Rules, arcs, chapters and possible leaks stay out until I tick them.
+- Path on the wall: `?path=<id>~<id>`. A PDF of a person is the print view (end of `desk.css`).
+- Not built: named views, "Tidy up", box select, drawing a new thread, private notes.
+
+## Notes from phase 9
+- A page that breaks shows `src/app/Crash.tsx` (the router's errorElement). A reader never sees the technical message.
+- `useCodex` notices when the server stops or returns (EventSource onerror and onopen), so the message comes and goes by itself.
+- A very large wall (more than 80 cards) leaves out threads and labels that nobody can see. `threads` in `Wall.tsx` is the full list and feeds the saved picture; `edges` is what is drawn.
+- Threads of cards on the shelf appear when the card is focused or pinned. The first view leaves the shelf out; a button shows it.
+- Touch sizes: one `pointer: coarse` rule at the end of `main.css`.
+- Run the `files` tests by themselves. They wait one second for the app, and two copies share one story folder.
+- Measured limit: zooming "Everything" in the invented story of 120 people runs at about 30 fps, not 50.

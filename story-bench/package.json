@@ -1,0 +1,50 @@
+{
+  "name": "story-bench",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "6.0.0",
+    "@fontsource-variable/big-shoulders": "6.0.1",
+    "@fontsource-variable/big-shoulders-stencil": "6.0.1",
+    "@fontsource/kalam": "6.0.0",
+    "@fontsource/patrick-hand": "6.0.1",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@xyflow/react": "13.1.0",
+    "chokidar": "6.0.1",
+    "cmdk": "1.1.1",
+    "elkjs": "0.12.2",
+    "minisearch": "7.3.0",
+    "motion": "15.0.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "10.1.0",
+    "react-router": "8.5.5",
+    "three": "0.188.0",
+    "zod": "4.6.7",
+    "zustand": "5.1.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.188.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "types": "tsc",
+    "test": "vitest run",
+    "test:browser": "playwright test",
+    "check:codex": "node scripts/check-codex.ts",
+    "check": "npm run types && npm test && npm run check:codex"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "id": "horde-finds-home",
+    "title": "How a horde finds a home",
+    "description": "Why can no home last forever?",
+    "locale": "en",
+    "strings": {
+      "next": "Next"
+    },
+    "chapters": {
+      "plain": {
+        "label": " ",
+        "tone": "ink"
+      }
+    }
+  },
+  "looks": [
+    "./drawing.mjs"
+  ],
+  "modules": [
+    {
+      "id": "lessons",
+      "title": "Lessons",
+      "color": "teal",
+      "lessons": [
+        "horde-finds-home"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "horde-finds-home",
+      "title": "How a horde finds a home",
+      "summary": "Why can no home last forever?",
+      "steps": [
+        {
+          "short": "For now",
+          "title": "A home, for now",
+          "body": [
+            "A home can last <b>weeks or months</b>."
+          ],
+          "scene": {
+            "entities": {
+              "scene": {
+                "type": "block",
+                "x": 0,
+                "y": 0,
+                "d": 16,
+                "w": 9,
+                "look": "street",
+                "items": 1,
+                "color": "gray",
+                "label": []
+              }
+            },
+            "links": {},
+            "flows": []
+          },
+          "chapter": "plain"
+        },
+        {
+          "short": "One sound",
+          "title": "One sound",
+          "body": [
+            "They hear first, then smell. Their sight is poor."
+          ],
+          "scene": {
+            "entities": {
+              "scene": {
+                "items": 2
+              }
+            },
+            "links": {},
+            "flows": []
+          },
+          "chapter": "plain"
+        },
+        {
+          "short": "One follows",
+          "title": "One follows",
+          "body": [
+            "One follows a sound, and <b>the closest follow it</b>."
+          ],
+          "scene": {
+            "entities": {
+              "scene": {
+                "items": 3
+              }
+            },
+            "links": {},
+            "flows": []
+          },
+          "chapter": "plain"
+        },
+        {
+          "short": "The others",
+          "title": "Then all the others",
+          "body": [
+            "They are slow, but <b>they never rest</b>."
+          ],
+          "scene": {
+            "entities": {
+              "scene": {
+                "items": 4
+              }
+            },
+            "links": {},
+            "flows": []
+          },
+          "chapter": "plain"
+        },
+        {
+          "short": "The steps",
+          "title": "The steps help",
+          "body": [
+            "Stairs, ladders and slippery ground are their <b>weakness</b>."
+          ],
+          "scene": {
+            "entities": {
+              "scene": {
+                "items": 5
+              }
+            },
+            "links": {},
+            "flows": []
+          },
+          "chapter": "plain"
+        },
+        {
+          "short": "The door",
+          "title": "Never forever",
+          "body": [
+            "Hordes always follow."
+          ],
+          "scene": {
+            "entities": {
+              "scene": {
+                "items": 6
+              }
+            },
+            "links": {},
+            "flows": []
+          },
+          "callout": {
+            "kind": "insight",
+            "title": "The rule for every home",
+            "text": "A home never lasts forever."
+          },
+          "chapter": "plain"
+        }
+      ]
+    }
+  ]
+}

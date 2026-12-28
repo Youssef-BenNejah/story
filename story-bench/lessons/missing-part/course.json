@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "id": "missing-part",
+    "title": "The part that is missing",
+    "description": "What does the group lose when it builds a weapon?",
+    "locale": "en",
+    "strings": {
+      "next": "Next"
+    },
+    "chapters": {
+      "plain": {
+        "label": " ",
+        "tone": "ink"
+      }
+    }
+  },
+  "looks": [
+    "./drawing.mjs"
+  ],
+  "modules": [
+    {
+      "id": "lessons",
+      "title": "Lessons",
+      "color": "teal",
+      "lessons": [
+        "missing-part"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "missing-part",
+      "title": "The part that is missing",
+      "summary": "What does the group lose when it builds a weapon?",
+      "steps": [
+        {
+          "short": "One battery",
+          "title": "One battery",
+          "body": [
+            "It can power the radio or the light. <b>Every part has another use</b>."
+          ],
+          "scene": {
+            "entities": {
+              "scene": {
+                "type": "block",
+                "x": 0,
+                "y": 0,
+                "d": 16,
+                "w": 9,
+                "look": "bench",
+                "items": 1,
+                "color": "gray",
+                "label": []
+              }
+            },
+            "links": {},
+            "flows": []
+          },
+          "chapter": "plain"
+        },
+        {
+          "short": "A problem",
+          "title": "A problem",
+          "body": [
+            "Every weapon starts with a problem and salvaged parts."
+          ],
+          "scene": {
+            "entities": {
+              "scene": {
+                "items": 2
+              }
+            },
+            "links": {},
+            "flows": []
+          },
+          "chapter": "plain"
+        },
+        {
+          "short": "The group",
+          "title": "The group decides",
+          "body": [
+            "Each invention is a <b>group decision</b>."
+          ],
+          "scene": {
+            "entities": {
+              "scene": {
+                "items": 3
+              }
+            },
+            "links": {},
+            "flows": []
+          },
+          "chapter": "plain"
+        },
+        {
+          "short": "The part",
+          "title": "The part moves",
+          "body": [
+            "The battery in a weapon <b>no longer powers</b> the radio or the light."
+          ],
+          "scene": {
+            "entities": {
+              "scene": {
+                "items": 4
+              }
+            },
+            "links": {},
+            "flows": []
+          },
+          "chapter": "plain"
+        },
+        {
+          "short": "Buys time",
+          "title": "It buys time",
+          "body": [
+            "Weapons open a path or save one person, but <b>never solve everything</b>."
+          ],
+          "scene": {
+            "entities": {
+              "scene": {
+                "items": 5
+              }
+            },
+            "links": {},
+            "flows": []
+          },
+          "chapter": "plain"
+        },
+        {
+          "short": "It fails",
+          "title": "The day it fails",
+          "body": [
+            "Every weapon has a weakness, and a day it fails."
+          ],
+          "scene": {
+            "entities": {
+              "scene": {
+                "items": 6
+              }
+            },
+            "links": {},
+            "flows": []
+          },
+          "callout": {
+            "kind": "insight",
+            "title": "What is left",
+            "text": "The radio is still silent."
+          },
+          "chapter": "plain"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+@layer components {
+  .pin[data-fresh="true"] { --pin: var(--color-signal) !important; scale: 1.5; }
+
+  .desk-top { display: grid; gap: 0 3.5rem; }
+  @media (width >= 64rem) { .desk-top { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); } }
+  .desk-part { margin-top: 1.25rem; padding-bottom: 1.75rem; }
+  .desk-part > header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem; margin-bottom: 0.75rem; min-height: 2.75rem; }
+  .desk-part .sign { font-size: 2.1rem; }
+  .desk-part > header > .quiet { margin-inline: -0.75rem; }
+  .path-note > .quiet { margin-left: -0.75rem; }
+  .next { padding: 0.5rem 1.5rem; }
+  .next li { display: grid; gap: 0.5rem 1.5rem; padding: 1.1rem 0; border-bottom: 1px solid var(--color-steel); }
+  .next li:last-child { border: 0; }
+  .next .name { font-size: 1.65rem; line-height: 1.15; text-wrap: balance; }
+  @media (width >= 48rem) { .next li { grid-template-columns: minmax(0, 1fr) auto; align-items: center; } }
+  .news li, .last li { position: relative; padding: 0.5rem 0; border-bottom: 1px solid color-mix(in srgb, var(--color-steel) 40%, transparent); }
+  .news li { padding-left: 2rem; }
+  .news .pin { --pin: var(--color-signal); left: 0.25rem; top: 0.95rem; }
+  .desk :is(.news, .last) .tie-link { font: 700 1.35rem/1.25 var(--font-title); padding: 0.3rem 0; }
+  .edits > li { padding: 0.9rem 1.25rem; border-bottom: 1px solid var(--color-steel); overflow-wrap: anywhere; }
+  .edits > li:last-child { border: 0; }
+  .edits dl { display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: 0.15rem 0.75rem; margin-top: 0.35rem; }
+  .edits dt { font: 700 1.15rem/1.4 var(--font-title); }
+  .edit-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; min-height: 2rem; font-size: var(--text-label); }
+
+  .finder { width: min(46rem, calc(100vw - 2rem)); max-height: min(44rem, calc(100dvh - 4rem)); margin: 8vh auto auto; padding: 0; background: var(--color-sail); color: var(--color-ink); box-shadow: 0 12px 40px rgb(0 0 0 / 0.5); overflow: hidden; }
+  .finder[open] { display: flex; flex-direction: column; }
+  .finder::backdrop { background: color-mix(in srgb, var(--color-hull-deep) 70%, transparent); }
+  .finder [cmdk-root] { display: flex; flex-direction: column; min-height: 0; }
+  .finder [cmdk-input] { width: 100%; min-height: 4rem; padding: 0 1.25rem; font: 700 1.6rem/1.2 var(--font-title); border-bottom: 2px solid var(--color-ink); outline: none; box-shadow: none; }
+  .finder [cmdk-input]::placeholder { color: var(--color-ink-soft); opacity: 1; font-weight: 500; }
+  .finder [cmdk-list] { overflow-y: auto; min-height: 0; padding: 0.5rem 0; }
+  .finder [cmdk-group-heading] { padding: 0.6rem 1.25rem 0.2rem; color: var(--color-ink-soft); font-size: var(--text-label); }
+  .finder [cmdk-item] { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0 1rem; min-height: 2.75rem; padding: 0.45rem 1.25rem; cursor: pointer; }
+  .finder [cmdk-item][data-selected="true"] { background: var(--color-hull-deep); color: var(--color-sail); }
+  .finder [cmdk-item] strong { font-weight: 600; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+  .hit-kind { font-size: var(--text-label); } .hit-line { grid-column: 1 / -1; font-size: 0.95rem; opacity: 0.85; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .way { padding: 0.5rem 1.25rem; list-style: none; } .way ol { display: grid; gap: 0.5rem; padding-left: 1.25rem; list-style: decimal; }
+  .finder > .quiet { flex: none; align-self: flex-end; }
+
+  .pointed { outline: 3px solid var(--color-signal); outline-offset: 4px; }
+  .share-bar { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.75rem 1.5rem; }
+  .share-bar > p, .share-bar > .tick { min-height: 2.75rem; display: flex; align-items: center; }
+  .share-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1rem; margin-bottom: 0.5rem; }
+  .share-list { max-width: 64rem; padding: 0.25rem 1.25rem; } .share-list li { padding: 0.5rem 0; border-bottom: 1px solid var(--color-steel); overflow-wrap: anywhere; } .share-list li:last-child { border: 0; }
+  .share-lines { padding-left: 2.1rem; } .share-warning { border-left: 0.5rem solid var(--color-signal); padding: 0.25rem 0.75rem; margin: 0.25rem 0; }
+
+  .save-picture { position: relative; } .save-picture > summary { list-style: none; }
+  .save-picture > div { position: absolute; z-index: 20; right: 0; bottom: calc(100% + 0.5rem); display: flex; flex-wrap: wrap; align-items: center; width: 17rem; padding: 0.5rem; background: var(--color-hull-deep); border: 1px solid var(--color-steel); }
+  .save-picture p { width: 100%; padding: 0.35rem 0.9rem; color: var(--color-steel); }
+  .path-note { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.75rem; padding: 0.25rem 1rem; background: var(--color-sail); color: var(--color-ink); }
+  .print-only { display: none; }
+  .know > .know-title + section > .sign { margin-top: 2rem; }
+}
+
+/* A person on paper. The browser's print window saves it as PDF. */
+@media print {
+  @page { margin: 12mm; }
+  html body { background: none; color: var(--color-ink); font-size: 10.5pt; }
+  body > #root > header, body > #root .saved, .problem, .dossier :is(.tools, .tool, .decide, .drop, .versions, button, input, form, select, label) { display: none !important; }
+  .print-only { display: block; margin-bottom: 0.75rem; }
+  .dossier { max-width: none; padding: 0; }
+  .dossier .job { display: block; padding: 0; box-shadow: none; outline: none; background: none; }
+  .dossier .job > .left { float: left; width: 5.2cm; margin: 0 0.8cm 0.4cm 0; }
+  .dossier .frame { box-shadow: none; border: 1px solid var(--color-steel); }
+  .dossier .who { font-size: 30pt; } .dossier .sign, .dossier .part > h3 { font-size: 17pt; }
+  .dossier :is(.field, .hung-part li, .photo, h3) { break-inside: avoid; } .dossier h3 { break-after: avoid; }
+  .dossier .below { display: block; } .dossier .hung-part { margin-top: 0.8cm; clear: both; }
+  .dossier, .dossier * { color: var(--color-ink) !important; }
+  .dossier .soft, .dossier .soft * { color: var(--color-ink-soft) !important; }
+  .dossier .secret { color: var(--color-violet-ink) !important; }
+  .dossier .pin { display: none; }
+  .dossier .sheet { background: none; box-shadow: none; }
+  * { print-color-adjust: exact; }
+}

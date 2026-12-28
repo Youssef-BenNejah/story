@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "body-becomes-type", "title": "How a body becomes a type", "description": "Why does a bad fighter create a worse enemy?", "locale": "en",
+    "chapters": { "rule": { "label": "The rule", "tone": "teal" }, "type": { "label": "One type", "tone": "sand" }, "all": { "label": "All together", "tone": "ink" } },
+    "strings": { "next": "Next" }
+  },
+  "looks": ["./drawing.mjs"],
+  "modules": [{ "id": "creatures", "title": "Creatures", "color": "teal", "lessons": ["body-becomes-type"] }],
+  "lessons": [{
+    "id": "body-becomes-type", "title": "How a body becomes a type", "summary": "Why does a bad fighter create a worse enemy?",
+    "defs": { "entities": {
+      "body": { "type": "block", "x": 0, "y": 0, "s": 8, "look": "wood", "items": 1, "color": "gray", "label": [] }
+    }, "links": {} },
+    "steps": [
+      { "short": "A bad hit", "chapter": "rule", "title": "A bad hit",
+        "body": ["A machete hits the arm. The wound does not kill, so the body <b>keeps walking</b>."],
+        "scene": { "entities": { "body": "body" }, "links": {}, "flows": [] } },
+      { "short": "Bad repair", "chapter": "rule", "title": "The body repairs itself, badly",
+        "body": ["The wound closes, thick and uneven. The infection keeps repairing the body, <b>but badly</b>.", "There are no supernatural powers here."],
+        "scene": { "entities": { "body": { "items": 2 } } } },
+      { "short": "Harder", "chapter": "rule", "title": "Harder in that place",
+        "body": ["The second hit lands on the same place. This time the machete breaks.", "A wound that does not kill makes a zombie harder in that place."],
+        "callout": { "kind": "insight", "title": "The rule for every fight", "text": "A bad fighter creates a worse enemy." },
+        "scene": { "entities": { "body": { "items": 3 } } } },
+      { "short": "Rock", "chapter": "type", "title": "Rock: hard, but stiff",
+        "body": ["Now many places are hard. This type <b>breaks a machete</b>.", "It also pays for it. Its joints are stiff, and it falls easily."],
+        "scene": { "entities": { "body": { "items": 4, "label": ["Rock"] } } } },
+      { "short": "Chemical", "chapter": "type", "title": "Chemical: soaked at the port",
+        "body": ["This body went through something else. It was soaked in fuel or toxic products from the port.", "Its <b>smell gives it away</b>."],
+        "callout": { "kind": "warn", "title": "Danger for the fighter", "text": "An electric weapon can set everything on fire." },
+        "scene": { "reset": true, "entities": { "chem": { "type": "block", "x": 0, "y": 0, "s": 8, "look": "soaked", "color": "gray", "label": ["Chemical"] } }, "links": {}, "flows": [] } },
+      { "short": "Fast", "chapter": "type", "title": "Fast: weeks of running",
+        "body": ["This one ran after prey for weeks, for example along a highway, until only tendon and lean muscle were left.", "It is very fast, but <b>light and fragile</b>."],
+        "scene": { "reset": true, "entities": { "fast": { "type": "block", "x": 0, "y": 0, "s": 8, "look": "runner", "color": "gray", "label": ["Fast"] } }, "links": {}, "flows": [] } },
+      { "short": "One rule", "chapter": "all", "title": "The body becomes what it goes through",
+        "body": ["Three different bodies, and the same rule each time."],
+        "callout": { "kind": "insight", "title": "Before each fight, ask", "text": "What will this make if we fail?" },
+        "scene": { "reset": true, "entities": {
+          "plain": { "type": "block", "at": [0, 0], "s": 6, "look": "wood", "items": 0, "color": "gray", "label": ["Before"] },
+          "rock": { "type": "block", "at": [9, 0], "s": 6, "look": "wood", "items": 5, "color": "gray", "label": ["Rock"] },
+          "chem": { "type": "block", "at": [0, 20], "s": 6, "look": "soaked", "color": "gray", "label": ["Chemical"] },
+          "fast": { "type": "block", "at": [9, 20], "s": 6, "look": "runner", "color": "gray", "label": ["Fast"] } },
+          "links": {}, "flows": [] } }
+    ]
+  }]
+}
