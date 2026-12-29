@@ -73,7 +73,7 @@
   .strip svg { width: 1em; height: 1em; flex: none; }
   .strip:is([data-free="true"], [data-named="true"]), .wall[data-zoom="near"] .strip { display: flex; }
   .strip[data-faded="true"] { display: none; }
-  .strip[data-named="true"] { z-index: 40; }
+  .strip:is([data-named="true"], [data-free="true"]) { z-index: 40; }
   .wall[data-focus="true"] .strip[data-named="true"] { background: var(--color-sail); color: var(--color-ink); }
   .wall[data-focus="true"] .strip[data-named="true"] svg { stroke: var(--color-ink); }
 

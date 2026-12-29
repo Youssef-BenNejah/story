@@ -21,7 +21,7 @@ it("draws every thread, and never nonsense", () => {
   expect(JSON.stringify([...ways.values()])).not.toMatch(/null/); // NaN and Infinity become null
 });
 it("gives each thread its own place on the edge of a card", () => {
-  const ends = threads.map((t) => ({ card: t.from, p: ways.get(t.id)!.a })).concat(threads.map((t) => ({ card: t.to, p: ways.get(t.id)!.d })));
+  const ends = threads.map((t) => ({ card: t.from, p: ways.get(t.id)!.a })).concat(threads.map((t) => ({ card: t.to, p: ways.get(t.id)!.b })));
   ends.forEach((e, i) => ends.slice(i + 1).forEach((f) => { if (e.card === f.card) expect(Math.hypot(e.p.x - f.p.x, e.p.y - f.p.y)).toBeGreaterThan(5); }));
 });
 it("keeps arrows apart that want the same spot", () => { const s = spread([50, 50, 50], 0, 200, 40).sort((a, b) => a - b); expect(s[1]! - s[0]!).toBeGreaterThanOrEqual(39); expect(s[2]! - s[1]!).toBeGreaterThanOrEqual(39); });
@@ -31,6 +31,11 @@ it("has a word for every thread, and free words never cover each other", () => {
   const free = threads.filter((t) => words.get(t.id)!.free).map((t) => { const s = words.get(t.id)!, p = along(ways.get(t.id)!, s.t), z = plate(t, 30); return { x: p.x + s.dx - z.w / 2, y: p.y + s.dy - z.h / 2, w: z.w, h: z.h }; });
   expect(free.length).toBeGreaterThan(threads.length / 2);
   free.forEach((a, i) => { free.slice(i + 1).forEach((b) => expect(hit(a, b)).toBe(false)); cards.forEach((c) => expect(hit(a, c)).toBe(false)); });
+});
+it("never hides an arrow behind its own word, also between two close cards", () => {
+  const line = { a: { x: 0, y: 0 }, b: { x: 160, y: 0 }, c: { x: 50, y: 0 }, d: { x: 110, y: 0 } }, one = threads.find((t) => t.kind === "cause")!;
+  const s = places([one], new Map([[one.id, line]]), [{ x: -300, y: -90, w: 300, h: 180 }, { x: 160, y: -90, w: 300, h: 180 }], 34).get(one.id)!;
+  expect(Math.abs(s.dy)).toBeGreaterThanOrEqual(plate(one, 34).h / 2);
 });
 it("a chosen card lights only its own threads", () => {
   for (const id of ["char_hero", "char_mother", "event_boat"]) {

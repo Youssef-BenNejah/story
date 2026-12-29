@@ -107,6 +107,8 @@ function Differences({ missed, who }: { missed: ReturnType<typeof differences>; 
 const zoomName = (z: number) => (z < 0.36 ? "far" : z < 0.95 ? "middle" : "near");
 
 /** Words are 14 px or more on the screen. Their size changes in steps, so that they do not dance while I zoom. */
+/** With so few arrows on the wall, every word is shown, also one that touches the edge of a card. */
+const FEW = 14;
 const wordSize = (z: number) => Math.max(16, Math.round(14.2 / 1.12 ** Math.floor(Math.log(z) / Math.log(1.12) + 1e-6)));
 
 type Hung = { graph: Graph; /** Every card of the story, also those not in this view: they move too when I tidy up. */ whole?: Graph | null; board: Board; viewer: Viewer; save: ((b: Board) => void) | null; pair: RefObject<Pair> | null; side: "reader" | "truth" | null; known?: Graph | null; beside?: ReactNode; drawer?: ReactNode };
@@ -191,7 +193,9 @@ function Hanging({ graph, whole = null, board, viewer, save, pair, side, known =
     if (moved || large) return settled.current;
     const signs = [...visible].filter((id) => graph.cards.get(id)!.kind === "tarp").map((id) => { const b = boxes.get(id)!; return { x: b.x + 40, y: b.y + 36, w: Math.min(b.w - 80, graph.cards.get(id)!.title.length * 25), h: 64 }; });
     const seen = lit ? lit.threads.filter((t) => ways.has(t.id)) : shown.threads;
-    return (settled.current = placeWords(seen, ways, [...blocks.filter((b) => !lit || lit.cards.has(b.id)).map((b) => b.box), ...signs], size));
+    const found = placeWords(seen, ways, [...blocks.filter((b) => !lit || lit.cards.has(b.id)).map((b) => b.box), ...signs], size);
+    if (shown.threads.length <= FEW) for (const s of found.values()) s.free = true;
+    return (settled.current = found);
   }, [moved, large, visible, graph, boxes, lit, shown, ways, blocks, size]);
   const drawn = useRef(new Map<string, { key: string; edge: ThreadEdgeType }>());
   const threads = useMemo(() => {
@@ -245,7 +249,7 @@ function Hanging({ graph, whole = null, board, viewer, save, pair, side, known =
   useEffect(() => {
     if (follows || lastView.current === view) return;
     const first = lastView.current === "";
-    const wait = requestAnimationFrame(() => { lastView.current = view; show(way ? visible : first && lit ? lit.cards : opening, first ? 0 : 300, !way && Number.isFinite(depth) ? 0.4 : 0.25); });
+    const wait = requestAnimationFrame(() => { lastView.current = view; show(way ? visible : first && lit ? lit.cards : opening, first ? 0 : 300, !way && Number.isFinite(depth) ? (shown.threads.length <= FEW && innerWidth >= 640 ? 0.365 : 0.4) : 0.25); });
     return () => cancelAnimationFrame(wait);
   }, [view, depth, opening, lit, show, follows, way, visible]);
 

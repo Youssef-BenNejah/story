@@ -61,6 +61,7 @@ test("every lens shows its own threads", async ({ page }) => {
   for (const [name, count] of [["Love", 4], ["Blood", 5], ["Family", 4], ["Secrets", 4], ["Groups", 3], ["Mystery", 4], ["Causes", 2]] as const) {
     await page.locator(".controls").getByText(name, { exact: true }).click();
     await expect(threads(page), name).toHaveCount(count);
+    await expect(page.locator(".strip:visible"), `${name}: every arrow has its word`).toHaveCount(count);
   }
 });
 

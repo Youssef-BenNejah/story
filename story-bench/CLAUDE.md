@@ -104,7 +104,7 @@ Only when I type SYNC. The two "wait" steps are never skipped. Rules: BUILD.md 6
 ## Notes on the clear wall and the drafts
 
 - `src/board/tidy.ts` arranges the wall (up to 70 cards): few crossings, no arrow behind a card, always the same result. Causes prefer left to right, but clear arrows win. Larger walls use ELK. It runs once for a new wall, and when I press "Tidy up". After "Tidy up", "Put the cards back" undoes it.
-- `src/board/routes.ts` gives each arrow its own place on the edge of a card, bends it around other cards, and finds a free place for its word. A word without a free place shows when its card is chosen. Never remove arrows to make the wall clearer.
+- `src/board/routes.ts` gives each arrow its own place on the edge of a card, bends it around other cards, and finds a free place for its word. A word never hides the head of its own arrow. With 14 arrows or fewer (every "Show" button of the real story except All) all words are shown; on a fuller wall, a word without a free place shows when its card is chosen. Never remove arrows to make the wall clearer.
 - A click lights only the arrows of that card (`own` in `graph.ts`). Two or three steps still reach further.
 - When the wall cannot fit in a small window without becoming unreadable, a chosen card stands in the middle instead.
 - `/drafts/:n/(draft|blueprint|test)` shows `chapters/NN-draft.md`, `chapters/NN-blueprint.md` and `tests/NN-*.md` of the story folder, live and read only (`GET /api/papers`, `usePapers`). For the author only. Rules in `src/data/drafts.ts`, screens in `src/drafts/`.
