@@ -1,0 +1,117 @@
+{
+  "positions": {
+    "char_hero": [
+      2034,
+      1327
+    ],
+    "char_girl": [
+      2309,
+      1148
+    ],
+    "char_friend": [
+      1779,
+      1406
+    ],
+    "char_spouse_infected": [
+      1779,
+      940
+    ],
+    "char_spouse_hiding": [
+      2049,
+      940
+    ],
+    "char_love": [
+      1201,
+      157
+    ],
+    "char_father": [
+      1185,
+      534
+    ],
+    "char_mother": [
+      812,
+      521
+    ],
+    "char_sibling": [
+      2852,
+      904
+    ],
+    "char_neighbour_hills": [
+      2783,
+      1435
+    ],
+    "char_dog": [
+      2018,
+      287
+    ],
+    "event_call": [
+      12,
+      1362
+    ],
+    "event_boat": [
+      392,
+      780
+    ],
+    "event_silence": [
+      1161,
+      867
+    ],
+    "event_dog": [
+      1165,
+      1500
+    ],
+    "event_mother": [
+      392,
+      530
+    ],
+    "event_horde_shelter": [
+      772,
+      29
+    ],
+    "event_refusal": [
+      772,
+      275
+    ],
+    "event_signature_lost": [
+      1165,
+      1078
+    ],
+    "event_friend_enemy": [
+      1165,
+      1289
+    ],
+    "group_bait": [
+      0,
+      1899
+    ],
+    "group_fair": [
+      480,
+      1899
+    ],
+    "group_infectors": [
+      960,
+      1899
+    ],
+    "group_hidden": [
+      1440,
+      1899
+    ],
+    "event_signs": [
+      0,
+      2189
+    ],
+    "event_birds": [
+      360,
+      2189
+    ],
+    "event_strange_zombie": [
+      720,
+      2189
+    ],
+    "event_discovery": [
+      1080,
+      2189
+    ]
+  },
+  "folded": []
+}

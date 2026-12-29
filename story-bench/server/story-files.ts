@@ -214,6 +214,17 @@ export class StoryFiles {
     return text;
   }
 
+  /** The drafts, blueprints and reader tests of the chapters. Read only: they belong to the writer session. */
+  async readPapers(): Promise<{ path: string; text: string }[]> {
+    const out: { path: string; text: string }[] = [];
+    for (const area of ["chapters", "tests"]) {
+      let names: string[];
+      try { names = await fs.readdir(await this.resolve(area, ".")); } catch (e) { if (missing(e)) continue; throw e; }
+      for (const name of names.filter((n) => /^\d+-[\w-]+\.md$/i.test(n)).sort()) { const text = await this.readText(area, name); if (text !== null) out.push({ path: `${area}/${name}`, text }); }
+    }
+    return out;
+  }
+
   async addImage(entityId: string, data: Buffer): Promise<string> {
     const { codex } = await this.readCodex();
     if (!Object.values(codex).filter(Array.isArray).flat().some((e) => e.id === entityId)) throw new ApiError(404, `${entityId} does not exist.`);

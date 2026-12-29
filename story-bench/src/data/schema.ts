@@ -78,7 +78,8 @@ export const Event = Base.extend({
 export const Arc = Base.extend({ number: z.number().int(), question: F, centre: F, creatureId: Id.nullable(), enemyGroupId: Id.nullable(), darkness: F, chapterFrom: Chapter, chapterTo: Chapter, placeId: Id.nullable().default(null) });
 export const ChapterCard = Base.extend({ number: z.number().int().positive(), arcId: Id.nullable(), goal: F, obstacle: F, change: F, readerFeels: F, hook: F, tension: z.number().min(0).max(10).nullable(), state: z.enum(["idea", "planned", "scripted", "tested", "approved"]), pages: z.number().int().positive().nullable().default(null),
   rhythm: z.object({ introduce: F, develop: F, turn: F, resolve: F }).default({ introduce: null, develop: null, turn: null, resolve: null }) }); // added in phase 4: the four-part rhythm (13.3)
-export const Place = Base.extend({ kind: z.enum(["home", "city", "nature", "road", "sea", "enemy", "unknown"]), facts: Facts, x: z.number().nullable(), y: z.number().nullable(), daysLasted: z.number().int().nonnegative().nullable().default(null) });
+export const Place = Base.extend({ kind: z.enum(["home", "city", "nature", "road", "sea", "enemy", "unknown"]), facts: Facts, x: z.number().nullable(), y: z.number().nullable(), daysLasted: z.number().int().nonnegative().nullable().default(null) ,
+  residents: z.array(z.object({ characterId: Id, role: z.enum(["lives", "works"]) })).default([]) }); // added after phase 9: whose home or workplace it is
 
 export const Creature = Base.extend({
   how: F, strength: F, weakPoint: F, warningSign: F, changesDailyLife: F, badWeapon: F, goodWeapon: F, firstArcId: Id.nullable(),

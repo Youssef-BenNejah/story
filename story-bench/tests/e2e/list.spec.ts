@@ -38,7 +38,7 @@ test("keyboard only: skip link, switch to Reader, change chapter", async ({ page
   await expect(page.locator("#characters")).toBeVisible();
   await page.keyboard.press("Tab");
   await expect(page.getByRole("link", { name: "Skip to the list" })).toBeFocused();
-  for (const name of ["Wall", "Desk", "People", "Time", "Chapters", "Weapons", "Creatures", "Knowledge", "List"]) { await page.keyboard.press("Tab"); await expect(page.getByRole("link", { name, exact: true })).toBeFocused(); }
+  for (const name of ["Wall", "Desk", "People", "Time", "Chapters", "Drafts", "Weapons", "Creatures", "Knowledge", "List"]) { await page.keyboard.press("Tab"); await expect(page.getByRole("link", { name, exact: true })).toBeFocused(); }
   await page.keyboard.press("Tab"); await expect(page.getByRole("button", { name: "Search" })).toBeFocused();
   await page.keyboard.press("Tab");
   await page.keyboard.press("ArrowRight");

@@ -46,7 +46,7 @@ export const LAYOUT: Record<string, string> = {
   "elk.layered.nodePlacement.strategy": "NETWORK_SIMPLEX", "elk.spacing.edgeNode": "10", "elk.spacing.edgeEdge": "6", "elk.randomSeed": "7",
 };
 
-/** The first layout only. Groups stay together, and causes run from left to right. */
+/** For a story too large for `tidy`. Groups stay together, and causes run from left to right. */
 export async function firstLayout(graph: Graph, elk: Pick<ELK, "layout">, options = LAYOUT): Promise<Positions> {
   const cards = [...graph.cards.values()];
   const tied = new Set(graph.threads.flatMap((t) => [t.from, t.to]).flatMap((id) => [id, graph.cards.get(id)!.groupId]));

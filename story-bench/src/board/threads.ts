@@ -1,6 +1,7 @@
 // How a thread hangs. Each kind has a colour, a pattern and a symbol, so colour never works alone.
 import type { ThreadKind } from "./graph.ts";
 import type { Box, Point } from "./layout.ts";
+import { along, type Route } from "./routes.ts";
 
 type Pattern = "solid" | "double" | "zigzag" | "dashed" | "dotted";
 type Look = { color: string; width: number; pattern: Pattern; symbol: string | null };
@@ -33,21 +34,19 @@ export type Hang = { a: Point; b: Point; /** The cards that cover the thread's e
 const inside = (p: Point, b: Box | null) => b !== null && p.x >= b.x && p.x <= b.x + b.w && p.y >= b.y && p.y <= b.y + b.h;
 const STEPS = 36;
 
-export function hang({ a, b, from, to, fan, loose, avoid = [] }: Hang, pattern: Pattern) {
-  const length = Math.hypot(b.x - a.x, b.y - a.y);
-  const sag = Math.min(Math.max(length * 0.1, 14), 90) + fan * 44;
-  const mid = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 + sag * 2 };
-  const at = (t: number): Point => ({ x: (1 - t) ** 2 * a.x + 2 * t * (1 - t) * mid.x + t * t * b.x, y: (1 - t) ** 2 * a.y + 2 * t * (1 - t) * mid.y + t * t * b.y });
-  const normal = (t: number) => {
-    const p = at(Math.max(0, t - 0.01)), q = at(Math.min(1, t + 0.01)), l = Math.hypot(q.x - p.x, q.y - p.y) || 1;
-    return { x: -(q.y - p.y) / l, y: (q.x - p.x) / l, angle: (Math.atan2(q.y - p.y, q.x - p.x) * 180) / Math.PI };
-  };
-  // The part that no card at its ends covers. Labels and arrowheads belong there.
-  let start = 0, end = STEPS;
-  while (start < STEPS / 2 && inside(at(start / STEPS), from)) start++;
-  while (end > STEPS / 2 && inside(at((end - 1) / STEPS), to)) end--;
-  const last = loose ? Math.max(0.55, end / STEPS - 0.14) : 1;
+/** A thread on the wall, between two places on the edges of two cards. */
+export function draw(route: Route, pattern: Pattern) {
+  const at = (t: number) => along(route, t);
+  return { paths: lines(at, pattern, Math.hypot(route.b.x - route.a.x, route.b.y - route.a.y), 1, false), tip: { ...at(1), angle: normalOf(at)(1).angle } };
+}
 
+type At = (t: number) => Point;
+const normalOf = (at: At) => (t: number) => {
+  const p = at(Math.max(0, t - 0.01)), q = at(Math.min(1, t + 0.01)), l = Math.hypot(q.x - p.x, q.y - p.y) || 1;
+  return { x: -(q.y - p.y) / l, y: (q.x - p.x) / l, angle: (Math.atan2(q.y - p.y, q.x - p.x) * 180) / Math.PI };
+};
+function lines(at: At, pattern: Pattern, length: number, last: number, loose: boolean): string[] {
+  const normal = normalOf(at);
   const line = (offset: (t: number, i: number) => number, steps = STEPS) => Array.from({ length: steps + 1 }, (_, i) => {
     const t = (i / steps) * last, p = at(t), n = normal(t), o = offset(t, i);
     return `${i ? "L" : "M"}${(p.x + n.x * o).toFixed(1)} ${(p.y + n.y * o).toFixed(1)}`;
@@ -57,6 +56,23 @@ export function hang({ a, b, from, to, fan, loose, avoid = [] }: Hang, pattern: 
   else if (pattern === "zigzag") paths = [line((_, i) => (i % 2 ? 8 : -8), Math.max(8, Math.round(length / 11)))];
   else paths = [line(() => 0)];
   if (loose) { const p = at(last); paths = paths.map((d) => `${d}q6 26-10 40`.replace("q", `M${p.x.toFixed(1)} ${p.y.toFixed(1)}q`)); }
+  return paths;
+}
+
+/** A thread that hangs from pin to pin: only for the small drawings on a person's page. */
+export function hang({ a, b, from, to, fan, loose, avoid = [] }: Hang, pattern: Pattern) {
+  const length = Math.hypot(b.x - a.x, b.y - a.y);
+  const sag = Math.min(Math.max(length * 0.1, 14), 90) + fan * 44;
+  const mid = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 + sag * 2 };
+  const at = (t: number): Point => ({ x: (1 - t) ** 2 * a.x + 2 * t * (1 - t) * mid.x + t * t * b.x, y: (1 - t) ** 2 * a.y + 2 * t * (1 - t) * mid.y + t * t * b.y });
+  const normal = normalOf(at);
+  // The part that no card at its ends covers. Labels and arrowheads belong there.
+  let start = 0, end = STEPS;
+  while (start < STEPS / 2 && inside(at(start / STEPS), from)) start++;
+  while (end > STEPS / 2 && inside(at((end - 1) / STEPS), to)) end--;
+  const last = loose ? Math.max(0.55, end / STEPS - 0.14) : 1;
+
+  const paths = lines(at, pattern, length, last, loose);
 
   // The arrowhead touches the card's edge, or stops just before a pin.
   let tip = (end - 1) / STEPS;

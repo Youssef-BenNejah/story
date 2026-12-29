@@ -1,4 +1,5 @@
 // The one copy of the story data in the browser, and the only way to change it.
+import { papersOf, type Papers } from "./drafts.ts";
 import { useEffect, useMemo, useState } from "react";
 import { create } from "zustand";
 import { editsOf, type Edit, type LoggedEdit } from "./changes.ts";
@@ -92,6 +93,28 @@ export function useClues(wanted: boolean): Clues | null {
   return wanted ? clues : null;
 }
 
+/** The working papers of the chapters. Read only, and only for the author: a reader's screen never asks for them. */
+export type AllPapers = { list: Papers[]; error: string | null };
+const usePaperStore = create<{ papers: AllPapers | null }>(() => ({ papers: null }));
+async function loadPapers(): Promise<void> {
+  try {
+    const res = await fetch("/api/papers"), body = await res.json();
+    if (!res.ok) throw new Error(body.error);
+    usePaperStore.setState({ papers: { list: papersOf(body.files), error: null } });
+  } catch (e) { usePaperStore.setState((s) => ({ papers: { list: s.papers?.list ?? [], error: `The drafts could not be read. ${e instanceof Error ? e.message : ""}` } })); }
+}
+export function usePapers(wanted: boolean): AllPapers | null {
+  useEffect(() => {
+    if (!wanted) return;
+    void loadPapers();
+    const news = new EventSource("/api/events");
+    news.onmessage = (e) => { if (/\.md$/i.test(JSON.parse(e.data).file)) void loadPapers(); };
+    return () => news.close();
+  }, [wanted]);
+  const papers = usePaperStore((s) => s.papers);
+  return wanted ? papers : null;
+}
+
 let users = 0, events: EventSource | null = null;
 export function useCodex() {
   useEffect(() => {
@@ -114,7 +137,11 @@ const find = (codex: Codex, id: string) => Object.values(codex).filter(Array.isA
 const at = (from: unknown, path: Path): unknown => path.reduce<unknown>((o, k) => (o as Record<string | number, unknown> | null | undefined)?.[k], from);
 
 const undos: Undo[] = [];
-export function save(id: string, changes: Change[]): Promise<Result> { return write(id, changes, true); }
+/** Saves and undos happen one after the other, so an undo never overtakes a save that is still on its way. */
+let turn: Promise<unknown> = Promise.resolve();
+function inTurn<T>(job: () => Promise<T>): Promise<T> { const result = turn.then(job); turn = result.catch(() => undefined); return result; }
+
+export function save(id: string, changes: Change[]): Promise<Result> { return inTurn(() => write(id, changes, true)); }
 
 async function write(id: string, changes: Change[], keep: boolean): Promise<Result> {
   const fail = (message: string, conflict = false, now: unknown = null): Result => ({ ok: false, conflict, now, message });
@@ -151,7 +178,8 @@ async function write(id: string, changes: Change[], keep: boolean): Promise<Resu
 }
 
 /** Takes back my last edit, unless someone changed the same thing since. */
-export async function undo(): Promise<void> {
+export function undo(): Promise<void> { return inTurn(undoLast); }
+async function undoLast(): Promise<void> {
   const last = undos.pop();
   if (!last) return;
   const result = await write(last.id, last.steps.map(({ path, before, after }) => ({ path, next: (now) => (same(now, after) ? before : CONFLICT) })), false);

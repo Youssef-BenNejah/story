@@ -434,6 +434,18 @@
           "status": "confirmed",
           "reveal": "unset",
           "learnsInChapter": null
+        },
+        {
+          "text": "Learns on Day 3, like everyone: bitten people turn. He then remembers the neighbour's limp and \"I fell.\"",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        },
+        {
+          "text": "Wrongly believes, like everyone: every bitten person turns, with no exception",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
         }
       ],
       "doesNotKnow": [
@@ -479,7 +491,7 @@
           "reveal": "unset"
         },
         "proofChoice": {
-          "text": "He is safe in his workshop. He hears that something is wrong in the girl's house, and he has her mother's key. Nobody would know if he stayed. He goes.",
+          "text": "He is safe in his workshop. At nine o'clock, Ilaria's voice doesn't call from the window. He notices the silence, and he has her mother's key. Nobody would know if he stayed. He goes.",
           "status": "confirmed",
           "reveal": "unset"
         }
@@ -533,7 +545,7 @@
               "reveal": "unset"
             },
             {
-              "text": "He leaves it for the girl, who sees her mother turn",
+              "text": "He leaves it for Viola, who sees her mother turn",
               "status": "confirmed",
               "reveal": "unset"
             },
@@ -543,7 +555,7 @@
               "reveal": "unset"
             },
             {
-              "text": "He starts to warn people aloud, even when they don't believe him: the escape boat",
+              "text": "He starts to warn people aloud, even when they don't believe him: the escape boat. When Viola hides on it, he steps onto a boat for the first time since the accident and carries her off",
               "status": "confirmed",
               "reveal": "unset"
             }
@@ -761,10 +773,10 @@
         },
         {
           "area": "look",
-          "title": "Next to the girl",
+          "title": "Next to Viola",
           "facts": [
             {
-              "text": "She is about 1.30 m tall: the top of her head reaches his lower chest.\nAt first they walk two steps apart. Later she holds the strap of his tool bag.",
+              "text": "She is about 1.40 m tall: the top of her head reaches the middle of his chest.\nAt first they walk two steps apart. Later she holds the strap of his tool bag.",
               "status": "for-now",
               "reveal": "unset"
             }
@@ -819,7 +831,7 @@
           "title": "Why he stays off boats",
           "facts": [
             {
-              "text": "He hasn't set foot on a boat since the accident, out of guilt, not terror. It never puts the girl at risk.",
+              "text": "He hasn't set foot on a boat since the accident, out of guilt, not terror. It never puts Viola at risk.",
               "status": "confirmed",
               "reveal": "unset"
             }
@@ -863,62 +875,437 @@
     {
       "id": "char_girl",
       "label": "The Girl",
-      "name": null,
+      "name": "Viola Bruzzone",
       "status": "confirmed",
       "reveal": "public",
-      "source": "Round 3: PROTAGONIST",
-      "images": [],
+      "source": "characters.md: VIOLA BRUZZONE (the girl). viola.md: physical description",
+      "images": [
+        {
+          "src": "char_girl/portrait.webp",
+          "alt": "Portrait of Viola, from the front",
+          "kind": "portrait",
+          "reveal": "public",
+          "label": null,
+          "note": null
+        },
+        {
+          "src": "char_girl/standing.webp",
+          "alt": "Viola with her notebook, pointing up with her pencil",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "A discovery",
+          "note": {
+            "text": "On tiptoe, notebook against her chest, pencil raised high, proud smile, as if she has just discovered something important",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_girl/view-front.webp",
+          "alt": "Viola seen from the front",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Front",
+          "note": null
+        },
+        {
+          "src": "char_girl/view-front-left.webp",
+          "alt": "Viola seen from the front, turned a little to the left of the picture",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Turned left",
+          "note": null
+        },
+        {
+          "src": "char_girl/view-front-right.webp",
+          "alt": "Viola seen from the front, turned a little to the right of the picture",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Turned right",
+          "note": null
+        },
+        {
+          "src": "char_girl/view-left.webp",
+          "alt": "Viola seen from the side, facing left",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Left profile",
+          "note": null
+        },
+        {
+          "src": "char_girl/view-right.webp",
+          "alt": "Viola seen from the side, facing right",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Right profile",
+          "note": null
+        },
+        {
+          "src": "char_girl/view-back.webp",
+          "alt": "Viola seen from behind",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Back",
+          "note": null
+        },
+        {
+          "src": "char_girl/view-above.webp",
+          "alt": "Viola seen from above",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "From above",
+          "note": null
+        },
+        {
+          "src": "char_girl/view-below.webp",
+          "alt": "Viola seen from below",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "From below",
+          "note": null
+        },
+        {
+          "src": "char_girl/expression-normal.webp",
+          "alt": "Viola, calm",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Normal",
+          "note": {
+            "text": "Bright open eyes, eyebrows slightly raised, small smile",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_girl/expression-curious.webp",
+          "alt": "Viola, curious",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Curious",
+          "note": {
+            "text": "Head tilted, one eyebrow higher, eyes very wide, lips slightly open",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_girl/expression-amused.webp",
+          "alt": "Viola, amused",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Amused",
+          "note": {
+            "text": "Eyes half closed by raised cheeks, lips pressed to hold a laugh",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_girl/expression-laughing.webp",
+          "alt": "Viola, laughing",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Laughing",
+          "note": {
+            "text": "Eyes closed, wide open smile, shoulders up",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_girl/expression-proud.webp",
+          "alt": "Viola, proud",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Proud",
+          "note": {
+            "text": "Chin up, closed smile, eyes shining, straight back",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_girl/expression-angry.webp",
+          "alt": "Viola, angry, arms crossed",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Angry",
+          "note": {
+            "text": "Cheeks puffed out, eyebrows down, eyes looking away, arms crossed",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_girl/expression-afraid.webp",
+          "alt": "Viola, afraid",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Afraid",
+          "note": {
+            "text": "Eyes very wide, eyebrows up in the middle, mouth closed, both hands holding her sleeves",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_girl/expression-sad.webp",
+          "alt": "Viola, sad",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Sad",
+          "note": {
+            "text": "Eyes down, lower lip pushed up, shoulders low",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_girl/expression-crying.webp",
+          "alt": "Viola, crying, a hand against her cheek",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Crying",
+          "note": {
+            "text": "Wet eyes, pink nose, trembling mouth, one sleeve against her cheek",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_girl/expression-guilty.webp",
+          "alt": "Viola, looking away",
+          "kind": "expression",
+          "reveal": "unset",
+          "label": "Guilty",
+          "note": {
+            "text": "Head down, eyes looking up, lips pressed together, fingers hidden in her sleeves",
+            "status": "for-now",
+            "reveal": "unset"
+          }
+        },
+        {
+          "src": "char_girl/expression-tired.webp",
+          "alt": "Viola, tired",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Tired",
+          "note": {
+            "text": "Eyelids half closed, head leaning to one side, loose curls",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_girl/expression-tender.webp",
+          "alt": "Viola, gentle",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Tender",
+          "note": {
+            "text": "Soft eyes, small calm smile, head leaning forward",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        }
+      ],
       "sample": false,
       "kind": "human",
       "tier": "lead",
       "age": {
-        "text": "8 or 9 years old",
+        "text": "10, \"ten and three quarters\"",
         "status": "confirmed",
         "reveal": "public"
       },
       "job": null,
       "look": {
-        "text": "About 1.30 m tall",
-        "status": "for-now",
-        "reveal": "unset"
+        "text": "Big brown eyes, short chestnut curls with one tiny off-centre ponytail on top, her father's orange sailing jacket made smaller",
+        "status": "confirmed",
+        "reveal": "public"
       },
       "background": {
-        "text": "Her father was lost with the boat before the virus. Her mother turns.",
+        "text": "She lives with her mother in a flat on Salita dell'Ancora, Genoa.\nHer father was lost at sea with his boat before the virus. His body was never found.\nThe neighbours call her \"Pio Pio\", like a chick, because she never stops talking.\nHer big project: giving the public lift an official name, Carlo. She collects signatures from the whole street. Only Dario refuses: \"I don't sign for lifts.\"",
         "status": "confirmed",
-        "reveal": "unset"
+        "reveal": "public"
       },
       "habits": [
         {
           "text": "Writes comments on the notebook pages",
           "status": "confirmed",
           "reveal": "public"
+        },
+        {
+          "text": "After school she visits his workshop \"to check the engines\". He says he's busy. She sits down anyway.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "She tells neighbours, \"Dario will repair it for free!\" He finds out later.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "She secretly feeds the missing neighbour's old dog.",
+          "status": "confirmed",
+          "reveal": "unset"
         }
       ],
       "likes": [],
       "dislikes": [],
       "favouriteFood": null,
-      "want": null,
-      "fear": null,
-      "secret": null,
-      "falseBelief": null,
-      "contradiction": null,
+      "want": {
+        "text": "To keep everyone she loves together",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "fear": {
+        "text": "Being the one left behind",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "secret": {
+        "text": "She saw her mother's bite and told nobody. She understands what it meant only on Day 3.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "falseBelief": {
+        "text": "\"If I had told Dario, he would have fixed Mum\"",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "contradiction": {
+        "text": "She tells everyone everything, except the thing that hurts",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
       "wound": null,
       "skills": [
         {
           "text": "Brings a funny, soft side to the group",
           "status": "confirmed",
           "reveal": "public"
+        },
+        {
+          "text": "Climbs her own street in the dark",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Knows children's shortcuts",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Notices what adults ignore",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Makes strangers trust each other",
+          "status": "confirmed",
+          "reveal": "public"
         }
       ],
-      "weaknesses": [],
+      "weaknesses": [
+        {
+          "text": "She promises things she can't control.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Small, gets cold and tired quickly",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Noisy, and zombies follow sound",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Often explains what she notices wrongly",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Trusts people too quickly",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Bad days: jealous, stubborn, unfair. She may cry over a lost glove instead of the big thing.",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
       "neverDoes": [],
       "voice": {
-        "style": null,
-        "sampleLines": []
+        "style": {
+          "text": "Fast, full of questions, completely serious, which makes her funny.\nWhen she stops asking questions, something is wrong.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "sampleLines": [
+          {
+            "text": "I have three questions. The second one has two parts.",
+            "status": "confirmed",
+            "reveal": "public"
+          },
+          {
+            "text": "That's not a cat. That's a sandwich with legs. Four out of ten.",
+            "status": "confirmed",
+            "reveal": "public"
+          },
+          {
+            "text": "You smiled. I saw it. I'm writing it down.",
+            "status": "confirmed",
+            "reveal": "public"
+          },
+          {
+            "text": "Don't worry. Dario will fix it. He just doesn't know yet.",
+            "status": "confirmed",
+            "reveal": "public"
+          },
+          {
+            "text": "I counted us twice.",
+            "status": "confirmed",
+            "reveal": "public"
+          }
+        ]
       },
       "knows": [
         {
           "text": "The only person she sees turn is her mother.",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        },
+        {
+          "text": "Day 1, morning: her mother has a bandage and says, \"It's nothing. Don't bother Dario with it.\" Viola believes her.",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        },
+        {
+          "text": "Day 1, evening: her mother turns. Viola sees it. Nobody understands why.",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        },
+        {
+          "text": "Day 3: everyone learns that bitten people turn. She understands, and says nothing.",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        },
+        {
+          "text": "Only five or six spare keys, and one of them is wrong",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        },
+        {
+          "text": "Believes: her father is alive, because nobody found him",
           "status": "confirmed",
           "reveal": "unset",
           "learnsInChapter": null
@@ -930,13 +1317,35 @@
           "status": "confirmed",
           "reveal": "unset",
           "learnsInChapter": null
+        },
+        {
+          "text": "That her mother has accepted a job in Bologna",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
         }
       ],
       "change": {
-        "start": null,
-        "turningPoint": null,
-        "end": null,
-        "proofChoice": null
+        "start": {
+          "text": "She promises everything to everyone.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "turningPoint": {
+          "text": "She learns about the boat. How and when stays open.",
+          "status": "open",
+          "reveal": "unset"
+        },
+        "end": {
+          "text": "He has learned to promise, and she has learned when not to.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "proofChoice": {
+          "text": "\"I saw it. Mum said it was nothing. So I didn't tell you.\" He says nobody knew, so it wasn't her fault. That is true for her. But he did know about his own mistake, and he stays silent.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
       },
       "groups": [
         {
@@ -957,10 +1366,104 @@
           }
         }
       ],
-      "storyCircle": [],
+      "storyCircle": [
+        {
+          "arcId": "arc_1",
+          "steps": [
+            {
+              "text": "Carlo's signatures, her mother, the workshop",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Her father coming home",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Her mother turns, and Dario takes Viola away",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Shortcuts, keys and hand signs help. One wrong key hurts them",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "The escape boat: a chance to look for her father",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Dario refuses, so she hides on the boat. He steps onto a boat for the first time since the accident and carries her off. She says she hates him. Hours later, its signal disappears",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "To the notebook and her mother's empty line",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "She tells Dario what she saw",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        }
+      ],
       "weaponIds": [],
       "lossAndGain": null,
       "details": [
+        {
+          "area": "inside",
+          "title": "Personality",
+          "facts": [
+            {
+              "text": "Talkative, funny, curious, smart, affectionate, very cute, stubborn.",
+              "status": "confirmed",
+              "reveal": "public"
+            },
+            {
+              "text": "Dario never promises anything. Viola promises everything, even for him.",
+              "status": "confirmed",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Need",
+          "facts": [
+            {
+              "text": "To hear that nobody knew, and learn that love can't save everyone",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Her notebook",
+          "facts": [
+            {
+              "text": "Her father wrote a logbook on his boat. She copies him, so he won't have missed anything when he comes back.\nIt is the source of the notebook pages between chapters, with Dario's corrections.\nShe writes when she feels like it, forgets days, makes spelling mistakes and often guesses wrongly. She notes what interests her, not what is important.",
+              "status": "confirmed",
+              "reveal": "public"
+            },
+            {
+              "text": "When someone dies, she writes \"got off\", never \"dead\". Her mother's line stays empty.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "The page of signatures for Carlo becomes the last trace of the whole street. One night, Dario silently signs it.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
         {
           "area": "inside",
           "title": "What she changes in the hero",
@@ -974,6 +1477,298 @@
               "text": "She asks the questions he avoids, and makes him laugh again.",
               "status": "confirmed",
               "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "How she sees Dario",
+          "facts": [
+            {
+              "text": "She loves him from the beginning, like family, and calls him her best friend. He avoids her out of guilt, and she thinks he's shy.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "\"That was his happy quiet. The other one is different.\"",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Her main conflict with Dario",
+          "facts": [
+            {
+              "text": "She tells someone, \"We'll come back for you.\" He would never have said it. Now he must decide if her promise is also his.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Hand signs",
+          "facts": [
+            {
+              "text": "She and Dario invent them to stay silent. She creates too many, including one for \"your cooking is bad\".",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Her family and the street",
+          "facts": [
+            {
+              "text": "Her mother: warm, tired, always saying \"it's nothing\".",
+              "status": "confirmed",
+              "reveal": "public"
+            },
+            {
+              "text": "Her father: her hero, more perfect in every story she tells.",
+              "status": "confirmed",
+              "reveal": "public"
+            },
+            {
+              "text": "The neighbours say she's tiring, and miss her after one quiet morning.",
+              "status": "confirmed",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "After her mother's death",
+          "facts": [
+            {
+              "text": "She stays almost silent for a while. No jokes too soon. Her first question after that is a big moment for Dario and for the reader.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "change",
+          "title": "Steps in the saga",
+          "facts": [
+            {
+              "text": "She promises everything to everyone.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "One of her promises gets someone hurt.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "She learns to say, \"I don't know if we can.\"",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "She stops writing for her father and writes for the living.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "She learns about the boat.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Body",
+          "facts": [
+            {
+              "text": "1.40 m, about 33 kg. Small, light, quick. Natural child proportions.\nFair and warm skin, cheeks turn pink in the cold. Right-handed.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Face",
+          "facts": [
+            {
+              "text": "Round, soft cheeks, small chin.\nVery big, round, warm brown, shining eyes with long dark lashes. Soft, thin, very mobile eyebrows.\nTiny, slightly turned-up nose, with light freckles across it and the top of the cheeks.\nSmall mouth, with a full, bright smile and all her teeth. No scars.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Hair",
+          "facts": [
+            {
+              "text": "Chestnut brown, soft bouncy curls, cut in a short, round, fluffy bob that ends at her chin. A light curly fringe.\nOne tiny ponytail on top, tied with a plain teal hair tie. She does it herself, so it is never in the middle: always on her left side.\nOn the right, the curls are tucked behind her ear, with a short yellow pencil.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Hands",
+          "facts": [
+            {
+              "text": "Small, with short nails and pencil marks on the right fingers.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Everyday clothes",
+          "facts": [
+            {
+              "text": "Her father's old orange sailing jacket, made smaller by hand: visible darker stitches at the hem, sleeves still too long. Worn open.\nCream wool jumper. Short scarf with cream and teal stripes.\nThick dark blue-grey corduroy trousers. Small brown leather ankle boots with laces.\nA small notebook with a worn blue cover in the left outside pocket.",
+              "status": "for-now",
+              "reveal": "public"
+            },
+            {
+              "text": "The orange jacket never changes. It is the warm colour we find first in every image.",
+              "status": "for-now",
+              "reveal": "author"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Rain or strong cold",
+          "facts": [
+            {
+              "text": "The same clothes, with the jacket closed and its hood up.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Clothes after the fall",
+          "facts": [
+            {
+              "text": "The same clothes, dirtier, one new repair on the right knee of the trousers.\nSoft cloth tied around the boots, to walk quietly.",
+              "status": "for-now",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "How she moves",
+          "facts": [
+            {
+              "text": "Standing: on tiptoe to look taller, chin up. She rarely stays still.\nTalking: both hands move, long sleeves flapping.\nThinking: head tilted to her left, pencil against her cheek.\nListening: she holds the edges of her sleeves and opens her eyes wide.\nWriting: sits anywhere, notebook on her knees, tongue slightly out at the corner of her mouth.",
+              "status": "for-now",
+              "reveal": "public"
+            },
+            {
+              "text": "Walking: two quick steps for one of Dario's, sometimes jumping from step to step.\nHiding: very small, knees against her chest, one hand over her mouth.",
+              "status": "for-now",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Her silence",
+          "facts": [
+            {
+              "text": "A still face and still hands. For her, this is the strongest sign that something is wrong.",
+              "status": "for-now",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "How she speaks",
+          "facts": [
+            {
+              "text": "High, clear and fast. She takes a big breath before a long story. When she whispers, she's still too loud.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Easy to recognise",
+          "facts": [
+            {
+              "text": "Three details: tiny ponytail on the top left, pencil behind the right ear, notebook in the left pocket.\nSilhouette: a round curly bob, a jacket too big, long sleeves.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Next to Dario",
+          "facts": [
+            {
+              "text": "The top of her head reaches the middle of his chest. He is dark and cold, she is orange and warm.",
+              "status": "for-now",
+              "reveal": "public"
+            },
+            {
+              "text": "At first they walk two steps apart. Later she holds the strap of his tool bag.",
+              "status": "for-now",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "How she changes",
+          "facts": [
+            {
+              "text": "End of the first week: dirty cheeks, dull curls, shadows under her eyes, very still.\nAfter weeks: a little thinner, hair longer, sleeves fit slightly better.\nLater arcs: she grows. The details are not decided.",
+              "status": "for-now",
+              "reveal": "author"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Colours",
+          "facts": [
+            {
+              "text": "Hair #7A4A2B, eyes #6B4023, skin #F0C8A8, cheeks #E99A8C, jacket #E07A2C, jumper #EFE3CC, scarf #EFE3CC and #2F7F86, trousers #3F4C5A, boots #7B5236, notebook #3E6C9A, pencil #E8B93A",
+              "status": "for-now",
+              "reveal": "author"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Rules for drawing her",
+          "facts": [
+            {
+              "text": "She is a child. Always natural child proportions, simple poses, complete warm clothes and age-appropriate expressions.",
+              "status": "for-now",
+              "reveal": "author"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Never draw her as",
+          "facts": [
+            {
+              "text": "An adult with a small body, a doll, or a fashion model.\nWith make-up, jewellery, or light clothes.\nInjured in detail, or used as decoration.\nAlways smiling, even in sad scenes.",
+              "status": "for-now",
+              "reveal": "author"
             }
           ]
         }
@@ -1043,42 +1838,391 @@
     {
       "id": "char_mother",
       "label": "The Girl's Mother",
-      "name": null,
+      "name": "Ilaria Parodi",
       "status": "confirmed",
       "reveal": "public",
-      "source": "Round 3: PROTAGONIST",
-      "images": [],
+      "source": "characters.md: ILARIA PARODI (Viola's mother). ilaria.md: physical description",
+      "images": [
+        {
+          "src": "char_mother/portrait.webp",
+          "alt": "Portrait of Ilaria, from the front",
+          "kind": "portrait",
+          "reveal": "public",
+          "label": null,
+          "note": null
+        },
+        {
+          "src": "char_mother/standing.webp",
+          "alt": "Ilaria leaning on a rail, a hand beside her mouth, calling",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Calling",
+          "note": {
+            "text": "One hand on the rail, the other beside her mouth like a loudspeaker, amused smile, as if calling someone far down the street",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_mother/view-front.webp",
+          "alt": "Ilaria seen from the front",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Front",
+          "note": null
+        },
+        {
+          "src": "char_mother/view-front-left.webp",
+          "alt": "Ilaria seen from the front, turned a little to the left of the picture",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Turned left",
+          "note": null
+        },
+        {
+          "src": "char_mother/view-front-right.webp",
+          "alt": "Ilaria seen from the front, turned a little to the right of the picture",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Turned right",
+          "note": null
+        },
+        {
+          "src": "char_mother/view-left.webp",
+          "alt": "Ilaria seen from the side, facing left",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Left profile",
+          "note": null
+        },
+        {
+          "src": "char_mother/view-right.webp",
+          "alt": "Ilaria seen from the side, facing right",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Right profile",
+          "note": null
+        },
+        {
+          "src": "char_mother/view-back.webp",
+          "alt": "Ilaria seen from behind",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Back",
+          "note": null
+        },
+        {
+          "src": "char_mother/view-above.webp",
+          "alt": "Ilaria seen from above",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "From above",
+          "note": null
+        },
+        {
+          "src": "char_mother/view-below.webp",
+          "alt": "Ilaria seen from below",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "From below",
+          "note": null
+        },
+        {
+          "src": "char_mother/expression-normal.webp",
+          "alt": "Ilaria, calm",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Normal",
+          "note": {
+            "text": "Awake eyes, light half smile on the left, dark circles visible",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_mother/expression-attentive.webp",
+          "alt": "Ilaria, listening",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Attentive",
+          "note": {
+            "text": "Eyes fixed, eyebrows slightly lowered, head forward",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_mother/expression-amused.webp",
+          "alt": "Ilaria, amused",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Amused",
+          "note": {
+            "text": "Right eyebrow raised, smile on the left side",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_mother/expression-laughing.webp",
+          "alt": "Ilaria, laughing",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Laughing",
+          "note": {
+            "text": "Head back, eyes closed, open smile",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_mother/expression-angry.webp",
+          "alt": "Ilaria, angry",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Angry",
+          "note": {
+            "text": "Eyebrows down, lips tight, chin up",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_mother/expression-afraid.webp",
+          "alt": "Ilaria, afraid, a hand on her scarf",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Afraid",
+          "note": {
+            "text": "Eyes wide, lips parted, hand on her neck scarf or collar",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_mother/expression-sad.webp",
+          "alt": "Ilaria, sad, eyes down",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Sad",
+          "note": {
+            "text": "Eyes turned away, closed mouth, thumb touching her wedding ring",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_mother/expression-guilty.webp",
+          "alt": "Ilaria, eyes down",
+          "kind": "expression",
+          "reveal": "unset",
+          "label": "Guilty",
+          "note": {
+            "text": "Eyes down, false smile, lips pressed",
+            "status": "for-now",
+            "reveal": "unset"
+          }
+        },
+        {
+          "src": "char_mother/expression-tired.webp",
+          "alt": "Ilaria, head leaning on her hand",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Tired",
+          "note": {
+            "text": "Heavy eyelids, head leaning on one hand",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_mother/expression-in-pain.webp",
+          "alt": "Ilaria, in pain, holding her arm",
+          "kind": "expression",
+          "reveal": "unset",
+          "label": "In pain",
+          "note": {
+            "text": "Tight jaw, polite smile that doesn't reach the eyes, left arm held against her body",
+            "status": "for-now",
+            "reveal": "unset"
+          }
+        },
+        {
+          "src": "char_mother/expression-tender.webp",
+          "alt": "Ilaria, gentle",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Tender",
+          "note": {
+            "text": "Soft eyes, small smile, head tilted",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_mother/expression-determined.webp",
+          "alt": "Ilaria, looking straight ahead",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Determined",
+          "note": {
+            "text": "Straight look, closed mouth, straight back",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        }
+      ],
       "sample": false,
       "kind": "human",
       "tier": "minor",
-      "age": null,
-      "job": null,
-      "look": null,
-      "background": null,
-      "habits": [],
+      "age": {
+        "text": "34",
+        "status": "confirmed",
+        "reveal": "public"
+      },
+      "job": {
+        "text": "Ticket desk at the ferry port",
+        "status": "confirmed",
+        "reveal": "public"
+      },
+      "look": {
+        "text": "Viola's curls cut short, warm brown eyes with dark circles, a dark blue port uniform, quick hands",
+        "status": "confirmed",
+        "reveal": "public"
+      },
+      "background": {
+        "text": "She lives with Viola in a flat on Salita dell'Ancora, Genoa. She keeps her own surname.\nHer husband was lost at sea before the virus.\nEvery night at nine, she opens the window and calls Viola home in her port voice: \"Last boarding for Miss Viola Bruzzone. Last boarding.\" The whole street hears it, and so does Dario in his workshop.",
+        "status": "confirmed",
+        "reveal": "public"
+      },
+      "habits": [
+        {
+          "text": "She says \"It's nothing\" when it's something.",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
       "likes": [],
       "dislikes": [],
       "favouriteFood": null,
-      "want": null,
-      "fear": null,
-      "secret": null,
-      "falseBelief": null,
-      "contradiction": null,
+      "want": {
+        "text": "To start again, far from the sea",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "fear": {
+        "text": "That Viola will wait for her father all her life",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "secret": {
+        "text": "She has accepted a job in Bologna, announcing trains. She has two tickets, for the week after Day 0. She hasn't told Viola.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "falseBelief": {
+        "text": "\"If I can carry it alone, it's nothing\"",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "contradiction": {
+        "text": "Her voice guides thousands of strangers, but she can't tell her daughter one sentence",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
       "wound": null,
       "skills": [],
-      "weaknesses": [],
+      "weaknesses": [
+        {
+          "text": "Pride. She refuses pity and hides pain.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Impatient, and bad at accepting help",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
       "neverDoes": [],
       "voice": {
-        "style": null,
-        "sampleLines": []
+        "style": {
+          "text": "Quick and ironic. When she's nervous, she uses her port voice.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "sampleLines": [
+          {
+            "text": "Trains don't sink. That's their best quality.",
+            "status": "confirmed",
+            "reveal": "public"
+          },
+          {
+            "text": "Write the real price. I'm a widow, not a charity.",
+            "status": "confirmed",
+            "reveal": "public"
+          },
+          {
+            "text": "Miss Bruzzone, your shoes are in the wrong terminal.",
+            "status": "confirmed",
+            "reveal": "public"
+          },
+          {
+            "text": "It's nothing.",
+            "status": "confirmed",
+            "reveal": "public"
+          }
+        ]
       },
-      "knows": [],
-      "doesNotKnow": [],
+      "knows": [
+        {
+          "text": "Her fever is rising. She thinks it's flu, or an infected wound.",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        },
+        {
+          "text": "Believes: her husband is dead. Viola doesn't.",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        },
+        {
+          "text": "Notices: Dario charges her too little",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        }
+      ],
+      "doesNotKnow": [
+        {
+          "text": "What the bite means",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        },
+        {
+          "text": "That Dario's repair wasn't finished",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        },
+        {
+          "text": "That the kitchen door she closed saves her daughter's life",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        }
+      ],
       "change": {
         "start": null,
         "turningPoint": null,
         "end": null,
-        "proofChoice": null
+        "proofChoice": {
+          "text": "She closed the kitchen door only to protect Viola from a fever. That door saves her daughter's life, and she never knows it.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
       },
       "groups": [],
       "states": [
@@ -1089,18 +2233,350 @@
         },
         {
           "from": null,
+          "state": "bitten",
+          "note": {
+            "text": "Day 1, morning: on the arm, while helping someone",
+            "status": "confirmed",
+            "reveal": "unset"
+          }
+        },
+        {
+          "from": null,
           "state": "turned",
           "note": {
-            "text": "The girl sees it",
+            "text": "Day 1, evening: behind the closed glass door of her kitchen. Viola sees it.",
             "status": "confirmed",
             "reveal": "unset"
           }
         }
       ],
-      "storyCircle": [],
+      "storyCircle": [
+        {
+          "arcId": "arc_1",
+          "steps": [
+            {
+              "text": "Work, jokes, the nine o'clock call",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "A new life in Bologna",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "The bite",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "She hides it and jokes",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Viola stays calm and safe",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "She spends her last hours behind a door",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "She doesn't return.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Viola and Dario carry her change.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        }
+      ],
       "weaponIds": [],
       "lossAndGain": null,
-      "details": []
+      "details": [
+        {
+          "area": "inside",
+          "title": "Personality",
+          "facts": [
+            {
+              "text": "Warm, sharp, funny, proud, impatient, bad at accepting help.",
+              "status": "confirmed",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "The voice of the port",
+          "facts": [
+            {
+              "text": "She is the recorded voice of the ferry announcements. Everybody in the port knows her voice: \"Dear passengers, welcome aboard.\"\nShe hates the recording. Viola loves it and can repeat every word.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Telling rule: show the recording first as a joke, never as something important.",
+              "status": "confirmed",
+              "reveal": "author"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Viola",
+          "facts": [
+            {
+              "text": "Complete love, and small daily wars about bedtime, soup and shoes.",
+              "status": "confirmed",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Her husband",
+          "facts": [
+            {
+              "text": "She loved him, and is still angry that he went out that day.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Dario",
+          "facts": [
+            {
+              "text": "She notices that he charges too little. The street thinks he's in love with her.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Day 0: she tells him, \"You look at me like you owe me money.\" He almost tells her the truth. He will never have another chance.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Her last day (Day 1)",
+          "facts": [
+            {
+              "text": "Morning: bitten on the arm while helping someone. \"It's nothing. Don't bother Dario with it.\"",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Afternoon: fever. She can't swallow water. Afraid that Viola will catch it, she shuts herself in the kitchen.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Evening: through the glass door, she makes funny announcements so Viola won't be scared. They become slower and confused. Then silence.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Nine o'clock: no voice at the window. Dario notices the silence, takes the key and goes.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "After: Viola sees her mother through the glass. She has turned.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "change",
+          "title": "After her death",
+          "facts": [
+            {
+              "text": "Day 7: her recorded voice plays on the stranded ferry.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Dario finds the two tickets. What he does with them is open.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Body",
+          "facts": [
+            {
+              "text": "1.67 m, 59 kg. Slim, natural, strong legs from the steep street. Shoulders straight, a little tense.\nFair and warm skin, like Viola's. Right-handed.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Face",
+          "facts": [
+            {
+              "text": "Oval, soft cheeks, clear jaw.\nLarge, warm brown eyes, like Viola's, with dark circles under them. Defined, very expressive eyebrows: the right one rises when she is ironic.\nSmall, straight nose with a few faint freckles. Full mouth, quick to smile. The smile begins on the left side.\nFine laugh lines. One small dark mole under the left corner of her mouth. No scars.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Hair",
+          "facts": [
+            {
+              "text": "Chestnut brown, the same colour and curls as Viola's, cut short to the jaw.\nSide parting on her right. The curls on her left are tucked behind the ear.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Hands",
+          "facts": [
+            {
+              "text": "Slim and quick, short clean nails, no polish. A plain thin gold wedding ring on the left ring finger.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Work clothes",
+          "facts": [
+            {
+              "text": "Dark blue port uniform jacket, simple cut, worn open. White shirt, top button open. Small teal neck scarf, tied on her left side.\nStraight dark blue trousers. Flat black leather shoes, worn at the heels. Blank white name badge on the left side of the jacket.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "At home",
+          "facts": [
+            {
+              "text": "Oversized mustard cardigan over the white shirt, sleeves pushed up to the elbows. The same dark blue trousers, thick grey socks.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Day 1",
+          "facts": [
+            {
+              "text": "The home outfit, with the cardigan sleeves down. A clean white bandage around the left forearm, almost hidden under the sleeve.",
+              "status": "for-now",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "How she moves",
+          "facts": [
+            {
+              "text": "Standing: one hand on her hip, weight on one leg.\nWalking: fast, as if she is five minutes late.\nTalking: precise gestures, like someone showing passengers the way.\nListening: arms crossed, right eyebrow raised.\nWith Viola: fixes her scarf or hair while pretending to be annoyed.",
+              "status": "for-now",
+              "reveal": "public"
+            },
+            {
+              "text": "Hiding pain: turns her left side away and starts to tidy something.",
+              "status": "for-now",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "How she speaks",
+          "facts": [
+            {
+              "text": "Clear, warm, perfectly placed. A voice people obey.\nPort voice: slower, very polite, with a small musical rise at the end.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Easy to recognise",
+          "facts": [
+            {
+              "text": "Three details: mole under the left corner of the mouth, dark circles, wedding ring.\nSilhouette: short curls, neck scarf, hand on hip. Same curls, hair colour and eyes as Viola.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Next to the others",
+          "facts": [
+            {
+              "text": "Viola's head reaches just below her shoulder. Dario is 16 cm taller. She never looks small next to him.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "How she changes",
+          "facts": [
+            {
+              "text": "Day 1, afternoon: pale, pink cheeks from fever, damp curls on her forehead.\nDay 1, evening: slow movements, unfocused eyes, one hand on the glass door.",
+              "status": "for-now",
+              "reveal": "unset"
+            },
+            {
+              "text": "Turned: the same clothes and the same person. Pale grey skin, clouded eyes, empty face. Shown through glass, no open wound.",
+              "status": "for-now",
+              "reveal": "author"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Colours",
+          "facts": [
+            {
+              "text": "Hair #7A4A2B, eyes #6B4023, skin #EBC3A2, uniform #22395C, shirt #F4F1EA, neck scarf #2F7F86, cardigan #C9922E, shoes #26262A, ring #D9B45B",
+              "status": "for-now",
+              "reveal": "author"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Never draw her as",
+          "facts": [
+            {
+              "text": "A glamorous model, a perfect saint, or a victim from the first scene.\nWith heavy make-up, high heels or a military-looking uniform.",
+              "status": "for-now",
+              "reveal": "author"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "char_sibling",
@@ -1352,7 +2828,7 @@
           "from": null,
           "state": "bitten",
           "note": {
-            "text": "Hidden from the group",
+            "text": "Hidden from the group. A leg bite, so they can hide it for one or two nights.",
             "status": "for-now",
             "reveal": "unset"
           }
@@ -1781,7 +3257,7 @@
       "to": "char_girl",
       "type": "protects",
       "text": {
-        "text": "Starts as guilt. He becomes more than a father to her.",
+        "text": "Guilt first, so he avoids her before the fall. Then he becomes more than a father and adores her.",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -1789,7 +3265,7 @@
       "eventId": null,
       "fromChapter": null,
       "toChapter": null,
-      "source": "Round 3: PROTAGONIST",
+      "source": "characters.md: 9. Relationships",
       "sample": false
     },
     {
@@ -1849,7 +3325,7 @@
       "to": "char_girl",
       "type": "family",
       "text": {
-        "text": "Her mother",
+        "text": "Her mother: complete love, and small daily wars about bedtime, soup and shoes",
         "status": "confirmed",
         "reveal": "public"
       },
@@ -1857,7 +3333,7 @@
       "eventId": null,
       "fromChapter": null,
       "toChapter": null,
-      "source": "Round 3: PROTAGONIST",
+      "source": "characters.md: ILARIA PARODI",
       "sample": false
     },
     {
@@ -2036,7 +3512,7 @@
       "to": "char_hero",
       "type": "unknown",
       "text": {
-        "text": "She trusts him with her spare key. He repairs things for her and charges very little. Her thanks hurt him.",
+        "text": "She trusts him with her spare key. He repairs things for her and charges very little. She notices. Her thanks hurt him.",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -2062,6 +3538,74 @@
       "fromChapter": null,
       "toChapter": null,
       "source": "characters.md: 9. Relationships",
+      "sample": false
+    },
+    {
+      "id": "rel_018",
+      "from": "char_girl",
+      "to": "char_hero",
+      "type": "friend",
+      "text": {
+        "text": "She loves him from the beginning, like family, and calls him her best friend. She thinks he's shy.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "mutual": false,
+      "eventId": null,
+      "fromChapter": null,
+      "toChapter": null,
+      "source": "characters.md: VIOLA BRUZZONE",
+      "sample": false
+    },
+    {
+      "id": "rel_019",
+      "from": "char_mother",
+      "to": "char_father",
+      "type": "love",
+      "text": {
+        "text": "She loved him, and is still angry that he went out that day. She believes he is dead.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "mutual": false,
+      "eventId": null,
+      "fromChapter": null,
+      "toChapter": null,
+      "source": "characters.md: ILARIA PARODI",
+      "sample": false
+    },
+    {
+      "id": "rel_020",
+      "from": "char_mother",
+      "to": "char_girl",
+      "type": "hides-from",
+      "text": {
+        "text": "She hasn't told Viola about the job in Bologna and the two tickets",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "mutual": false,
+      "eventId": null,
+      "fromChapter": null,
+      "toChapter": null,
+      "source": "characters.md: ILARIA PARODI",
+      "sample": false
+    },
+    {
+      "id": "rel_021",
+      "from": "char_girl",
+      "to": "char_hero",
+      "type": "hides-from",
+      "text": {
+        "text": "She saw her mother's bite and tells nobody. Later, she tells Dario.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "mutual": false,
+      "eventId": "event_mother_bite",
+      "fromChapter": null,
+      "toChapter": null,
+      "source": "characters.md: VIOLA BRUZZONE",
       "sample": false
     }
   ],
@@ -2313,7 +3857,7 @@
       "chapters": [
         1
       ],
-      "placeId": "place_neighbourhood",
+      "placeId": "place_neighbour_home",
       "storyLineId": null,
       "people": [
         {
@@ -2366,14 +3910,18 @@
       "name": null,
       "status": "confirmed",
       "reveal": "unset",
-      "source": "Round 3: PROTAGONIST",
+      "source": "characters.md: ILARIA PARODI, 7. Her last day",
       "images": [],
       "sample": false,
-      "order": 70,
-      "dateText": null,
-      "arcId": null,
+      "order": 75,
+      "dateText": {
+        "text": "Day 1, evening",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "arcId": "arc_1",
       "chapters": [],
-      "placeId": null,
+      "placeId": "place_flat",
       "storyLineId": null,
       "people": [
         {
@@ -2393,11 +3941,13 @@
         }
       ],
       "action": {
-        "text": "The girl's mother turns. The girl sees it. The hero saves her.",
+        "text": "Through the glass door of the kitchen, Ilaria makes funny announcements so Viola won't be scared. They become slower and confused. Then silence. At nine o'clock there is no voice at the window. Dario notices the silence, takes the key and goes. Viola sees her mother through the glass. She has turned. Dario takes Viola away.",
         "status": "confirmed",
         "reveal": "unset"
       },
-      "causeIds": [],
+      "causeIds": [
+        "event_mother_bite"
+      ],
       "resultIds": [],
       "readerLearns": null,
       "readerBelieves": null,
@@ -2407,7 +3957,11 @@
         "classic": null,
         "tryFail": null
       },
-      "peopleBelieve": null,
+      "peopleBelieve": {
+        "text": "Nobody understands why she turned.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
       "truth": null
     },
     {
@@ -2863,7 +4417,7 @@
       "name": null,
       "status": "confirmed",
       "reveal": "unset",
-      "source": "world.md: The fall: one week",
+      "source": "world.md: The ferry on Day 7",
       "images": [],
       "sample": false,
       "order": 100,
@@ -2876,9 +4430,15 @@
       "chapters": [],
       "placeId": "place_port",
       "storyLineId": null,
-      "people": [],
+      "people": [
+        {
+          "characterId": "char_girl",
+          "role": "affected",
+          "want": null
+        }
+      ],
       "action": {
-        "text": "A stranded ferry's alarm draws hordes to the port.",
+        "text": "A stranded ferry still has its own power. Its alarm sounds first and draws hordes to the port. Then its recorded message plays again and again: \"Dear passengers, welcome aboard.\" The voice is Ilaria's. The hordes walk towards it, and Viola hears her dead mother calling from the port.",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -2936,7 +4496,7 @@
       },
       "source": "world.md: The fall: one week",
       "action": {
-        "text": "Phones die: the antenna batteries are empty. Last calls.",
+        "text": "Phones die: the antenna batteries are empty. The last calls carry the warning: \"Don't let anyone bitten inside.\"",
         "status": "confirmed",
         "reveal": "unset"
       }
@@ -3047,7 +4607,7 @@
         },
         {
           "characterId": "char_girl",
-          "role": "affected",
+          "role": "acts",
           "want": null
         }
       ],
@@ -3073,7 +4633,7 @@
       },
       "source": "world.md: The storms",
       "action": {
-        "text": "In the calm hours, some neighbours find a boat and want to leave immediately. The hero checks it from the dock, without stepping on it: weak engine, too many people, and the second storm is coming. He warns them not to go, and keeps the girl on land to protect her. They leave. A few hours later the second storm hits, and he loses their radio signal, like the first time.",
+        "text": "In the calm hours, some neighbours find a boat and want to leave immediately. The hero checks it from the dock, without stepping on it: weak engine, too many people, and the second storm is coming. He warns them not to go, and keeps Viola on land to protect her. Viola wants to look for her father, so she hides on the boat. Dario steps onto a boat for the first time since the accident and carries her off. She says she hates him. They leave. A few hours later the second storm hits, and he loses their radio signal, like the first time.",
         "status": "confirmed",
         "reveal": "unset"
       }
@@ -3171,6 +4731,111 @@
         "text": "He goes back to the hills for a second boar. The young boar's mother, infected too, attacks him in revenge and bites his leg.",
         "status": "confirmed",
         "reveal": "author"
+      }
+    },
+    {
+      "id": "event_almost_truth",
+      "label": "He almost tells her the truth",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "unset",
+      "source": "characters.md: ILARIA PARODI, 5. Relationships",
+      "images": [],
+      "sample": false,
+      "order": 60,
+      "dateText": {
+        "text": "Day 0",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "arcId": "arc_1",
+      "chapters": [],
+      "placeId": null,
+      "storyLineId": null,
+      "people": [
+        {
+          "characterId": "char_mother",
+          "role": "acts",
+          "want": null
+        },
+        {
+          "characterId": "char_hero",
+          "role": "target",
+          "want": null
+        },
+        {
+          "characterId": "char_girl",
+          "role": "affected",
+          "want": null
+        }
+      ],
+      "action": {
+        "text": "Ilaria tells Dario, \"You look at me like you owe me money.\" He almost tells her the truth. Then Viola runs in with her signatures for Carlo, and the moment is gone. He will never have another chance.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "causeIds": [],
+      "resultIds": [],
+      "peopleBelieve": null,
+      "truth": null,
+      "readerLearns": null,
+      "readerBelieves": null,
+      "clueIds": [],
+      "weaponIds": [],
+      "structure": {
+        "classic": null,
+        "tryFail": null
+      }
+    },
+    {
+      "id": "event_mother_bite",
+      "label": "The mother is bitten",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "unset",
+      "source": "characters.md: ILARIA PARODI, 7. Her last day",
+      "images": [],
+      "sample": false,
+      "order": 72,
+      "dateText": {
+        "text": "Day 1, morning",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "arcId": "arc_1",
+      "chapters": [],
+      "placeId": null,
+      "storyLineId": null,
+      "people": [
+        {
+          "characterId": "char_mother",
+          "role": "target",
+          "want": null
+        },
+        {
+          "characterId": "char_girl",
+          "role": "witness",
+          "want": null
+        }
+      ],
+      "action": {
+        "text": "Ilaria is bitten on the arm while helping someone. She tells Viola, \"It's nothing. Don't bother Dario with it.\" In the afternoon she has a fever and can't swallow water. Afraid that Viola will catch it, she shuts herself in the kitchen.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "causeIds": [],
+      "resultIds": [
+        "event_mother"
+      ],
+      "peopleBelieve": null,
+      "truth": null,
+      "readerLearns": null,
+      "readerBelieves": null,
+      "clueIds": [],
+      "weaponIds": [],
+      "structure": {
+        "classic": null,
+        "tryFail": null
       }
     }
   ],
@@ -3361,7 +5026,16 @@
       "status": "confirmed",
       "reveal": "public",
       "source": "world.md: City",
-      "images": [],
+      "images": [
+        {
+          "src": "place_city/city.webp",
+          "alt": "Genoa seen from the hills",
+          "kind": "scene",
+          "reveal": "public",
+          "label": null,
+          "note": null
+        }
+      ],
       "sample": false,
       "kind": "city",
       "facts": [
@@ -3401,8 +5075,8 @@
           "reveal": "unset"
         }
       ],
-      "x": 50,
-      "y": 50,
+      "x": 13,
+      "y": 42,
       "daysLasted": null
     },
     {
@@ -3412,7 +5086,16 @@
       "status": "confirmed",
       "reveal": "public",
       "source": "world.md: Neighbourhood",
-      "images": [],
+      "images": [
+        {
+          "src": "place_steps/steps.webp",
+          "alt": "The stepped street between tall houses",
+          "kind": "scene",
+          "reveal": "public",
+          "label": null,
+          "note": null
+        }
+      ],
       "sample": false,
       "kind": "home",
       "facts": [
@@ -3430,10 +5113,15 @@
           "text": "Every home leaves a spare key with a neighbour. After the fall, those keys decide who can open which door.",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "The sea is visible at the bottom, the green hills at the top. This direction never changes.",
+          "status": "confirmed",
+          "reveal": "unset"
         }
       ],
-      "x": 46,
-      "y": 44,
+      "x": 51,
+      "y": 20,
       "daysLasted": null
     },
     {
@@ -3443,7 +5131,16 @@
       "status": "confirmed",
       "reveal": "public",
       "source": "Round 2: WORLD",
-      "images": [],
+      "images": [
+        {
+          "src": "place_port/port.webp",
+          "alt": "The working port with cranes and barrels",
+          "kind": "scene",
+          "reveal": "public",
+          "label": null,
+          "note": null
+        }
+      ],
       "sample": false,
       "kind": "sea",
       "facts": [
@@ -3453,8 +5150,8 @@
           "reveal": "unset"
         }
       ],
-      "x": 62,
-      "y": 60,
+      "x": 86,
+      "y": 69,
       "daysLasted": null
     },
     {
@@ -3464,7 +5161,16 @@
       "status": "confirmed",
       "reveal": "public",
       "source": "Round 2: WORLD",
-      "images": [],
+      "images": [
+        {
+          "src": "place_sea/sea.webp",
+          "alt": "The storm coast with high waves",
+          "kind": "scene",
+          "reveal": "public",
+          "label": null,
+          "note": null
+        }
+      ],
       "sample": false,
       "kind": "sea",
       "facts": [
@@ -3474,8 +5180,8 @@
           "reveal": "public"
         }
       ],
-      "x": 80,
-      "y": 70,
+      "x": 22,
+      "y": 90,
       "daysLasted": null
     },
     {
@@ -3485,7 +5191,16 @@
       "status": "confirmed",
       "reveal": "public",
       "source": "Round 2: WORLD",
-      "images": [],
+      "images": [
+        {
+          "src": "place_mountains/hill-paths.webp",
+          "alt": "A muddy forest path above the city",
+          "kind": "scene",
+          "reveal": "unset",
+          "label": null,
+          "note": null
+        }
+      ],
       "sample": false,
       "kind": "nature",
       "facts": [
@@ -3515,8 +5230,8 @@
           "reveal": "unset"
         }
       ],
-      "x": 25,
-      "y": 20,
+      "x": 15,
+      "y": 14,
       "daysLasted": null
     },
     {
@@ -3536,8 +5251,8 @@
           "reveal": "public"
         }
       ],
-      "x": 20,
-      "y": 75,
+      "x": 88,
+      "y": 14,
       "daysLasted": null
     },
     {
@@ -3547,7 +5262,24 @@
       "status": "confirmed",
       "reveal": "unset",
       "source": "world.md: Neighbourhood",
-      "images": [],
+      "images": [
+        {
+          "src": "place_dock/dock.webp",
+          "alt": "The small dock with the open workshop",
+          "kind": "scene",
+          "reveal": "unset",
+          "label": null,
+          "note": null
+        },
+        {
+          "src": "place_dock/workshop.webp",
+          "alt": "Inside the workshop",
+          "kind": "scene",
+          "reveal": "unset",
+          "label": null,
+          "note": null
+        }
+      ],
       "sample": false,
       "kind": "home",
       "facts": [
@@ -3560,11 +5292,22 @@
           "text": "After: Tools, fuel, batteries",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "At the bottom of Salita dell'Ancora.",
+          "status": "confirmed",
+          "reveal": "unset"
         }
       ],
-      "x": null,
-      "y": null,
-      "daysLasted": null
+      "x": 52,
+      "y": 79,
+      "daysLasted": null,
+      "residents": [
+        {
+          "characterId": "char_hero",
+          "role": "works"
+        }
+      ]
     },
     {
       "id": "place_steps",
@@ -3573,7 +5316,16 @@
       "status": "confirmed",
       "reveal": "unset",
       "source": "world.md: Neighbourhood",
-      "images": [],
+      "images": [
+        {
+          "src": "place_steps/steps.webp",
+          "alt": "The long stone steps with the handrail",
+          "kind": "scene",
+          "reveal": "unset",
+          "label": null,
+          "note": null
+        }
+      ],
       "sample": false,
       "kind": "home",
       "facts": [
@@ -3588,8 +5340,8 @@
           "reveal": "unset"
         }
       ],
-      "x": null,
-      "y": null,
+      "x": 51.5,
+      "y": 49,
       "daysLasted": null
     },
     {
@@ -3599,7 +5351,16 @@
       "status": "confirmed",
       "reveal": "unset",
       "source": "world.md: Neighbourhood",
-      "images": [],
+      "images": [
+        {
+          "src": "place_rooftops/rooftops.webp",
+          "alt": "Roofs with laundry and gulls above the port",
+          "kind": "scene",
+          "reveal": "unset",
+          "label": null,
+          "note": null
+        }
+      ],
       "sample": false,
       "kind": "home",
       "facts": [
@@ -3614,8 +5375,8 @@
           "reveal": "unset"
         }
       ],
-      "x": null,
-      "y": null,
+      "x": 34,
+      "y": 37,
       "daysLasted": null
     },
     {
@@ -3625,7 +5386,16 @@
       "status": "confirmed",
       "reveal": "unset",
       "source": "world.md: Neighbourhood",
-      "images": [],
+      "images": [
+        {
+          "src": "place_lift/lift.webp",
+          "alt": "The hall of the public lift",
+          "kind": "scene",
+          "reveal": "unset",
+          "label": null,
+          "note": null
+        }
+      ],
       "sample": false,
       "kind": "home",
       "facts": [
@@ -3638,11 +5408,175 @@
           "text": "After: A dead metal box",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "Another way up.",
+          "status": "confirmed",
+          "reveal": "unset"
         }
       ],
-      "x": null,
-      "y": null,
+      "x": 69,
+      "y": 58,
       "daysLasted": null
+    },
+    {
+      "id": "place_oldtown",
+      "label": "The Old Town",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "unset",
+      "source": "world.md: City",
+      "images": [
+        {
+          "src": "place_oldtown/alley.webp",
+          "alt": "A narrow alley in the rain",
+          "kind": "scene",
+          "reveal": "unset",
+          "label": null,
+          "note": null
+        }
+      ],
+      "sample": false,
+      "kind": "city",
+      "facts": [
+        {
+          "text": "A maze of very narrow alleys, mostly on foot.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
+      "x": 14,
+      "y": 66,
+      "daysLasted": null,
+      "residents": []
+    },
+    {
+      "id": "place_funicular",
+      "label": "The Funicular",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "unset",
+      "source": "world.md: City",
+      "images": [
+        {
+          "src": "place_funicular/funicular.webp",
+          "alt": "The green funicular on its rails",
+          "kind": "scene",
+          "reveal": "unset",
+          "label": null,
+          "note": null
+        }
+      ],
+      "sample": false,
+      "kind": "city",
+      "facts": [
+        {
+          "text": "Links the port to the hills, with the public lifts.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "When the power dies, it stops.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
+      "x": 88,
+      "y": 38,
+      "daysLasted": null,
+      "residents": []
+    },
+    {
+      "id": "place_flat",
+      "label": "Viola and Ilaria's Flat",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "public",
+      "source": "characters.md: VIOLA BRUZZONE",
+      "images": [],
+      "sample": false,
+      "kind": "home",
+      "facts": [
+        {
+          "text": "A flat on Salita dell'Ancora, Genoa.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Every night at nine, Ilaria opens the window and calls Viola home in her port voice.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "The kitchen has a glass door.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Dario has their spare key.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Which house on the street is not decided. Its place on the map is only a drawing.",
+          "status": "open",
+          "reveal": "author"
+        }
+      ],
+      "x": 69,
+      "y": 33,
+      "daysLasted": null,
+      "residents": [
+        {
+          "characterId": "char_girl",
+          "role": "lives"
+        },
+        {
+          "characterId": "char_mother",
+          "role": "lives"
+        }
+      ]
+    },
+    {
+      "id": "place_neighbour_home",
+      "label": "The Neighbour's Home",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "public",
+      "source": "project.md: End of chapter 1, world.md: SECRET: the birds in chapter 1",
+      "images": [],
+      "sample": false,
+      "kind": "home",
+      "facts": [
+        {
+          "text": "His old dog blocks the door when he comes home.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Meat from an infected boar is hanging in his kitchen. The birds smell it and gather facing his window.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Which house on the street is not decided. Its place on the map is only a drawing.",
+          "status": "open",
+          "reveal": "author"
+        }
+      ],
+      "x": 34,
+      "y": 61,
+      "daysLasted": null,
+      "residents": [
+        {
+          "characterId": "char_neighbour_hills",
+          "role": "lives"
+        },
+        {
+          "characterId": "char_dog",
+          "role": "lives"
+        }
+      ]
     }
   ],
   "creatures": [
@@ -4270,18 +6204,18 @@
     },
     {
       "id": "rule_010",
-      "label": "At the beginning, everyone believes that all bitten people turn",
+      "label": "What people believe about bites: Days 0 to 2",
       "name": null,
       "status": "confirmed",
-      "reveal": "public",
-      "source": "SECRET: the hidden people",
+      "reveal": "unset",
+      "source": "world.md: Infection rules",
       "images": [],
       "sample": false,
       "area": "infection",
       "rule": {
-        "text": "At the beginning, everyone believes that all bitten people turn.",
+        "text": "Days 0 to 2: just a wound. Some people turn in an hour, others seem fine, so nobody sees a rule.",
         "status": "confirmed",
-        "reveal": "public"
+        "reveal": "unset"
       }
     },
     {
@@ -4887,7 +6821,7 @@
       "sample": false,
       "area": "infection",
       "rule": {
-        "text": "Bite on the leg: turns in 1 to 2 days.",
+        "text": "Bite on the leg: turns in 1 to 2 days, never more than 48 hours.",
         "status": "confirmed",
         "reveal": "unset"
       }
@@ -5266,6 +7200,60 @@
       "area": "weapons",
       "rule": {
         "text": "Sometimes the human enemies copy his inventions.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "usedInIds": [],
+      "brokenByIds": []
+    },
+    {
+      "id": "rule_071",
+      "label": "The 48-hour limit",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "unset",
+      "source": "world.md: Infection rules",
+      "images": [],
+      "sample": false,
+      "area": "infection",
+      "rule": {
+        "text": "48 hours is the maximum. A bitten person who is still human after that should be impossible.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "usedInIds": [],
+      "brokenByIds": []
+    },
+    {
+      "id": "rule_072",
+      "label": "What people believe about bites: Day 3",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "unset",
+      "source": "world.md: Infection rules",
+      "images": [],
+      "sample": false,
+      "area": "infection",
+      "rule": {
+        "text": "Day 3: they understand. Everyone bitten turns, only the time changes.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "usedInIds": [],
+      "brokenByIds": []
+    },
+    {
+      "id": "rule_073",
+      "label": "What people do about bites after Day 3",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "unset",
+      "source": "world.md: Infection rules",
+      "images": [],
+      "sample": false,
+      "area": "infection",
+      "rule": {
+        "text": "After Day 3: \"Show me your arms.\" Then up to 48 hours of waiting.",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -5778,6 +7766,46 @@
       "kind": "author",
       "question": {
         "text": "Does a rare trace of the walker's fragment remain?",
+        "status": "open",
+        "reveal": "author"
+      },
+      "options": [],
+      "blocks": [],
+      "answer": null
+    },
+    {
+      "id": "question_024",
+      "label": "Who bit Ilaria?",
+      "name": null,
+      "status": "open",
+      "reveal": "author",
+      "source": "world.md: Infection rules",
+      "images": [],
+      "sample": false,
+      "kind": "author",
+      "question": {
+        "text": "Who bit Ilaria?",
+        "status": "open",
+        "reveal": "author"
+      },
+      "options": [],
+      "blocks": [
+        "EVENTS"
+      ],
+      "answer": null
+    },
+    {
+      "id": "question_025",
+      "label": "What does Dario do with Ilaria's two tickets?",
+      "name": null,
+      "status": "open",
+      "reveal": "author",
+      "source": "characters.md: ILARIA PARODI, 9. After her death",
+      "images": [],
+      "sample": false,
+      "kind": "author",
+      "question": {
+        "text": "What does Dario do with Ilaria's two tickets?",
         "status": "open",
         "reveal": "author"
       },

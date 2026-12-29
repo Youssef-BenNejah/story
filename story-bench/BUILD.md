@@ -608,7 +608,8 @@ Until chapters exist, entities with no chapter are shown on a shelf called "Not 
 - First layout with `elkjs` in a web worker. Groups stay together, and causes flow from left to right.
 - After that, **my positions win**. Never move a card that I placed.
 - New cards arrive on the shelf at the bottom. I pin them on the wall.
-- "Tidy up" works only on selected cards and can be undone.
+- "Tidy up" arranges the whole wall again and can be undone. No arrow is ever left out to make it clearer.
+- Each arrow has its own place on the edge of a card, and a word that says what it means. A click on a card lights only its own arrows.
 - Save named views, for example "Arc 1" or "The betrayal".
 
 ### 9.8 Actions
@@ -728,7 +729,9 @@ One page per zombie type. The rule of the world is the headline: **the body beco
 
 ### 12.2 Places
 
-A map drawn like a **marine chart**: coast lines, depth lines, a compass, small symbols. The exact city is not chosen, so the coast is schematic and carries the stamp "NOT DECIDED". Do not use a real map service.
+A drawn map with the direction of the story: green hills at the top, rows of tall houses, the stepped street, the dock and the sea at the bottom. It is a drawing, not the real city. Do not use a real map service.
+
+Every place is a round or square pin with its real picture. A click opens the picture beside the map; a second click shows it as large as the screen. A home shows a house and the faces of the people who live there. "Who lives where" lists everybody, and says "House not decided yet" when the wiki does not say it. The map can be made larger and dragged.
 
 The chapter slider moves groups along the chart. Hordes appear as a slow stain that follows them. A home shows how many days it has lasted. Click a place to see its events, people and dangers.
 

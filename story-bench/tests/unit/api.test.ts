@@ -48,6 +48,13 @@ it("reads a wiki file, and an empty hint list when there is none", async () => {
   expect((await call("/api/hints")).body).toEqual({ hints: [] });
 });
 
+it("gives the chapter papers, and nothing else from those folders", async () => {
+  expect((await call("/api/papers")).body).toEqual({ files: [] });
+  for (const d of ["chapters", "tests"]) mkdirSync(join(root, d));
+  writeFileSync(join(root, "chapters", "01-draft.md"), "# One"); writeFileSync(join(root, "chapters", "private.md"), "TOP SECRET"); writeFileSync(join(root, "tests", "01-blind-test.md"), "# Test");
+  expect((await call("/api/papers")).body).toEqual({ files: [{ path: "chapters/01-draft.md", text: "# One" }, { path: "tests/01-blind-test.md", text: "# Test" }] });
+});
+
 it("refuses other websites and other host names", async () => {
   expect((await call("/api/codex", { headers: { origin: "http://evil.example" } })).status).toBe(403);
   const status = await new Promise((ok) => request(`${base}/api/codex`, { headers: { host: "evil.example" } }, (r) => { r.resume(); ok(r.statusCode); }).end());

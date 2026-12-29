@@ -44,7 +44,7 @@ test("focus: a click keeps the relations, fades the rest, and says them in words
   await expect(lit).toHaveCount(4);
   await expect(page.locator('.photo[data-faded="true"]').first()).toHaveCSS("opacity", "0.15");
   const panel = page.getByRole("complementary", { name: "About The boat never comes back" });
-  await expect(panel).toContainText("The Girl's Father: target");
+  await expect(panel).toContainText("The boat never comes back happens to The Girl's Father");
   await panel.getByRole("button", { name: /^The Girl's Father/ }).click();
   await expect(page).toHaveURL(/focus=char_father/);
   await page.getByText("2", { exact: true }).click();
@@ -74,7 +74,7 @@ test("keyboard only: reach a card, focus it, walk along threads, move it, change
   await page.keyboard.press("ArrowRight");
   await expect(card(page, "char_hero")).not.toBeFocused();
   const now = await page.evaluate(() => (document.activeElement as HTMLElement).dataset.id!);
-  expect(now).toMatch(/^char_/);
+  expect(now).toMatch(/^(char|event)_/);
   await page.keyboard.press("f");
   await expect(page).toHaveURL(new RegExp(`focus=${now}`));
   const before = saved().positions[now]!;

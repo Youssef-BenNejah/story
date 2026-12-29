@@ -111,8 +111,8 @@ How he looks, moves, dresses and shows emotion. His personality and past are in 
 - **Sound:** keys, before the fall. No sound at all, after it.
 - **Smell:** engine oil, coffee, salt.
 
-## 11. Next to the girl
-- She is about 1.30 m tall, so the top of her head reaches his lower chest.
+## 11. Next to Viola
+- She is about 1.40 m tall, so the top of her head reaches the middle of his chest.
 - At first they walk two steps apart. Later she holds the strap of his tool bag.
 
 ## 12. How his body changes during the story

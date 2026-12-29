@@ -96,7 +96,7 @@ My answers so far. Provisional until I say "Approved" after the last round.
 - The boat is NOT the heart of the story. It explains his guilt, and the saga is not built on it.
 - Lines he never crosses: he never breaks his word, so he almost never promises anything. He never
   abandons someone in his care. He wants to protect the people he loves.
-- The girl: 8 or 9 years old. Her father was lost with the boat before the virus. Her mother turns, he
+- The girl: 10 years old. Her father was lost with the boat before the virus. Her mother turns, he
   saves the girl, and guilt is why he protects her. She brings a funny, soft side, limits his freedom
   and slowly changes his coldness.
 - Love: he finds true love later in the series, with an adult.
@@ -130,6 +130,25 @@ My answers so far. Provisional until I say "Approved" after the last round.
 
 ### First chapters
 - Only survival: finding shelter, a home, warmth, away from the zombies.
+
+### Chapter 1 (shape approved 2026-12-28)
+- Almost the whole chapter is normal life, about 48 pages. It opens one year earlier, with the accident.
+- Dario's home, his ordinary jobs and Ilaria's work at the port are shown in depth.
+- An ordinary repair becomes vital later: the old couple's water heater, then its full tank when the taps run dry.
+- The birds, the neighbour and the dog are only the last pages.
+
+| Part | Content | Pages |
+|---|---|---|
+| 1 | One year ago: the father, the call for help, the clamp | 1-8 |
+| 2 | Dario's home and workshop. Viola arrives with her box | 9-16 |
+| 3 | The old couple: the water heater and the jars | 17-23 |
+| 4 | Ilaria at the port | 24-29 |
+| 5 | Viola's signatures through the street | 30-35 |
+| 6 | Dinner. Ilaria: "You look at me like you owe me money" | 36-40 |
+| 7 | The nine o'clock call | 41-43 |
+| 8 | The birds, the neighbour comes home, the dog | 44-48 |
+
+Blueprint and draft: `chapters/01-blueprint.md`, `chapters/01-draft.md` (drafts, not approved yet).
 
 ### Zombie types and turned animals
 - One rule for every type: the body becomes what it goes through. The infection keeps repairing the body, but

@@ -13,7 +13,8 @@
   .slider-says { min-width: 6.5rem; }
   /* On a phone, who looks and the slider share one row. A reader's chapter is already in the number field. */
   @media (width < 48rem) { .who-looks { width: 100%; flex-wrap: nowrap; } .who-looks fieldset { flex: none; } .slider { flex: 1; min-width: 0; } .slider input { width: 100%; min-width: 0; } .slider-says { flex: none; min-width: 0; } .who-looks[data-mode="reader"] .slider-says { display: none; } }
-  @media (width >= 64rem) and (width < 100rem) { .slider { gap: 0.5rem; } .slider input { width: 6rem; } .slider-says { min-width: 5.9rem; } }
+  @media (width >= 64rem) and (width < 116rem) { .slider { gap: 0.5rem; } .slider input { width: 6rem; } .slider-says { min-width: 5.9rem; } }
+  @media (width >= 64rem) and (width < 100rem) { .slider input { width: 4rem; } }
 
   .zooms, .layers { display: flex; flex-wrap: wrap; align-items: center; }
   .zooms legend, .layers legend { font-size: var(--text-label); }

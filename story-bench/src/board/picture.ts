@@ -7,9 +7,10 @@ import { secrecyNote } from "../data/visibility.ts";
 import type { CardData } from "./cards.tsx";
 import { around, type Box } from "./layout.ts";
 import type { ThreadData } from "./ThreadEdge.tsx";
-import { DASH, hang, LOOK } from "./threads.ts";
+import { along } from "./routes.ts";
+import { DASH, draw, LOOK } from "./threads.ts";
 
-export type Shot = { cards: { data: CardData; box: Box }[]; threads: ThreadData[]; ends: (id: string) => Box; labels: boolean; caption: string };
+export type Shot = { cards: { data: CardData; box: Box }[]; threads: ThreadData[]; caption: string };
 export type Tools = { color: (name: string) => string; width: (text: string, font: string) => number; pictures: Map<string, string>; fonts: string };
 const TITLE = "'Big Shoulders Variable','Arial Narrow',sans-serif", SIGN = "'Big Shoulders Stencil Variable','Arial Narrow',sans-serif", READ = "'Atkinson Hyperlegible Next Variable',Verdana,sans-serif";
 const safe = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`), n = (v: number) => v.toFixed(1);
@@ -28,7 +29,7 @@ export function wrap(text: string, room: number, most: number, width: (t: string
   return [...lines.slice(0, most - 1), `${last}…`];
 }
 
-export function drawWall({ cards, threads, ends, labels, caption }: Shot, { color, width, pictures, fonts }: Tools): { svg: string; w: number; h: number } {
+export function drawWall({ cards, threads, caption }: Shot, { color, width, pictures, fonts }: Tools): { svg: string; w: number; h: number } {
   const all = around(cards.map((c) => c.box))!, pad = 90, x0 = all.x - pad, y0 = all.y - pad, w = all.w + pad * 2, h = all.h + pad * 2 + 70;
   const text = (t: string, x: number, y: number, size: number, weight: number, family: string, fill: string, more = "") => `<text x="${n(x)}" y="${n(y)}" font-family="${family}" font-size="${size}" font-weight="${weight}" fill="${fill}"${more}>${safe(t)}</text>`;
   const lines = (list: string[], x: number, y: number, size: number, step: number, weight: number, family: string, fill: string) => list.map((l, i) => text(l, x, y + i * step, size, weight, family, fill)).join("");
@@ -75,17 +76,15 @@ export function drawWall({ cards, threads, ends, labels, caption }: Shot, { colo
   const tarp = ({ data, box }: Shot["cards"][number]) => `<g opacity="${data.faded ? 0.15 : 1}"><rect x="${n(box.x)}" y="${n(box.y)}" width="${n(box.w)}" height="${n(box.h)}" fill="${color("sail")}" fill-opacity=".13"/><rect x="${n(box.x + 26)}" y="${n(box.y + 26)}" width="${n(box.w - 52)}" height="${n(box.h - 52)}" fill="none" stroke="${color("sail")}" stroke-opacity=".38" stroke-width="2" stroke-dasharray="10 7"/>${pin(box.x + box.w / 2, box.y, "foam")}</g>`;
   const tarpName = ({ data, box }: Shot["cards"][number]) => { const list = fit(data.card.title, box.w - 96, 2, 48, 800, SIGN); return `<g opacity="${data.faded ? 0.15 : 1}">${lines(list, box.x + 48, box.y + 84, 48, 48, 800, SIGN, color("sail"))}${data.folded ? text(data.members === 1 ? "1 member" : `${data.members} members`, box.x + 48, box.y + 84 + list.length * 40, 28, 700, TITLE, color("sail")) : ""}</g>`; };
 
-  const strips: string[] = [], taken: Box[] = cards.filter((c) => c.data.card.kind !== "tarp").map(({ box: b, data }) => data.card.kind === "photo" ? { x: b.x, y: b.y + b.h * 0.6, w: b.w, h: b.h * 0.4 } : { x: b.x + 40, y: b.y + 26, w: b.w - 40, h: b.h - 26 });
-  const free = (b: Box) => !taken.some((t) => b.x < t.x + t.w && t.x < b.x + b.w && b.y < t.y + t.h && t.y < b.y + b.h);
-  const thread = ({ thread: t, fan, faded, over, avoid }: ThreadData) => {
-    const look = LOOK[t.kind], stroke = color(t.blood ? "rust" : look.color), thick = (t.blood ? 4 : look.width) * (t.status === "for-now" ? 0.6 : 1), a = ends(t.from), b = ends(t.to);
-    const pa = { x: a.x + a.w / 2, y: a.y }, pb = { x: b.x + b.w / 2, y: b.y }, cover = (p: typeof pa, s: ThreadData["over"][number]) => s && { x: p.x - s.w / 2, y: p.y, ...s };
-    const { paths, middle, tip } = hang({ a: pa, b: pb, from: cover(pa, over[0]), to: cover(pb, over[1]), avoid, fan, loose: t.status === "open" || t.kind === "unknown" }, look.pattern);
+  const strips: string[] = [];
+  const thread = ({ thread: t, route, spot, size, faded, named }: ThreadData) => {
+    const look = LOOK[t.kind], stroke = color(t.blood ? "rust" : look.color), thick = Math.max(2.5, t.blood ? 4 : look.width), { paths, tip } = draw(route, look.pattern), q = along(route, spot.t), p = { x: q.x + spot.dx, y: q.y + spot.dy };
     const d = paths.join(""), dash = DASH[look.pattern] ? ` stroke-dasharray="${DASH[look.pattern]}"` : "";
-    if (labels && !faded) { const room = width(t.label, `500 16px ${READ}`) + 16, first = middle.y + (look.symbol ? 22 : 9), spot = (y: number): Box => ({ x: middle.x - room / 2, y, w: room, h: 24 });
-      const y = [0, 26, -66, 52, -92, 78, -118].map((d) => first + d).find((v) => free(spot(v))) ?? first;
-      taken.push(spot(y)); strips.push(`<rect x="${n(middle.x - room / 2)}" y="${n(y)}" width="${n(room)}" height="24" fill="${color("sail")}"/>${text(t.label, middle.x, y + 17, 16, 500, READ, color("ink"), ' text-anchor="middle"')}`); }
-    return `<g opacity="${faded ? 0.15 : 1}" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${d}" stroke="#000" stroke-opacity=".3" stroke-width="${thick}" transform="translate(2 5)"${dash}/><path d="${d}" stroke="${stroke}" stroke-width="${thick}"${dash}/>${!t.mutual && t.kind !== "unknown" && t.status !== "open" ? `<path d="M-17-8 0 0-17 8Z" fill="${stroke}" transform="translate(${n(tip.x)} ${n(tip.y)}) rotate(${n(tip.angle)})"/>` : ""}${look.symbol ? `<g transform="translate(${n(middle.x)} ${n(middle.y)})"><circle r="17" fill="${color("hull-deep")}" stroke="${stroke}" stroke-width="2"/><path d="${look.symbol}" stroke="${stroke}" stroke-width="1.5" transform="translate(-11 -11) scale(1.375)"/></g>` : ""}</g>`;
+    if (!faded && (spot.free || named)) {
+      const words = width(t.label, `600 ${size}px ${READ}`), mark = look.symbol ? size * 1.25 : 0, w = words + mark + size, h = size * 1.6, x = p.x - w / 2, y = p.y - h / 2;
+      strips.push(`<rect x="${n(x)}" y="${n(y)}" width="${n(w)}" height="${n(h)}" fill="${color("hull-deep")}" stroke="${stroke}" stroke-width="2"/>${look.symbol ? `<path d="${look.symbol}" fill="none" stroke="${stroke}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(${n(x + size * 0.4)} ${n(p.y - size * 0.5)}) scale(${n(size / 16)})"/>` : ""}${text(t.label, x + size / 2 + mark, p.y + size * 0.35, size, 600, READ, color("sail"))}`);
+    }
+    return `<g opacity="${faded ? 0.1 : 1}" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${d}" stroke="${stroke}" stroke-width="${thick}"${dash}/>${t.mutual || t.kind === "unknown" ? "" : `<path d="M-22-11 0 0-22 11Z" fill="${stroke}" transform="translate(${n(tip.x)} ${n(tip.y)}) rotate(${n(tip.angle)})"/>`}</g>`;
   };
   const of = (kind: string) => cards.filter((c) => c.data.card.kind === kind);
   const body = [...of("tarp").map(tarp), ...threads.map(thread), ...of("tarp").map(tarpName), ...of("tag").map(tag), ...of("photo").map(photo), ...strips].join("\n");

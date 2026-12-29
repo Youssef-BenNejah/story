@@ -86,6 +86,30 @@ test("I decide a fact, change it, take it back, and nothing else in the file mov
   } finally { writeFileSync(story, good); }
 });
 
+test("undo pressed while a save is still on its way takes back that save, not the one before", async ({ page }) => {
+  const story = join(TEST_STORY, "codex", "codex.json"), good = readFileSync(story, "utf8");
+  const hero = () => JSON.parse(readFileSync(story, "utf8")).characters[0];
+  try {
+    await page.goto("/people/char_hero");
+    await page.getByRole("button", { name: "Decide this: Fear" }).click();
+    await page.getByRole("textbox", { name: "Fear" }).fill("First edit");
+    await page.getByRole("button", { name: "Save", exact: true }).click();
+    await expect(page.locator(".saved")).toContainText("Saved.");
+    // The file is written, but the app hears it a second later.
+    await page.route("/api/codex/*", async (r) => { const answer = await r.fetch(); await new Promise((ok) => setTimeout(ok, 1000)); await r.fulfill({ response: answer }); }, { times: 1 });
+    await page.getByRole("button", { name: "Add: Habits" }).click();
+    await page.getByRole("textbox", { name: "Habits" }).fill("Second edit");
+    await page.getByRole("button", { name: "Save", exact: true }).click();
+    await expect.poll(() => hero().habits.length).toBe(2);
+    await page.keyboard.press("Control+z");
+    await expect(page.locator(".saved")).toContainText("The last edit is undone.");
+    expect(hero().habits.length).toBe(1);
+    expect(hero().fear.text).toBe("First edit");
+    await page.getByRole("button", { name: "Undo" }).click();
+    await expect.poll(() => hero().fear).toBeNull();
+  } finally { writeFileSync(story, good); }
+});
+
 test("when the writer changes the same fact while I type, both versions are shown", async ({ page }) => {
   const story = join(TEST_STORY, "codex", "codex.json"), good = readFileSync(story, "utf8");
   const file = () => JSON.parse(readFileSync(story, "utf8"));

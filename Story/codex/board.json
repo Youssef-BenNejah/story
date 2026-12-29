@@ -1,116 +1,172 @@
 {
   "positions": {
-    "char_hero": [
-      2022,
-      1416
-    ],
-    "char_girl": [
-      2282,
-      1210
-    ],
-    "char_friend": [
-      1752,
-      1468
-    ],
-    "char_spouse_infected": [
-      1752,
-      1002
-    ],
-    "char_spouse_hiding": [
-      2022,
-      1002
-    ],
-    "char_love": [
-      1201,
-      157
-    ],
     "char_father": [
-      1185,
-      534
+      3415,
+      1530
     ],
     "char_mother": [
-      812,
-      521
+      3885,
+      1530
     ],
     "char_sibling": [
-      2483,
-      953
+      1535,
+      1530
     ],
     "char_neighbour_hills": [
-      2783,
-      1435
+      1065,
+      670
     ],
     "char_dog": [
-      2483,
-      1321
+      1535,
+      1100
     ],
     "event_call": [
-      12,
-      1362
+      1965,
+      1591
     ],
     "event_boat": [
-      392,
-      780
+      2905,
+      1591
     ],
     "event_silence": [
-      1161,
-      867
+      2435,
+      1591
+    ],
+    "event_birds": [
+      555,
+      731
     ],
     "event_dog": [
-      1165,
-      1500
+      1025,
+      1161
     ],
     "event_mother": [
-      392,
-      530
+      3375,
+      731
     ],
     "event_horde_shelter": [
-      772,
-      29
+      1025,
+      181
     ],
     "event_refusal": [
-      772,
-      275
+      1965,
+      181
     ],
     "event_signature_lost": [
-      1165,
-      1078
+      1025,
+      1591
     ],
     "event_friend_enemy": [
-      1165,
-      1289
+      1495,
+      731
+    ],
+    "event_ferry": [
+      3375,
+      181
+    ],
+    "event_escape_boat": [
+      2435,
+      181
+    ],
+    "event_young_boar": [
+      85,
+      1161
+    ],
+    "event_boar_bite": [
+      555,
+      1161
+    ],
+    "event_almost_truth": [
+      3375,
+      1161
+    ],
+    "event_mother_bite": [
+      3845,
+      731
+    ],
+    "char_hero": [
+      2005,
+      1100
+    ],
+    "char_girl": [
+      2945,
+      1100
+    ],
+    "char_friend": [
+      2005,
+      670
+    ],
+    "char_spouse_infected": [
+      2945,
+      670
+    ],
+    "char_spouse_hiding": [
+      2475,
+      670
+    ],
+    "char_love": [
+      1535,
+      120
     ],
     "group_bait": [
       0,
-      1899
+      2020
     ],
     "group_fair": [
       480,
-      1899
+      2020
     ],
     "group_infectors": [
       960,
-      1899
+      2020
     ],
     "group_hidden": [
       1440,
-      1899
+      2020
     ],
     "event_signs": [
       0,
-      2189
-    ],
-    "event_birds": [
-      360,
-      2189
+      2310
     ],
     "event_strange_zombie": [
-      720,
-      2189
+      360,
+      2310
     ],
     "event_discovery": [
+      720,
+      2310
+    ],
+    "event_boars": [
       1080,
-      2189
+      2310
+    ],
+    "event_news": [
+      1440,
+      2310
+    ],
+    "event_attacks": [
+      1800,
+      2310
+    ],
+    "event_power": [
+      2160,
+      2310
+    ],
+    "event_taps": [
+      2520,
+      2310
+    ],
+    "event_phones": [
+      2880,
+      2310
+    ],
+    "event_taps_weaken": [
+      3240,
+      2310
+    ],
+    "event_storms": [
+      3600,
+      2310
     ]
   },
   "folded": []

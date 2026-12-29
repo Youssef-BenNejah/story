@@ -256,8 +256,8 @@ lonely faces and compressed crowds.
 
 ## 12. People
 
-**The characters are not designed yet.** Until `wiki/characters.md` exists, show them from behind, far away, or as
-silhouettes, and never decide a face.
+**Designed characters:** Dario (`wiki/dario.md`) and Viola (`wiki/viola.md`). Follow their files exactly. Any character
+without a look file is shown from behind, far away, or as a silhouette. Never decide a face.
 
 **General drawing style**
 - Realistic adult proportions, about 7 to 7.5 heads tall. Natural bodies of all ages and shapes.
@@ -268,10 +268,10 @@ silhouettes, and never decide a face.
 - Everyone needs a silhouette we can recognise: a coat, a bag, a way of standing.
 
 **Known facts only**
-- Hero: a man of about 32 who repairs boat engines. Cold, controlled, hides fear. His hands show his work. When he
-  is afraid, he becomes more still, not more dramatic.
-- Girl: 8 or 9 years old. Always child proportions, dressed for cold weather. She brings a funny, soft side. Show her
-  curiosity and courage, never as decoration or as an object of violence.
+- Dario, the hero: about 32, repairs boat engines. Cold, calm, controlled, notices everything. His hands show his
+  work. In danger he becomes more still, not more dramatic.
+- Viola: 10 years old, orange sailing jacket. Always child proportions, dressed for cold weather. She brings a funny,
+  soft side. Show her curiosity and courage, never as decoration or as an object of violence.
 - Their distance tells their story: first two steps apart, later side by side.
 
 ---
@@ -407,8 +407,8 @@ LOSS: pale blue morning, soft light, much empty space, one personal object in cl
 ## 20. Ready prompts
 
 These are examples and starting points. Generate one only when I ask for its number or subject.
-Paste **Style block + prompt + avoid block**. Small details such as the lemons or the yellow raincoat were invented for
-the images. They are not official story facts.
+Paste **Style block + prompt + avoid block**. Small details such as the lemons were invented for the images. They are
+not official story facts.
 
 **1. The street, before (2:3)**
 ```text
@@ -509,10 +509,10 @@ going dark. Immense, unstoppable.
 
 **12. Main poster (2:3)**
 ```text
-A man with a tool bag and a small girl in a yellow raincoat, seen from behind, side by side at the top of a steep stone
+A man with a tool bag and a small girl in an oversized orange sailing jacket, seen from behind, side by side at the top of a steep stone
 street in Genoa. Exactly two living people. Near: their dark shapes with a thin rim light. Middle: a silent crowd of
 zombies filling the steps below. Far: a stranded ferry shining orange in a violent sea under a gigantic storm cloud.
-Teal and slate with orange light, the yellow raincoat as the strongest colour. Calm empty sky area at the top for a
+Teal and slate, with the girl's orange jacket as the strongest colour and the ferry's light as a smaller echo of it. Calm empty sky area at the top for a
 title. Small, stubborn, together.
 ```
 

@@ -60,7 +60,9 @@
 - Clues, twists, undecided and decisions are working papers: `canOpenPapers()` in `visibility.ts` sends a reader to the map.
 - `wiki/hints.json` is only read (`useClues`). Its form is `{ "hints": [...] }`, written by the hint skills.
 - Clues, twists, movements, decisions and distant stories are empty in the story. `tests/knowledge-sample.ts` holds invented ones for the tests only.
-- The coast on the chart is only a drawing. A place without `x` and `y` waits below it.
+- The map: `Chart.tsx` (screen), `Scenery.tsx` (the drawing), `PlacePictures.tsx` (pictures). Hills are always at the top and the sea at the bottom. `x` and `y` are percent. A place without them waits below the map.
+- `residents` on a place says who `lives` or `works` there. Copy it from the wiki only. A member of a group on the map without a house shows "House not decided yet".
+- Place pictures are copies of `art/` without paper borders, in `codex/images/<place id>/`, with kind `scene`. The first one is the pin. They keep their background; only pictures of people must be transparent.
 - A rule can name the events that use it or may break it (`usedInIds`, `brokenByIds`). Only the author ticks them.
 - A picture can have a `label` and a `note`. Labelled pictures hang in the "Model sheet" (`src/people/Looks.tsx`), the others stay under the portrait. Pictures must have a transparent background.
 - `details` on a character holds what a full character file says beyond the fixed fields. A title without a visible fact is hidden from readers.
@@ -87,7 +89,7 @@ Only when I type SYNC. The two "wait" steps are never skipped. Rules: BUILD.md 6
 - `src/board/picture.ts` draws the wall again as SVG. When a card changes its look in `wall.css` or `cards.tsx`, change it there too.
 - The safe file: my papers are never in it. Rules, arcs, chapters and possible leaks stay out until I tick them.
 - Path on the wall: `?path=<id>~<id>`. A PDF of a person is the print view (end of `desk.css`).
-- Not built: named views, "Tidy up", box select, drawing a new thread, private notes.
+- Not built: named views, box select, drawing a new thread, private notes.
 
 ## Notes from phase 9
 - A page that breaks shows `src/app/Crash.tsx` (the router's errorElement). A reader never sees the technical message.
@@ -97,3 +99,14 @@ Only when I type SYNC. The two "wait" steps are never skipped. Rules: BUILD.md 6
 - Touch sizes: one `pointer: coarse` rule at the end of `main.css`.
 - Run the `files` tests by themselves. They wait one second for the app, and two copies share one story folder.
 - Measured limit: zooming "Everything" in the invented story of 120 people runs at about 30 fps, not 50.
+- Git: `.git` here covers both `Story` and `story-bench`. Never put patterns in `.git/info/exclude`: Tailwind reads it and drops the styles. The list is in `.git/only-two-folders`.
+
+## Notes on the clear wall and the drafts
+
+- `src/board/tidy.ts` arranges the wall (up to 70 cards): few crossings, no arrow behind a card, always the same result. Causes prefer left to right, but clear arrows win. Larger walls use ELK. It runs once for a new wall, and when I press "Tidy up". After "Tidy up", "Put the cards back" undoes it.
+- `src/board/routes.ts` gives each arrow its own place on the edge of a card, bends it around other cards, and finds a free place for its word. A word without a free place shows when its card is chosen. Never remove arrows to make the wall clearer.
+- A click lights only the arrows of that card (`own` in `graph.ts`). Two or three steps still reach further.
+- When the wall cannot fit in a small window without becoming unreadable, a chosen card stands in the middle instead.
+- `/drafts/:n/(draft|blueprint|test)` shows `chapters/NN-draft.md`, `chapters/NN-blueprint.md` and `tests/NN-*.md` of the story folder, live and read only (`GET /api/papers`, `usePapers`). For the author only. Rules in `src/data/drafts.ts`, screens in `src/drafts/`.
+- The frames on a draft page only group lines. They are not the page layout of the manga. A part of a file with an unknown shape is shown as plain text, never dropped.
+- `tests/papers.ts` has invented papers for the tests. Do not put real story text there.

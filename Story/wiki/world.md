@@ -54,10 +54,24 @@ which door.
 |---|---|
 | Neck or face | Under 1 hour |
 | Arm | 6 to 12 hours |
-| Leg | 1 to 2 days |
+| Leg | 1 to 2 days, never more than 48 hours |
+
+Rule (approved 2026-12-28): 48 hours is the maximum. A bitten person who is still human after that should be impossible.
 
 - Signs, in order: fever, no thirst, trouble swallowing, confusion, a few still minutes, then the turn.
-- Everyone believes that all bitten people turn.
+
+What people believe about bites
+
+| When | Belief |
+|---|---|
+| Days 0 to 2 | Just a wound. Some people turn in an hour, others seem fine, so nobody sees a rule |
+| Day 3 | They understand: everyone bitten turns, only the time changes |
+| Day 3, night | The last phone calls carry the warning: "Don't let anyone bitten inside" |
+| After that | "Show me your arms." Then up to 48 hours of waiting |
+
+- Ilaria, Viola's mother: bitten on the arm on Day 1 in the morning while helping someone, turns that evening behind
+  the closed glass door of her kitchen. Who bit her: decide in EVENTS. Full day: characters.md.
+- The old married couple: a leg bite, so they can hide it for one or two nights.
 
 ## The fall: one week
 
@@ -81,13 +95,22 @@ How real this is (checked 2026-12-27)
 - Power: no rigorous study found. One informal estimate gives a few days to a week without workers.
 - Water: tanks supply water until they empty. No number found for Genoa, so Days 4 and 5 are our choice.
 
+## The ferry on Day 7 (approved)
+
+- The stranded ferry still has its own power. Its alarm sounds first. Then its recorded message plays again and again:
+  "Dear passengers, welcome aboard."
+- The voice is Ilaria's: she recorded the ferry announcements. The hordes walk towards it, and Viola hears her dead
+  mother calling from the port.
+
 ## The storms (approved)
 
 - Two very strong storms hit during the week, with a few calm hours between them.
 - In the calm hours, some neighbours find a boat and want to leave immediately. The hero checks it: weak engine,
-  too many people, and the second storm is coming. He warns them not to go, and keeps the girl on land to protect
+  too many people, and the second storm is coming. He warns them not to go, and keeps Viola on land to protect
   her. Staying is the safer choice.
 - Some don't believe him. They know he hasn't been on a boat since the accident, and think he is only afraid.
+- Viola wants to look for her father, so she hides on the boat. Dario steps onto a boat for the first time since the
+  accident and carries her off. She says she hates him.
 - They leave. A few hours later the second storm hits, and he loses their radio signal, like the first time. The
   boat is never shown sinking, and nobody knows what happened to it.
 - His doubt: was he right, or was it his guilt speaking?
@@ -95,7 +118,7 @@ How real this is (checked 2026-12-27)
   are invented. The exact days are decided in the EVENTS job.
 
 Why not escape by boat: the two storms, panic at the port, and no boat in good enough condition for the group.
-Dario hasn't set foot on a boat since the accident, out of guilt, not terror. It never puts the girl at risk. He
+Dario hasn't set foot on a boat since the accident, out of guilt, not terror. It never puts Viola at risk. He
 checks the escape boat from the dock, without stepping on it, which is why some neighbours don't believe him.
 
 ## Real survival facts to use

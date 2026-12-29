@@ -12,8 +12,10 @@ import { eventLink, personLink } from "../people/Around.tsx";
 import { EventTag } from "../time/bits.tsx";
 import { nodeTypes, TarpSign, type CardNode, type SignNode } from "./cards.tsx";
 import { FocusPanel } from "./FocusPanel.tsx";
-import { buildGraph, fold, LENSES, look, pathBetween, type Graph, type Lens, type Thread } from "./graph.ts";
-import { boxOf, firstLayout, plainLayout, shelve, SIZE, tarpBox, type Box, type Positions } from "./layout.ts";
+import { buildGraph, fold, LENSES, look, pathBetween, type Graph, type Lens } from "./graph.ts";
+import { boxOf, firstLayout, plainLayout, shelve, tarpBox, type Box, type Positions } from "./layout.ts";
+import { places as placeWords, routes, type Spot } from "./routes.ts";
+import { tidy, TIDY_MOST } from "./tidy.ts";
 import { edgeTypes, type ThreadEdgeType } from "./ThreadEdge.tsx";
 import { SavePicture } from "./SavePicture.tsx";
 import { useBoard, type Board } from "./useBoard.ts";
@@ -28,6 +30,17 @@ const EMPTY: Record<Lens, string> = {
 const DEPTHS = [1, 2, 3, Infinity];
 const TOO_MANY = 60, MANY_CARDS = 80;
 const ARIA = { "node.a11yDescription.default": "Press Enter to open a person or an event, or F to focus this card. Arrow keys go to connected cards. Shift and an arrow key moves the card.", "node.a11yDescription.keyboardDisabled": "Press Enter to open a person or an event, or F to focus this card. Arrow keys go to connected cards. Shift and an arrow key moves the card." };
+
+/** A good place for every card. The page stays alive while it works. */
+async function arrange(graph: Graph): Promise<Positions> {
+  if (graph.cards.size <= TIDY_MOST) return tidy(graph, () => new Promise((go) => setTimeout(go))).catch(() => plainLayout(graph));
+  const [{ default: Elk }, { default: workerUrl }] = await Promise.all([import("elkjs/lib/elk-api.js"), import("elkjs/lib/elk-worker.min.js?url")]);
+  const elk = new Elk({ workerUrl });
+  const tooLong = new Promise<never>((_, no) => setTimeout(() => no(new Error("The layout took too long.")), 10_000));
+  const positions = await Promise.race([firstLayout(graph, elk), tooLong]).catch(() => plainLayout(graph));
+  elk.terminateWorker();
+  return positions;
+}
 
 export function Wall() {
   const { codex, problem, retry } = useCodex();
@@ -44,12 +57,7 @@ export function Wall() {
     if (!whole || !board || trouble || busy.current || Object.keys(board.positions).length > 0 || whole.cards.size === 0) return;
     busy.current = true;
     void (async () => {
-      const [{ default: Elk }, { default: workerUrl }] = await Promise.all([import("elkjs/lib/elk-api.js"), import("elkjs/lib/elk-worker.min.js?url")]);
-      const elk = new Elk({ workerUrl });
-      const tooLong = new Promise<never>((_, no) => setTimeout(() => no(new Error("The layout took too long.")), 10_000));
-      const positions = await Promise.race([firstLayout(whole, elk), tooLong]).catch(() => plainLayout(whole));
-      elk.terminateWorker();
-      await save({ ...board, positions });
+      await save({ ...board, positions: await arrange(whole) });
       busy.current = false;
     })();
   }, [whole, board, trouble, save]);
@@ -67,7 +75,7 @@ export function Wall() {
       <TopBar viewer={viewer} onChange={setViewer} />
       {problem && <ProblemNote problem={problem} viewer={viewer} hasOldData={codex !== null} onRetry={retry} />}
       {trouble && !problem && <p role="alert" className="bg-sail px-4 py-3 text-ink lg:px-8">{trouble}</p>}
-      {ready ? <ReactFlowProvider key={`${mode}${comparing !== null}`}><Hanging graph={graph} board={board} viewer={viewer} save={trouble || mode === "reader" || comparing !== null ? null : save} pair={comparing === null ? null : pair} side={comparing === null ? null : "truth"} known={believed}
+      {ready ? <ReactFlowProvider key={`${mode}${comparing !== null}`}><Hanging graph={graph} whole={whole} board={board} viewer={viewer} save={trouble || mode === "reader" || comparing !== null ? null : save} pair={comparing === null ? null : pair} side={comparing === null ? null : "truth"} known={believed}
           beside={believed && <section className="half" aria-label="What the reader believes"><h3>What the reader believes in chapter {comparing}</h3><ReactFlowProvider><Hanging graph={believed} board={board} viewer={READER} save={null} pair={pair} side="reader" /></ReactFlowProvider></section>}
           drawer={waiting.length > 0 ? <details className="drawer"><summary>{waiting.length === 1 ? "1 event is" : `${waiting.length} events are`} not placed in a chapter yet</summary><div><ul className="shelf-row">{waiting.map((e) => <li key={e.id}><EventTag event={e} note={e.dateText?.text} /></li>)}</ul></div></details>
             : missed && <Differences missed={missed} who={who} />} /></ReactFlowProvider>
@@ -98,18 +106,15 @@ function Differences({ missed, who }: { missed: ReturnType<typeof differences>; 
 
 const zoomName = (z: number) => (z < 0.36 ? "far" : z < 0.95 ? "middle" : "near");
 
-/** Two threads between the same two cards must not hide each other. */
-function fans(threads: Thread[]): Map<string, number> {
-  const between = new Map<string, number>(), result = new Map<string, number>();
-  for (const t of threads) { const pair = [t.from, t.to].sort().join("|"), n = between.get(pair) ?? 0; between.set(pair, n + 1); result.set(t.id, n); }
-  return result;
-}
+/** Words are 14 px or more on the screen. Their size changes in steps, so that they do not dance while I zoom. */
+const wordSize = (z: number) => Math.max(16, Math.round(14.2 / 1.12 ** Math.floor(Math.log(z) / Math.log(1.12) + 1e-6)));
 
-type Hung = { graph: Graph; board: Board; viewer: Viewer; save: ((b: Board) => void) | null; pair: RefObject<Pair> | null; side: "reader" | "truth" | null; known?: Graph | null; beside?: ReactNode; drawer?: ReactNode };
-function Hanging({ graph, board, viewer, save, pair, side, known = null, beside, drawer }: Hung) {
+type Hung = { graph: Graph; /** Every card of the story, also those not in this view: they move too when I tidy up. */ whole?: Graph | null; board: Board; viewer: Viewer; save: ((b: Board) => void) | null; pair: RefObject<Pair> | null; side: "reader" | "truth" | null; known?: Graph | null; beside?: ReactNode; drawer?: ReactNode };
+function Hanging({ graph, whole = null, board, viewer, save, pair, side, known = null, beside, drawer }: Hung) {
   const [params, setParams] = useSearchParams();
   const flow = useReactFlow();
   const zoom = useViewportStore((s) => zoomName(s.transform[2]));
+  const size = useViewportStore((s) => wordSize(s.transform[2]));
   const wall = useRef<HTMLDivElement>(null);
 
   // What I look at is part of the address. A name in the address that this viewer may not know is removed.
@@ -175,30 +180,37 @@ function Hanging({ graph, board, viewer, save, pair, side, known = null, beside,
     return list;
   }, [visible, boxes, datas, sign, lens, viewer.mode, focus]);
 
-  // While I drag, labels keep avoiding the old places. So only the threads of that card are drawn again.
-  const settled = useRef<Box[]>([]);
-  const avoid = useMemo(() => {
-    if (!moved) settled.current = [...visible].map((id) => {
-      const b = boxes.get(id)!;
-      return graph.cards.get(id)!.kind === "tarp" ? { ...b, w: Math.min(b.w, 380), h: 110 } : b; // of a tarp, only its name
-    });
-    return settled.current;
-  }, [moved, visible, boxes, graph]);
-
   const [named, setNamed] = useState<string | null>(null);
   // On a very large wall, what nobody can see from here is left out, not only hidden.
   const large = visible.size > MANY_CARDS, sees = useDeferredValue(zoom);
+  const blocks = useMemo(() => [...visible].filter((id) => graph.cards.get(id)!.kind !== "tarp").map((id) => ({ id, box: boxes.get(id)! })), [visible, graph, boxes]);
+  const ways = useMemo(() => routes(graph, shown.threads, (id) => boxes.get(id)!, blocks, !large), [graph, shown, boxes, blocks, large]);
+  // While I drag, a word stays at the same part of its thread, so nothing jumps.
+  const settled = useRef(new Map<string, Spot>());
+  const spots = useMemo(() => {
+    if (moved || large) return settled.current;
+    const signs = [...visible].filter((id) => graph.cards.get(id)!.kind === "tarp").map((id) => { const b = boxes.get(id)!; return { x: b.x + 40, y: b.y + 36, w: Math.min(b.w - 80, graph.cards.get(id)!.title.length * 25), h: 64 }; });
+    const seen = lit ? lit.threads.filter((t) => ways.has(t.id)) : shown.threads;
+    return (settled.current = placeWords(seen, ways, [...blocks.filter((b) => !lit || lit.cards.has(b.id)).map((b) => b.box), ...signs], size));
+  }, [moved, large, visible, graph, boxes, lit, shown, ways, blocks, size]);
+  const drawn = useRef(new Map<string, { key: string; edge: ThreadEdgeType }>());
   const threads = useMemo(() => {
-    const fan = fans(shown.threads), bright = lit && new Set(lit.threads.map((t) => t.id));
-    return shown.threads.map((thread): ThreadEdgeType => {
-      const a = graph.cards.get(thread.from)!, b = graph.cards.get(thread.to)!;
+    const bright = lit && new Set(lit.threads.map((t) => t.id)), next: typeof drawn.current = new Map();
+    const list = shown.threads.map((thread): ThreadEdgeType => {
       const faded = bright !== null && !bright.has(thread.id), isNamed = way !== null || named === thread.id || (bright !== null && !faded);
-      return {
-        id: thread.id, type: "thread", source: thread.from, target: thread.to, zIndex: 10, focusable: false,
-        data: { thread, fan: fan.get(thread.id)!, faded, named: isNamed, label: !large || isNamed || sees === "near", over: [a.kind === "tarp" ? null : SIZE[a.kind], b.kind === "tarp" ? null : SIZE[b.kind]], tarps: a.kind === "tarp" || b.kind === "tarp", avoid },
+      const data = {
+        thread, route: ways.get(thread.id)!, spot: spots.get(thread.id) ?? { t: 0.5, dx: 0, dy: 0, free: false }, size: large ? 16 : size, faded, named: isNamed,
+        tarps: graph.cards.get(thread.from)!.kind === "tarp" || graph.cards.get(thread.to)!.kind === "tarp", label: !large || isNamed || sees === "near",
       };
+      // Only a thread that changed is drawn again.
+      const key = JSON.stringify(data), old = drawn.current.get(thread.id);
+      const edge = old?.key === key ? old.edge : { id: thread.id, type: "thread" as const, source: thread.from, target: thread.to, zIndex: isNamed ? 11 : 10, focusable: false, data };
+      next.set(thread.id, { key, edge });
+      return edge;
     });
-  }, [shown, lit, graph, named, avoid, way, large, sees]);
+    drawn.current = next;
+    return list;
+  }, [shown, lit, graph, named, ways, spots, way, large, sees, size]);
   // The threads of a card on the shelf would cross the whole wall. They appear when I focus the card, or pin it.
   const pinning = save !== null && focus === null && way === null;
   const edges = useMemo(() => threads.filter((t) => !(large && sees === "far" && !focus && !t.data!.tarps) && !(pinning && (shelf.has(t.source) || shelf.has(t.target)))), [threads, large, sees, focus, pinning, shelf]);
@@ -236,6 +248,35 @@ function Hanging({ graph, board, viewer, save, pair, side, known = null, beside,
     const wait = requestAnimationFrame(() => { lastView.current = view; show(way ? visible : first && lit ? lit.cards : opening, first ? 0 : 300, !way && Number.isFinite(depth) ? 0.4 : 0.25); });
     return () => cancelAnimationFrame(wait);
   }, [view, depth, opening, lit, show, follows, way, visible]);
+
+  // Choosing a card keeps the wall still, unless some of its cards are out of sight. The wait leaves room for a double click.
+  const framed = useRef<string | null>(null);
+  useEffect(() => {
+    if (follows || !focus || !lit || framed.current === `${focus} ${depth} ${lens}`) { if (!focus) framed.current = null; return; }
+    const wait = setTimeout(() => {
+      framed.current = `${focus} ${depth} ${lens}`;
+      const v = flow.getViewport(), frame = wall.current?.getBoundingClientRect();
+      const hidden = frame && [...lit.cards].some((id) => { const b = boxes.get(id); return b && (b.x * v.zoom + v.x < 0 || b.y * v.zoom + v.y < 0 || (b.x + b.w) * v.zoom + v.x > frame.width || (b.y + b.h) * v.zoom + v.y > frame.height); });
+      if (!hidden || !frame) return;
+      // Everything at once when names and words can still be read. Otherwise the chosen card stands in the middle.
+      const all = [...lit.cards].map((id) => boxes.get(id)!), wide = Math.max(...all.map((b) => b.x + b.w)) - Math.min(...all.map((b) => b.x)), high = Math.max(...all.map((b) => b.y + b.h)) - Math.min(...all.map((b) => b.y));
+      if (Math.min((frame.width - 72) / wide, (frame.height - 72) / high) >= 0.33) return show(lit.cards);
+      const b = boxes.get(focus)!;
+      void flow.setCenter(b.x + b.w / 2, b.y + b.h / 2, { zoom: 0.42, duration: matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 300 });
+    }, 380);
+    return () => clearTimeout(wait);
+  }, [focus, depth, lens, lit, boxes, flow, show, follows]);
+
+  // "Tidy up" moves every card, so the old places stay at hand until I leave the page.
+  const [tidying, setTidying] = useState(false), [before, setBefore] = useState<Positions | null>(null);
+  const tidyUp = async () => {
+    if (!save || !whole) return;
+    setTidying(true);
+    const old = board.positions, positions = await arrange(whole);
+    save({ ...board, positions });
+    setBefore(old); setTidying(false);
+    lastView.current = ""; // the new wall is shown as a whole
+  };
 
   // The notice about new cards goes away when I have seen them, because it would lie over them.
   const [shelfSeen, setShelfSeen] = useState(false);
@@ -301,7 +342,7 @@ function Hanging({ graph, board, viewer, save, pair, side, known = null, beside,
   const card = focus ? graph.cards.get(focus)! : null;
   const isEmpty = shown.cards.size === 0;
   const hanging = (
-        <div ref={wall} className="wall min-h-0 min-w-0 flex-1" data-zoom={zoom} data-focus={focus !== null} onFocus={follow}>
+        <div ref={wall} className="wall min-h-0 min-w-0 flex-1" data-zoom={zoom} data-focus={lit !== null} onFocus={follow}>
           <Plywood />
           <ReactFlow<CardNode | SignNode, ThreadEdgeType>
             id={side ?? "wall"} onMove={(e, v) => { if (pair && side && (e || !follows)) pair.current[follows ? "truth" : "reader"]?.(v); }}
@@ -341,7 +382,10 @@ function Hanging({ graph, board, viewer, save, pair, side, known = null, beside,
           <button type="button" className="choice sign-button" aria-label="Zoom out" onClick={() => void flow.zoomOut({ duration: 150 })}>−</button>
           <button type="button" className="choice sign-button" aria-label="Zoom in" onClick={() => void flow.zoomIn({ duration: 150 })}>+</button>
           <button type="button" className="choice" onClick={() => show(lit ? lit.cards : visible)}>Fit</button>
-          {side === null && !isEmpty && <SavePicture name={`wall-${lens}${viewer.chapter ? `-chapter-${viewer.chapter}` : ""}${viewer.mode === "reader" ? "-reader" : ""}`} shot={() => ({ cards: [...visible].map((id) => ({ data: datas.get(id)!, box: boxes.get(id)! })), threads: threads.map((e) => e.data!), ends: (id) => boxes.get(id)!, labels: way !== null || shown.threads.length <= TOO_MANY || lit !== null,
+          {save && side === null && !isEmpty && (before
+            ? <button type="button" className="choice" onClick={() => { save({ ...board, positions: before }); setBefore(null); lastView.current = ""; }}>Put the cards back</button>
+            : <button type="button" className="choice" disabled={tidying} onClick={() => void tidyUp()}>{tidying ? "Tidying…" : "Tidy up"}</button>)}
+          {side === null && !isEmpty && <SavePicture name={`wall-${lens}${viewer.chapter ? `-chapter-${viewer.chapter}` : ""}${viewer.mode === "reader" ? "-reader" : ""}`} shot={() => ({ cards: [...visible].map((id) => ({ data: datas.get(id)!, box: boxes.get(id)! })), threads: threads.map((e) => e.data!),
             caption: `${lens === "all" ? "The wall" : LENS_NAMES[lens]}${viewer.mode === "reader" ? `, as a reader knows it in chapter ${viewer.chapter}` : `${viewer.chapter ? `, chapter ${viewer.chapter}` : ""}. Author's copy, with secrets`}` })} />}
         </div>
       </div>

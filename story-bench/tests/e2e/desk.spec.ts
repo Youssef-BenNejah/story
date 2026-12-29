@@ -5,7 +5,7 @@ import { firstCodex, secretTexts } from "../helpers.ts";
 const reader = "as=reader&chapter=3";
 const secrets = secretTexts(firstCodex(), 3).map((s) => s.toLowerCase()).filter((s) => s.length > 3);
 const clean = (text: string) => expect(secrets.filter((s) => text.toLowerCase().includes(s))).toEqual([]);
-const search = async (page: Page, words: string) => { await expect(page.getByRole("button", { name: "Search" })).toBeVisible(); await page.keyboard.press("Control+k"); const box = page.getByRole("combobox", { name: "Search" }); await expect(box).toBeFocused(); await box.fill(words); };
+const search = async (page: Page, words: string) => { await expect(page.getByRole("button", { name: "Search" })).toBeVisible(); const box = page.getByRole("combobox", { name: "Search" }); await expect(box).toHaveCount(0); await page.keyboard.press("Control+k"); await expect(box).toBeFocused(); await box.fill(words); };
 const file = async (page: Page, press: () => Promise<void>) => { const wait = page.waitForEvent("download"); await press(); const d = await wait; return { name: d.suggestedFilename(), path: await d.path() }; };
 
 test("the Desk says what blocks the most work, and what to check", async ({ page }) => {

@@ -125,12 +125,20 @@ export function aboutPlace(codex: Codex, p: Place, chapter: number | null) {
   const stays = staysAt(codex, chapter).filter((s) => s.placeId === p.id), here = codex.groups.filter((g) => stays.some((s) => s.kind === "group" && s.groupId === g.id));
   const seen = new Set(events.flatMap((e) => e.people.map((x) => x.characterId)));
   const dangers = [...stays.filter((s) => s.kind === "horde").map((s) => s.text ?? "A horde is here."), ...here.flatMap((g) => (g.danger ? [`${nameOf(g)}: ${g.danger.text}`] : []))];
-  return { events, groups: here, people: own(codex.characters).filter((c) => seen.has(c.id)), dangers };
+  return { events, groups: here, people: own(codex.characters).filter((c) => seen.has(c.id)), dangers, homes: homesOf(codex).filter((h) => h.lives?.id === p.id || h.works?.id === p.id) };
+}
+export type Home = { person: Codex["characters"][number]; lives: Place | null; works: Place | null };
+/** Who lives and who works where. The author also gets the members of a placed group whose house nobody has decided. */
+export function homesOf(codex: Codex): Home[] {
+  const places = own(codex.places), find = (id: string, role: "lives" | "works") => places.find((p) => p.residents.some((r) => r.characterId === id && r.role === role)) ?? null;
+  const settled = new Set(codex.groups.filter((g) => g.placeId).map((g) => g.id));
+  return own(codex.characters).map((person) => ({ person, lives: find(person.id, "lives"), works: find(person.id, "works") }))
+    .filter((h) => h.lives || h.works || h.person.groups.some((g) => settled.has(g.groupId)));
 }
 
 type Box = { x: number; y: number; w: number; h: number };
 const hits = (a: Box, b: Box) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
-export const CHART = { w: 1000, h: 640, text: 27, mark: 34 };
+export const CHART = { w: 1000, h: 640, text: 21, mark: 62 };
 export type Label = { id: string; x: number; y: number; w: number; from: { x: number; y: number } };
 /** Finds room for every name around its own place, so that no name covers a mark or another name. */
 export function placeLabels(marks: { id: string; x: number; y: number }[], names: { id: string; at: string; text: string }[]): Label[] {
@@ -140,9 +148,9 @@ export function placeLabels(marks: { id: string; x: number; y: number }[], names
     if (!m) continue;
     const w = n.text.length * CHART.text * 0.47 + 14, h = CHART.text * 1.25;
     let best: Box | null = null;
-    for (let far = 0; far < 9 && !best; far++) {
+    for (let far = 0; far < 20 && !best; far++) {
       const d = CHART.mark / 2 + 4 + far * (h * 0.7);
-      const tries = [[d, -h / 2], [-d - w, -h / 2], [-w / 2, d], [-w / 2, -d - h], [d, d * 0.6], [-d - w, d * 0.6], [d, -d * 0.6 - h], [-d - w, -d * 0.6 - h]];
+      const tries = [[-w / 2, d - 3], [d, -h / 2], [-d - w, -h / 2], [-w / 2, -d - h], [d, d * 0.6], [-d - w, d * 0.6], [d, -d * 0.6 - h], [-d - w, -d * 0.6 - h]];
       for (const [dx, dy] of tries) { const b = { x: m.x + dx!, y: m.y + dy!, w, h }; if (b.x >= 6 && b.y >= 6 && b.x + w <= CHART.w - 6 && b.y + h <= CHART.h - 6 && !taken.some((t) => hits(t, b))) { best = b; break; } }
     }
     best ??= { x: Math.min(Math.max(6, m.x - w / 2), CHART.w - w - 6), y: Math.min(m.y + CHART.mark, CHART.h - h - 6), w, h };

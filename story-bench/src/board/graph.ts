@@ -38,7 +38,8 @@ export const RELATION_WORDS: Record<RelationType, string> = {
   belongs: "belongs to", unknown: "not known yet",
 };
 const MUTUAL_WORDS: Partial<Record<RelationType, string>> = { love: "love each other", friend: "friends", hates: "hate each other", distrusts: "distrust each other" };
-const ROLE_WORDS = { acts: "acts", target: "target", witness: "sees it", affected: "affected" } as const;
+/** Read along the arrow: "Dario takes part in The boat never comes back", "The boat never comes back happens to Ilaria". */
+const ROLE_WORDS = { acts: "takes part in", target: "happens to", witness: "sees", affected: "affects" } as const;
 
 /** "A protects B", or "A and B: family". */
 export function sayTie(type: RelationType, mutual: boolean, from: string, to: string): string {
@@ -90,7 +91,7 @@ export function buildGraph(codex: Codex, chapter: number | null): Graph {
     if (!tag) continue;
     for (const p of e.people) if (cards.has(p.characterId)) {
       const toEvent = p.role === "acts" || p.role === "witness";
-      threads.push({ id: `${e.id}~${p.characterId}~${p.role}`, from: toEvent ? p.characterId : e.id, to: toEvent ? e.id : p.characterId, kind: "part", label: ROLE_WORDS[p.role], text: p.want?.text ?? null, mutual: p.role === "witness", status: tag.status, reveal: tag.reveal, eventId: e.id, blood: bloodEvents.has(e.id) });
+      threads.push({ id: `${e.id}~${p.characterId}~${p.role}`, from: toEvent ? p.characterId : e.id, to: toEvent ? e.id : p.characterId, kind: "part", label: ROLE_WORDS[p.role], text: p.want?.text ?? null, mutual: false, status: tag.status, reveal: tag.reveal, eventId: e.id, blood: bloodEvents.has(e.id) });
     }
     for (const id of e.causeIds) causes.add(`${id}>${e.id}`);
     for (const id of e.resultIds) causes.add(`${e.id}>${id}`);
@@ -98,7 +99,7 @@ export function buildGraph(codex: Codex, chapter: number | null): Graph {
   for (const pair of causes) {
     const [from, to] = pair.split(">") as [string, string];
     const a = cards.get(from), b = cards.get(to);
-    if (a && b) threads.push({ id: pair, from, to, kind: "cause", label: "led to", text: null, mutual: false, status: b.status, reveal: b.reveal, eventId: null, blood: false });
+    if (a && b) threads.push({ id: pair, from, to, kind: "cause", label: "leads to", text: null, mutual: false, status: b.status, reveal: b.reveal, eventId: null, blood: false });
   }
   return { cards, threads, couples: codex.loveStories.filter((l) => !l.sample).map((l) => l.people) };
 }
@@ -162,13 +163,21 @@ export function within(start: string[], depth: number, view: View): View {
   return { cards, threads: view.threads.filter((t) => cards.has(t.from) && cards.has(t.to) && Math.min(steps.get(t.from)!, steps.get(t.to)!) < depth) };
 }
 
+/** One card with its own threads and nothing else. A group also keeps its members. */
+function own(graph: Graph, id: string, view: View): View {
+  const threads = view.threads.filter((t) => t.from === id || t.to === id);
+  const members = [...graph.cards.values()].filter((c) => c.groupId === id && view.cards.has(c.id)).map((c) => c.id);
+  return { cards: new Set([id, ...members, ...threads.flatMap((t) => [t.from, t.to])]), threads };
+}
+
 export type Choice = { lens: Lens; depth: number; focus: string | null };
 /** `shown` hangs on the wall. `lit` is the part that does not fade, or null when nothing fades. */
 export function look(graph: Graph, { lens, depth, focus }: Choice): { shown: View; lit: View | null } {
   const lensed = throughLens(graph, lens);
   const leads = [...graph.cards.values()].filter((c) => c.lead).map((c) => c.id);
   const base = lens === "all" && Number.isFinite(depth) && leads.length > 0 ? within(leads, depth, lensed) : lensed;
-  const lit = focus && graph.cards.has(focus) ? within([focus], depth, { cards: new Set([...lensed.cards, focus]), threads: lensed.threads }) : null;
+  const near = { cards: new Set([...lensed.cards, focus ?? ""]), threads: lensed.threads };
+  const lit = focus && graph.cards.has(focus) ? (depth > 1 ? within([focus], depth, near) : own(graph, focus, near)) : null;
   const cards = new Set([...base.cards, ...(lit?.cards ?? [])]);
   // A photo always lies on its group's tarp.
   for (const id of [...cards]) { const g = graph.cards.get(id)!.groupId; if (g) cards.add(g); }

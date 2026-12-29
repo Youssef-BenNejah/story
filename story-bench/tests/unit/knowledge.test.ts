@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { CHART, clueRows, clueWarnings, conflictsOf, decisionsOf, lanesOf, membersOf, placeLabels, promptFor, readAgain, readerQuestions, rulesBy, staysAt, tipStatus, todo, twinsOf } from "../../src/data/knowledge.ts";
+import { CHART, clueRows, clueWarnings, conflictsOf, decisionsOf, homesOf, lanesOf, membersOf, placeLabels, promptFor, readAgain, readerQuestions, rulesBy, staysAt, tipStatus, todo, twinsOf } from "../../src/data/knowledge.ts";
 import { Clue } from "../../src/data/schema.ts";
 import { visibleCodex } from "../../src/data/visibility.ts";
 import { firstCodex } from "../helpers.ts";
@@ -54,6 +54,14 @@ describe("places and groups", () => {
     const c = fullCodex(), horde = (n: number | null) => staysAt(c, n).some((s) => s.kind === "horde"), where = (n: number) => staysAt(c, n).find((s) => s.groupId === "group_neighbours")?.placeId;
     expect([2, 3, 5, 6].map(horde)).toEqual([false, true, true, false]);
     expect(where(6)).toBe(c.movements[1]!.placeId); expect(where(5)).toBe(c.groups.find((g) => g.id === "group_neighbours")!.placeId ?? undefined);
+  });
+  it("says who lives where, never invents a house, and hides a hidden person", () => {
+    const c = firstCodex(), p = c.places[0]!; p.reveal = "public";
+    p.residents = [{ characterId: "char_girl", role: "lives" }, { characterId: "char_hero", role: "works" }];
+    const of = (id: string) => homesOf(c).find((h) => h.person.id === id);
+    expect(of("char_girl")?.lives?.id).toBe(p.id); expect(of("char_hero")).toMatchObject({ lives: null, works: { id: p.id } });
+    c.characters.find((x) => x.id === "char_girl")!.reveal = "unset";
+    expect(visibleCodex(c, { mode: "reader", chapter: 100 }).places.find((x) => x.id === p.id)!.residents.map((r) => r.characterId)).toEqual(["char_hero"]);
   });
   it("keeps every name on the paper and off the other names", () => {
     const marks = Array.from({ length: 9 }, (_, i) => ({ id: `p${i}`, x: 400 + (i % 3) * 60, y: 300 + Math.floor(i / 3) * 45 }));

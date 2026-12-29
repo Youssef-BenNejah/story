@@ -60,6 +60,7 @@ export function createApi(root: string) {
     if (route === "DELETE codex" && tail) return { ...(await files.removeSample(tail)), waiting: await files.countWaiting() };
     if (route === "GET changes") return { edits: await files.readChanges() };
     if (route === "GET hints") return files.readJson("wiki", "hints.json", { hints: [] });
+    if (route === "GET papers" && !tail) return { files: await files.readPapers() };
     if (route === "GET wiki") return { text: await files.readStoryText(url.searchParams.get("file") ?? "") };
     if (route === "GET board") return files.readJson("codex", "board.json", {});
     if (route === "PUT board") { await files.writeBoard(await readJsonBody(req)); return { saved: true }; }
@@ -95,7 +96,7 @@ export function createApi(root: string) {
 
   function startWatching() {
     const dir = files.root.replaceAll("\\", "/");
-    const watcher = watch([`${dir}/codex/codex.json`, `${dir}/codex/board.json`, `${dir}/codex/changes.json`, `${dir}/wiki/hints.json`], { ignoreInitial: true });
+    const watcher = watch([`${dir}/codex/codex.json`, `${dir}/codex/board.json`, `${dir}/codex/changes.json`, `${dir}/wiki/hints.json`, `${dir}/chapters`, `${dir}/tests`], { ignoreInitial: true });
     watcher.on("all", (_event, file) => announce(path.basename(file)));
     watcher.on("error", (e) => console.error("Watching the story files failed:", e));
     return watcher;

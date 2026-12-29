@@ -6,6 +6,7 @@ import { nameOf } from "../data/people.ts";
 import type { Codex } from "../data/schema.ts";
 import type { Fact } from "../data/selectors.ts";
 import { arcsOf, balanceOf, CLASSIC, TRY_FAIL } from "../data/time.ts";
+import { usePapers } from "../data/useCodex.ts";
 import { personLink } from "../people/Around.tsx";
 import { STEPS } from "../people/Circle.tsx";
 import { Marks, OneFact, WhoLooks } from "../people/Edit.tsx";
@@ -29,7 +30,7 @@ export function Chapters() {
   useEffect(() => { if (!author && params.has("show")) setParams((old) => { const next = new URLSearchParams(old); next.delete("show"); return next; }, { replace: true }); }, [author, params, setParams]);
   const loaded = seen !== null;
   useEffect(() => { if (loaded && hash) document.getElementById(hash.slice(1))?.scrollIntoView(); }, [loaded, hash]);
-  const hints = useHints(author);
+  const hints = useHints(author), papers = usePapers(author);
   const arcs = useMemo(() => (seen?.arcs ?? []).filter((a) => !a.sample).sort((a, b) => a.number - b.number), [seen]);
   const cards = useMemo(() => (seen?.chapters ?? []).filter((c) => !c.sample).sort((a, b) => a.number - b.number), [seen]);
   const loose = cards.filter((c) => !arcs.some((a) => a.id === c.arcId));
@@ -46,7 +47,7 @@ export function Chapters() {
             {(author || cards.length > 0) && <section className="mt-14" aria-labelledby="chapters"><h3 id="chapters" className="sign mb-5">Chapters</h3>
               {cards.length === 0 && <p className="text-steel">No chapter is planned yet.</p>}
               {[...arcs.map((a) => ({ title: nameOf(a), list: cards.filter((c) => c.arcId === a.id) })), { title: "In no arc yet", list: loose }].filter((g) => g.list.length > 0).map((g) => (
-                <section key={g.title} aria-label={g.title} className="mb-10"><h4 className="sub mb-3">{author || g.list !== loose ? g.title : ""}</h4><ol className="chapters">{g.list.map((c) => <ChapterSheet key={c.id} card={c} codex={seen} author={author} rhythm={layers.has("rhythm")} hints={hints} />)}</ol></section>
+                <section key={g.title} aria-label={g.title} className="mb-10"><h4 className="sub mb-3">{author || g.list !== loose ? g.title : ""}</h4><ol className="chapters">{g.list.map((c) => <ChapterSheet key={c.id} card={c} codex={seen} author={author} rhythm={layers.has("rhythm")} hints={hints} papers={papers?.list.some((p) => p.number === c.number) ? `/drafts/${c.number}${who}` : null} />)}</ol></section>
               ))}
             </section>}
             {author && <section className="mt-14" aria-labelledby="twists"><h3 id="twists" className="sign mb-3">Twists and clues</h3>
@@ -93,13 +94,13 @@ function Section({ arc: a, codex, author, layers }: { arc: Arc; codex: Codex; au
   );
 }
 
-function ChapterSheet({ card: c, codex, author, rhythm, hints }: { card: Card; codex: Codex; author: boolean; rhythm: boolean; hints: Hint[] }) {
+function ChapterSheet({ card: c, codex, author, rhythm, hints, papers }: { card: Card; codex: Codex; author: boolean; rhythm: boolean; hints: Hint[]; papers: string | null }) {
   const events = codex.events.filter((e) => !e.sample && e.chapters.includes(c.number)).sort((a, b) => (a.order ?? Infinity) - (b.order ?? Infinity) || 0);
   const row = (path: string[], label: string, value: Fact | null) => (author || value) && <Row key={label} label={label}><OneFact id={c.id} path={path} fact={value} name={`${nameOf(c)}, ${label.toLowerCase()}`} /></Row>;
   const planted = hints.filter((h) => h.planted?.chapter === c.number).map((h) => h.id), paid = hints.filter((h) => h.resolved?.chapter === c.number).map((h) => h.id);
   return (
     <li id={`chapter-${c.number}`} className="sheet chapter" data-status={c.status}>
-      <header><span className="number" aria-hidden="true">{c.number}</span><div><h5 className="name">{nameOf(c)}</h5>{author && <p className="soft">{STATE[c.state]}{c.pages ? `, ${c.pages} pages` : ", pages not decided"}</p>}<Marks status={c.status} reveal={c.reveal} /></div></header>
+      <header><span className="number" aria-hidden="true">{c.number}</span><div><h5 className="name">{nameOf(c)}</h5>{author && <p className="soft">{STATE[c.state]}{c.pages ? `, ${c.pages} pages` : ", pages not decided"}</p>}<Marks status={c.status} reveal={c.reveal} />{papers && <p><Link className="tie-link" to={papers}>Draft and blueprint</Link></p>}</div></header>
       <dl>{row(["goal"], "Goal", c.goal)}{row(["obstacle"], "Obstacle", c.obstacle)}{row(["change"], "Change", c.change)}{author && row(["readerFeels"], "Reader feels", c.readerFeels)}{row(["hook"], "Hook", c.hook)}
         {author && <><Row label="Clues planted">{planted.length ? <p>{planted.join(", ")}</p> : <Soft>None yet</Soft>}</Row><Row label="Clues paid off">{paid.length ? <p>{paid.join(", ")}</p> : <Soft>None yet</Soft>}</Row></>}</dl>
       {rhythm && <div className="layer"><h6>{LAYERS.rhythm}</h6><dl>{RHYTHM.map(([k, label]) => row(["rhythm", k], label, c.rhythm[k]))}</dl></div>}

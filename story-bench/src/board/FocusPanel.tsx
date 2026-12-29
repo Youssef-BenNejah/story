@@ -42,9 +42,7 @@ function ThreadRow({ t, me, graph, viewer, onFocus }: { t: Thread; me: string; g
   const other = graph.cards.get(t.from === me ? t.to : t.from)!;
   const name = (id: string) => graph.cards.get(id)!.title;
   const symbol = LOOK[t.kind].symbol;
-  // In "part" threads the word belongs to the person, whichever way the arrow points.
-  const person = graph.cards.get(t.from)!.kind === "tag" ? t.to : t.from;
-  const says = t.kind === "part" ? `${name(person)}: ${t.label}` : t.kind === "family" || t.kind === "unknown" || t.mutual ? `${name(t.from)} and ${name(t.to)}: ${t.label}` : `${name(t.from)} ${t.label} ${name(t.to)}`;
+  const says = t.kind === "family" || t.kind === "unknown" || t.mutual ? `${name(t.from)} and ${name(t.to)}: ${t.label}` : `${name(t.from)} ${t.label} ${name(t.to)}`;
   return (
     <li>
       <button type="button" className="row" onClick={() => onFocus(other.id)}>
