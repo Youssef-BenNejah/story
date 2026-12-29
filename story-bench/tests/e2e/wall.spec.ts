@@ -121,6 +121,47 @@ test("dragging moves one card, and a tarp carries its members", async ({ page })
   expect(new Set(moved.map((id) => String([saved().positions[id]![0] - second[id]![0], saved().positions[id]![1] - second[id]![1]]))).size).toBe(1);
 });
 
+test("Ctrl Z takes back moves, folds and Tidy up, one step at a time, and never an edit of the story", async ({ page }) => {
+  const saved = await ownBoard(page), now = () => structuredClone(saved().positions);
+  let edits = 0;
+  page.on("request", (r) => { if (r.method() === "PATCH") edits++; });
+  await page.setViewportSize({ width: 1280, height: 1000 });
+  await page.goto("/");
+  await ready(page);
+  const first = now(), note = page.locator(".saved");
+  const drag = async (id: string, low = false) => { const b = (await card(page, id).boundingBox())!, x = b.x + (low ? b.width - 12 : b.width / 2), y = b.y + (low ? b.height - 12 : b.height / 2); await page.mouse.move(x, y); await page.mouse.down(); await page.mouse.move(x + 30, y + 20, { steps: 4 }); await page.mouse.move(x + 50, y + 40, { steps: 4 }); await page.mouse.up(); };
+  await drag("char_dog");
+  await expect.poll(now).not.toEqual(first);
+  const second = now();
+  await drag("group_neighbours", true);
+  await expect.poll(now).not.toEqual(second);
+  await page.keyboard.press("Control+z");
+  await expect.poll(now).toEqual(second);
+  await expect(note).toContainText("The cards are back in their places.");
+  await page.keyboard.press("Control+z");
+  await expect.poll(now).toEqual(first);
+  await expect(note).toContainText("The Old Dog is back in its place.");
+  await page.keyboard.press("Control+z");
+  await expect(note).toContainText("Nothing more to take back on the wall.");
+  expect(now()).toEqual(first);
+
+  await card(page, "char_dog").focus();
+  for (let i = 0; i < 3; i++) await page.keyboard.press("Shift+ArrowDown");
+  await expect.poll(() => now().char_dog![1]).toBe(first.char_dog![1] + 60);
+  for (let i = 0; i < 3; i++) await page.keyboard.press("Control+z");
+  await expect.poll(now).toEqual(first);
+
+  await drag("char_dog");
+  await expect.poll(now).not.toEqual(first);
+  const messy = now();
+  await page.getByRole("button", { name: "Tidy up" }).click();
+  await expect(page.getByRole("button", { name: "Put the cards back" })).toBeVisible();
+  await page.keyboard.press("Control+z");
+  await expect.poll(now).toEqual(messy);
+  await expect(page.getByRole("button", { name: "Tidy up" })).toBeVisible();
+  expect(edits).toBe(0);
+});
+
 test("a folded group becomes one tarp with a number", async ({ page }) => {
   const saved = await ownBoard(page);
   await page.goto("/?focus=group_neighbours&depth=all");

@@ -3,6 +3,9 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { Positions } from "./layout.ts";
 
 export type Board = { positions: Positions; folded: string[] };
+/** What one step changed, as it was before. A card without a place had none: it waited on the shelf. */
+type Step = { places: [string, Positions[string] | undefined][]; folded: string[] | null; tidied: boolean };
+export type Undone = { ids: string[]; tidied: boolean };
 type Saved = { positions?: Record<string, [number, number]>; folded?: string[]; [other: string]: unknown };
 
 function read(saved: Saved): Board {
@@ -20,6 +23,8 @@ export function useBoard() {
   const next = useRef<Board | null>(null);
   const saving = useRef(false);
   const saves = useRef(0);
+  const now = useRef<Board | null>(null); // the newest board, also before the next drawing
+  const steps = useRef<Step[]>([]), moved = useRef(false);
 
   const load = useCallback(async () => {
     const before = saves.current;
@@ -30,7 +35,8 @@ export function useBoard() {
       if (!res.ok) throw new Error(body.error);
       if (saving.current || next.current || saves.current !== before) return; // my newer positions are on their way
       file.current = body;
-      setBoard(read(body));
+      now.current = read(body);
+      setBoard(now.current);
       setTrouble(null);
     } catch {
       // Without the saved positions, a new save would replace them. So nothing is saved.
@@ -47,6 +53,7 @@ export function useBoard() {
 
   const save = useCallback(async (changed: Board) => {
     saves.current++;
+    now.current = changed;
     setBoard(changed);
     next.current = changed;
     if (saving.current) return;
@@ -66,5 +73,26 @@ export function useBoard() {
     } finally { saving.current = false; }
   }, []);
 
-  return { board, trouble, save };
+  /** Saves what I moved or folded, and remembers how it was. */
+  const change = useCallback((changed: Board, tidied = false) => {
+    const old = now.current;
+    if (old) {
+      const at = (b: Board, id: string) => { const p = b.positions[id]; return p && `${Math.round(p.x)} ${Math.round(p.y)}`; };
+      const places = [...new Set([...Object.keys(old.positions), ...Object.keys(changed.positions)])].filter((id) => at(old, id) !== at(changed, id)).map((id): Step["places"][number] => [id, old.positions[id]]);
+      const folded = old.folded.join() === changed.folded.join() ? null : old.folded;
+      if (places.length > 0 || folded) { steps.current.push({ places, folded, tidied }); moved.current = true; if (steps.current.length > 100) steps.current.shift(); }
+    }
+    void save(changed);
+  }, [save]);
+  /** Takes the last step back. Null: nothing was moved here. "empty": every step is taken back already. No ids: a group was folded or opened. */
+  const undo = useCallback((): Undone | "empty" | null => {
+    const step = steps.current.pop(), old = now.current;
+    if (!step || !old) return moved.current ? "empty" : null;
+    const positions = { ...old.positions };
+    for (const [id, p] of step.places) if (p) positions[id] = p; else delete positions[id];
+    void save({ positions, folded: step.folded ?? old.folded });
+    return { ids: step.places.map(([id]) => id), tidied: step.tidied };
+  }, [save]);
+
+  return { board, trouble, save, change, undo };
 }

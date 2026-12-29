@@ -4,7 +4,7 @@ import { Link, useNavigate, useSearchParams } from "react-router";
 import { ProblemNote } from "../app/ProblemNote.tsx";
 import { TopBar } from "../app/TopBar.tsx";
 import { useViewer, whoIn } from "../app/useViewer.ts";
-import { isNews, useCodex, useNews } from "../data/useCodex.ts";
+import { isNews, say, useCodex, useNews } from "../data/useCodex.ts";
 import { nameOf } from "../data/people.ts";
 import { believedBy, differences, storyFor } from "../data/time.ts";
 import type { Viewer } from "../data/visibility.ts";
@@ -18,7 +18,7 @@ import { places as placeWords, routes, type Spot } from "./routes.ts";
 import { tidy, TIDY_MOST } from "./tidy.ts";
 import { edgeTypes, type ThreadEdgeType } from "./ThreadEdge.tsx";
 import { SavePicture } from "./SavePicture.tsx";
-import { useBoard, type Board } from "./useBoard.ts";
+import { useBoard, type Board, type Undone } from "./useBoard.ts";
 import "@xyflow/react/base.css";
 import "./wall.css";
 
@@ -29,7 +29,7 @@ const EMPTY: Record<Lens, string> = {
 };
 const DEPTHS = [1, 2, 3, Infinity];
 const TOO_MANY = 60, MANY_CARDS = 80;
-const ARIA = { "node.a11yDescription.default": "Press Enter to open a person or an event, or F to focus this card. Arrow keys go to connected cards. Shift and an arrow key moves the card.", "node.a11yDescription.keyboardDisabled": "Press Enter to open a person or an event, or F to focus this card. Arrow keys go to connected cards. Shift and an arrow key moves the card." };
+const ARIA = { "node.a11yDescription.default": "Press Enter to open a person or an event, or F to focus this card. Arrow keys go to connected cards. Shift and an arrow key moves the card. Control Z takes the last move back.", "node.a11yDescription.keyboardDisabled": "Press Enter to open a person or an event, or F to focus this card. Arrow keys go to connected cards. Shift and an arrow key moves the card." };
 
 /** A good place for every card. The page stays alive while it works. */
 async function arrange(graph: Graph): Promise<Positions> {
@@ -44,7 +44,7 @@ async function arrange(graph: Graph): Promise<Positions> {
 
 export function Wall() {
   const { codex, problem, retry } = useCodex();
-  const { board, trouble, save } = useBoard();
+  const { board, trouble, save, change, undo } = useBoard();
   const [viewer, setViewer] = useViewer();
   const mode = viewer.mode, chapter = viewer.chapter ?? null;
   const [params] = useSearchParams(), who = whoIn(params);
@@ -75,7 +75,7 @@ export function Wall() {
       <TopBar viewer={viewer} onChange={setViewer} />
       {problem && <ProblemNote problem={problem} viewer={viewer} hasOldData={codex !== null} onRetry={retry} />}
       {trouble && !problem && <p role="alert" className="bg-sail px-4 py-3 text-ink lg:px-8">{trouble}</p>}
-      {ready ? <ReactFlowProvider key={`${mode}${comparing !== null}`}><Hanging graph={graph} whole={whole} board={board} viewer={viewer} save={trouble || mode === "reader" || comparing !== null ? null : save} pair={comparing === null ? null : pair} side={comparing === null ? null : "truth"} known={believed}
+      {ready ? <ReactFlowProvider key={`${mode}${comparing !== null}`}><Hanging graph={graph} whole={whole} board={board} viewer={viewer} save={trouble || mode === "reader" || comparing !== null ? null : change} undo={undo} pair={comparing === null ? null : pair} side={comparing === null ? null : "truth"} known={believed}
           beside={believed && <section className="half" aria-label="What the reader believes"><h3>What the reader believes in chapter {comparing}</h3><ReactFlowProvider><Hanging graph={believed} board={board} viewer={READER} save={null} pair={pair} side="reader" /></ReactFlowProvider></section>}
           drawer={waiting.length > 0 ? <details className="drawer"><summary>{waiting.length === 1 ? "1 event is" : `${waiting.length} events are`} not placed in a chapter yet</summary><div><ul className="shelf-row">{waiting.map((e) => <li key={e.id}><EventTag event={e} note={e.dateText?.text} /></li>)}</ul></div></details>
             : missed && <Differences missed={missed} who={who} />} /></ReactFlowProvider>
@@ -111,8 +111,8 @@ const zoomName = (z: number) => (z < 0.36 ? "far" : z < 0.95 ? "middle" : "near"
 const FEW = 14;
 const wordSize = (z: number) => Math.max(16, Math.round(14.2 / 1.12 ** Math.floor(Math.log(z) / Math.log(1.12) + 1e-6)));
 
-type Hung = { graph: Graph; /** Every card of the story, also those not in this view: they move too when I tidy up. */ whole?: Graph | null; board: Board; viewer: Viewer; save: ((b: Board) => void) | null; pair: RefObject<Pair> | null; side: "reader" | "truth" | null; known?: Graph | null; beside?: ReactNode; drawer?: ReactNode };
-function Hanging({ graph, whole = null, board, viewer, save, pair, side, known = null, beside, drawer }: Hung) {
+type Hung = { graph: Graph; /** Every card of the story, also those not in this view: they move too when I tidy up. */ whole?: Graph | null; board: Board; viewer: Viewer; save: ((b: Board, tidied?: boolean) => void) | null; undo?: () => Undone | "empty" | null; pair: RefObject<Pair> | null; side: "reader" | "truth" | null; known?: Graph | null; beside?: ReactNode; drawer?: ReactNode };
+function Hanging({ graph, whole = null, board, viewer, save, undo, pair, side, known = null, beside, drawer }: Hung) {
   const [params, setParams] = useSearchParams();
   const flow = useReactFlow();
   const zoom = useViewportStore((s) => zoomName(s.transform[2]));
@@ -277,7 +277,7 @@ function Hanging({ graph, whole = null, board, viewer, save, pair, side, known =
     if (!save || !whole) return;
     setTidying(true);
     const old = board.positions, positions = await arrange(whole);
-    save({ ...board, positions });
+    save({ ...board, positions }, true);
     setBefore(old); setTidying(false);
     lastView.current = ""; // the new wall is shown as a whole
   };
@@ -313,6 +313,24 @@ function Hanging({ graph, whole = null, board, viewer, save, pair, side, known =
     if (photo) photo.style.viewTransitionName = "person";
     void navigate(`/people/${id}${whoIn(params)}`, { viewTransition: true });
   };
+
+  // Ctrl Z takes back what I did on the wall. Only when I moved nothing here does it reach the edits of the story.
+  useEffect(() => {
+    const onUndo = (e: KeyboardEvent) => {
+      if (e.key.toLowerCase() !== "z" || !(e.ctrlKey || e.metaKey) || e.shiftKey || e.altKey || !save || !undo) return;
+      if ((e.target as HTMLElement | null)?.closest?.("dialog, textarea, input:not([type=radio], [type=checkbox], [type=range])")) return;
+      const done = moved ? "empty" : undo(); // not in the middle of a drag
+      if (done === null) return;
+      e.preventDefault(); e.stopImmediatePropagation();
+      if (moved) return;
+      if (done === "empty") return say("Nothing more to take back on the wall.");
+      if (done.tidied) { setBefore(null); lastView.current = ""; }
+      const cards = done.ids.map((id) => graph.cards.get(id)?.title);
+      say(done.ids.length === 0 ? "The group is as it was." : cards.length === 1 && cards[0] ? `${cards[0]} is back in its place.` : "The cards are back in their places.");
+    };
+    addEventListener("keydown", onUndo, true); // before the undo of the story, which listens too
+    return () => removeEventListener("keydown", onUndo, true);
+  });
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
