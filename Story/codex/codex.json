@@ -7,7 +7,7 @@
       "name": "Dario Ravecca",
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: DARIO RAVECCA (hero). dario.md: physical description",
+      "source": "characters.md: DARIO RAVECCA (hero). dario.md: physical description. The 22 points",
       "images": [
         {
           "src": "char_hero/portrait.webp",
@@ -242,7 +242,7 @@
       "kind": "human",
       "tier": "lead",
       "age": {
-        "text": "About 32",
+        "text": "32",
         "status": "confirmed",
         "reveal": "public"
       },
@@ -283,9 +283,35 @@
           "reveal": "unset"
         }
       ],
-      "likes": [],
-      "dislikes": [],
-      "favouriteFood": null,
+      "likes": [
+        {
+          "text": "An engine that starts first time after a long winter",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "The sea forecast",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "dislikes": [
+        {
+          "text": "Being thanked: he looks for something to repair",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "People who say \"it's probably nothing\"",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "favouriteFood": {
+        "text": "Ilaria's baked anchovies with potatoes, every Thursday. The last plate was Nico's. He never ate it.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
       "want": {
         "text": "First: a quiet life. Then: keep Viola alive.",
         "status": "confirmed",
@@ -573,7 +599,8 @@
         }
       ],
       "weaponIds": [
-        "weapon_signature"
+        "weapon_signature",
+        "weapon_boat_hook"
       ],
       "lossAndGain": null,
       "details": [
@@ -880,7 +907,34 @@
             }
           ]
         }
-      ]
+      ],
+      "answers": {
+        "group": {
+          "text": "The street. He's the one they call, but he keeps them all at a distance.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "love": {
+          "text": "None now. An adult woman, later in the saga.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "family": {
+          "text": "A brother or sister in another city, no contact. The cause and the rest of his family: not decided yet.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "weapon": {
+          "text": "The long boat hook from the dock. His signature weapon: not decided yet.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "state": {
+          "text": "At the end of chapter 1: alive, not bitten. He knows that something is wrong with Elvio.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      }
     },
     {
       "id": "char_girl",
@@ -888,7 +942,7 @@
       "name": "Viola Bruzzone",
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: VIOLA BRUZZONE (the girl). viola.md: physical description",
+      "source": "characters.md: VIOLA BRUZZONE (the girl). viola.md: physical description. The 22 points",
       "images": [
         {
           "src": "char_girl/portrait.webp",
@@ -1127,7 +1181,11 @@
         "status": "confirmed",
         "reveal": "public"
       },
-      "job": null,
+      "job": {
+        "text": "Schoolgirl. Inspects Dario's engines without being invited.",
+        "status": "confirmed",
+        "reveal": "public"
+      },
       "look": {
         "text": "Big brown eyes, short chestnut curls with one tiny off-centre ponytail on top, her father's orange sailing jacket made smaller",
         "status": "confirmed",
@@ -1158,11 +1216,47 @@
           "text": "She secretly feeds Barone, Elvio's old dog.",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "Writes everything in her notebook",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Counts people",
+          "status": "confirmed",
+          "reveal": "public"
         }
       ],
-      "likes": [],
-      "dislikes": [],
-      "favouriteFood": null,
+      "likes": [
+        {
+          "text": "Giving names to things",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Fish plasters",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "dislikes": [
+        {
+          "text": "\"You'll understand when you're older\": she writes down the date.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Half answers",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "favouriteFood": {
+        "text": "Pasta with pesto, potatoes and green beans, made by her mother. She eats the beans first, \"to be free\".",
+        "status": "confirmed",
+        "reveal": "public"
+      },
       "want": {
         "text": "To keep everyone she loves together",
         "status": "confirmed",
@@ -1179,7 +1273,7 @@
         "reveal": "unset"
       },
       "falseBelief": {
-        "text": "\"If I had told Dario, he would have fixed Mum\"",
+        "text": "At the start: \"Nobody is gone while someone is still waiting.\"\nAfter Day 3: \"If I had told Dario, he would have fixed Mum.\"",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -1188,7 +1282,11 @@
         "status": "confirmed",
         "reveal": "unset"
       },
-      "wound": null,
+      "wound": {
+        "text": "The night of the accident. She carried two plates to Dario's workshop, then waited at the window until morning. The adults stopped waiting. She didn't.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
       "skills": [
         {
           "text": "Brings a funny, soft side to the group",
@@ -1248,7 +1346,13 @@
           "reveal": "public"
         }
       ],
-      "neverDoes": [],
+      "neverDoes": [
+        {
+          "text": "She never crosses out a name, and never says \"dead\".",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
       "voice": {
         "style": {
           "text": "Fast, full of questions, completely serious, which makes her funny.\nWhen she stops asking questions, something is wrong.",
@@ -1792,7 +1896,34 @@
             }
           ]
         }
-      ]
+      ],
+      "answers": {
+        "group": {
+          "text": "The street, then Dario. She makes people trust each other, and makes too much noise.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "love": {
+          "text": "None, she's a child.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "family": {
+          "text": "Her mother, and her father, who is missing. Grandparents: not decided yet.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "weapon": {
+          "text": "None, she's a child. She climbs, hides and counts.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "state": {
+          "text": "At the end of chapter 1: alive, at home. She believes everyone is safe.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      }
     },
     {
       "id": "char_father",
@@ -1800,7 +1931,7 @@
       "name": "Nico Bruzzone",
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: NICOLÒ \"NICO\" BRUZZONE (Viola's father). nico.md: physical description",
+      "source": "characters.md: NICOLÒ \"NICO\" BRUZZONE (Viola's father). nico.md: physical description. The 22 points",
       "images": [
         {
           "src": "char_father/portrait.webp",
@@ -2061,9 +2192,35 @@
           "reveal": "public"
         }
       ],
-      "likes": [],
-      "dislikes": [],
-      "favouriteFood": null,
+      "likes": [
+        {
+          "text": "Singing badly at the wheel",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Viola's spelling",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "dislikes": [
+        {
+          "text": "Silence at the table",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Bills: he puts them under the bread.",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "favouriteFood": {
+        "text": "Focaccia dipped in cappuccino",
+        "status": "confirmed",
+        "reveal": "public"
+      },
       "want": {
         "text": "To give his family a good life with his boat",
         "status": "confirmed",
@@ -2089,8 +2246,33 @@
         "status": "confirmed",
         "reveal": "unset"
       },
-      "wound": null,
-      "skills": [],
+      "wound": {
+        "text": "He was twelve when his father had to sell his fishing boat. Nobody spoke at the table for weeks. Then he made his mother laugh, and thought he had repaired the family.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "skills": [
+        {
+          "text": "Reads waves",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Ties anything",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Makes strangers feel at home",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Limit: he can't count money",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
       "weaknesses": [
         {
           "text": "Bad with money. He gives free trips to people who can't pay, then has no money for fuel.",
@@ -2098,12 +2280,23 @@
           "reveal": "public"
         },
         {
-          "text": "He'd rather joke than ask for help.",
+          "text": "Hides real problems in jokes. He'd rather joke than ask for help.",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "Trusts luck",
+          "status": "confirmed",
+          "reveal": "public"
         }
       ],
-      "neverDoes": [],
+      "neverDoes": [
+        {
+          "text": "He never leaves anyone in the water. He once turned the boat around for a hat.",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
       "voice": {
         "style": {
           "text": "Loud, quick and playful. Deep, warm, too loud for a room. He laughs before the end of his own jokes.",
@@ -2503,7 +2696,34 @@
             }
           ]
         }
-      ]
+      ],
+      "answers": {
+        "group": {
+          "text": "None now. Before, he brought the whole street together.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "love": {
+          "text": "Ilaria",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "family": {
+          "text": "Ilaria and Viola. His parents: not decided yet.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "weapon": {
+          "text": "None",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "state": {
+          "text": "For everyone: dead at sea. The truth: alive, 39 now. Where and in what state: not decided yet.",
+          "status": "confirmed",
+          "reveal": "author"
+        }
+      }
     },
     {
       "id": "char_mother",
@@ -2511,7 +2731,7 @@
       "name": "Ilaria Parodi",
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: ILARIA PARODI (Viola's mother). ilaria.md: physical description",
+      "source": "characters.md: ILARIA PARODI (Viola's mother). ilaria.md: physical description. The 22 points",
       "images": [
         {
           "src": "char_mother/portrait.webp",
@@ -2751,7 +2971,7 @@
         "reveal": "public"
       },
       "job": {
-        "text": "Ticket desk at the ferry port",
+        "text": "Ticket desk at the ferry port, and the recorded voice of the ferry announcements",
         "status": "confirmed",
         "reveal": "public"
       },
@@ -2770,11 +2990,42 @@
           "text": "She says \"It's nothing\" when it's something.",
           "status": "confirmed",
           "reveal": "public"
+        },
+        {
+          "text": "She calls Viola home every night at nine.",
+          "status": "confirmed",
+          "reveal": "public"
         }
       ],
-      "likes": [],
-      "dislikes": [],
-      "favouriteFood": null,
+      "likes": [
+        {
+          "text": "The empty terminal after the last ship",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Trains",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "dislikes": [
+        {
+          "text": "Her own recording",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "People who lower their voice when they say \"widow\"",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "favouriteFood": {
+        "text": "Focaccia dipped in cappuccino. It was Nico's habit, and she called it disgusting. Now she does it when nobody's looking.",
+        "status": "confirmed",
+        "reveal": "public"
+      },
       "want": {
         "text": "To start again, far from the sea",
         "status": "confirmed",
@@ -2786,12 +3037,12 @@
         "reveal": "unset"
       },
       "secret": {
-        "text": "She has accepted a job in Bologna, announcing trains. She has two tickets, for the week after Day 0. She hasn't told Viola.",
+        "text": "She has accepted a job in Bologna, announcing trains. She has two tickets, for the week after Day 0. She hasn't told Viola.\nOn Day 1: how ill she is.",
         "status": "confirmed",
         "reveal": "unset"
       },
       "falseBelief": {
-        "text": "\"If I can carry it alone, it's nothing\"",
+        "text": "\"If Viola doesn't see it, it can't hurt her.\"",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -2800,8 +3051,28 @@
         "status": "confirmed",
         "reveal": "unset"
       },
-      "wound": null,
-      "skills": [],
+      "wound": {
+        "text": "The eleven days before the boot was found. Viola watched her face for news. Ilaria cried once, and Viola stopped eating for two days.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "skills": [
+        {
+          "text": "Calms a crowd with her voice",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Speaks French, and a brave, terrible Arabic",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Limit: it works on strangers, not at home",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
       "weaknesses": [
         {
           "text": "Pride. She refuses pity and hides pain.",
@@ -2812,9 +3083,30 @@
           "text": "Impatient, and bad at accepting help",
           "status": "confirmed",
           "reveal": "public"
+        },
+        {
+          "text": "She's always tired.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Viola pays for her pride and her tiredness.",
+          "status": "confirmed",
+          "reveal": "unset"
         }
       ],
-      "neverDoes": [],
+      "neverDoes": [
+        {
+          "text": "She never lets Viola see her cry.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "On Day 1 she makes jokes through the door instead.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
       "voice": {
         "style": {
           "text": "Quick and ironic. When she's nervous, she uses her port voice.",
@@ -3145,6 +3437,11 @@
               "text": "Oversized mustard cardigan over the white shirt, sleeves pushed up to the elbows. The same dark blue trousers, thick grey socks.",
               "status": "for-now",
               "reveal": "public"
+            },
+            {
+              "text": "Gemma knitted the mustard cardigan: the same wool and knit as her own.",
+              "status": "for-now",
+              "reveal": "public"
             }
           ]
         },
@@ -3246,7 +3543,34 @@
             }
           ]
         }
-      ]
+      ],
+      "answers": {
+        "group": {
+          "text": "The street. Everyone sets their evening by her nine o'clock call.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "love": {
+          "text": "Nico",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "family": {
+          "text": "Viola. Nico, whom she believes dead. Her parents: not decided yet.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "weapon": {
+          "text": "None. Her voice, and one shoe.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "state": {
+          "text": "At the end of chapter 1: alive, not bitten. She's bitten on Day 1, in the morning.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      }
     },
     {
       "id": "char_sibling",
@@ -3303,7 +3627,14 @@
       "storyCircle": [],
       "weaponIds": [],
       "lossAndGain": null,
-      "details": []
+      "details": [],
+      "answers": {
+        "group": null,
+        "love": null,
+        "family": null,
+        "weapon": null,
+        "state": null
+      }
     },
     {
       "id": "char_love",
@@ -3367,7 +3698,14 @@
       "storyCircle": [],
       "weaponIds": [],
       "lossAndGain": null,
-      "details": []
+      "details": [],
+      "answers": {
+        "group": null,
+        "love": null,
+        "family": null,
+        "weapon": null,
+        "state": null
+      }
     },
     {
       "id": "char_friend",
@@ -3463,7 +3801,14 @@
             }
           ]
         }
-      ]
+      ],
+      "answers": {
+        "group": null,
+        "love": null,
+        "family": null,
+        "weapon": null,
+        "state": null
+      }
     },
     {
       "id": "char_spouse_infected",
@@ -3471,7 +3816,7 @@
       "name": "Osvaldo Costa",
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: GEMMA COSTA and OSVALDO COSTA. osvaldo.md: physical description",
+      "source": "characters.md: GEMMA COSTA and OSVALDO COSTA. osvaldo.md: physical description. The 22 points",
       "images": [
         {
           "src": "char_spouse_infected/portrait.webp",
@@ -3737,9 +4082,35 @@
           "reveal": "public"
         }
       ],
-      "likes": [],
-      "dislikes": [],
-      "favouriteFood": null,
+      "likes": [
+        {
+          "text": "Polishing his brass buttons",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Being right about bad weather",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "dislikes": [
+        {
+          "text": "Buttons that do a person's job",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "People who skip to the sports page",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "favouriteFood": {
+        "text": "Gemma's minestrone. \"Too much salt. More.\"",
+        "status": "confirmed",
+        "reveal": "public"
+      },
       "want": {
         "text": "One more ordinary day with her",
         "status": "confirmed",
@@ -3751,7 +4122,7 @@
         "reveal": "unset"
       },
       "secret": {
-        "text": "Gemma is bitten on the leg on Day 1. He is the only one who knows, and he hides it from the group.",
+        "text": "He lent Elvio the money for the new heater, and never told Gemma.\nFrom Day 1: Gemma is bitten. He is the only one who knows, and he hides it from the group.",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -3765,8 +4136,28 @@
         "status": "confirmed",
         "reveal": "unset"
       },
-      "wound": null,
-      "skills": [],
+      "wound": {
+        "text": "After his mother died, his father laid two plates every evening for six years. Osvaldo decided that he would never be the one who stays.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "skills": [
+        {
+          "text": "Knows the lift, its shaft and its machine room",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Remembers who lives on each floor",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Limit: his knees",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
       "weaknesses": [
         {
           "text": "Weak heart, bad knees, hears badly",
@@ -3779,7 +4170,18 @@
           "reveal": "unset"
         }
       ],
-      "neverDoes": [],
+      "neverDoes": [
+        {
+          "text": "He never gives good news that isn't true.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "He breaks this on Day 3: \"Your mother's asleep.\"",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
       "voice": {
         "style": {
           "text": "Loud, like a newspaper. Dry, high, theatrical, too loud when the hearing aid is off.",
@@ -3898,7 +4300,9 @@
           ]
         }
       ],
-      "weaponIds": [],
+      "weaponIds": [
+        "weapon_lift_crank"
+      ],
       "lossAndGain": null,
       "details": [
         {
@@ -4132,7 +4536,34 @@
             }
           ]
         }
-      ]
+      ],
+      "answers": {
+        "group": {
+          "text": "The street. He's its memory, but he's slow, and too loud without his hearing aid.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "love": {
+          "text": "Gemma",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "family": {
+          "text": "Gemma, and their daughter Marta in Trieste",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "weapon": {
+          "text": "The iron crank from the old lift.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "state": {
+          "text": "At the end of chapter 1: alive, with a weak heart.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      }
     },
     {
       "id": "char_spouse_hiding",
@@ -4140,7 +4571,7 @@
       "name": "Gemma Costa",
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: GEMMA COSTA and OSVALDO COSTA. gemma.md: physical description",
+      "source": "characters.md: GEMMA COSTA and OSVALDO COSTA. gemma.md: physical description. The 22 points",
       "images": [
         {
           "src": "char_spouse_hiding/portrait.webp",
@@ -4404,11 +4835,42 @@
           "text": "She feeds everybody, and never sits down.",
           "status": "confirmed",
           "reveal": "public"
+        },
+        {
+          "text": "She knits the same mustard cardigan for anyone she finds too thin. Ilaria has one.",
+          "status": "confirmed",
+          "reveal": "public"
         }
       ],
-      "likes": [],
-      "dislikes": [],
-      "favouriteFood": null,
+      "likes": [
+        {
+          "text": "The small \"pop\" of a jar that has closed properly",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Empty plates",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "dislikes": [
+        {
+          "text": "\"I'm not hungry\": she serves you anyway.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Food eaten standing up, except by her",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "favouriteFood": {
+        "text": "The burned bottom of the minestrone pot, eaten alone after everyone has gone",
+        "status": "confirmed",
+        "reveal": "public"
+      },
       "want": {
         "text": "Everybody fed",
         "status": "confirmed",
@@ -4420,7 +4882,7 @@
         "reveal": "unset"
       },
       "secret": {
-        "text": "She is bitten on the left calf on Day 1. She shows only Osvaldo.",
+        "text": "She knows where the heater money went.\nFrom Day 1: she is bitten on the left calf. She shows only Osvaldo.",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -4434,16 +4896,52 @@
         "status": "confirmed",
         "reveal": "unset"
       },
-      "wound": null,
-      "skills": [],
+      "wound": {
+        "text": "She was seven when her little brother Piero fell ill and stopped eating. One morning he asked for soup, and he lived. That's why, beside the lift, she shouted, \"I've made soup.\"",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "skills": [
+        {
+          "text": "Feeds many people with very little",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Keeps food safe for months",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Limit: she can't stop giving",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
       "weaknesses": [
         {
           "text": "She decides for everybody",
           "status": "confirmed",
           "reveal": "public"
+        },
+        {
+          "text": "Hides her own pain",
+          "status": "confirmed",
+          "reveal": "unset"
         }
       ],
-      "neverDoes": [],
+      "neverDoes": [
+        {
+          "text": "She never throws food away, and never lets anyone leave hungry.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Rationing will force her to.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
       "voice": {
         "style": {
           "text": "Short orders. Loud, warm, a little rough. Love sounds like a complaint.",
@@ -4580,7 +5078,9 @@
           ]
         }
       ],
-      "weaponIds": [],
+      "weaponIds": [
+        "weapon_pot_lid"
+      ],
       "lossAndGain": null,
       "details": [
         {
@@ -4750,6 +5250,11 @@
               "text": "Mustard yellow wool cardigan, worn open, sleeves pushed up, a darker repair on her right elbow. Plain dark blue-grey dress.\nLight blue apron with small white flowers, two large pockets: a white cloth in the left one, a short yellow pencil in the right one.\nThick beige stockings, flat brown shoes with one strap.",
               "status": "for-now",
               "reveal": "public"
+            },
+            {
+              "text": "She knitted the cardigan herself, and Ilaria has the same one.",
+              "status": "for-now",
+              "reveal": "public"
             }
           ]
         },
@@ -4835,7 +5340,34 @@
             }
           ]
         }
-      ]
+      ],
+      "answers": {
+        "group": {
+          "text": "The street. She's its kitchen, and gives away too much.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "love": {
+          "text": "Osvaldo, for 54 years",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "family": {
+          "text": "Osvaldo, and their daughter Marta in Trieste. Her brother Piero: not decided yet.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "weapon": {
+          "text": "The heavy iron lid of a canteen pot, used as a shield.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "state": {
+          "text": "At the end of chapter 1: alive, not bitten. She's bitten on Day 1.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      }
     },
     {
       "id": "char_neighbour_hills",
@@ -4843,7 +5375,7 @@
       "name": "Elvio Traverso",
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: ELVIO TRAVERSO (the hunter). elvio.md: physical description",
+      "source": "characters.md: ELVIO TRAVERSO (the hunter). elvio.md: physical description. The 22 points",
       "images": [
         {
           "src": "char_neighbour_hills/portrait.webp",
@@ -5107,11 +5639,42 @@
           "text": "When he lies, he talks faster and touches the tooth.",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "He bites every coin.",
+          "status": "confirmed",
+          "reveal": "public"
         }
       ],
-      "likes": [],
-      "dislikes": [],
-      "favouriteFood": null,
+      "likes": [
+        {
+          "text": "The hills before sunrise",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "A successful bargain, even for ten cents",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "dislikes": [
+        {
+          "text": "Receipts",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "People who call boars \"cute\"",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "favouriteFood": {
+        "text": "His father's boar stew with juniper. After the fall, it's the one dish nobody can eat safely.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
       "want": {
         "text": "To pay Osvaldo back, every cent",
         "status": "confirmed",
@@ -5137,7 +5700,11 @@
         "status": "confirmed",
         "reveal": "unset"
       },
-      "wound": null,
+      "wound": {
+        "text": "At fourteen, he was watching his father's back on a hunt, and looked away. A boar came from behind. His father never hunted again, and everyone pitied him.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
       "skills": [
         {
           "text": "Reads tracks, wind and animals",
@@ -5167,12 +5734,28 @@
           "reveal": "public"
         },
         {
-          "text": "Never asks for help. He'd rather lie.",
+          "text": "Never asks for help",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Puts a price on everything, so nobody sees what he really needs",
           "status": "confirmed",
           "reveal": "unset"
         }
       ],
-      "neverDoes": [],
+      "neverDoes": [
+        {
+          "text": "His father's two rules: never sell a sick animal, never shoot a mother in front of her young.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "He broke the first for money, and dies because he keeps the second.",
+          "status": "confirmed",
+          "reveal": "author"
+        }
+      ],
       "voice": {
         "style": {
           "text": "Fast in the street, where everything is a negotiation. Slow and quiet about animals. Dry and high.",
@@ -5243,6 +5826,15 @@
             "status": "confirmed",
             "reveal": "unset"
           }
+        },
+        {
+          "from": null,
+          "state": "bitten",
+          "note": {
+            "text": "On the left leg, on Friday. Almost turned.",
+            "status": "confirmed",
+            "reveal": "author"
+          }
         }
       ],
       "storyCircle": [
@@ -5292,7 +5884,9 @@
           ]
         }
       ],
-      "weaponIds": [],
+      "weaponIds": [
+        "weapon_rifle"
+      ],
       "lossAndGain": null,
       "details": [
         {
@@ -5578,8 +6172,46 @@
               "reveal": "author"
             }
           ]
+        },
+        {
+          "area": "inside",
+          "title": "The \"cousin\"",
+          "facts": [
+            {
+              "text": "The \"cousin\" who needs a key doesn't exist.",
+              "status": "confirmed",
+              "reveal": "author"
+            }
+          ]
         }
-      ]
+      ],
+      "answers": {
+        "group": {
+          "text": "The street, but always one step outside it, because he owes money.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "love": {
+          "text": "None. He says a dog is cheaper.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "family": {
+          "text": "His father is dead. Barone is his family.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "weapon": {
+          "text": "His hunting rifle, now loaded and lost in the hills.",
+          "status": "confirmed",
+          "reveal": "author"
+        },
+        "state": {
+          "text": "At the end of chapter 1: bitten, almost turned. Dario knows only that he's ill.",
+          "status": "confirmed",
+          "reveal": "author"
+        }
+      }
     },
     {
       "id": "char_dog",
@@ -5587,7 +6219,7 @@
       "name": "Barone",
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: BARONE (Elvio's dog). barone.md: physical description",
+      "source": "characters.md: BARONE (Elvio's dog). barone.md: physical description. The 22 points",
       "images": [
         {
           "src": "char_dog/portrait.webp",
@@ -5846,39 +6478,72 @@
           "text": "He lies across the whole width of the steps, chin on his front paws.",
           "status": "confirmed",
           "reveal": "public"
-        }
-      ],
-      "likes": [
+        },
         {
-          "text": "Elvio, a warm stone, ham",
+          "text": "He gets up only for Elvio, or for danger.",
           "status": "confirmed",
           "reveal": "public"
         }
       ],
-      "dislikes": [],
+      "likes": [
+        {
+          "text": "A warm stone",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Viola's long conversations",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "dislikes": [
+        {
+          "text": "The smell of bleach",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Suitcases with wheels",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
       "favouriteFood": {
-        "text": "Ham",
+        "text": "Teo's ham, delivered secretly by Viola",
         "status": "confirmed",
         "reveal": "public"
       },
       "want": {
-        "text": "To stay near Elvio",
+        "text": "Elvio, a warm stone, ham",
         "status": "confirmed",
-        "reveal": "unset"
+        "reveal": "public"
       },
       "fear": {
         "text": "Being left behind now that he can't follow",
         "status": "confirmed",
         "reveal": "unset"
       },
-      "secret": null,
-      "falseBelief": null,
+      "secret": {
+        "text": "None, he's a dog. But he knows something that nobody understands.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "falseBelief": {
+        "text": "\"If I stand in the way, it stops.\" On Day 0, it doesn't.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
       "contradiction": {
         "text": "The laziest dog in Genoa, until someone he loves is in danger",
         "status": "confirmed",
         "reveal": "unset"
       },
-      "wound": null,
+      "wound": {
+        "text": "Last winter's boar. He jumped in front of it, and Elvio lived.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
       "skills": [
         {
           "text": "His nose",
@@ -5886,7 +6551,7 @@
           "reveal": "public"
         },
         {
-          "text": "He smells the infection before anyone sees it. Only from close, and he can be wrong.",
+          "text": "He smells the infection before anyone sees it. Only from close, and he can't tell a bite from another serious illness.",
           "status": "confirmed",
           "reveal": "author"
         }
@@ -5903,7 +6568,13 @@
           "reveal": "unset"
         }
       ],
-      "neverDoes": [],
+      "neverDoes": [
+        {
+          "text": "He never bites a person.",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
       "voice": {
         "style": {
           "text": "A long breath, a low sound in the throat. He almost never barks.",
@@ -6230,7 +6901,34 @@
             }
           ]
         }
-      ]
+      ],
+      "answers": {
+        "group": {
+          "text": "Elvio, then Viola and Dario. Later their alarm, but sometimes wrong.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "love": {
+          "text": "None, he's a dog.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "family": {
+          "text": "Elvio",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "weapon": {
+          "text": "His body across a door. His teeth are only a warning.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "state": {
+          "text": "At the end of chapter 1: alive, not bitten, locked outside his own home.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      }
     },
     {
       "id": "char_bruna",
@@ -6317,7 +7015,14 @@
             }
           ]
         }
-      ]
+      ],
+      "answers": {
+        "group": null,
+        "love": null,
+        "family": null,
+        "weapon": null,
+        "state": null
+      }
     }
   ],
   "groups": [
@@ -8174,7 +8879,9 @@
       "readerLearns": null,
       "readerBelieves": null,
       "clueIds": [],
-      "weaponIds": [],
+      "weaponIds": [
+        "weapon_rifle"
+      ],
       "structure": {
         "classic": null,
         "tryFail": null
@@ -9663,6 +10370,146 @@
           "shell": false
         }
       ]
+    },
+    {
+      "id": "weapon_boat_hook",
+      "label": "The Long Boat Hook",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "unset",
+      "source": "characters.md: The 22 points, 21",
+      "images": [],
+      "sample": false,
+      "ownerId": "char_hero",
+      "inventorId": null,
+      "groupId": "group_neighbours",
+      "problem": null,
+      "principle": {
+        "text": "Keeps danger two metres away",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "weakness": {
+        "text": "Useless in a narrow corridor",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "dayItFails": null,
+      "usefulOutsideFights": null,
+      "history": [
+        {
+          "text": "It comes from the dock.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
+      "parts": [],
+      "matchups": [],
+      "inventedInEventId": null,
+      "model": null,
+      "lostInEventId": null
+    },
+    {
+      "id": "weapon_pot_lid",
+      "label": "The Canteen Pot Lid",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "unset",
+      "source": "characters.md: The 22 points, 21",
+      "images": [],
+      "sample": false,
+      "ownerId": "char_spouse_hiding",
+      "inventorId": null,
+      "groupId": "group_neighbours",
+      "problem": null,
+      "principle": {
+        "text": "A heavy iron lid, used as a shield",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "weakness": {
+        "text": "After a few minutes, it's too heavy.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "dayItFails": null,
+      "usefulOutsideFights": null,
+      "history": [
+        {
+          "text": "It comes from the port canteen.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
+      "parts": [],
+      "matchups": [],
+      "inventedInEventId": null,
+      "model": null,
+      "lostInEventId": null
+    },
+    {
+      "id": "weapon_lift_crank",
+      "label": "The Old Lift Crank",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "unset",
+      "source": "characters.md: The 22 points, 21",
+      "images": [],
+      "sample": false,
+      "ownerId": "char_spouse_infected",
+      "inventorId": null,
+      "groupId": "group_neighbours",
+      "problem": null,
+      "principle": null,
+      "weakness": {
+        "text": "He can lift it for about two minutes.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "dayItFails": null,
+      "usefulOutsideFights": null,
+      "history": [
+        {
+          "text": "Iron, from the old lift.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
+      "parts": [],
+      "matchups": [],
+      "inventedInEventId": null,
+      "model": null,
+      "lostInEventId": null
+    },
+    {
+      "id": "weapon_rifle",
+      "label": "Elvio's Hunting Rifle",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "author",
+      "source": "characters.md: The 22 points, 21",
+      "images": [],
+      "sample": false,
+      "ownerId": "char_neighbour_hills",
+      "inventorId": null,
+      "groupId": "group_neighbours",
+      "problem": null,
+      "principle": null,
+      "weakness": null,
+      "dayItFails": null,
+      "usefulOutsideFights": null,
+      "history": [
+        {
+          "text": "Now loaded and lost in the hills.",
+          "status": "confirmed",
+          "reveal": "author"
+        }
+      ],
+      "parts": [],
+      "matchups": [],
+      "inventedInEventId": null,
+      "model": null,
+      "lostInEventId": "event_boar_bite"
     }
   ],
   "twists": [],

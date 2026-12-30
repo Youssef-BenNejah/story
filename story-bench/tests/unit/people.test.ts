@@ -21,6 +21,19 @@ describe("a person's page", () => {
     hero.fear = fact("x");
     expect(decidedOf(c, hero).done).toBe(before.done + 1);
   });
+  it("counts an answer of the sheet without a link, also when it is None", () => {
+    const c = firstCodex(), girl = who("char_girl", c), before = decidedOf(c, girl).done;
+    girl.answers.weapon = fact("None, she's a child"); girl.answers.love = { ...fact("x"), status: "open" };
+    expect(decidedOf(c, girl)).toEqual({ done: before + 1, all: 22 });
+    girl.answers.family = fact("Her mother"); // already counted by a link
+    expect(decidedOf(c, girl).done).toBe(before + 1);
+  });
+  it("keeps a secret answer from the reader", () => {
+    const c = firstCodex(), dad = who("char_father", c);
+    dad.answers.state = fact("Alive somewhere", "author"); dad.answers.weapon = fact("None");
+    const seen = visibleCodex(c, reader(9)).characters.find((p) => p.id === "char_father")!;
+    expect(seen.answers.state).toBeNull(); expect(seen.answers.weapon?.text).toBe("None");
+  });
   it("says each tie in words, in the right direction, for both ends", () => {
     const words = (id: string) => tiesOf(firstCodex(), id).map((t) => t.words);
     expect(words("char_hero")).toContain("The Hero protects The Girl");

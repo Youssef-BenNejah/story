@@ -50,7 +50,7 @@ How she looks, moves, dresses and shows emotion. Her personality and past are in
 
 ## 5. Clothes: main outfit
 **Cardigan**
-- Mustard yellow wool, thick simple knit, to the hips, worn open. Five brown buttons.
+- Mustard yellow wool, thick simple knit, to the hips, worn open. Five brown buttons. She knitted it herself, and Ilaria has the same one.
 - Sleeves pushed up to just below the elbows. A darker mustard repair on **her right** elbow.
 
 **Dress:** dark blue-grey cotton, plain, round neck, to the middle of the calves.

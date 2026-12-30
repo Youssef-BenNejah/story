@@ -27,7 +27,8 @@ If one is missing, do its job yourself and tell me.
 IDEA or CONCEPT    storycraft: 3 very different concepts, recommend one
 TRUTH or ENDING    storycraft: what really happened, final scene, its cost
 WORLD              storycraft: places, society, rules, limits
-CHARACTER          storycraft: full CHARACTER sheet, checked against the other characters
+CHARACTER          read wiki/character-rules.md > storycraft: full CHARACTER sheet with all 22 points,
+                   checked against the other characters
 PLOT TWIST         plot-twist-principles (choose type) > novel-twist-architect (build)
                    > plot-twist-principles (five tests) > hint-suggest > hint-add
 EVENTS or PLOT     storycraft: chain of causes and results > check twists and timeline
@@ -50,7 +51,7 @@ SYNC               only when I type SYNC: follow "The SYNC job" in D:/Projects/s
 
 wiki/project.md (my decisions), wiki/truth.md (SECRET), wiki/world.md, wiki/characters.md,
 wiki/events.md, wiki/twists.md, wiki/timeline.md (real order, who knows what when), wiki/style.md,
-wiki/hints.json, chapters/, tests/.
+wiki/hints.json, wiki/character-rules.md (the 22 points of every character), chapters/, tests/.
 
 Read the files a job needs before starting. Save new work only after I approve it.
 Never put story secrets in CLAUDE.md. Never rely on chat memory for story facts.

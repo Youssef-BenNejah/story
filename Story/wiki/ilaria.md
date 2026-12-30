@@ -42,7 +42,7 @@ How she looks, moves, dresses and shows emotion. Her personality and past are in
 - Blank white name badge on the left side of the jacket. No readable text and no company logo.
 
 **At home**
-- Oversized mustard cardigan over the white shirt, sleeves pushed up to the elbows.
+- Oversized mustard cardigan over the white shirt, sleeves pushed up to the elbows. Gemma knitted it: the same wool and knit as her own.
 - The same dark blue trousers, thick grey socks.
 
 **Day 1**

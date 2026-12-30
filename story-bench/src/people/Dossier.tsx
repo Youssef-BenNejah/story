@@ -46,6 +46,9 @@ function Page({ person, codex, author, chapter }: { person: Person; codex: Codex
   const weapons = codex.weapons.filter((w) => !w.sample && person.weaponIds.includes(w.id));
   const decided = decidedOf(codex, person);
   const voice = person.id === "char_hero" ? "quote font-hero" : person.id === "char_girl" ? "quote font-girl" : "quote";
+  const said = person.answers;
+  /** The words of the sheet beside the links. Without both, a button to decide it. */
+  const answer = (key: keyof Person["answers"], name: string, linked: boolean) => (said[key] || (author && !linked)) && <OneFact id={person.id} path={["answers", key]} fact={said[key]} name={name} />;
   const fields = (area: FieldArea) => <Fields area={area} person={person} author={author} voice={voice} />;
   const has = (area: FieldArea) => author || fieldsOf(area).some((f) => !isEmpty(valueOf(person, f)));
   const love = ties.filter((t) => t.relation.type === "love"), family = ties.filter((t) => t.relation.type === "family");
@@ -75,17 +78,20 @@ function Page({ person, codex, author, chapter }: { person: Person; codex: Codex
         <div className="left">
           <Portrait person={person} life={life} />
           <dl>
-            {(author || state) && <Row label="State now">
-              {state ? <p>{LIFE[state.state]}{state.from ? `, since chapter ${state.from}` : ""}</p> : <Later>Not decided yet</Later>}
+            {(author || state || said.state) && <Row label="State now">
+              {state && <p>{LIFE[state.state]}{state.from ? `, since chapter ${state.from}` : ""}</p>}
               {state?.note && <OneFact id={person.id} path={["states", stateAt, "note"]} fact={state.note} name="Note about the state" />}
+              {answer("state", "State now", !!state)}
             </Row>}
-            {(author || groups.length > 0) && <Row label="Group">
-              {groups.length ? groups.map((g) => <p key={`${g.groupId}${g.from}`}><Link to={`/groups/${g.groupId}${who}`} className="tie-link">{nameOf(g.group!)}</Link>{g.role ? `, ${g.role}` : ""}{g.now || !g.to ? "" : ` until chapter ${g.to}`}</p>) : <Later>None in the story files yet</Later>}
+            {(author || groups.length > 0 || said.group) && <Row label="Group">
+              {groups.map((g) => <p key={`${g.groupId}${g.from}`}><Link to={`/groups/${g.groupId}${who}`} className="tie-link">{nameOf(g.group!)}</Link>{g.role ? `, ${g.role}` : ""}{g.now || !g.to ? "" : ` until chapter ${g.to}`}</p>)}
+              {answer("group", "Group", groups.length > 0)}
             </Row>}
-            {(author || love.length > 0) && <Row label="Partner"><TieLinks ties={love} who={who} /></Row>}
-            {(author || family.length > 0) && <Row label="Family"><TieLinks ties={family} who={who} /></Row>}
-            {(author || weapons.length > 0) && <Row label="Weapon">
-              {weapons.length ? weapons.map((w) => <Fragment key={w.id}><p><Link className="tie-link" to={`/weapons/${w.id}${who}`}>{nameOf(w)}</Link></p><Marks status={w.status} reveal={w.reveal} /></Fragment>) : <Later>Not decided yet</Later>}
+            {(author || love.length > 0 || said.love) && <Row label="Love"><TieLinks ties={love} who={who} />{answer("love", "Love", love.length > 0)}</Row>}
+            {(author || family.length > 0 || said.family) && <Row label="Family"><TieLinks ties={family} who={who} />{answer("family", "Family", family.length > 0)}</Row>}
+            {(author || weapons.length > 0 || said.weapon) && <Row label="Weapon">
+              {weapons.map((w) => <Fragment key={w.id}><p><Link className="tie-link" to={`/weapons/${w.id}${who}`}>{nameOf(w)}</Link></p><Marks status={w.status} reveal={w.reveal} /></Fragment>)}
+              {answer("weapon", "Weapon", weapons.length > 0)}
             </Row>}
           </dl>
           {fields("tastes")}
@@ -135,7 +141,6 @@ async function printPage() {
   await Promise.all(pictures.map((p) => p.decode().catch(() => undefined)));
   print();
 }
-const Later = ({ children }: { children: ReactNode }) => <p className="soft">{children}</p>;
 const Row = ({ label, children }: { label: string; children: ReactNode }) => <div className="field"><dt>{label}</dt><dd>{children}</dd></div>;
 const Part = ({ title, children }: { title: string; children: ReactNode }) => <section className="part"><h3>{title}</h3>{children}</section>;
 const Hung = ({ title, children }: { title: string; children: ReactNode }) => <section className="hung-part"><h3 className="sign">{title}</h3>{children}</section>;
@@ -157,7 +162,6 @@ function More({ person, area }: { person: Person; area: Person["details"][number
 }
 
 function TieLinks({ ties, who }: { ties: Tie[]; who: string }) {
-  if (ties.length === 0) return <Later>None in the relations yet</Later>;
   return ties.map((t) => <Fragment key={t.relation.id}><p><Link to={t.other.person ? personLink(t.other.id, who) : `/groups/${t.other.id}${who}`} className="tie-link">{t.other.title}</Link></p><Marks status={t.relation.text.status} reveal={t.relation.text.reveal} /></Fragment>);
 }
 

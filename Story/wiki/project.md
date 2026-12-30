@@ -84,7 +84,7 @@ My answers so far. Provisional until I say "Approved" after the last round.
 - Walker speed, senses, infection rules: decided, see world.md.
 
 ### Round 3: PROTAGONIST (repaired)
-- Male, about 32. Cold, careless, shows little emotion. Repairs boat engines.
+- Male, 32. Cold, careless, shows little emotion. Repairs boat engines.
 - Name: Dario Ravecca. Full sheet: characters.md.
 - Weakness: he notices everything, but says too little, so others learn the danger too late. Fear is only a small
   part of him. He keeps his dry humour, and stops joking when it is very serious.

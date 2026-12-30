@@ -42,6 +42,8 @@ export const Character = Base.extend({
   weaponIds: Ids,
   lossAndGain: z.object({ loss: F, gain: F, price: F }).nullable(),   // hidden people only
   details: z.array(z.object({ area: z.enum(["look", "inside", "change"]), title: z.string().min(1), facts: Facts })).default([]), // added in phase 6: what a full character file says beyond the fixed fields
+  // The five of the 22 points that are links elsewhere. The sheet's own words, also when the answer is "None, she's a child".
+  answers: z.object({ group: F, love: F, family: F, weapon: F, state: F }).default({ group: null, love: null, family: null, weapon: null, state: null }),
 });
 
 export const Group = Base.extend({

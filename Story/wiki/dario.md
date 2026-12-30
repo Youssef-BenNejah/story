@@ -6,7 +6,7 @@ How he looks, moves, dresses and shows emotion. His personality and past are in 
 ## 1. Body
 | | |
 |---|---|
-| Age | About 32, looks a little older when tired |
+| Age | 32, looks a little older when tired |
 | Height | 1.83 m |
 | Weight | 77 kg at the start |
 | Build | Lean and strong. Muscles from work, not from a gym |

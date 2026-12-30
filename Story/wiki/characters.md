@@ -2,14 +2,14 @@
 
 Personality, past, relationships and change. Physical descriptions: `dario.md`, `viola.md`, `ilaria.md`,
 `nico.md`, `elvio.md`, `barone.md`, `gemma.md`, `osvaldo.md`.
-Contains story secrets.
+Contains story secrets. Every character answers the 22 points of `character-rules.md`.
 
 ---
 
 # DARIO RAVECCA: approved 2026-12-27
 
 ## 1. Identity
-- Age: about 32.
+- Age: 32.
 - Job: repairs boat engines in a small dock workshop at the bottom of Salita dell'Ancora, Genoa.
 - Look: lean and strong, dark hair he cuts himself, a burn scar on his right hand, an old navy jumper with a
   repaired elbow. Calm eyes that move before his head does. Full description: `dario.md`.
@@ -126,6 +126,32 @@ and he has her mother's key. Nobody would know if he stayed. He goes.
 He begins as a man who carries everything alone. He ends as a man who tells the truth and lets others carry it
 with him.
 
+## The 22 points (approved 2026-12-30, state at the end of chapter 1)
+| # | Point | Answer |
+|---|---|---|
+| 1 | Age | 32 |
+| 2 | Job | Repairs boat engines in the dock workshop, and everything else for the street |
+| 3 | Look | Lean, dark hair he cuts himself, burn scar on the right hand, navy jumper with a repaired elbow. `dario.md` |
+| 4 | Want | First a quiet life. Then to keep Viola alive |
+| 5 | Fear | Losing Viola's trust |
+| 6 | Secret | He never told anyone that the repair wasn't finished |
+| 7 | False belief | "If I carry it alone, nobody else gets hurt" |
+| 8 | Contradiction | He hears every small sound, but hides the one thing people need to hear |
+| 9 | Wound | The clamp, one year ago. Full story: section 3 |
+| 10 | Skills | Hearing, sight, repairs, reading people and weather. Limit: he isn't a trained fighter |
+| 11 | Weaknesses | Notices everything, says too little. Ignores his own injuries. Others pay for his silence |
+| 12 | Never does | Never breaks his word. Never abandons someone in his care |
+| 13 | Way of speaking | Deep, slow, few words, dry humour. Sample lines: section 7 |
+| 14 | Likes | An engine that starts first time after a long winter. The sea forecast |
+| 15 | Dislikes | Being thanked: he looks for something to repair. People who say "it's probably nothing" |
+| 16 | Favourite food | Ilaria's baked anchovies with potatoes, every Thursday. The last plate was Nico's. He never ate it |
+| 17 | Habits | Says "It works today", never "finished". Stops one stone before the edge of the dock |
+| 18 | Group | The street. He's the one they call, but he keeps them all at a distance |
+| 19 | Love | None now. An adult woman, later in the saga |
+| 20 | Family | A brother or sister in another city, no contact, cause not decided yet. The rest: not decided yet |
+| 21 | Weapon | The long boat hook from the dock. Keeps danger two metres away, useless in a narrow corridor. Signature weapon: not decided yet |
+| 22 | State now | Alive, not bitten. He knows that something is wrong with Elvio |
+
 ---
 
 # VIOLA BRUZZONE: approved 2026-12-28
@@ -161,7 +187,7 @@ Her father wrote a logbook on his boat. She copies him, so he won't have missed 
 | Want | To keep everyone she loves together |
 | Fear | Being the one left behind |
 | Secret | She saw her mother's bite and told nobody. She understands what it meant only on Day 3 |
-| False belief | "If I had told Dario, he would have fixed Mum" |
+| False belief | At the start: "Nobody is gone while someone is still waiting." After Day 3: "If I had told Dario, he would have fixed Mum" |
 | Flaw | She promises things she can't control |
 | Contradiction | She tells everyone everything, except the thing that hurts |
 | Need | To hear that nobody knew, and learn that love can't save everyone |
@@ -234,6 +260,32 @@ wasn't her fault. That is true for her. But he did know about his own mistake, a
 
 By the end, he has learned to promise, and she has learned when not to.
 
+## The 22 points (approved 2026-12-30, state at the end of chapter 1)
+| # | Point | Answer |
+|---|---|---|
+| 1 | Age | 10, "ten and three quarters" |
+| 2 | Job | Schoolgirl. Inspects Dario's engines without being invited |
+| 3 | Look | Big brown eyes, short curls with one tiny ponytail, orange sailing jacket. `viola.md` |
+| 4 | Want | To keep everyone she loves together |
+| 5 | Fear | Being the one left behind |
+| 6 | Secret | From Day 1: she saw her mother's bite and told nobody |
+| 7 | False belief | At the start: "Nobody is gone while someone is still waiting." After Day 3: "If I had told Dario, he would have fixed Mum" |
+| 8 | Contradiction | She tells everyone everything, except the thing that hurts |
+| 9 | Wound | The night of the accident. She carried two plates to Dario's workshop, then waited at the window until morning. The adults stopped waiting. She didn't |
+| 10 | Skills | Climbs her street in the dark, notices what adults ignore, makes strangers trust each other. Limit: often explains it wrongly |
+| 11 | Weaknesses | Promises things she can't control. Small, noisy, quickly tired |
+| 12 | Never does | Never crosses out a name, and never says "dead" |
+| 13 | Way of speaking | Fast, full of questions, completely serious. Sample lines: section 6 |
+| 14 | Likes | Giving names to things. Fish plasters |
+| 15 | Dislikes | "You'll understand when you're older": she writes down the date. Half answers |
+| 16 | Favourite food | Pasta with pesto, potatoes and green beans, made by her mother. She eats the beans first, "to be free" |
+| 17 | Habits | Writes everything in her notebook. Counts people |
+| 18 | Group | The street, then Dario. She makes people trust each other, and makes too much noise |
+| 19 | Love | None, she's a child |
+| 20 | Family | Her mother, and her father, missing. Grandparents: not decided yet |
+| 21 | Weapon | None, she's a child. She climbs, hides and counts |
+| 22 | State now | Alive, at home. She believes everyone is safe |
+
 ---
 
 # ILARIA PARODI (Viola's mother): approved 2026-12-28
@@ -259,7 +311,7 @@ By the end, he has learned to promise, and she has learned when not to.
 | Want | To start again, far from the sea |
 | Fear | That Viola will wait for her father all her life |
 | Secret | She has accepted a job in Bologna, announcing trains. She has two tickets, for the week after Day 0. She hasn't told Viola |
-| False belief | "If I can carry it alone, it's nothing" |
+| False belief | "If Viola doesn't see it, it can't hurt her" |
 | Contradiction | Her voice guides thousands of strangers, but she can't tell her daughter one sentence |
 | Flaw | Pride. She refuses pity and hides pain |
 
@@ -308,6 +360,32 @@ daughter's life, and she never knows it.
 ## 9. After her death
 - Day 7: her recorded voice plays on the stranded ferry. See `world.md`.
 - Dario finds the two tickets. What he does with them: open.
+
+## The 22 points (approved 2026-12-30, state at the end of chapter 1)
+| # | Point | Answer |
+|---|---|---|
+| 1 | Age | 34 |
+| 2 | Job | Ticket desk at the ferry port, and the recorded voice of the ferry announcements |
+| 3 | Look | Short curls, tired warm eyes, dark blue port uniform. `ilaria.md` |
+| 4 | Want | To start again, far from the sea |
+| 5 | Fear | That Viola will wait for her father all her life |
+| 6 | Secret | The job in Bologna and the two tickets. On Day 1: how ill she is |
+| 7 | False belief | "If Viola doesn't see it, it can't hurt her" |
+| 8 | Contradiction | Her voice guides thousands of strangers, but she can't tell her daughter one sentence |
+| 9 | Wound | The eleven days before the boot was found. Viola watched her face for news. Ilaria cried once, and Viola stopped eating for two days |
+| 10 | Skills | Calms a crowd with her voice. Speaks French, and a brave, terrible Arabic. Limit: it works on strangers, not at home |
+| 11 | Weaknesses | Pride, and she's always tired. Viola pays for both |
+| 12 | Never does | Never lets Viola see her cry. On Day 1 she makes jokes through the door instead |
+| 13 | Way of speaking | Quick, ironic, port voice when nervous. Sample lines: section 4 |
+| 14 | Likes | The empty terminal after the last ship. Trains |
+| 15 | Dislikes | Her own recording. People who lower their voice when they say "widow" |
+| 16 | Favourite food | Focaccia dipped in cappuccino. It was Nico's habit, and she called it disgusting. Now she does it when nobody's looking |
+| 17 | Habits | Says "It's nothing" when it's something. Calls Viola home at nine |
+| 18 | Group | The street. Everyone sets their evening by her nine o'clock call |
+| 19 | Love | Nico |
+| 20 | Family | Viola. Nico, whom she believes dead. Her parents: not decided yet |
+| 21 | Weapon | None. Her voice, and one shoe |
+| 22 | State now | Alive, not bitten. She's bitten on Day 1, in the morning |
 
 ---
 
@@ -380,6 +458,32 @@ The choice that proves him: in November, he gives Viola his jacket because she l
 ## 8. How he changes
 He leaves as a man who jokes about everything. He comes back as a man who no longer does. Viola notices it first.
 
+## The 22 points (approved 2026-12-30, state at the end of chapter 1)
+| # | Point | Answer |
+|---|---|---|
+| 1 | Age | 38 on the day of the accident, 39 now |
+| 2 | Job | Tourist trips in summer, small deliveries in winter, on his boat |
+| 3 | Look | Very big, reddish-brown beard, freckles, short left little finger. `nico.md` |
+| 4 | Want | To give his family a good life with his boat |
+| 5 | Fear | To be the reason they become poor |
+| 6 | Secret | The boat wasn't insured. He told Ilaria only as a joke |
+| 7 | False belief | "If they're laughing, they're not worried" |
+| 8 | Contradiction | He makes everyone feel safe, but takes his own risks alone |
+| 9 | Wound | He was twelve when his father had to sell his fishing boat. Nobody spoke at the table for weeks. Then he made his mother laugh, and thought he had repaired the family |
+| 10 | Skills | Reads waves, ties anything, makes strangers feel at home. Limit: he can't count money |
+| 11 | Weaknesses | Hides real problems in jokes. Trusts luck |
+| 12 | Never does | Never leaves anyone in the water. He once turned the boat around for a hat |
+| 13 | Way of speaking | Loud, quick, playful. Sample lines: section 4 |
+| 14 | Likes | Singing badly at the wheel. Viola's spelling |
+| 15 | Dislikes | Silence at the table. Bills: he puts them under the bread |
+| 16 | Favourite food | Focaccia dipped in cappuccino |
+| 17 | Habits | Whistles the same three notes when he comes home |
+| 18 | Group | None now. Before, he brought the whole street together |
+| 19 | Love | Ilaria |
+| 20 | Family | Ilaria and Viola. His parents: not decided yet |
+| 21 | Weapon | None |
+| 22 | State now | For everyone: dead at sea. SECRET: alive. Where and in what state: not decided yet. See `truth.md` |
+
 ---
 
 # ELVIO TRAVERSO (the hunter): approved 2026-12-29
@@ -413,7 +517,7 @@ the operation. On Day 0, the same dog stands between Elvio and his own door.
 | Secret 2 | The young boar was sick, and he knew it. He broke rule 1 |
 | False belief | "A hunter always knows what's behind him" |
 | Contradiction | He charges for a shadow, but gives his dog the half with the ham |
-| Flaw | He'd rather lie than ask for help |
+| Flaw | He puts a price on everything, so nobody sees what he really needs |
 | Need | To accept that Osvaldo lent the money out of friendship |
 
 ## 5. Voice
@@ -453,6 +557,32 @@ Fast in the street, where everything is a negotiation. Slow and quiet about anim
 | Is changed | For the first time, he gives money back |
 
 The choice that proves him: he lowers the gun. It's the best thing he does, and it kills him. The hunt itself: `world.md`.
+
+## The 22 points (approved 2026-12-30, state at the end of chapter 1)
+| # | Point | Answer |
+|---|---|---|
+| 1 | Age | 55 |
+| 2 | Job | Boar hunter until the ban of 2022. Now he sells and rents anything he can |
+| 3 | Look | Thin, green hat with a blue feather, brown hunting jacket, boar's tooth. `elvio.md` |
+| 4 | Want | To pay Osvaldo back, every cent |
+| 5 | Fear | To be useless, and pitied |
+| 6 | Secret | He hunts illegally and hides a bite. He knew that the young boar was sick |
+| 7 | False belief | "A hunter always knows what's behind him" |
+| 8 | Contradiction | He charges for a shadow, but gives his dog the half with the ham |
+| 9 | Wound | At fourteen, he was watching his father's back on a hunt, and looked away. A boar came from behind. His father never hunted again, and everyone pitied him |
+| 10 | Skills | Reads tracks, wind and animals, moves without a sound. Limit: he can't read people |
+| 11 | Weaknesses | Puts a price on everything, so nobody sees what he really needs. Older and slower than he admits |
+| 12 | Never does | His father's two rules. He broke the first for money, and dies because he keeps the second |
+| 13 | Way of speaking | Fast in the street, slow about animals. Sample lines: section 5 |
+| 14 | Likes | The hills before sunrise. A successful bargain, even for ten cents |
+| 15 | Dislikes | Receipts. People who call boars "cute" |
+| 16 | Favourite food | His father's boar stew with juniper. After the fall, it's the one dish nobody can eat safely |
+| 17 | Habits | Bites every coin. Touches the boar's tooth when he lies |
+| 18 | Group | The street, but always one step outside it, because he owes money |
+| 19 | Love | None. He says a dog is cheaper |
+| 20 | Family | His father is dead. The "cousin" who needs a key doesn't exist. Barone is his family |
+| 21 | Weapon | His hunting rifle, now loaded and lost in the hills |
+| 22 | State now | Bitten on the left leg on Friday, almost turned. Dario knows only that he's ill |
 
 ---
 
@@ -514,6 +644,32 @@ The choice that proves him: he shows his teeth to Elvio, but never bites him.
 - Day 1: he refuses to go near Ilaria's bandaged arm. Viola tells him off. On Day 3 she understands that he had told her.
 - He sits in front of the old couple's door, and nobody knows why.
 - After Day 3 he becomes the group's first alarm. Once, he is wrong, and the group pays for believing him.
+
+## The 22 points (approved 2026-12-30, state at the end of chapter 1)
+| # | Point | Answer |
+|---|---|---|
+| 1 | Age | 13 |
+| 2 | Job | Once the best boar dog in the hills. Now he sleeps across the steps |
+| 3 | Look | Thin, dark grey, white muzzle, cut left ear, silent bell. `barone.md` |
+| 4 | Want | Elvio, a warm stone, ham |
+| 5 | Fear | Being left behind now that he can't follow |
+| 6 | Secret | None, he's a dog. But he knows something that nobody understands |
+| 7 | False belief | "If I stand in the way, it stops." On Day 0, it doesn't |
+| 8 | Contradiction | The laziest dog in Genoa, until someone he loves is in danger |
+| 9 | Wound | Last winter's boar. He jumped in front of it, and Elvio lived |
+| 10 | Skills | His nose, only from close. Limit: he can't tell a bite from another serious illness |
+| 11 | Weaknesses | Old, slow, hears badly. Nobody understands his warnings |
+| 12 | Never does | Never bites a person |
+| 13 | Way of speaking | Ears, breath, chin, doors. See section 3 |
+| 14 | Likes | A warm stone. Viola's long conversations |
+| 15 | Dislikes | The smell of bleach. Suitcases with wheels |
+| 16 | Favourite food | Teo's ham, delivered secretly by Viola |
+| 17 | Habits | Sleeps across the steps. Gets up only for Elvio, or for danger |
+| 18 | Group | Elvio, then Viola and Dario. Later their alarm, but sometimes wrong |
+| 19 | Love | None, he's a dog |
+| 20 | Family | Elvio |
+| 21 | Weapon | His body across a door. His teeth are only a warning |
+| 22 | State now | Alive, not bitten, locked outside his own home |
 
 ---
 
@@ -590,6 +746,32 @@ Osvaldo: loud, like a newspaper.
 
 - Gemma's proving choice: she tells Dario herself, and asks him to lock her door with their spare key.
 - Osvaldo's proving choice: he stays alive, although he always planned to go first.
+
+## The 22 points (approved 2026-12-30, state at the end of chapter 1)
+| # | Point | Gemma | Osvaldo |
+|---|---|---|---|
+| 1 | Age | 76 | 80 |
+| 2 | Job | Cook in the port canteen for 35 years, 300 meals a day. Retired | Operator of the yellow lift for 30 years. Retired |
+| 3 | Look | White curls, mustard cardigan, pencil in the apron pocket. `gemma.md` | Rectangular glasses, brass buttons, hearing aid behind the left ear. `osvaldo.md` |
+| 4 | Want | Everybody fed | One more ordinary day with her |
+| 5 | Fear | An empty chair at her table | Being the one who stays |
+| 6 | Secret | She knows where the heater money went. From Day 1: the bite | He lent Elvio the heater money. From Day 1: Gemma's bite |
+| 7 | False belief | "If they're eating, they're all right" | "I'll go first. That's the arrangement" |
+| 8 | Contradiction | Sees that everyone else is thin or tired, and hides her own pain | Reads out every disaster, but can't say the one in his own home |
+| 9 | Wound | She was seven when her little brother Piero fell ill and stopped eating. One morning he asked for soup, and he lived. That's why, beside the lift, she shouted, "I've made soup" | After his mother died, his father laid two plates every evening for six years. Osvaldo decided that he would never be the one who stays |
+| 10 | Skills | Feeds many people with very little, keeps food safe for months. Limit: she can't stop giving | Knows the lift, its shaft and its machine room. Remembers who lives on each floor. Limit: his knees |
+| 11 | Weaknesses | Decides for everybody. Hides her own pain | Hides problems until they grow. Weak heart |
+| 12 | Never does | Never throws food away, never lets anyone leave hungry. Rationing will force her to | Never gives good news that isn't true. He breaks this on Day 3: "Your mother's asleep" |
+| 13 | Way of speaking | Short orders. Love sounds like a complaint. Sample lines: section 4 | Loud, like a newspaper. Sample lines: section 4 |
+| 14 | Likes | The small "pop" of a jar that has closed properly. Empty plates | Polishing his brass buttons. Being right about bad weather |
+| 15 | Dislikes | "I'm not hungry": she serves you anyway. Food eaten standing up, except by her | Buttons that do a person's job. People who skip to the sports page |
+| 16 | Favourite food | The burned bottom of the minestrone pot, eaten alone after everyone has gone | Gemma's minestrone. "Too much salt. More." |
+| 17 | Habits | Writes the date on every jar. Never sits down. Knits the same mustard cardigan for anyone she finds too thin: Ilaria has one | Reads bad news aloud. Turns off his hearing aid to win arguments |
+| 18 | Group | The street. She's its kitchen, and gives away too much | The street. He's its memory, but he's slow, and too loud without his hearing aid |
+| 19 | Love | Osvaldo, for 54 years | Gemma |
+| 20 | Family | Osvaldo, and their daughter Marta in Trieste. Her brother Piero: not decided yet | Gemma, and their daughter Marta in Trieste |
+| 21 | Weapon | The heavy iron lid of a canteen pot, used as a shield. After a few minutes, it's too heavy | The iron crank from the old lift. He can lift it for about two minutes |
+| 22 | State now | Alive, not bitten. She's bitten on Day 1 | Alive, with a weak heart |
 
 ---
 

@@ -27,7 +27,7 @@ test("the cast: everybody, sorted and filtered", async ({ page }) => {
 
 test("a page shows every field, also the empty ones", async ({ page }) => {
   await page.goto("/people/char_sibling");
-  for (const label of ["Age", "Job", "Group", "Look", "Habits", "Likes", "Dislikes", "Favourite food", "Partner", "Family", "Want", "Fear", "Secret", "False belief", "Contradiction", "Wound", "Skills", "Weaknesses", "Never does", "Way of speaking", "Weapon", "State now"])
+  for (const label of ["Age", "Job", "Group", "Look", "Habits", "Likes", "Dislikes", "Favourite food", "Love", "Family", "Want", "Fear", "Secret", "False belief", "Contradiction", "Wound", "Skills", "Weaknesses", "Never does", "Way of speaking", "Weapon", "State now"])
     await expect(page.locator("dt").getByText(label, { exact: true }), label).toBeVisible();
   expect(await page.getByRole("button", { name: /^Decide this/ }).count()).toBeGreaterThan(15);
   await expect(page.locator(".around")).toContainText("The Hero and The Hero's Brother or Sister: family");

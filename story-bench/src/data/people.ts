@@ -8,7 +8,7 @@ import type { Reveal } from "./visibility.ts";
 
 export type Person = Codex["characters"][number];
 export type Relation = Codex["relations"][number];
-export type FieldArea = "facts" | "inside" | "abilities" | "voice" | "tastes" | "change";
+export type FieldArea = "facts" | "inside" | "abilities" | "voice" | "tastes" | "change" | "place";
 export type Field = { label: string; path: Path; area: FieldArea; list: boolean };
 
 const one = (area: FieldArea, label: string, ...path: Path): Field => ({ area, label, path, list: false });
@@ -20,6 +20,7 @@ export const FIELDS: Field[] = [
   one("voice", "Way of speaking", "voice", "style"), many("voice", "Sample lines", "voice", "sampleLines"),
   many("tastes", "Likes", "likes"), many("tastes", "Dislikes", "dislikes"), one("tastes", "Favourite food", "favouriteFood"), many("tastes", "Habits", "habits"),
   one("change", "At the start", "change", "start"), one("change", "Turning point", "change", "turningPoint"), one("change", "At the end", "change", "end"), one("change", "The choice that proves it", "change", "proofChoice"),
+  one("place", "Group", "answers", "group"), one("place", "Love", "answers", "love"), one("place", "Family", "answers", "family"), one("place", "Weapon", "answers", "weapon"), one("place", "State now", "answers", "state"),
 ];
 export const fieldsOf = (area: FieldArea) => FIELDS.filter((f) => f.area === area);
 export const valueOf = (p: Person, f: Field) => f.path.reduce<unknown>((o, k) => (o as Record<string, unknown>)[k], p) as Fact | null | Fact[];
@@ -40,12 +41,12 @@ export function tiesOf(codex: Codex, id: string): Tie[] {
 }
 
 const settled = (f: Fact) => f.status !== "open";
-/** How many of the 22 fields that every person has are decided. */
+/** How many of the 22 points of `wiki/character-rules.md` are decided. "None", with its reason, is an answer. */
 export function decidedOf(codex: Codex, p: Person): { done: number; all: number } {
-  const ties = tiesOf(codex, p.id), life = lifeOf(p, null);
+  const ties = tiesOf(codex, p.id), life = lifeOf(p, null), said = (k: keyof Person["answers"]) => { const f = p.answers[k]; return f !== null && settled(f); };
   const marks = [
-    ...FIELDS.filter((f) => f.area !== "change" && f.label !== "Background" && f.label !== "Sample lines").map((f) => { const v = valueOf(p, f); return Array.isArray(v) ? v.some(settled) : v !== null && settled(v); }),
-    p.groups.length > 0, ties.some((t) => t.relation.type === "love"), ties.some((t) => t.relation.type === "family"), p.weaponIds.length > 0, p.states.length > 0 && life !== "unknown",
+    ...FIELDS.filter((f) => f.area !== "change" && f.area !== "place" && f.label !== "Background" && f.label !== "Sample lines").map((f) => { const v = valueOf(p, f); return Array.isArray(v) ? v.some(settled) : v !== null && settled(v); }),
+    p.groups.length > 0 || said("group"), ties.some((t) => t.relation.type === "love") || said("love"), ties.some((t) => t.relation.type === "family") || said("family"), p.weaponIds.length > 0 || said("weapon"), (p.states.length > 0 && life !== "unknown") || said("state"),
   ];
   return { done: marks.filter(Boolean).length, all: marks.length };
 }
