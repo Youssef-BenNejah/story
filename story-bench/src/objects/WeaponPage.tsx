@@ -86,7 +86,7 @@ function View({ author, weapon, sketch, part, onPart }: { author: boolean; weapo
       {on.drawing ? (
         <div className="notebook"><NotebookPage weapon={weapon} sketch={sketch} />
           <div className="hand-notes">{([weapon.problem, weapon.principle, weapon.weakness] as (Fact | null)[]).map((f) => f && <p key={f.text}>{f.text}</p>)}</div>
-          {author && <p className="text-label">The girl's comments are not written yet.</p>}</div>
+          {author && <p className="text-label">Viola's comments are not written yet.</p>}</div>
       ) : (
         <Suspense fallback={<div className="stage" role="status">Opening the 3D view…</div>}>
           <WeaponStage weapon={weapon} sketch={sketch} apart={apart} xray={on.xray} section={on.section} beside={beside} chosen={part} onChoose={(id) => onPart(id === part ? null : id)} fallback={drawing} />

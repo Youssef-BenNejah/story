@@ -190,7 +190,7 @@ old shop shutters, worn stone.
 - One steep street of long, low stone steps, with a strip of old red brick in the middle and a rusty handrail.
 - Houses on both sides, side doors, hanging laundry, flower pots, small shops.
 - The sea is visible at the bottom, the green hills at the top. **This direction never changes.**
-- The hero's workshop is on the small dock at the bottom. The public lift is another way up.
+- Dario's workshop is on the small dock at the bottom. The public lift is another way up.
 
 **Port:** cranes, containers, white ferries, ropes, oil stains, gulls, orange lamps.
 
@@ -268,7 +268,7 @@ without a look file is shown from behind, far away, or as a silhouette. Never de
 - Everyone needs a silhouette we can recognise: a coat, a bag, a way of standing.
 
 **Known facts only**
-- Dario, the hero: about 32, repairs boat engines. Cold, calm, controlled, notices everything. His hands show his
+- Dario: about 32, repairs boat engines. Cold, calm, controlled, notices everything. His hands show his
   work. In danger he becomes more still, not more dramatic.
 - Viola: 10 years old, orange sailing jacket. Always child proportions, dressed for cold weather. She brings a funny,
   soft side. Show her curiosity and courage, never as decoration or as an object of violence.
@@ -512,7 +512,7 @@ going dark. Immense, unstoppable.
 A man with a tool bag and a small girl in an oversized orange sailing jacket, seen from behind, side by side at the top of a steep stone
 street in Genoa. Exactly two living people. Near: their dark shapes with a thin rim light. Middle: a silent crowd of
 zombies filling the steps below. Far: a stranded ferry shining orange in a violent sea under a gigantic storm cloud.
-Teal and slate, with the girl's orange jacket as the strongest colour and the ferry's light as a smaller echo of it. Calm empty sky area at the top for a
+Teal and slate, with Viola's orange jacket as the strongest colour and the ferry's light as a smaller echo of it. Calm empty sky area at the top for a
 title. Small, stubborn, together.
 ```
 

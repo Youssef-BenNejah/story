@@ -17,7 +17,7 @@ export function movedBy(part: Pick<Part, "stage" | "explode">, parts: Pick<Part,
   return part.explode.map((v) => v * k) as Spot;
 }
 
-/** Null while the hero still has it. With no chapter chosen, nothing is lost yet: the page names the event instead. */
+/** Null while Dario still has it. With no chapter chosen, nothing is lost yet: the page names the event instead. */
 export function lostAt(codex: Codex, w: Weapon, chapter: number | null) {
   const event = w.lostInEventId ? codex.events.find((e) => e.id === w.lostInEventId) : undefined;
   return event && chapter !== null && event.chapters.some((n) => n <= chapter) ? event : null;

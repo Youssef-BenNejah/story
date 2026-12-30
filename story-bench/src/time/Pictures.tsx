@@ -14,7 +14,7 @@ function Door({ name }: { name: (id: string) => string }) {
       <g className="solid" transform="translate(400 165)"><ellipse rx="17" ry="38" /><circle cy="-42" r="13" /><path d="m-10-50-3-12 9 5M10-50l3-12-9 5" /></g>
       <Words x={432} y={160} anchor="start">{name("char_dog")}</Words><Words x={432} y={192} anchor="start">blocks the door</Words>
       <Person x={130} y={165} /><Words x={20} y={125} anchor="start">{name("char_neighbour_hills")}</Words><Arrow d="M165 165H345" dashed />
-      <Person x={350} y={258} turn={-50} /><Words x={318} y={296} anchor="end">{name("char_hero")} holds the dog</Words><Arrow d="M368 240 390 214" />
+      <Person x={350} y={258} turn={-50} /><Words x={318} y={296} anchor="end">{name("char_hero")} holds {name("char_dog")}</Words><Arrow d="M368 240 390 214" />
     </>
   );
 }
@@ -31,8 +31,8 @@ function Birds() {
   );
 }
 const PICTURES: Record<string, { say: string; open: string; needs: string[]; draw: (name: (id: string) => string) => ReactNode }> = {
-  event_dog: { say: "Seen from above: the dog in the doorway, the neighbour outside who wants to go in, and the hero who holds the dog.", open: "The story does not say where each one stands, so the distances mean nothing.", needs: ["char_dog", "char_neighbour_hills", "char_hero"], draw: (name) => <Door name={name} /> },
-  event_birds: { say: "Seen from the side: birds on one roof, all turned to the same window.", open: "How many birds there are is not decided.", needs: [], draw: () => <Birds /> },
+  event_dog: { say: "Seen from above: Barone in the doorway, Elvio outside who wants to go in, and Dario who holds Barone.", open: "The story does not say where each one stands, so the distances mean nothing.", needs: ["char_dog", "char_neighbour_hills", "char_hero"], draw: (name) => <Door name={name} /> },
+  event_birds: { say: "Seen from the side: birds on one roof, all turned to the same window.", open: "The story says about thirty birds. The drawing shows only a few.", needs: [], draw: () => <Birds /> },
 };
 
 /** Null when there is no picture, or when it shows somebody this viewer does not know. */

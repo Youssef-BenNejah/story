@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
-import { PAPERS } from "../papers.ts";
+import { PAPERS, PAPERS2 } from "../papers.ts";
 const open = async (page: Page, url: string, files: unknown = PAPERS) => { await page.route("**/api/papers", (r) => r.fulfill({ json: { files } })); await page.goto(url); };
 
 test("the draft shows its pages, its speakers, and clues only when I ask", async ({ page }) => {
@@ -26,6 +26,19 @@ test("the blueprint and the reader test are drawn, and a clue leads to its page"
   await page.getByRole("link", { name: "Reader test" }).click();
   await expect(page.getByText("7/10")).toBeVisible();
   await expect(page.getByText("Faster")).toBeVisible();
+});
+test("a narrator, dates, a plan without places and two tests are drawn", async ({ page }) => {
+  await open(page, "/drafts/1/draft", PAPERS2);
+  await expect(page.getByRole("group", { name: "Narrator" })).toContainText("A dry fact.");
+  await expect(page.getByText("NARRATOR", { exact: true })).toHaveCount(0);
+  await open(page, "/drafts/1/blueprint", PAPERS2);
+  await expect(page.locator(".dr-scene")).toHaveCount(2);
+  await expect(page.locator(".dr-chain")).toHaveCount(2);
+  await open(page, "/drafts/1/test", PAPERS2);
+  await expect(page.getByText("8.5/10")).toBeVisible();
+  await expect(page.getByText("Old words.")).toBeHidden();
+  await page.getByText("Older test: The first test").click();
+  await expect(page.getByText("Old words.")).toBeVisible();
 });
 test("a reader never sees or asks for a draft", async ({ page }) => {
   let asked = 0;

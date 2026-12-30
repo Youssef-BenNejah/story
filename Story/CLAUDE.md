@@ -91,6 +91,15 @@ Rules
 - Survivors learn from failures: a mistake in one arc becomes a skill or a fear in a later one.
 - When I ask for EVENTS, CHARACTER or CHAPTER PLAN, show which step each part belongs to.
 
+## NARRATOR AND CHAPTER SCRIPTS
+- The story has a narrator: an outside voice, calm, dry, fond of the people. Short sentences.
+- It explains places, customs, dates, time jumps and practical facts. At most 3 short sentences on a page.
+- It never lies, never names a feeling the picture can show, and never says that a detail is important.
+- It is silent in the strongest scenes.
+- Script format: page number, NARRATOR lines, action, dialogue with the speaker's name.
+- Each chapter: a blueprint first (scenes, who knows what, clues, real facts), then the script, then a blind reader test.
+- Every chapter needs one warm or funny moment that serves no plot, and ends on a question or a wrong note.
+
 ## WRITING RULES
 
 1. Privately list the 5 most obvious ideas, reject them, then find better ones.

@@ -1,84 +1,107 @@
-# Chapter 1: blueprint
+# Chapter 1: blueprint, version 2
 
-Status: DRAFT, 2026-12-28. The shape is approved, the details are not. **Contains story secrets.**
-Working title: "It Works Today"
+Status: approved 2026-12-29. **Contains story secrets.** Version 1 is in `chapters/old/`.
+Working title: "Ten Seconds"
 
-## 1. What this chapter must do
-- **Feeling at the end:** we love this street, and something is wrong.
-- **Question in the reader's mind:** will Dario tell Ilaria the truth? Then: what is wrong with Elvio?
-- **Dario's choice:** twice he notices something and says "tomorrow". This is his flaw, not bad luck.
-- **When:** the accident is one autumn afternoon, one year ago. Everything else is one Saturday in November, Day 0.
+## 1. The idea in three lines
+- One year ago, Dario left a repair ten seconds before the end, to save a life. Then he shouted "Finished!"
+- Today everyone on the street trusts him with their keys, and he carries the truth in his pocket.
+- The chapter is a normal, funny life. Only the last pages go wrong: Elvio, Barone and the birds.
 
-## 2. People and working names
-Names marked * are only suggestions. Each person still needs a CHARACTER job.
-
-| Person | Role in this chapter |
+## 2. The three days
+| When | What happens |
 |---|---|
-| Dario, 32 | Repairs everything, tells nobody the truth |
-| Viola, 10 | Collects signatures for the lift, leads us from door to door |
-| Ilaria, 34 | Works at the port, plans to leave |
-| Tullio Bruzzone* | Viola's father. Only in part 1, then missing |
-| Ines* and Gualtiero* Costa | The old married couple |
-| Elvio Traverso* | The missing neighbour |
-| Mayor* | Elvio's old dog |
-| Teo* | The friend, owner of the small bar. Only someone we like |
+| One year ago, a November afternoon | The accident |
+| Wednesday | Keys, Viola's inspection, Elvio and his dog, the water heater |
+| Thursday | Ilaria's port, Viola's signatures, Elvio leaves for the hills |
+| Saturday (Day 0) | Dinner, the nine o'clock call, Elvio comes home |
 
 ## 3. Scene plan
+Story steps: chapter rhythm in CAPITALS.
 
-| Part, pages | Where and when | What each person wants | What happens | Result |
-|---|---|---|---|---|
-| **1. INTRODUCE** 1-8 | Dock, one year ago, afternoon | Tullio: save his boat from the storm by moving it to a marina. Dario: finish the hose | Ines calls for help. Dario leaves with the clamp in his pocket and keeps Gualtiero alive. Tullio starts the engine and goes | After dark, Dario finds the clamp. The radio gives only noise |
-| **2. DEVELOP** 9-16 | Dario's room, workshop, Saturday morning | Dario: a quiet day. Viola: his signature | We learn his habits. He refuses to step on a customer's boat. The gulls face the wrong way | Viola tells the old couple that he will come "for free" |
-| **3.** 17-23 | The Costas' flat, late morning | Ines: hot water, and to feed him. Dario: to leave without being thanked | He empties, repairs and refills the heater. Ines calls him a hero | He leaves with two more jars, and the weight of their gratitude |
-| **4.** 24-29 | Ferry terminal, afternoon | Ilaria: control the crowd, then make a private call. Viola: signatures | A late ferry, a stuck recording, a strange remark, two train tickets | We know Ilaria's secret. Viola doesn't |
-| **5.** 30-35 | The street, late afternoon | Viola: thirty signatures by Monday, or the city closes the lift | One man refuses. The old couple argue about Elvio's debt. Teo helps. Elvio's dog won't go inside. The man changes his mind | 29 names, then 30 with the night nurse. Dario's line stays empty |
-| **6. TURN** 36-40 | Dario's room, evening | Viola: a real dinner. Ilaria: the truth about his prices | Bad pasta, one chair, one box. "You look at me like you owe me money." He begins to tell her | Viola runs in. The moment is gone |
-| **7. RESOLVE** 41-43 | The street, nine o'clock | Ilaria: her daughter home | The port voice from the window. The street answers | For one minute, everyone is happy |
-| **8. RESOLVE, wrong note** 44-48 | Elvio's door, after nine | Elvio: to hide his leg. The dog: to stop him. Dario: to be kind | Dario holds the dog. Elvio goes in. Dario almost calls a doctor | "Tomorrow." Viola writes that everyone is home |
+| Part, pages | What each person wants | What happens | Result |
+|---|---|---|---|
+| **1. INTRODUCE: ten seconds** 1-14 | Nico: save his boat from the storm. Gemma: save her husband | Osvaldo's heart stops inside the stuck lift. Only Dario has the key. He leaves the clamp undone, keeps the old man alive, comes back exhausted and shouts "Finished!" At sea, the engine stops | Dario finds the clamp. The coastguard asks about the engine. He stays silent |
+| **2. DEVELOP: the man with the keys** 15-22 | Dario: a quiet day. Viola: a signature and a friend | His room, the key board, a burning pan behind a locked door, Viola's inspection | We learn the key rule: knock three times, say your name, wait, then use the key |
+| **3. Elvio and Barone** 23-27 | Elvio: money. Viola: justice for the dog | He rents Dario's own ladder back to him, sells Sunday meat in advance, and asks for his spare key back | Dario notices three strange things and says nothing |
+| **4. Eighty litres** 28-34 | Gemma: hot water, and to thank him. Dario: not to be thanked | The heater is emptied, repaired and filled. We learn why Elvio borrowed money. At night, he covers the dog with his hunting jacket | Jars, laughter, and the word "hero" |
+| **5. The voice of the port** 35-40 | Ilaria: control the crowd, then a private call | Late ferry, stuck recording, a frightened passenger, two tickets | We know her secret. Viola doesn't |
+| **6. Carlo** 41-44 | Viola: thirty signatures by Monday | Teo's help, a refusal, Elvio leaving with his rucksack | Thirty names. Dario's line stays empty |
+| **7. TURN: one chair** 45-50 | Ilaria: the truth about his prices | Terrible pasta. "You look at me like you owe me money." He begins to tell her | Viola runs in. The moment is gone |
+| **8. RESOLVE: last boarding** 51-52 | Ilaria: her daughter home | The whole street plays the nine o'clock game | One perfect minute |
+| **9. RESOLVE, wrong note: he's home** 53-60 | Elvio: his own bed. Barone: to stop him. Dario: to be kind | Elvio is half gone. The dog blocks the door. Dario holds the dog. The birds | "Tomorrow." Viola counts everybody |
 
-**Cause chain:** the call for help > the unfinished repair > the lost boat > Dario's guilt > his low prices > Ilaria's
-question > his silence > his habit of silence > he lets Elvio in.
+**Cause chain:** the stuck lift > the open clamp > "Finished!" > the lost boat > the silence > low prices > Ilaria's question >
+silence again.
+**Second chain:** the dog's operation > Elvio's debt > illegal hunting > the meat sold in advance > a second trip > the bite > his
+own dog blocks his door.
 
-## 4. Clues planted
+## 4. Suspense plan: who knows what
+| Thread | The reader knows | The characters know | Feeling |
+|---|---|---|---|
+| The clamp | Everything, from page 13 | Only Dario | Dread, each time someone thanks him |
+| The tickets | Ilaria's plan | Not Viola | Tenderness |
+| Elvio's kitchen | The same clues as Dario | Elvio alone | Curiosity |
+| The virus | Two small signs they can laugh at | Nothing | A faint wrong note, then fear |
 
-| # | What the reader sees | What it seems to mean | What it really means | Page | Paid off |
+Rhythm: tense, warm, funny, funny, warm, noisy, tender, tense, joyful, frightening.
+**Rule for the ending:** no attack, no blood, no explanation. The most frightening thing is that a greedy man gives money back.
+
+## 5. The narrator
+- An outside voice, calm and dry, with affection for the street. It explains places, customs, dates and practical facts.
+- Its identity isn't decided. It must never lie, and never say what a character feels or that a detail is important.
+- It disappears in the strongest scenes: the sea, the confession, the dog. Silence there is part of the fear.
+
+## 6. Clues
+| # | What the reader sees | Seems to mean | Really means | Page | Payoff |
 |---|---|---|---|---|---|
-| 1 | Dario empties the heater into buckets, with the power off | A funny, wet repair | How to get drinking water when the taps are dry | 19-21 | Day 5 |
-| 2 | Ines's jars | She feeds him too much | His food reserve | 11, 22 | After the fall |
-| 3 | The recording gets stuck on the ferry | Ilaria's embarrassment | The same voice draws the hordes | 26 | Day 7 |
-| 4 | "The patients were attacking the nurses" | A tired passenger exaggerates | The virus is already abroad | 27 | Day 1 |
-| 5 | Two train tickets | Ilaria wants to leave | Dario finds them later | 28 | After Day 1 |
-| 6 | Gulls facing away from the wind | A strange, funny count | They smell the infected meat in Elvio's kitchen | 14, 33, 47 | When the kitchen is found |
-| 7 | The dog won't go inside his own home | He misses his owner | He smells the meat, then the infection | 33, 45 | Day 1 |
-| 8 | The unsigned repair paper | An old, unpaid job | Proof that the repair was never finished | 10, 38 | When Viola learns the truth |
-| 9 | The nine o'clock call | A sweet ritual | Its silence sends Dario to save Viola | 12, 42 | Day 1 |
-| 10 | Elvio refuses water, and sweats in the cold | He is tired and proud | Two signs of the infection | 45-46 | Day 3 |
-| 11 | "I counted us twice" | A happy girl | The last evening when the number is right | 48 | Day 1 |
+| 1 | "Ten seconds" | The size of his mistake | A measure that returns whenever he must choose | 5 | Whole saga |
+| 2 | Nico takes the lace out of his boot to tie the hose. Later, a boot without a lace is found | Proof that he drowned | Only proof that he lost a boot. He is alive, and he knows about the clamp | 13, 15 | His return |
+| 3 | Nobody signed the last repair paper. It starts with a V | An old job | Proof | 15, 47 | When Viola learns the truth |
+| 4 | Knock three times, say your name, wait | A polite custom | How Dario will open Ilaria's door | 18 | Day 1 |
+| 5 | The heater emptied into pots, power off first | A comic flood | Drinking water when the taps are dry | 30-31 | Day 5 |
+| 6 | Jars, with lemon from a bottle | She feeds him too much | His food reserve, safe to eat | 16, 32 | After the fall |
+| 7 | The dog sleeps outside since Tuesday | He's old and stubborn | He smells the infected meat | 24 | Day 1 |
+| 8 | Elvio wants his key back. Rosemary and bleach | A messy cook | He hides illegal boar meat | 27 | When the kitchen is opened |
+| 9 | "Beef, from the hills." "There are no cows in those hills" | Elvio cheats | It's boar | 26, 33 | Same |
+| 10 | Gulls with their tails to the wind, then crows pecking at the shutter | Viola's funny question, then hungry birds | They smell the infected meat | 21, 43, 59 | Same |
+| 11 | The stuck recording | A joke | Ilaria's voice on Day 7 | 37 | Day 7 |
+| 12 | "The hospital locked its doors from outside" | A tired traveller | The virus is already abroad | 38 | Day 1 |
+| 13 | Two train tickets | A new life | Dario will find them | 39 | After Day 1 |
+| 14 | The nine o'clock game | Joy | The silence that sends Dario out | 51 | Day 1 |
+| 16 | "Then we eat the oars!" | A joke | The boat wasn't insured, so he had to go | 4 | Open |
+| 17 | His left little finger is short | An ordinary old injury | A way to recognise him | 12 | His return |
+| 18 | "It was running" | A joke about happy beef | A lie: the sick boar stood still | 26 | When the kitchen is opened |
+| 19 | No blanket under his arm | He is exhausted | The gun is still in the hills | 54 | Open |
+| 20 | Barone once jumped between Elvio and a boar | A loyal dog | On Day 0 he stands between Elvio and the door | 33 | Page 58, and later |
+| 15 | No thirst, heat, repeated words, long stillness | Fever and shame | The signs before turning | 53-57 | Day 3 |
 
-No clue is explained in the chapter. Clue 6 stays funny until page 47.
+**False trails, with true explanations:** the street thinks Dario loves Ilaria (it's guilt). Elvio looks like a thief hiding stolen
+goods (he hides the hunting).
 
-## 5. Real facts used
-- **Heater:** power off, cold inlet closed, a hot tap opened to let air in, then the drain opened. The water can be very
-  hot. 80 litres is a common size for two people. Checked against an Italian maker's instructions and a buying guide.
-- **Engine:** a loose hose clamp before the fuel pump can let air in. An engine may run well at idle, then stop when it
-  works hard, and be difficult to restart. Checked in boating sources.
-- **Heart:** when someone collapses and doesn't breathe normally: call 112, push hard and fast in the centre of the
-  chest, about 100 to 120 times a minute, and don't stop until help arrives. The ambulance team uses a defibrillator.
-- **Tomatoes in jars:** lemon juice or citric acid makes home-preserved tomatoes safer. `[CHECK]` the exact quantity
-  before a notebook page gives one.
-- **Gulls:** standing gulls usually face the wind. `[CHECK]` with a bird source.
+## 7. Real facts used
+- **Heart:** no normal breathing: call 112, push hard and fast in the centre of the chest, 100 to 120 times a minute, until a
+  defibrillator or help arrives. Checked, UK Resuscitation Council 2025.
+- **Stuck lift:** passengers must stay inside and wait. Opening the doors is for trained people, and falling into the shaft can kill.
+  Gemma says so in the scene. A notebook page must repeat it.
+- **Engine:** a loose hose before the fuel pump lets air in. It can run well at the dock, then stop under load at sea, and is
+  difficult to restart. Checked in boating sources.
+- **Heater:** power off, cold water closed, a hot tap opened, then the drain. The water can burn. Checked in a maker's instructions.
+- **Tomatoes in jars:** bottled lemon juice, not fresh, because its acidity is constant. Checked, university extension services.
+- **Gulls:** they usually rest facing the wind, which keeps their feathers flat. Sources are popular, not scientific.
 
-## 6. New story facts proposed by this draft
-They become official only if you approve them.
-1. Ines called for help on the day of the accident, because Gualtiero's heart had stopped.
-2. Tullio left to move his boat to a safer marina, about one hour away. The storm came six hours early, while he was still at sea.
-3. Before the accident, Dario used to say "finished". He hasn't said it since.
-4. Tullio gave Viola his orange jacket that afternoon. Ilaria cut it smaller, because she thinks he is dead. Viola plans
-   to tell him that she did it herself.
-5. Elvio owes money to Gualtiero.
-6. Teo, the friend, owns the small bar.
-7. The lift is called Carlo because "he goes up, he goes down, and he never complains".
-8. The city wants to close the lift on Monday. Viola needs thirty signatures. She gets them, but Monday never comes.
+## 8. New facts proposed here (approved 2026-12-29)
+1. Osvaldo's heart stopped inside the public lift. Dario had the only key nearby.
+2. Dario shouted "Finished!" to Nico. That's why he never uses the word now.
+3. The boat was named *Viola*. Nico saw the missing clamp. A piece of the boat and one boot were found, never his body. The
+   street held a church service with a photograph. Viola waited outside.
+4. The coastguard asked if the engine was in good order. Dario didn't answer.
+5. Elvio owes Osvaldo 1,800 euros, for the operation that saved Barone. That is why he hunts and cheats.
+6. Elvio sold meat in advance, and asked for his key back on Wednesday.
+7. The city wants to close the lift on Monday. Viola collects thirty signatures.
+8. Dario ate at Nico's table every Thursday. The boat wasn't insured.
+9. Elvio was a boar hunter, until hunting was banned. Barone was hurt by a boar while protecting him.
+10. Working names: Nico Bruzzone, Gemma and Osvaldo Costa, Elvio Traverso, Barone the dog, Teo, Bruna.
 
-## 7. Blind reader test
-See `tests/01-blind-test.md`.
+## 9. Test
+See `tests/01-blind-test-v2.md`.

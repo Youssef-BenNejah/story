@@ -39,7 +39,7 @@ export function Drafts() {
             </header>
             {now.key === "draft" && <Script papers={here} codex={seen} clues={clues} />}
             {now.key === "blueprint" && <Blueprint papers={here} codex={seen} page={(p) => here.draft ? `${to("draft")}#p-${p}` : "#"} />}
-            {now.key === "test" && here.tests.map((t, i) => <ReaderTest key={i} paper={t} />)}
+            {now.key === "test" && here.tests.map((t, i) => i === 0 ? <ReaderTest key={i} paper={t} /> : <details key={i} className="dr-older"><summary>Older test: {t.title}</summary><ReaderTest paper={t} /></details>)}
           </People>
         )}
       </main>

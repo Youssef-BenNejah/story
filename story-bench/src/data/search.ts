@@ -26,7 +26,7 @@ export function searcher(docs: Doc[]) {
   const index = new MiniSearch<Doc>({ fields: ["title", "also", "text"], processTerm: (t) => plain(t) || null, searchOptions: { boost: { title: 5, also: 3 }, prefix: true, fuzzy: (t) => (t.length > 4 ? 0.2 : false), combineWith: "AND" } });
   index.addAll(docs);
   const byId = new Map(docs.map((d) => [d.id, d]));
-  // The exact name first: "the girl" is the girl, not her mother.
+  // The exact name first: "Viola" is Viola, not her mother.
   const boostDocument = (words: string) => { const q = plain(words).trim(); return (id: string) => { const d = byId.get(id)!; return [d.title, d.also].some((t) => plain(t) === q) ? 50 : 1; }; };
   return (words: string, most = 12): Hit[] => index.search(words, { boostDocument: boostDocument(words) }).slice(0, most).map((r) => {
     const d = byId.get(r.id)!;
@@ -51,5 +51,5 @@ export function commandsFor(words: string, author: boolean, who: string): Comman
   const parts = q.split(/\s+/).filter(Boolean);
   return parts.length === 0 ? list.slice(0, 5) : list.filter((c) => { const label = plain(c.label).split(/[\s,]+/); return parts.every((p) => label.some((w) => w.startsWith(p))); }).slice(0, 6);
 }
-/** "path from the friend to the girl" */
+/** "path from Teo to Viola" */
 export const pathWords = (words: string): [string, string] | null => { const m = /^(?:show )?(?:the )?(?:path |way )?from (.+?) to (.+)$/i.exec(words.trim()); return m ? [m[1]!, m[2]!] : null; };

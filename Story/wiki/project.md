@@ -89,66 +89,58 @@ My answers so far. Provisional until I say "Approved" after the last round.
 - Weakness: he notices everything, but says too little, so others learn the danger too late. Fear is only a small
   part of him. He keeps his dry humour, and stops joking when it is very serious.
 - Excellent hearing, vision and instincts. A deep, calm, wise voice.
-- Wound: while repairing the engine of the girl's father's boat, he was interrupted by a call for help and
+- Wound: while repairing the engine of the boat of Nico, Viola's father, he was interrupted by a call for help and
   went to help. Afterwards he believed the repair was finished. When the boat had already left, he
   remembered. He tried to reach it by phone and radio, too late: it was in the storm, with no signal. The
   boat never came back. He will always blame himself.
 - The boat is NOT the heart of the story. It explains his guilt, and the saga is not built on it.
 - Lines he never crosses: he never breaks his word, so he almost never promises anything. He never
   abandons someone in his care. He wants to protect the people he loves.
-- The girl: 10 years old. Her father was lost with the boat before the virus. Her mother turns, he
-  saves the girl, and guilt is why he protects her. She brings a funny, soft side, limits his freedom
+- Viola Bruzzone: 10 years old. Her father, Nico, was lost with the boat before the virus. Her mother, Ilaria, turns. Dario
+  saves Viola, and guilt is why he protects her. She brings a funny, soft side, limits his freedom
   and slowly changes his coldness.
 - Love: he finds true love later in the series, with an adult.
-- End of chapter 1: the neighbourhood birds gather silently on one roof, facing the same window. A
-  neighbour missing in the hills comes home, and his loving old dog blocks the door. The hero holds the
-  dog back, as a simple favour with a dry joke, so the neighbour can go inside.
-- The girl sees only her mother turn. Confirmed.
+- End of chapter 1: the neighbourhood birds gather on one roof, facing the same window (final version: see Chapter 1). A
+  neighbour missing in the hills, Elvio, comes home, and Barone, his loving old dog, blocks the door. Dario holds
+  Barone back, as a simple favour with a dry joke, so Elvio can go inside.
+- Viola sees only her mother turn. Confirmed.
 - Their bond: it starts as guilt, then he becomes more than a father to her and adores her. The story must
   show the moment when guilt stops being the reason.
-- The girl's father: no body was found. He may come back later (a "maybe", not decided). Readers will expect
+- Nico, Viola's father: no body was found. DECIDED 2026-12-29: he returns much later, and readers must believe he is dead until
+  then. See truth.md. Readers will expect
   it, so how, when and in what state he returns must not be the obvious version.
 
 ### Round 4: PEOPLE (closed)
-- The reader learns about the boat early, long before the girl. "For now", may change.
+- The reader learns about the boat early, long before Viola. "For now", may change.
 - Who knows about the boat: nobody. He raised the alarm, but never said that he had forgotten to finish the
   repair. His silence is his real fault.
 - His first group: neighbours who didn't choose each other. They know each other's debts, quarrels and bad
   habits, and who each walker used to be.
 - His family: a brother or sister he no longer speaks to, living in another city. The cause of the quarrel
   is not decided.
-- His true love: her group has good reasons to hate his. Two reasons together: walkers following someone in
+- Dario's true love (no name yet): her group has good reasons to hate his. Two reasons together: walkers following someone in
   his group reached her people's shelter, and his group refused to let her people in one night, out of
   fear. Some of them died outside.
-- Other love stories: an old married couple, one infected, the other hiding it from the group. "For now".
+- Other love stories: Gemma and Osvaldo Costa, an old married couple, Gemma is infected, Osvaldo hides it from the group (decided 2026-12-30).
   The others will be discussed later.
 - Human enemies, in order ("for now"): people who use living relatives as bait; then a safe, fair community
-  that sends away anyone followed by a walker who loved them; then a friend from his own group. The friend
+  that sends away anyone followed by a walker who loved them; then Teo, a friend from his own group. Teo
   is there from the beginning, changes slowly through every arc, and becomes an enemy only at the end.
-- Death: anyone can die except the hero and the girl until the final arc. Every death changes a
+- Death: anyone can die except Dario and Viola until the final arc. Every death changes a
   survivor's choices, and some important characters leave alive.
 
 ### First chapters
 - Only survival: finding shelter, a home, warmth, away from the zombies.
 
-### Chapter 1 (shape approved 2026-12-28)
-- Almost the whole chapter is normal life, about 48 pages. It opens one year earlier, with the accident.
-- Dario's home, his ordinary jobs and Ilaria's work at the port are shown in depth.
-- An ordinary repair becomes vital later: the old couple's water heater, then its full tank when the taps run dry.
-- The birds, the neighbour and the dog are only the last pages.
-
-| Part | Content | Pages |
-|---|---|---|
-| 1 | One year ago: the father, the call for help, the clamp | 1-8 |
-| 2 | Dario's home and workshop. Viola arrives with her box | 9-16 |
-| 3 | The old couple: the water heater and the jars | 17-23 |
-| 4 | Ilaria at the port | 24-29 |
-| 5 | Viola's signatures through the street | 30-35 |
-| 6 | Dinner. Ilaria: "You look at me like you owe me money" | 36-40 |
-| 7 | The nine o'clock call | 41-43 |
-| 8 | The birds, the neighbour comes home, the dog | 44-48 |
-
-Blueprint and draft: `chapters/01-blueprint.md`, `chapters/01-draft.md` (drafts, not approved yet).
+### Chapter 1 (user's decisions, 2026-12-28 and 29)
+- It opens about one year earlier, with the accident. The call for help must be strong enough to stop the repair.
+- Then a normal chapter: Dario's home, the keys, his repairs, the neighbours, funny and cute moments with Viola, Ilaria at
+  work, and Elvio, who is a bit greedy, with his dog, Barone.
+- An ordinary repair becomes vital later: Gemma and Osvaldo's water heater.
+- Only the end goes wrong: Elvio comes home half turned, Barone won't let him in, and the birds gather.
+- A narrator explains things to the reader. Rules in CLAUDE.md.
+- Approved version (2026-12-29): `chapters/01-blueprint.md` and `chapters/01-draft.md`, version 2, 60 pages.
+- The birds stay, but believable: about thirty, some pecking at the shutter because they smell the meat.
 
 ### Zombie types and turned animals
 - One rule for every type: the body becomes what it goes through. The infection keeps repairing the body, but
@@ -178,8 +170,8 @@ Blueprint and draft: `chapters/01-blueprint.md`, `chapters/01-draft.md` (drafts,
 - Role: weapons buy time. They open a path or save one person, but never solve everything.
 - Inventors: anyone can invent, with their own knowledge and the resources available in that place.
 - Explanation: important weapons are explained while they are built (problem, parts, failed tests, real use).
-  Notebook pages between chapters are a regular extra, with the girl's comments and the hero's corrections.
-- The hero has one signature weapon that he improves, then loses at an important moment. "For now".
+  Notebook pages between chapters are a regular extra, with Viola's comments and Dario's corrections.
+- Dario has one signature weapon that he improves, then loses at an important moment. "For now".
 - Human enemies: each group has its own style of weapons. Sometimes they copy his inventions.
 - Assumed until I say otherwise: guns are very rare, with few bullets, and their noise attracts hordes.
 
@@ -234,33 +226,33 @@ Blueprint and draft: `chapters/01-blueprint.md`, `chapters/01-draft.md` (drafts,
 ### Contradictions solved (these win over older lines above)
 1. Hordes always follow, but they are slow. A home can last weeks or months, never forever.
 2. "For now": the bait group uses any living person as bait. The community sends away anyone it suspects of
-   being bitten or of attracting hordes. A horde following the hero's group reached his true love's shelter.
+   being bitten or of attracting hordes. A horde following Dario's group reached his true love's shelter.
 3. The group that infects people on purpose almost always fails, because it misunderstands the hidden cause.
-4. The hero is careless with his words, his health and himself, never with a person in his care.
+4. Dario is careless with his words, his health and himself, never with a person in his care.
 5. Danger is shown directly. The deaths that matter most are shown through their consequences.
 6. Notebook pages keep real survival tips clearly separate from the story's invented rules.
 
 ### Structure of the saga (approved)
-- No single clear centre and no special goal for the hero for now. What never changes is SURVIVAL.
+- No single clear centre and no special goal for Dario for now. What never changes is SURVIVAL.
 - Little centres: each arc has its own, then another one, and another. Each one is born from the one before.
 - A mix of two methods: One Piece (one simple thing drives the story from the first chapter: here,
   surviving) and Attack on Titan (it starts as humans against monsters and ends as humans against humans).
 - Direction of the changing centre: humans against zombies (how do we stay alive?), then humans against
   humans (who deserves a place?), then humans against the truth (what have we done?).
-- Distant stories: we also follow other people, far from the hero and the girl, with their own lives, loves
+- Distant stories: we also follow other people, far from Dario and Viola, with their own lives, loves
   and enemies. Later, their roads cross.
 - Rules for distant stories: they are connected by causes before they meet (what one group does changes
   another group's life); each group holds one piece of the truth; about two thirds of the chapters stay with
-  the hero's group; never more than two distant stories at the same time; each one begins with someone the
+  Dario's group; never more than two distant stories at the same time; each one begins with someone the
   reader loves within a few pages.
 - 100 chapters may be too short for this. Decide again when the events are built.
 
 ### Arcs
-- Arc 1, CONFIRMED. Little centre: stay alive. The city falls, and he saves the girl. It leads to the next
+- Arc 1, CONFIRMED. Little centre: stay alive. The city falls, and Dario saves Viola. It leads to the next
   arc because they can't stay in the city.
 - All later arcs: not decided.
 
 ### Left open on purpose
 - Who is responsible for the virus. Why some people survive the bite. Who the hidden
-  people are and what they want. The father's return. The cause of the family quarrel. The
+  people are and what they want. How and when Nico returns. The cause of the family quarrel. The
   other love stories.

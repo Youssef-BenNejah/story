@@ -16,7 +16,7 @@ export function SavePicture({ shot, name }: { shot: () => Shot; name: string }) 
     try {
       const { drawWall } = await import("./picture.ts"), it = shot(), root = getComputedStyle(document.documentElement), pen = document.createElement("canvas").getContext("2d")!;
       const pictures = new Map<string, string>();
-      for (const c of it.cards) { const src = c.data.card.image?.src; if (src && c.data.card.life !== "missing") pictures.set(src, await pictureData(src, 500)); }
+      for (const c of it.cards) { const src = c.data.card.image?.src; if (src) pictures.set(src, await pictureData(src, 500)); }
       const fonts = (await Promise.all(FONTS.map(async ([family, url, weight]) => `@font-face{font-family:'${family}';font-weight:${weight};src:url(${await asData(await (await fetch(url)).blob())})}`))).join("");
       const { svg, w, h } = drawWall(it, { color: (c) => root.getPropertyValue(`--color-${c}`).trim(), width: (t, font) => { pen.font = font; return pen.measureText(t).width; }, pictures, fonts });
       const file = new Blob([svg], { type: "image/svg+xml" });

@@ -17,7 +17,7 @@ const Image = z.object({ src: z.string(), alt: z.string(), kind: z.enum(["portra
 
 const Base = z.object({
   id: Id,
-  label: z.string(),                          // always present, e.g. "The Hero"
+  label: z.string(),                          // always present, e.g. "Dario Ravecca"
   name: z.string().nullable(),                // real name, null until chosen
   status: Status,
   reveal: Reveal,
@@ -62,7 +62,7 @@ export const Event = Base.extend({
   order: z.number().nullable(),               // real order in the world. null = position not decided
   dateText: F,                                // "Day 12", "three weeks before", ...
   arcId: Id.nullable(), chapters: z.array(z.number().int().positive()), placeId: Id.nullable(),
-  storyLineId: Id.nullable(),                 // null = the hero's line
+  storyLineId: Id.nullable(),                 // null = Dario's line
   people: z.array(z.object({ characterId: Id, role: z.enum(["acts", "target", "witness", "affected"]), want: F })),
   action: Fact, causeIds: Ids, resultIds: Ids,
   peopleBelieve: F.default(null),             // added in phase 4: world.md says what people wrongly think at that moment

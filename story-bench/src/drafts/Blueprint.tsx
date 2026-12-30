@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { cluesOf, pictureFor, planOf, tableKind, wantsOf, type Block, type Papers, type PlanClue, type PlanPart, type Section } from "../data/drafts.ts";
+import { cluesOf, dogsIn, openingOf, pictureFor, planOf, tableKind, wantsOf, type Block, type Papers, type PlanClue, type PlanPart, type Section } from "../data/drafts.ts";
 import type { Codex } from "../data/schema.ts";
 import { Face, PHASE, Plain, Strip, Words } from "./bits.tsx";
 
@@ -17,7 +17,7 @@ export function Blueprint({ papers, codex, page }: Props) {
 }
 
 function Part({ section: s, plan, clues, papers, codex, page }: Props & { section: Section; plan: PlanPart[]; clues: PlanClue[] }) {
-  const proposed = /proposed/i.test(s.title);
+  const proposed = /proposed/i.test(s.title) && !/approved/i.test(s.title);
   return (
     <section className="dr-section" data-proposed={proposed || undefined}>
       <h3 className="sign">{s.title}</h3>
@@ -37,18 +37,19 @@ function Any({ block: b }: { block: Block }) {
 }
 
 function Scenes({ plan, papers, codex, page }: { plan: PlanPart[] } & Props) {
+  const dogs = dogsIn(papers.blueprint);
   return (
     <ol className="dr-scenes">{plan.map((p) => {
-      const title = papers.draft?.parts.find((x) => x.number === p.number)?.title, picture = pictureFor(`${p.where} ${title ?? ""}`, codex.places.filter((x) => !x.sample)), wants = wantsOf(p.wants);
+      const part = papers.draft?.parts.find((x) => x.number === p.number), title = part?.title || p.title, opening = openingOf(part), where = p.where || opening.when, picture = pictureFor(`${p.where || opening.sees} ${title ?? ""}`, codex.places.filter((x) => !x.sample)), wants = wantsOf(p.wants);
       return (
         <li key={p.number} className="sheet dr-scene" data-phase={p.phase ?? undefined}>
           <header>
             {picture && <img src={`/api/images/${picture.src}`} alt={picture.alt} loading="lazy" />}
             <span className="dr-number" aria-hidden="true">{p.number}</span>
-            <div><h4>{title || `Part ${p.number}`}</h4><p>{p.phase && <b>{PHASE[p.phase]}{p.says?.includes(",") ? `,${p.says.split(",").slice(1).join(",")}` : ""}. </b>}<Link to={page(p.from)}>Pages {p.from} to {p.to}</Link></p><p>{p.where}</p></div>
+            <div><h4>{title || `Part ${p.number}`}</h4><p>{p.phase && <b>{PHASE[p.phase]}{p.says?.includes(",") ? `,${p.says.split(",").slice(1).join(",")}` : ""}. </b>}<Link to={page(p.from)}>Pages {p.from} to {p.to}</Link></p>{where && <p>{where}</p>}</div>
           </header>
           <div className="dr-scene-body">
-            <div><h5>What they want</h5>{wants ? <ul className="dr-wants">{wants.map((w) => <li key={w.who}><Face who={w.who} /><p><strong>{w.who}</strong> {w.want}</p></li>)}</ul> : <p><Words text={p.wants} /></p>}</div>
+            <div><h5>What they want</h5>{wants ? <ul className="dr-wants">{wants.map((w) => <li key={w.who}><Face who={w.who} dog={dogs.has(w.who) || undefined} /><p><strong>{w.who}</strong> {w.want}</p></li>)}</ul> : <p><Words text={p.wants} /></p>}</div>
             <div><h5>What happens</h5><p><Words text={p.happens} /></p></div>
             <div className="dr-result"><h5>Result</h5><p><Words text={p.result} /></p></div>
           </div>

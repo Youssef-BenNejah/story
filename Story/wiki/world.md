@@ -28,12 +28,14 @@ One steep, stepped street.
 
 | Place | Use before | Use after |
 |---|---|---|
-| Small dock | The hero's workshop | Tools, fuel, batteries |
+| Small dock | Dario's workshop | Tools, fuel, batteries |
 | The steps | Everyone complains about them | Zombies fall on them |
 | Rooftops | Laundry, gossip, gulls | The only safe road |
 | Public lift | Meeting place | A dead metal box |
 
-Custom: every home leaves a spare key with a neighbour. After the fall, those keys decide who can open
+Lift: old, with a yellow door. The city wants to close it on Monday, the day after Day 1.
+
+Custom: every home leaves a spare key with a neighbour. Since the accident, almost everyone has chosen Dario. After the fall, those keys decide who can open
 which door.
 
 ## Zombie rules (classic type, the only type in arc 1)
@@ -71,7 +73,8 @@ What people believe about bites
 
 - Ilaria, Viola's mother: bitten on the arm on Day 1 in the morning while helping someone, turns that evening behind
   the closed glass door of her kitchen. Who bit her: decide in EVENTS. Full day: characters.md.
-- The old married couple: a leg bite, so they can hide it for one or two nights.
+- Gemma and Osvaldo Costa, the old married couple: Gemma is bitten on the leg on Day 1, they hide it, and she turns on Day 3
+  before the power fails. Full plan: characters.md.
 
 ## The fall: one week
 
@@ -79,7 +82,7 @@ What people believe about bites
 |---|---|---|
 | 3 weeks before | Strange, sick boars | Swine fever again |
 | 1 week before | Violent patients abroad, on the news | Drugs, or exaggeration |
-| Day 0 | The missing neighbour comes home | A happy ending |
+| Day 0 | Elvio, the missing neighbour, comes home | A happy ending |
 | Day 1 | Attacks, full hospitals, blocked tunnels | "Stay at home" |
 | Day 3, afternoon | The power fails. Phones still work for a few hours | The army will come |
 | Day 3, night | Phones die: the antenna batteries are empty. Last calls | It will be repaired tomorrow |
@@ -87,7 +90,7 @@ What people believe about bites
 | Day 5 | Taps run dry | Nobody is coming |
 | Day 7 | A stranded ferry's alarm draws hordes to the port | They must leave |
 
-Decided: seven days is enough. Part of the chapters is filled with ordinary moments, such as the hero doing
+Decided: seven days is enough. Part of the chapters is filled with ordinary moments, such as Dario doing
 his work, so the reader knows the street and its people.
 
 How real this is (checked 2026-12-27)
@@ -105,7 +108,7 @@ How real this is (checked 2026-12-27)
 ## The storms (approved)
 
 - Two very strong storms hit during the week, with a few calm hours between them.
-- In the calm hours, some neighbours find a boat and want to leave immediately. The hero checks it: weak engine,
+- In the calm hours, some neighbours find a boat and want to leave immediately. Dario checks it: weak engine,
   too many people, and the second storm is coming. He warns them not to go, and keeps Viola on land to protect
   her. Staying is the safer choice.
 - Some don't believe him. They know he hasn't been on a boat since the accident, and think he is only afraid.
@@ -130,20 +133,29 @@ checks the escape boat from the dock, without stepping on it, which is why some 
 
 ## SECRET: the birds in chapter 1
 
-The missing neighbour hunted illegally. Meat from an infected boar is hanging in his kitchen. The birds smell
-it and gather facing his window, before anyone understands.
+Elvio Traverso hunted illegally. Meat from an infected boar is hanging in his kitchen. The birds smell
+it. During the week a few gulls stand facing his window. On Day 0 about thirty gulls and crows gather, and some peck at
+his shutter (made more natural, 2026-12-29).
 
-How the neighbour was infected (approved):
-1. He kills a sick young boar, hangs the meat at home and tells nobody, because the hunt was illegal.
-2. He goes back to the hills for a second boar. The young boar's mother, infected too, attacks him in revenge
-   and bites his leg.
-3. He walks home a day later (Day 0), already ill. He hides the bite because it would expose his hunting.
+How Elvio was infected (approved, updated 2026-12-29):
+
+| When | What happens |
+|---|---|
+| Monday night | A young boar stands still, drooling, and doesn't run. Elvio knows it is sick. He shoots it and takes the meat |
+| Tuesday | The meat hangs in his kitchen. Barone refuses to go inside |
+| Thursday | He leaves again. He has sold eleven meals and has four |
+| Friday | He finds the mother, standing where her young one fell. He aims and can't miss. He lowers the gun, because of his father's rule. She bites his left leg, then goes back to the same place |
+| Saturday night (Day 0) | He comes home, already ill, without his rucksack or his gun. He hides the bite because it would expose his hunting |
+
+A loaded gun now lies in the hills. Who finds it: open.
+Telling the hunt: later, through what people find (the gun, the tracks, the place where she stood). Never in chapter 1.
 
 The mother boar (approved): infected but not turned yet when she bites him. She is feverish and confused, but
 still a mother. A fully turned boar would attack anyone.
 
-Why he hunts illegally (approved): he sells the meat because he owes money to someone on the street. Who, how
-much and why: to decide in the CHARACTER job.
+Why Elvio hunts illegally (approved 2026-12-29): he owes Osvaldo 1,800 euros for the
+operation that saved Barone, his dog. He sold the meat to eleven families in advance, but had enough for only four, so he went
+back for a second boar.
 
 Telling rule (approved): no character ever says the word "revenge" about the mother boar. The reader puts the
 pieces together alone.

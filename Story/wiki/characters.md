@@ -1,11 +1,12 @@
 # Characters
 
-Personality, past, relationships and change. Physical descriptions: `dario.md`, `viola.md`, `ilaria.md`.
+Personality, past, relationships and change. Physical descriptions: `dario.md`, `viola.md`, `ilaria.md`,
+`nico.md`, `elvio.md`, `barone.md`, `gemma.md`, `osvaldo.md`.
 Contains story secrets.
 
 ---
 
-# DARIO RAVECCA (hero): approved 2026-12-27
+# DARIO RAVECCA: approved 2026-12-27
 
 ## 1. Identity
 - Age: about 32.
@@ -20,30 +21,34 @@ Contains story secrets.
 - He opens the workshop early, drinks bad coffee and listens to the sea forecast.
 - He repairs engines, but also heaters, locks and scooters for the whole street.
 - He works only from the dock, never on a boat. When customers ask why, he changes the subject.
-- Neighbours leave him their spare keys. They find him cold, but trust him completely.
+- Neighbours leave him their spare keys. They find him cold, but trust him completely. His rule: knock three times, say your
+  name, wait, then use the key.
+- He never takes the lift. On the dock, he always stops one stone before the edge.
 
 ## 3. The wound (SECRET: nobody knows step 7)
-1. He was repairing the engine of the girl's father's boat. The new clamp was in his pocket.
-2. Someone called for help. He left the repair and went. Who called: not decided.
-3. Afterwards, he believed the repair was finished.
-4. The father took the boat out.
+1. One year before the story, he was repairing the engine of the *Viola*, Nico's boat. One clamp was missing: ten seconds of work.
+2. Gemma called for help. Osvaldo's heart had stopped inside the stuck public lift, and only Dario had the key. He put the
+   clamp in his pocket, ran, and kept Osvaldo alive for about twenty minutes.
+3. He came back exhausted, sure that the repair was done. Nico asked, "Is she finished?" He shouted, "Finished! Go!"
+4. Nico took the boat out to save it from the storm. He has never used the word "finished" since.
 5. Dario found the clamp in his pocket and remembered.
 6. He tried the phone and radio, too late: the boat was in the storm, with no signal.
-7. He raised the alarm, but never told anyone that the repair wasn't finished.
+7. He raised the alarm. The coastguard asked if the engine was in good order. He didn't answer, and has never told anyone
+   that the repair wasn't finished.
 
 Helping someone was not his fault. His silence was.
 
 ## 4. Inside him
 | | |
 |---|---|
-| Want | First: a quiet life. Then: keep the girl alive |
+| Want | First: a quiet life. Then: keep Viola alive |
 | What drives him | Responsibility. If someone is in his care, he stays |
 | Flaw | He notices everything, but says too little |
 | Secret | He never told the truth about the unfinished repair |
 | False belief | "If I carry it alone, nobody else gets hurt" |
 | Contradiction | He hears every small sound, but hides the one thing people need to hear |
 | Need | To speak the truth before it's too late |
-| Fear | A small part of him: losing the girl's trust |
+| Fear | A small part of him: losing Viola's trust |
 
 Lines he never crosses
 - He never breaks his word, so he almost never gives it.
@@ -62,14 +67,14 @@ Lines he never crosses
 - He isn't a trained fighter. He wins by preparing, not by strength.
 - He warns people too late, or explains too little.
 - He ignores his own injuries.
-- Funny side: he cooks badly, can't comfort a crying child, and is terrible at drawing. The girl never lets him
+- Funny side: he cooks badly, can't comfort a crying child, and is terrible at drawing. Viola never lets him
   forget it.
 
 ## 7. Voice
 Deep, slow and calm. Few words, but people remember them. His wisdom comes from the sea and machines.
 - Wise: "The sea doesn't hate you. It just doesn't know you're there."
 - In danger: "Listen. Too many people live here for it to be this quiet."
-- To the girl: "Anyone can run. Learn to stop."
+- To Viola: "Anyone can run. Learn to stop."
 - Dry humour: "The engine's fine. It's the captain that needs replacing."
 - Asked to promise: "I don't promise. I check."
 - When it's very serious: "Shoes. Coat. Now."
@@ -78,10 +83,10 @@ Rule: one strong line for an important moment, never in every sentence.
 
 ## 8. What he knows
 - Knows: the truth about the repair, and the debts, quarrels and habits of the street.
-- Suspects: that the missing neighbour is lying about his limp.
-- Doesn't know: that it's a bite, that the meat is infected, that a few people survive a bite, or whether the
-  girl's father is alive.
-- Learns on Day 3, like everyone: bitten people turn. He then remembers the neighbour's limp and "I fell."
+- Suspects: that Elvio is lying about his limp.
+- Doesn't know: that it's a bite, that the meat is infected, that a few people survive a bite, or whether
+  Nico is alive.
+- Learns on Day 3, like everyone: bitten people turn. He then remembers Elvio's limp and "I fell."
 - Wrongly believes, like everyone: every bitten person turns, with no exception.
 
 ## 9. Relationships
@@ -89,12 +94,12 @@ Rule: one strong line for an important moment, never in every sentence.
   avoids, and makes him laugh again.
 - Ilaria, Viola's mother: she trusts him with her spare key. He repairs things for her and charges very little. Her thanks
   hurt him.
-- Her father: lost at sea, body never found.
-- The missing neighbour: Dario sees the limp, the sweat and the dog's behaviour. The man says, "I fell." Dario
-  holds the dog, makes a dry joke, lets him in and warns nobody.
+- Nico, Viola's father: lost at sea, body never found.
+- Elvio: Dario sees the limp, the sweat and Barone's behaviour. Elvio says, "I fell." Dario
+  holds Barone, makes a dry joke, lets him in and warns nobody.
 - The neighbours: they call him first when something breaks.
 - His brother or sister: lives in another city, no contact. The cause is open.
-- Still to create: the friend who becomes an enemy, and the woman he will love.
+- Still to create: the woman he will love. Teo needs a full sheet.
 
 ## 10. Story circle in arc 1
 | Step | What happens |
@@ -123,7 +128,7 @@ with him.
 
 ---
 
-# VIOLA BRUZZONE (the girl): approved 2026-12-28
+# VIOLA BRUZZONE: approved 2026-12-28
 
 ## 1. Identity
 - Age: 10, "ten and three quarters".
@@ -135,11 +140,11 @@ with him.
 - In one line: Dario never promises anything. Viola promises everything, even for him.
 
 ## 2. Her life before the virus
-- Her big project: giving the public lift an official name, Carlo. She collects signatures from the whole street.
+- Her big project: giving the public lift an official name, Carlo. She needs thirty signatures before Monday, or the city closes it. She gets thirty-one.
   Only Dario refuses: "I don't sign for lifts."
 - After school she visits his workshop "to check the engines". He says he's busy. She sits down anyway.
 - She tells neighbours, "Dario will repair it for free!" He finds out later.
-- She secretly feeds the missing neighbour's old dog.
+- She secretly feeds Barone, Elvio's old dog.
 
 ## 3. Her notebook
 Her father wrote a logbook on his boat. She copies him, so he won't have missed anything when he comes back.
@@ -196,7 +201,10 @@ for the reader.
 - Dario: she loves him from the beginning, like family, and calls him her best friend. He avoids her out of guilt, and
   she thinks he's shy. "That was his happy quiet. The other one is different."
 - Her mother: warm, tired, always saying "it's nothing". See ILARIA PARODI.
-- Her father: her hero, more perfect in every story she tells. Lost at sea, body never found.
+- Nico, her father: her hero, more perfect in every story she tells. A piece of his boat and one boot were found, never
+  his body. She didn't enter the church service. She waited outside, in case he was late.
+- His jacket: he gave it to her that day, and she had to give it back at dinner. Ilaria cut it smaller. Viola plans to say
+  that she did it herself.
 - The neighbours: they say she's tiring, and miss her after one quiet morning.
 - Hand signs: she and Dario invent them to stay silent. She creates too many, including one for "your cooking is bad".
 - Main conflict with Dario: she tells someone, "We'll come back for you." He would never have said it. Now he must
@@ -265,7 +273,7 @@ Quick and ironic. When she's nervous, she uses her port voice.
 ## 5. Relationships
 - Viola: complete love, and small daily wars about bedtime, soup and shoes. Ilaria believes her husband is dead.
   Viola doesn't.
-- Her husband: she loved him, and is still angry that he went out that day.
+- Nico, her husband: she loved him and remembers him with love.
 - Dario: she notices that he charges too little. The street thinks he's in love with her.
 - Day 0: she tells him, "You look at me like you owe me money." He almost tells her the truth. Then Viola runs in with
   her signatures for Carlo, and the moment is gone. He will never have another chance.
@@ -300,3 +308,297 @@ daughter's life, and she never knows it.
 ## 9. After her death
 - Day 7: her recorded voice plays on the stranded ferry. See `world.md`.
 - Dario finds the two tickets. What he does with them: open.
+
+---
+
+# NICOLÒ "NICO" BRUZZONE (Viola's father): approved 2026-12-29
+
+**What everyone believes: he died at sea one year ago. What is true: see `truth.md`.**
+
+## 1. Identity
+- Age: 38 on the day of the accident, 39 now. Everyone calls him Nico.
+- Name: Saint Nicholas is the protector of sailors. Nobody ever explains it.
+- Job: takes tourists along the coast in summer, carries small deliveries in winter, on his boat, the *Viola*.
+- Look: very big, reddish-brown beard, Viola's freckles, the tip of his left little finger missing. Full description:
+  `nico.md`.
+- Personality: loud, generous, warm, funny, bad with money.
+- Habit: he whistles the same three notes when he comes home.
+- In one line: he tells the truth while laughing, so nobody believes him.
+
+## 2. His life before
+- He bought the boat old and broken. Dario repaired it with him for a whole winter, and they became best friends.
+- He named it after Viola and let her write in his logbook.
+- He gives free trips to people who can't pay, then has no money for fuel.
+- Every Thursday, Dario ate dinner at their table.
+- Funny faults the street remembers: unpaid drinks, terrible singing, four tourists forgotten on a beach.
+
+## 3. Inside him
+| | |
+|---|---|
+| Want | To give his family a good life with his boat |
+| Fear | To be the reason they become poor |
+| Secret | The boat wasn't insured. He told Ilaria only as a joke: "If she sinks, we eat the oars!" She laughed and didn't understand |
+| False belief | "If they're laughing, they're not worried" |
+| Contradiction | He makes everyone feel safe, but takes his own risks alone |
+| Flaw | He'd rather joke than ask for help |
+| Need | To let people worry about him |
+
+He had to save the boat that day because it wasn't insured. The accident isn't only Dario's fault, but Dario doesn't know.
+
+## 4. Voice
+Loud, quick and playful.
+- Funny: "I'm not late. The sea is early."
+- Loving: "Write it in the book. Then it's the law."
+- To Dario: "Eat double. You look like an oar."
+- Serious, hidden in a joke: "If she sinks, we eat the oars!"
+
+## 5. Relationships
+- Viola: his whole world. She copies his logbook, his jokes and his promises.
+- Ilaria: they met when she kept a ferry waiting for him because he made her laugh. She remembers him with love, and still
+  sleeps on her own side of the bed. No scene of anger against him (decided).
+- Dario: his best friend. The accident was a Thursday, so Viola brought Dario her father's plate that night. Dario has never
+  gone back to that table.
+- The street: he owes everyone a drink, and everyone owes him a favour.
+
+## 6. What he knows
+- Knows: the clamp was missing, and Osvaldo survived.
+- Doesn't know: that Dario never told anyone, that Ilaria plans to leave, that Viola still writes to him.
+
+## 7. His last day
+| Step | What happens |
+|---|---|
+| Comfort | The dock, Viola, her bad spelling |
+| Desire | To save the boat and be home for dinner |
+| Enters the unknown | The storm comes early, and the engine stops |
+| Adapts | He ties the hose with his bootlace |
+| Finds what he wanted | He survives. Hidden from the reader |
+| Pays a price | He misses a year of his daughter's life |
+| Returns, is changed | Open: TRUTH job |
+
+The choice that proves him: in November, he gives Viola his jacket because she looks cold, then goes out to sea in a jumper.
+
+## 8. How he changes
+He leaves as a man who jokes about everything. He comes back as a man who no longer does. Viola notices it first.
+
+---
+
+# ELVIO TRAVERSO (the hunter): approved 2026-12-29
+
+**Contains secrets.** In one line: the best boar hunter in the hills breaks his first rule for money, and dies because he keeps
+the second.
+
+## 1. Identity
+- Age: 55. Home: the brown door at the top of Salita dell'Ancora, alone with Barone.
+- Job: boar hunter, like his father. In 2022 swine fever arrived and hunting was banned, so he lost his living. The authorised
+  teams refused him: he argues with everyone and won't follow orders.
+- Now: he sells and rents anything he can: ladders, parking, photos of Barone. That is where the greed comes from.
+- Look: thin, large ears, thin grey moustache, always dressed as a hunter: old green hat with a blue feather, brown hunting jacket,
+  a boar's tooth on a cord. Full description: `elvio.md`.
+- Personality: quick, sly, funny, proud, secretly tender.
+
+## 2. His two rules, from his father
+1. Never sell a sick animal.
+2. Never shoot a mother in front of her young.
+
+## 3. The debt
+Last winter, on an illegal hunt, a boar charged Elvio. Barone jumped between them. Elvio borrowed 1,800 euros from Osvaldo for
+the operation. On Day 0, the same dog stands between Elvio and his own door.
+
+## 4. Inside him
+| | |
+|---|---|
+| Want | To pay Osvaldo back, every cent |
+| Fear | To be useless, and pitied |
+| Secret 1 | He hunts illegally, and hides a bite |
+| Secret 2 | The young boar was sick, and he knew it. He broke rule 1 |
+| False belief | "A hunter always knows what's behind him" |
+| Contradiction | He charges for a shadow, but gives his dog the half with the ham |
+| Flaw | He'd rather lie than ask for help |
+| Need | To accept that Osvaldo lent the money out of friendship |
+
+## 5. Voice
+Fast in the street, where everything is a negotiation. Slow and quiet about animals.
+- Funny: "Two people, two euros. He has to look at both of you."
+- Proud: "I don't miss. I let them go."
+- As a hunter: "When the birds stop, you stop."
+- Ill: "I was going home."
+
+## 6. Strengths and limits
+| Strengths | Limits |
+|---|---|
+| Reads tracks, wind and animals | Can't read people |
+| Moves without a sound | Older and slower than he admits |
+| Walks a day with a bitten leg | Never asks for help |
+
+## 7. Relationships
+- Barone: the only one he never charges. He covers him with his own hunting jacket at night.
+- Osvaldo: he avoids the kindest man on the street, because he owes him.
+- Viola: his best rival. She sends him invoices.
+- Dario: he likes him because he never asks questions. That silence helps to kill him.
+
+## 8. What he knows
+- Knows: the bite, the sick boar, and that the meat is bad.
+- Doesn't know: that he will turn. He thinks he has an infected wound.
+
+## 9. Story circle in arc 1
+| Step | What happens |
+|---|---|
+| Comfort | Small cheats, his dog, the step in the sun |
+| Desire | To pay his debt |
+| Enters the unknown | He sells a sick animal |
+| Adapts | Lies, bleach, rosemary, a padlock |
+| Finds what he wanted | The money, and a second boar in front of his gun |
+| Pays a price | The bite |
+| Returns | His own dog doesn't want him |
+| Is changed | For the first time, he gives money back |
+
+The choice that proves him: he lowers the gun. It's the best thing he does, and it kills him. The hunt itself: `world.md`.
+
+---
+
+# BARONE (Elvio's dog): approved 2026-12-29
+
+In one line: the only one on the street who understands the danger, and the only one who can't explain it.
+
+## 1. Identity
+- Age: 13. A mix, mostly Maremma hound. Once the best boar dog in the hills. Now he sleeps across the steps.
+- Name: the street calls him Barone, because he does nothing all day and everybody has to walk around him. His first name was
+  Lampo, "lightning". Only Elvio uses it, when he thinks nobody can hear.
+- Look: thin, dark grey, white muzzle, a piece missing from his left ear, a bell that no longer rings. Full description: `barone.md`.
+
+## 2. Inside him
+| | |
+|---|---|
+| Want | Elvio, a warm stone, ham |
+| Fear | Being left behind now that he can't follow |
+| Strength | His nose. He smells the infection before anyone sees it |
+| Limits | Old, slow, hears badly, and nobody understands his warnings |
+| Contradiction | The laziest dog in Genoa, until someone he loves is in danger |
+
+Rule: he isn't magic. He notices the illness only from close, and can't tell a bite from another serious illness. He can be wrong.
+
+## 3. How he "speaks"
+| Sign | Meaning |
+|---|---|
+| One ear up | "I heard you. I'm not moving" |
+| A long breath | "Tourists" |
+| Chin on someone's foot | "You're mine" |
+| He gets up and walks away | Something smells wrong |
+| He stands across a door | Danger. Don't go in |
+
+## 4. Relationships
+- Elvio: he hunted beside him for eleven years. Last winter he jumped between him and a boar, and has a long scar on his belly.
+- Viola: she feeds him, and tells him things she tells nobody else.
+- Dario: he trusts him. On Day 0 he only pushes against his arm, and doesn't bite. Dario will remember that push.
+- Teo: the smell of ham.
+
+## 5. What he knows
+- Smells the sick meat (he has slept outside since it came into the kitchen), then the bite.
+- Doesn't understand why the man he loves smells like that.
+
+## 6. Story circle in arc 1
+| Step | What happens |
+|---|---|
+| Comfort | The sun, the steps, ham |
+| Desire | To stay near Elvio |
+| Enters the unknown | The bad smell in the kitchen |
+| Adapts | He sleeps outside |
+| Finds what he wanted | Elvio comes home |
+| Pays a price | He must stop the person he loves most |
+| Returns | To a step without his master |
+| Is changed | He chooses new people to guard: Viola and Dario |
+
+The choice that proves him: he shows his teeth to Elvio, but never bites him.
+
+## 7. Ideas for the EVENTS job (not decided)
+- Day 1: he refuses to go near Ilaria's bandaged arm. Viola tells him off. On Day 3 she understands that he had told her.
+- He sits in front of the old couple's door, and nobody knows why.
+- After Day 3 he becomes the group's first alarm. Once, he is wrong, and the group pays for believing him.
+
+---
+
+# GEMMA COSTA and OSVALDO COSTA: approved 2026-12-30
+
+**Contains secrets.** In one line: they argue all day, because silence would mean that one of them is gone.
+
+## 1. Identity
+| | Gemma, 76 | Osvaldo, 80 |
+|---|---|---|
+| Old job | Cook in the port canteen: 300 meals a day for 35 years | Operator of the yellow lift for 30 years, until it became automatic |
+| Personality | Bossy, warm, never sits down | Dramatic, stubborn, soft-hearted |
+| Habit | Writes the date on every jar, about sixty jars a year | Reads bad news aloud, turns off his hearing aid to win arguments |
+| Look | `gemma.md` | `osvaldo.md` |
+
+- Married for 54 years. One daughter, Marta, in Trieste. She calls every Sunday.
+- The lift key was Osvaldo's. He gave it to Dario when his knees got bad, so he was saved with his own key.
+
+## 2. Inside them
+| | Gemma | Osvaldo |
+|---|---|---|
+| Want | Everybody fed | One more ordinary day with her |
+| Fear | An empty chair at her table | Being the one who stays |
+| False belief | "If they're eating, they're all right" | "I'll go first. That's the arrangement" |
+| Contradiction | Sees that everyone else is thin or tired, and hides her own pain | Reads out every disaster, but can't say the one in his own home |
+| Flaw | She decides for everybody | He hides problems until they grow |
+
+## 3. Their funny secret
+The 1,800 euros he lent Elvio was the money for their new water heater. He never told her, so he complains loudly about the old one
+to look innocent. She has known since the first week: "You're eighty. Do I change you?" protects him. Because of that loan the old
+heater, with its 80 litres, is still there when the taps run dry.
+
+## 4. Voices
+Gemma: short orders. Love sounds like a complaint.
+- "You're thin."
+- "Sit. Cry after the soup."
+- "I hear myself. It's company."
+
+Osvaldo: loud, like a newspaper.
+- "Listen to this. Terrible. Listen."
+- "Thirty years I took this street up. Nobody ever said thank you to the lift."
+- "I'm not deaf. I'm on strike."
+
+## 5. Relationships
+- Dario: she calls him a hero, and each time it hurts him. They don't know that saving Osvaldo cost Nico's boat.
+- Viola: she eats there after school. Osvaldo taught her how the lift works.
+- Elvio: Osvaldo sees him as a friend and told him to pay when he can. Elvio sees only the debt.
+
+## 6. Gemma is bitten (approved)
+| When | What happens |
+|---|---|
+| Day 1 | She is bitten on the left calf. She shows only Osvaldo |
+| Day 2 | They hide it. Some bitten people still seem fine, so his hope is honest |
+| Day 3, before the power fails | She turns, never more than 48 hours after the bite |
+| Day 3, night | Marta calls, just before the phones die. He says, "Your mother's asleep" |
+
+- Why her: everyone watches Osvaldo's weak heart. Nobody watches the strong one.
+- Clues to plant in later chapters: he stops reading bad news aloud; she stops drinking and tasting her food; she sits down; Barone sits
+  in front of their door.
+- Who bites her: decide in EVENTS.
+- No big farewell. Their last conversation is an argument about soup (suggested).
+
+## 7. Story circles in arc 1
+| Step | Gemma | Osvaldo |
+|---|---|---|
+| Comfort | Her kitchen | His newspaper |
+| Desire | To feed the whole street | To keep her |
+| Enters the unknown | The bite | The secret |
+| Adapts | Cooks for everyone, sitting down | Goes silent |
+| Finds what they wanted | Everyone at one table | One more day |
+| Pays a price | She can't eat with them | He put the group in danger |
+| Returns | To her kitchen, to label the last jars | To a table with an empty chair |
+| Is changed | She lets others look after her | He invents good news for Viola |
+
+- Gemma's proving choice: she tells Dario herself, and asks him to lock her door with their spare key.
+- Osvaldo's proving choice: he stays alive, although he always planned to go first.
+
+---
+
+# OTHER PEOPLE IN CHAPTER 1: short notes, approved 2026-12-29
+
+Not full sheets. Each one still needs a CHARACTER job.
+
+## Teo
+- About 40, owns the small bar. Generous, notices the people nobody asks about. For now, only someone we like.
+
+## Bruna
+- Large, loud, quick to panic, quick to laugh. Her rabbit burned behind a locked door.

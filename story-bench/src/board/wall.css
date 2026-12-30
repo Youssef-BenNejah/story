@@ -22,7 +22,7 @@
   .print svg, .print img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; }
   .print path { fill: var(--color-hull); }
   .life { position: absolute; left: 0; bottom: 0; padding: 0 0.5rem; background: var(--color-hull-deep); color: var(--color-sail); font: 700 1.8rem/1.3 var(--font-title); }
-  /* Missing: an empty frame. Turned: a dark print. Dead: grey, one corner cut. */
+  /* Missing: a dashed frame, empty when there is no picture. Turned: a dark print. Dead: grey, one corner cut. */
   .photo[data-life="missing"] .print { background: none; border: 3px dashed var(--color-ink-soft); }
   .photo[data-life="missing"] .print svg { display: none; }
   .photo[data-life="turned"] .print { background: var(--color-ink); }

@@ -1,6 +1,6 @@
-# Chapter 1: "It Works Today"
+# Chapter 1: "Ten Seconds"
 
-First draft, 2026-12-28. Not approved.
+Version 2. Approved 2026-12-29.
 
 ---
 
@@ -8,293 +8,531 @@ First draft, 2026-12-28. Not approved.
 
 **Page 1**
 
-A small dock in Genoa, under a steep street of stone steps. A bright afternoon. Three gulls stand on a wall.
+A steep street of stone steps falls towards the sea. Laundry, shutters, a small public lift with a yellow door. At the bottom, a dock.
 
-A small white boat with a blue stripe. Two legs in work trousers stick out of the engine hatch.
+NARRATOR: Salita dell'Ancora, Genoa. Two hundred and twelve steps.
 
-VIOLA (nine, sitting on a rope, a big book open on her knees): How do you spell "disaster"?
+NARRATOR: People here count them once. After that, they complain about them for the rest of their lives.
 
-DARIO (from inside the engine): Why?
-
-VIOLA: I'm describing you.
+NARRATOR: This is a Thursday in November. One year before the rest of this story.
 
 **Page 2**
 
-TULLIO BRUZZONE, a big man with a loud laugh and an orange sailing jacket, reads over her shoulder.
+The dock. A white boat with a blue stripe. On its side, a painted name: VIOLA.
 
-TULLIO: That's my logbook. It's for wind, fuel and position.
+Two legs in work trousers stick out of the engine hatch. Next to them sits a girl of nine, with a big book open on her knees.
 
-VIOLA: I put the wind, Papa. Look. "Wind: yes."
+VIOLA: How do you spell "disaster"?
 
-TULLIO: ...That's better than mine.
+DARIO (inside the engine): Why?
 
-Dario comes out of the hatch, black oil up to his elbows. He almost smiles. It's a younger smile than the one we will know.
+VIOLA: I'm describing you.
 
 **Page 3**
 
-TULLIO: The storm arrives at midnight. If she stays here, the waves will break her against that wall. The marina's one hour away. I'll be there by six, and home for dinner.
+NICO BRUZZONE reads over her shoulder. A big man, a big laugh, an orange sailing jacket.
 
-VIOLA: Promise?
+NICO: That's my logbook. It's for wind, fuel and position.
 
-TULLIO: Write it in the book. Then it's the law.
+VIOLA: I put the wind, Papa. Look. "Wind: yes."
 
-DARIO: New hose is on. One clamp, and she's finished.
+NICO: ...That's better than mine.
 
-He takes a small steel clamp out of a box and shows it between two fingers.
+A radio crackles on the dock.
 
-TULLIO: You always say "finished" like a priest.
+RADIO: ...storm warning, Ligurian Sea, from twenty hundred hours...
 
-He slips some banknotes into the toolbox. Dario sees it.
-
-DARIO: That's double.
-
-TULLIO: Then eat double. You look like an oar.
-
-Viola writes that down.
+NARRATOR: When a storm comes from the south, this dock has no protection. Boats that stay here get broken against the wall.
 
 **Page 4**
 
-A scream from the steps.
+DARIO comes out of the hatch, black to the elbows. He's smiling. It's a big, easy smile.
 
-INES COSTA, seventy-six, comes down much too fast, one slipper missing.
+NICO: The marina's one hour away. I'll leave at half past four, and I'll be home for dinner.
 
-INES: Dario! He's on the floor! Gualtiero's on the floor!
+VIOLA: And if she sinks?
 
-Dario looks at the clamp. At Ines. The clamp goes into his pocket. He is already running.
+NICO: Then we eat the oars!
 
-TULLIO (starting after him): I'm coming!
+He laughs so loudly that a gull leaves.
 
-DARIO: Stay with the girl!
+VIOLA: Promise you'll be home?
+
+NICO: Write it in the book. Then it's the law.
+
+NICO (to Dario): And it's Thursday. You're bringing the wine.
+
+DARIO: New fuel hose is on. One clamp, and she's finished.
+
+He holds up a small steel clamp. Nico slips some banknotes into the toolbox. Dario sees him.
+
+DARIO: That's double.
+
+NICO: Then eat double. You look like an oar.
 
 **Page 5**
 
-The Costas' kitchen. An old man lies on the tiles, grey, not breathing. A chair has fallen.
+Dario lies down again. He puts the clamp around the hose. He reaches for the screwdriver.
 
-DARIO: Call 112. Put the phone on the floor, next to me.
+NARRATOR: Closing a clamp takes ten seconds.
 
-He kneels, puts both hands on the centre of the chest and pushes. Hard. Fast.
+A bell starts to ring. Not a church bell. An alarm.
 
-INES: They say twenty minutes! They can't bring the ambulance up the steps!
-
-DARIO: Then I'll do twenty minutes.
+Then a scream.
 
 **Page 6**
 
-The kitchen clock: 16:10. His hands, pushing. The clock: 16:19. Sweat falls from his nose. The clock: 16:31.
+GEMMA COSTA, seventy-five, is running down the steps with one shoe. There is blood on her knuckles.
 
-Orange uniforms in the doorway. Somebody pulls him back gently. Two pads on the old man's chest. A machine says: *Stand clear.*
+GEMMA: DARIO! THE LIFT! IT STOPPED, HE'S INSIDE! HE FELL DOWN! HE'S NOT MOVING!
 
-Dario sits against the fridge. His arms shake so much that he can't close his hands.
+DARIO (sitting up): The fire brigade?
 
-On the floor, Gualtiero coughs.
+GEMMA: TWENTY-FIVE MINUTES! I HIT THE GLASS, I HIT IT, HE DOESN'T LOOK AT ME!
+
+NARRATOR: The city's lift engineer lives in Savona, an hour away. When the lift gets stuck, the street calls Dario. He has the key. He always has the key.
 
 **Page 7**
 
-Dario comes back down the steps, holding the wall like an old man.
+His hand, with the clamp in it. The open hose. Gemma's face.
 
-The boat has already left the dock. Its engine sounds perfect. Tullio stands at the wheel in a jumper, his arm high.
+Ten seconds.
 
-TULLIO (far away): IS HE ALIVE?
+GEMMA: PLEASE!
 
-DARIO: HE'S ALIVE!
+The clamp goes into his pocket. He's already running.
 
-TULLIO: SHE STARTED FIRST TIME! YOU'RE A GENIUS!
+Nico catches Viola before she can follow, and turns her face into his jacket.
 
-Dario lifts one tired hand. Beside him, Viola disappears inside the orange jacket. It reaches her ankles.
-
-VIOLA: I was cold. He says I have to give it back tonight.
+NICO: Go! GO!
 
 **Page 8**
 
-Already dark. Rain hits the workshop window. The clock says 17:35. The storm has come six hours early.
+The lift. The cabin has stopped too low: its roof is level with Dario's knees. Through the glass, an old man lies on the floor. His lips are blue. His glasses are still on.
 
-Dario pushes a hand into his pocket, looking for a match.
+Dario cuts the power. He turns the key and pulls the outer door open. A gap. Under it, four floors of black.
 
-He stops.
+GEMMA: They said nobody goes in! They said people fall!
 
-He opens his hand. The clamp.
+DARIO: They're right. Stay back.
 
-He pulls the radio towards him.
+He goes in, belly against the stone, feet first. One boot finds the cabin. The other finds nothing.
 
-DARIO: Tullio. Tullio, answer me.
+**Page 9**
 
-RADIO: *kssshhhhhhh*
+He's inside. He kneels. Both hands on the centre of the chest.
+
+He pushes. Hard. Fast.
+
+DARIO: One, two, three, four... Come on, Osvaldo. Who's going to complain about the steps?
+
+The clock on the street: 16:02.
+
+His hands, pushing. 16:09. Sweat runs into his eyes. 16:15. His arms shake. 16:21.
+
+Gemma has lain down on the stone, so that her face is near the glass.
+
+GEMMA: Don't you dare. Don't you dare. I've made soup.
+
+**Page 10**
+
+Helmets. Torches. Hands pull Dario away. Two pads on the old man's chest.
+
+A MACHINE: *Stand clear.*
+
+One jump. Silence. Everybody is looking at the same square of glass.
+
+Osvaldo coughs.
+
+A sound goes up the whole street, from window to window. People are crying and hitting saucepans.
+
+Dario sits against the wall of the cabin. He tries to close his hands. They won't close.
+
+**Page 11**
+
+He comes down the steps like an old man, one shoulder against the wall. 16:48. The sky over the sea is the colour of slate.
+
+The boat's engine is running. It sounds perfect.
+
+RADIO: ...arriving earlier than expected, eighteen hundred hours...
+
+NICO (at the wheel, already untying the rope): IS HE ALIVE?
+
+DARIO: HE'S ALIVE!
+
+NICO: YOU BEAUTIFUL MAN! IS SHE FINISHED?
+
+Dario lifts one arm. It weighs a hundred kilos. He smiles.
+
+DARIO: FINISHED! GO!
+
+**Page 12**
+
+The boat leaves. Viola stands on the wall, inside the orange jacket. It reaches her ankles. Her father is in his jumper.
+
+VIOLA: PAPA! YOUR JACKET!
+
+NICO: YOU LOOK COLD! GIVE IT BACK AT DINNER!
+
+He waves with his whole arm. A huge hand, wide open, the last finger shorter than it should be.
+
+She waves with a sleeve twice as long as her arm.
+
+NARRATOR: He was thirty-eight. He'd made that trip more than two hundred times.
+
+**Page 13**
+
+*(The narrator is silent on this page.)*
+
+The sea. The wind is an hour early.
+
+A wave lifts the boat and drops it. BAM. Inside the engine, a hose moves one centimetre. Small bubbles.
+
+The engine coughs. Coughs. Stops.
+
+Nico opens the hatch with a torch in his teeth. The hose hangs loose. He looks for the clamp. He looks for a long time.
+
+Then he laughs, once, and wipes his face.
+
+NICO: Dario... You donkey.
+
+He takes the lace out of his boot. He starts to tie the hose. Behind him, a wave higher than the boat hides the last of the light.
+
+The torch falls into the water. It goes down, still shining, smaller and smaller.
+
+Then only the sea.
+
+**Page 14**
+
+*(The narrator is silent on this page.)*
+
+The workshop. Rain. Dario is looking for matches. He puts a hand into his pocket.
+
+He opens it.
+
+The clamp.
+
+He falls over a chair to reach the radio.
+
+DARIO: Nico. Nico, turn back. NICO!
+
+RADIO: *kssshhhhh*
+
+Night. The telephone. A coastguard's voice.
+
+VOICE: Two boats are out looking, sir. Was the engine in good order?
+
+His mouth opens.
+
+Behind him, in the doorway: Viola, in the orange jacket, with two plates in her hands.
+
+VIOLA: It's Thursday, and you didn't come. Mum says Papa's late, so you can have his.
+
+VOICE: Sir? ...I'll write yes.
 
 Black.
 
 ---
 
-## PART 2. THE MAN WITH ONE CUP
+## PART 2. THE MAN WITH THE KEYS
 
-**Page 9**
+**Page 15**
 
-*One year later.*
+*Wednesday. One year later.*
 
-Dawn. The same dock. The place where the white boat used to be is empty. A steep street climbs above it: shutters, laundry, plants in paint tins, and a public lift with a yellow door.
+Dawn. The dock. The place where the white boat used to be is empty.
 
-A sign on a wall: SALITA DELL'ANCORA.
+NARRATOR: On the fourth day, the coastguard found a piece of white wood with a blue stripe. On the eleventh, a boot. It had no lace, and nobody understood why.
 
-RADIO: ...strong south wind, sea very rough by Sunday night...
+The same steps, one year ago, full of people in black. In the church, a photograph of Nico laughing, where a coffin should be. Ilaria in the front row, very straight. Next to her, an empty chair.
 
-**Page 10**
+Outside, alone on the church steps, Viola in the orange jacket.
 
-Dario's room, above the workshop. One bed. One chair. One plate. One cup, with bad coffee in it.
+NARRATOR: Viola didn't go in. She waited at the door, in case he was late.
 
-A row of hooks holds his repair papers. Every paper is stamped and signed, except one. It hangs last, behind the others. The corner is yellow.
+Dario's room, above the workshop. One bed. One chair. One plate. One cup.
 
-He drinks the coffee looking at the sea. He doesn't look at the hooks.
+On the wall, a row of hooks with repair papers. Every paper is signed at the bottom. The last one isn't. Another paper hangs in front of it. We can only see one letter: V.
 
-**Page 11**
+He drinks his coffee standing, with his back to it.
 
-He opens a cupboard to put away the sugar. The cupboard is full of jars: tomatoes, apricots, anchovies. He opens another. Jars. He looks under the bed.
+**Page 16**
+
+He opens a cupboard to put the sugar away. Jars. Tomatoes, apricots, anchovies. The second cupboard: jars. He looks under the bed.
 
 Jars.
 
 He puts the sugar back on the table.
 
-On his belt he hangs a ring of keys, each with a paper label: *Costa. Teo. Parodi. Traverso.* Half the street.
+NARRATOR: Gemma Costa makes sixty jars a year. She has decided that he's too thin.
 
-**Page 12**
+**Page 17**
 
-The workshop. He is lying under a scooter. We see two small brown boots arrive, then a wooden box, dropped on the floor. BAM.
+The workshop. Behind the door hangs an iron ring with twenty-three keys. Each has a paper label: *Costa. Parodi. Teo. Bruna. Traverso.*
+
+NARRATOR: On this street, you leave your spare key with a neighbour. Nobody remembers who began it.
+
+NARRATOR: At first everyone chose a different neighbour. After last November, they all chose the same one.
+
+He hooks the ring onto his belt.
+
+Somewhere above, a woman shouts.
+
+**Page 18**
+
+BRUNA, a large woman in slippers, is standing on the landing in front of a closed green door. A thin line of smoke comes out from under it.
+
+BRUNA: I went out for the bread! One minute! The door closed!
+
+Dario has the key in his hand. He knocks. Three times.
+
+DARIO: It's Dario. I'm coming in.
+
+He waits.
+
+BRUNA: Who are you talking to? I'M HERE! IT'S MY HOUSE! IT'S ON FIRE!
+
+He turns the key.
+
+NARRATOR: Knock three times. Say your name. Wait. Then use the key. That's the rule, and he has never broken it.
+
+**Page 19**
+
+The kitchen, full of smoke. He turns off the gas and puts a lid on the pan. He opens the window.
+
+They look at what's inside.
+
+BRUNA: That was a rabbit.
+
+DARIO: It's coal now.
+
+BRUNA: What do I owe you?
+
+DARIO: Nothing.
+
+BRUNA: Why do you knock when nobody's in?
+
+DARIO (putting the key back on his belt): One day somebody will be.
+
+**Page 20**
+
+The workshop. He's lying under a scooter. Two small brown boots arrive. A wooden box is dropped on the floor. BAM.
 
 VIOLA (ten now, the orange jacket cut to her size, a pencil behind her ear): Inspection.
 
-DARIO: It's Saturday.
+DARIO: You have school.
 
-VIOLA: Engines don't know that.
+VIOLA: In twenty-six minutes. I planned.
 
-DARIO: Your mother calls you home at nine every night. She never says when you're allowed to leave.
+She sits on her box. Painted on the side: *VIOLA'S. NOT A CHAIR, A BOX.*
 
-VIOLA: I know. It's a big hole in the system.
+NARRATOR: Viola Bruzzone, ten and three quarters. She comes every day to check the engines. She has never been invited.
 
-**Page 13**
+She takes a plaster with little fish on it, and sticks it carefully on the scooter.
 
-She sits on the box. There is a word painted on it: VIOLA'S. Below, smaller: *not a chair, a box*.
+VIOLA: He looked sad.
+
+**Page 21**
 
 VIOLA: I have three questions. The second one has two parts.
 
 DARIO: No.
 
-VIOLA: You don't know them.
+VIOLA: You don't know them!
 
 DARIO: No to all four.
 
-She counts on her fingers. She looks at him with great respect.
+She counts on her fingers. She looks at him with deep respect.
 
-She opens her notebook at a page with columns.
+VIOLA: Question one is an official petition, so it can wait. Question two. How many gulls are normal, and why are they standing backwards?
 
-VIOLA: Official petition. The city wants to close the lift. On Monday I need thirty signatures to give him a name. Carlo. He goes up, he goes down, and he never complains.
+He slides out. On the roof opposite, nine gulls. The wind comes from the sea and pushes their feathers up from behind.
 
-DARIO: How does a name help?
+NARRATOR: Gulls stand with their faces to the wind. It keeps their feathers flat, and they can leave quickly.
 
-VIOLA: You can't close somebody who has a name.
+These nine have their backs to it. They're looking up the hill.
 
-He has no answer to that.
+DARIO: Somebody threw out a fish.
 
-DARIO: I don't sign for lifts.
+VIOLA (writing): "Nobody... told... them."
 
-VIOLA: That was question one.
+**Page 22**
 
-**Page 14**
-
-VIOLA: Two. How many gulls are normal? And why are they standing backwards?
-
-He stops working. He looks out.
-
-Fourteen gulls stand along the roof opposite. The wind comes from the sea and pushes their feathers up the wrong way. They all face the hill.
-
-DARIO: Gulls face the wind.
-
-VIOLA: Nobody told these ones.
-
-He watches them a second too long. A horn sounds. He turns away.
-
-**Page 15**
-
-A fat man in a captain's hat waits on a beautiful boat, tied to the dock.
+A man in a white captain's hat calls from a beautiful boat, tied to the dock.
 
 CUSTOMER: She makes a noise! Come aboard and listen!
 
-DARIO (from the dock, not moving): Start her.
+DARIO (from the stone, not moving): Start her.
 
 The engine turns. He closes his eyes.
 
-DARIO: Water pump. Take off the cover and pass it to me.
+DARIO: Water pump. Take the cover off and pass it to me.
 
-CUSTOMER: It's two steps! Just come aboard!
+CUSTOMER: It's two steps! Come aboard!
 
 DARIO: Pass it to me.
 
-Viola looks at his boots. They are exactly one stone away from the edge. She writes something, then covers it with her sleeve.
+Viola looks at his boots. They've stopped one stone before the edge. They always stop at the same stone. She hides what she's writing with her sleeve.
 
-**Page 16**
+CUSTOMER (later, paying): So she's finished?
 
-The pump is repaired. The customer pays.
-
-CUSTOMER: So it's finished?
-
-DARIO: It works today.
-
-The customer leaves, confused. Dario washes his hands.
-
-VIOLA: Mrs Costa has no hot water. I told her you'd come at eleven.
-
-DARIO: You told her.
-
-VIOLA: For free.
-
-Silence.
-
-VIOLA: That was question three, but I answered it myself.
+DARIO: She works today.
 
 ---
 
-## PART 3. EIGHTY LITRES
+## PART 3. ELVIO AND BARONE
 
-**Page 17**
+**Page 23**
 
-The steps. Dario climbs with his tool bag. Viola climbs three steps for one of his, and talks for all of them.
+The steps, after school. An old grey dog is lying in the sun, across the whole width of the street. A cardboard sign leans on him: *PHOTO WITH THE BARON: 1 EURO.*
 
-VIOLA: Papa will like Carlo. When he comes back I'll have to tell him about the jacket. Mum cut it. I'm going to say it was me. He can't be angry with me, I'm small.
+Two tourists are paying.
 
-Dario walks a little faster.
+NARRATOR: The dog is called Barone, "baron", because he does nothing all day and everybody has to walk around him.
 
-**Page 18**
+ELVIO TRAVERSO, fifty-five, thin and quick, in an old hunting jacket and a green hat with a blue feather, a boar's tooth on a cord around his neck, bites the coin to see if it's real.
 
-The Costas' kitchen. The same tiles. Dario steps over one place on the floor without looking at it.
+NARRATOR: He was the best boar hunter in these hills. Then the pigs got sick, and hunting was forbidden. Now he sells what he can.
 
-GUALTIERO, eighty, pink, very alive, is reading a newspaper with a magnifying glass.
+ELVIO: Two people, two euros.
 
-GUALTIERO: They're sending men with guns into the hills again. For the boars. Sick pigs, sick pigs, every day sick pigs.
+TOURIST: It's one photo.
 
-INES: He reads me the bad news. After, he asks why I don't sleep.
+ELVIO: He has to look at both of you.
 
-GUALTIERO: You don't sleep because you snore.
+**Page 24**
 
-INES: I hear myself. It's company.
+Viola arrives with a piece of paper and an important face.
 
-**Page 19**
+VIOLA: This is for you.
 
-A white water heater hangs on the bathroom wall like a fat bomb.
+ELVIO (reading): "Invoice. For feeding Barone. Ham, fourteen times. Conversation, fourteen times." ...Conversation is two euros?
 
-INES: He wants to buy a new one.
+VIOLA: He gets lonely. He's been sleeping outside since Tuesday. You don't let him in.
 
-GUALTIERO: It's thirty years old!
+ELVIO: *He* won't come in! I open the door and he looks at me like I'm the tax office!
 
-INES: You're eighty! Do I change you?
+She holds out her hand. He looks at it. He takes a coin out of his pocket. It hurts him. He puts it in her palm, and doesn't let go of it.
 
-Dario turns off the switch. He touches the pipes with the back of his hand. He closes one valve. He opens the hot tap: it coughs, and stops.
+ELVIO: Discount?
+
+VIOLA: No.
+
+**Page 25**
+
+Dario comes up the steps with his tool bag. A wooden ladder is leaning on Elvio's wall. A price hangs from it.
+
+DARIO: I need a ladder for the Costas.
+
+ELVIO: Five euros a day.
+
+Dario turns the ladder over. Burned into the wood, in old letters: *RAVECCA*.
+
+Silence.
+
+ELVIO: ...Four.
+
+DARIO: You borrowed it in the spring.
+
+ELVIO: And I've looked after it! Do you know what storage costs?
+
+Dario puts the ladder on his shoulder. The right corner of his mouth moves. He leaves a euro on the wall.
+
+NARRATOR: Elvio Traverso charged for ladders, for parking, for advice, and once for a shadow.
+
+**Page 26**
+
+Elvio trots after him.
+
+ELVIO: Wait, wait. Sunday. Meat. Good meat, half the price of the butcher. You pay now, I bring it Sunday. Eleven families already said yes.
+
+DARIO: What meat?
+
+ELVIO: Beef. From the hills.
+
+DARIO: From the hills.
+
+ELVIO: Happy beef.
+
+VIOLA (writing): How do you know it was happy?
+
+ELVIO: ...It was running.
+
+He touches the tooth on his chest. For a second, he isn't selling anything.
+
+**Page 27**
+
+ELVIO (lower): Listen. My spare key. I need it back.
+
+Dario stops.
+
+ELVIO: A cousin's coming. He needs a key.
+
+Dario looks at him, without moving his head. A black line under Elvio's nails. A smell of rosemary, and under the rosemary, bleach. Behind him, the kitchen shutter is closed, at three in the afternoon.
+
+He takes the label *Traverso* off his belt and gives him the key.
+
+ELVIO: You don't ask me anything.
+
+DARIO: No.
+
+ELVIO: That's why people like you.
+
+---
+
+## PART 4. EIGHTY LITRES
+
+**Page 28**
+
+The steps. Dario carries the ladder and the bag. Viola carries a screwdriver, with both hands, like a sword.
+
+VIOLA: Why don't you ever take the lift?
+
+DARIO: Stairs are faster.
+
+VIOLA: They're not. I timed it. When Papa comes back, he'll take the lift. And I have to tell him about his jacket, because Mum cut it. I'll say it was me. He can't be angry with me, I'm small.
+
+Dario goes up a little faster.
+
+The Costas' door. It opens before he can knock.
+
+GEMMA: You're thin.
+
+**Page 29**
+
+OSVALDO, eighty, pink, very much alive, in an old lift operator's waistcoat over his pyjamas, is reading a newspaper with a magnifying glass.
+
+OSVALDO: Men with guns in the hills again. For the boars. Sick pigs, sick pigs, every day sick pigs.
+
+GEMMA: He reads me the bad news, and then he asks why I don't sleep.
+
+OSVALDO: You don't sleep because you snore.
+
+GEMMA: I hear myself. It's company.
+
+He reaches behind his left ear and switches off his hearing aid.
+
+OSVALDO (much too loud): I'm not deaf. I'm on strike.
+
+A white water heater hangs high on the bathroom wall, like a fat bomb.
+
+OSVALDO: It's thirty years old! We need a new one!
+
+GEMMA: You're eighty. Do I change you?
+
+**Page 30**
+
+Dario, on the ladder. He turns off the switch. He closes the cold water. He opens the hot tap: it coughs and stops. He touches the tank with the back of his hand, and waits for it to cool.
 
 He tries the small drain at the bottom. It doesn't move. He tries harder.
 
-**Page 20**
+He hits it, once, with the screwdriver Viola has just presented to him.
 
-He hits it once with a spanner.
+All of it opens.
 
-The drain opens. All of it.
+**Page 31**
 
-Dario, wet from hair to belt, his thumb on the pipe.
+Dario, wet from his hair to his belt, his thumb on the pipe.
 
 DARIO: Bucket.
 
@@ -306,315 +544,323 @@ VIOLA: How many buckets is that?
 
 DARIO: *Bucket*, Viola.
 
-**Page 21**
+A line across the flat: Viola with a bucket, Osvaldo with a soup pot, Gemma with a vase.
 
-A line across the flat: Viola with a bucket, Gualtiero with a soup pot, Ines with a flower vase.
+GEMMA: Not in the sink! That's good water! On the lemon tree!
 
-INES: Not in the sink! That's good water! On the lemon tree!
+OSVALDO: The lemon tree is drowning!
 
-GUALTIERO: The lemon tree is drowning!
+GEMMA: Then the basil!
 
-INES: Then the basil!
+**Page 32**
 
-Dario sits on the edge of the bath and scrapes grey stone off a part as long as his arm. Water runs from his hair. Nobody is looking at him. The right corner of his mouth goes up.
+He sits on the edge of the bath and scrapes grey stone off a metal part. Water drips from his nose. From the kitchen come three voices, all giving orders to a basil plant.
 
-In the doorway, Viola has stopped with her bucket. She puts it down and takes out her pencil.
+He smiles. It's gone almost at once.
+
+Viola is standing in the doorway with an empty bucket. Slowly, she reaches for her pencil.
 
 DARIO: No.
 
-VIOLA: You smiled. I saw it. I'm writing it down.
+VIOLA: I saw it. I'm writing it down.
 
-**Page 22**
-
-A new shiny tap at the bottom of the heater. He turns it with two fingers: open, closed. He fills the tank again and puts the switch on.
+Later. A shiny new tap under the heater. He turns it with two fingers: open, closed. The tank fills. The switch goes on.
 
 DARIO: It works today.
 
-Ines takes his wet face in both her hands.
+Gemma puts two jars into his arms.
 
-INES: You gave me my husband back. Now you give me a bath. What do I owe you?
+GEMMA: With lemon. From the bottle. Fresh lemon isn't strong enough, and then you kill your guests. The tree is only for beauty.
 
-DARIO: Nothing.
+**Page 33**
 
-INES: Good. Tomatoes.
+At the door. Osvaldo lowers his voice.
 
-She puts two big jars in his arms.
+OSVALDO: Elvio sold us beef for Sunday. There are no cows in those hills.
 
-INES: With lemon in every one. My sister never put lemon. We don't talk about my sister.
+DARIO: No.
 
-**Page 23**
+OSVALDO: He owes me eighteen hundred euros. For the dog's operation. Last winter a boar came at Elvio, and that old dog jumped in between. The vet said, let him go, he's old. Elvio cried on my sofa like a child. I told him, pay me when you can. Now he sells shadows and beef to pay me back, and I don't know how to make him stop.
 
-Gualtiero walks him to the door. The voice is lower.
+GEMMA (from the kitchen): Is our hero still here? Give him cheese!
 
-GUALTIERO: That day. If you had arrived five minutes later...
+She comes and takes Dario's wet face in both hands.
 
-DARIO: You'd have less to read.
+GEMMA: Every morning I wake up, and this old fool is breathing. That's you. You did that.
 
-GUALTIERO: She tells everybody you're a hero. Let her. She needs it.
+He can't step back. She's holding his face.
 
-The door closes. Dario stands on the stairs, dripping, with two jars. Behind the door the old couple are laughing.
+The door closes. He stands on the stairs with two jars and a cheese. Behind the door they're already arguing.
 
-He takes one hand off the jars and puts it in his pocket. He keeps it there for a moment.
+He sits down on the step. He stays there for some time.
+
+**Page 34**
+
+Wednesday, late evening. The street is empty.
+
+Elvio's door. The old dog is lying on the step outside. The door is open behind him, with warm light in it. He won't go in.
+
+ELVIO: Come on. Come on, boy. There's a blanket.
+
+The dog looks at the light. He puts his head down on the stone.
+
+Elvio looks left and right. No one. He takes off his hunting jacket and spreads it over the dog. He folds it under the paws. There's a long scar on the old dog's belly, where the hair hasn't grown back.
+
+He sits down next to him in his jumper, in the cold, and takes half a sandwich out of his pocket. He gives him the half with the ham.
+
+NARRATOR: He never charged the dog.
 
 ---
 
-## PART 4. THE VOICE OF THE PORT
+## PART 5. THE VOICE OF THE PORT
 
-**Page 24**
+**Page 35**
 
-The ferry terminal. Rain clouds. Four hundred people, suitcases, crying babies, a cage with a parrot. A huge blue and white ferry waits outside, its doors closed.
+*Thursday.*
 
-A MAN: Three hours late!
+The ferry terminal. Four hundred people, suitcases, crying babies, a parrot in a cage. A huge blue and white ship is waiting outside with its doors closed.
 
-A WOMAN, in French: Where is the boss?
+NARRATOR: From Genoa, ships go to Tunis, Tangier, Barcelona, Palermo. When one is late, four hundred people need somebody to hate.
 
-ANOTHER MAN, in Arabic: My mother is seventy, she can't stand!
+A MAN: Three hours!
 
-Behind the glass of the ticket desk, ILARIA PARODI finishes her cold coffee. She looks at the crowd as other people look at dirty dishes.
+A WOMAN (in French): Where is the boss?
 
-She takes off one shoe, shakes out a small stone, and puts it on again. She climbs onto her chair.
+ANOTHER MAN (in Arabic): My mother is seventy! She can't stand!
 
-**Page 25**
+Behind the glass of the ticket desk, ILARIA PARODI finishes a cold coffee. She looks at the crowd as other people look at dirty dishes.
 
-ILARIA (calm, musical, enormous): *Ladies and gentlemen.*
+She climbs onto her chair.
 
-Silence. Even the parrot.
+**Page 36**
 
-ILARIA: The sea was angry this morning, so your ship is late. It isn't the ship's fault, and it isn't mine. Grandmothers and babies, here, there are seats. Everyone else, one line, and I'll talk to every one of you.
+ILARIA: Ladies and gentlemen.
 
-She says it again in French. Then in a little terrible Arabic. The old mother laughs and corrects her.
+Nobody hears her. A suitcase hits the glass. The young colleague hides behind a plant.
 
-The crowd becomes a line.
+She takes off one shoe and hits the metal counter with it. BANG. BANG. BANG.
 
-A YOUNG COLLEAGUE: How do you do that?
+Then the voice. Calm, musical, enormous.
 
-ILARIA: I have a ten-year-old. This is the easy job.
+ILARIA: *Ladies and gentlemen.*
 
-**Page 26**
+The front rows go quiet. Even the parrot.
 
-The doors of the ferry open. The first passengers go in. From inside, through every speaker, comes the same voice. Hers.
+ILARIA: The sea was angry this morning, so your ship is late. It isn't the ship's fault, and it isn't mine. Grandmothers and babies here, where there are seats. Everyone else, one line. I'll speak to every one of you.
+
+She says it again in French. Then in a brave, terrible Arabic. The old mother laughs, and corrects her.
+
+It isn't a perfect line. One man is still shouting. But it's a line.
+
+YOUNG COLLEAGUE: How do you do that?
+
+ILARIA: I have a ten-year-old. This is my rest.
+
+**Page 37**
+
+The doors of the ship open. The first passengers go in. From every loudspeaker on board comes the same voice. Hers.
 
 SPEAKERS: *Dear passengers, welcome aboard. Dear passengers, welcome aboard. Dear passengers, wel— Dear passengers—*
 
 ILARIA (closing her eyes): No.
 
-VIOLA has arrived, notebook in hand. She stands very straight, one hand on her hip.
+NARRATOR: She recorded it four years ago, with a cold. The company said it was only temporary.
+
+VIOLA has arrived from school. She stands very straight, one hand on her hip.
 
 VIOLA: *Dear passengers, welcome aboard.*
 
-It's perfect. The line of passengers applauds.
+It's perfect. The whole line applauds.
 
 ILARIA (into a radio): Bridge, this is the desk. Make me stop.
 
-RADIO: We're trying!
+**Page 38**
 
-ILARIA: I sound like a cow at a wedding.
+The line moves. Stamp. Stamp. A thin man puts down his ticket. He has a scratched suitcase, and he hasn't slept.
 
-**Page 27**
+THIN MAN: I should have left on Tuesday. The road was closed. The hospital, too. They'd locked it from the outside.
 
-The line moves. Stamp. Stamp. A thin man with a scratched suitcase puts down his ticket. He hasn't slept.
+ILARIA (looking for a stamp): Cabin or seat?
 
-THIN MAN: I tried to leave on Tuesday. The road was closed. The hospital, too. They said the patients were attacking the nurses.
+THIN MAN: ...Who locks a hospital from the outside?
 
-ILARIA (looking for the right stamp): Cabin or seat?
+She looks up at him for the first time.
 
-THIN MAN: ...Seat.
+A baby screams. The parrot screams back. Somebody drops a suitcase, and forty oranges roll across the floor.
 
-Stamp.
+ILARIA: Viola! Oranges!
 
-ILARIA: Next.
+When she turns back, he has taken his ticket and gone.
 
-**Page 28**
+**Page 39**
 
-A small staff room with a glass wall. Ilaria closes the door and speaks into her phone with her back to the glass.
+A small staff room with a glass wall. Ilaria closes the door and turns her back to the glass.
 
-ILARIA: Yes. The flat with the yellow kitchen. From the first of the month... No, the train station, I'll be doing the announcements there. Trains don't sink. That's their best quality.
+ILARIA (on the phone): Yes. The flat with the yellow kitchen. From the first of the month... No, at the station. I'll be announcing the trains. Trains don't sink. That's their best quality.
 
-She takes an envelope from her bag. Two tickets. *Genova – Bologna.* She turns one over with her thumb.
+She takes an envelope from her bag. Two tickets. *Genova – Bologna.*
 
 ILARIA: No. My daughter doesn't know yet.
 
-**Page 29**
+**Page 40**
 
 She turns round.
 
-On the other side of the glass, Viola is teaching the young colleague and a sailor to say "welcome aboard". They all have one hand on their hip. We hear nothing.
+On the other side of the glass, Viola is teaching a sailor and the young colleague to say "welcome aboard". All three have one hand on their hip. We can't hear them.
 
-Viola sees her mother. She breathes on the glass and draws a boat with her finger. She points at the sea, then at the boat, then she smiles.
+Viola sees her mother. She breathes on the glass and draws a boat with her finger.
 
-Ilaria puts the envelope back in her bag.
+Ilaria puts the envelope away. She breathes on her side, and draws two people in the boat.
 
-She breathes on her side of the glass, and draws two people in the boat. Viola takes her finger and adds a third.
+Viola looks at it. She corrects the mistake. She adds a third.
 
 ---
 
-## PART 5. CARLO
+## PART 6. CARLO
 
-**Page 30**
+**Page 41**
 
-The street, end of the afternoon. A green door. A big woman with flour on her arms.
+Thursday, late afternoon. The lift with the yellow door. A paper from the city is stuck on the glass.
 
-WOMAN: What are you selling, Pio Pio?
+NARRATOR: The city wants to close the lift on Monday. Too old, too expensive. Viola needs thirty signatures.
 
-VIOLA: Justice.
+NARRATOR: She isn't asking them to repair it. She's asking them to give it a name.
 
-A signature, with flour on it.
+Viola, in front of Dario, with her notebook open.
 
-A blue door. A man in a suit reads the whole page, and gives it back.
-
-MAN: They'll close it anyway, little one. People sign, and then they close it.
-
-The door shuts. Viola stays in front of it. She counts: twenty-five. She counts again, in case it helps.
-
-She writes something on a piece of paper and pushes it under his door: *Carlo will still carry you.*
-
-**Page 31**
-
-The Costas' door.
-
-GUALTIERO: Carlo is a name for a dentist.
-
-VIOLA: What name do you want?
-
-GUALTIERO: Gualtiero.
-
-INES (signing for both): He signs.
-
-GUALTIERO: When you go to Elvio's, tell him it's the end of the month.
-
-The smile leaves Ines's face.
-
-INES: Leave the man alone.
-
-GUALTIERO: I lent it, Ines. I didn't lose it.
-
-Viola looks at one, then at the other. She closes her notebook very gently, as if it might wake somebody.
-
-**Page 32**
-
-The small bar on the corner. TEO, forty, a dish towel on his shoulder, is serving six people, and not one of them has paid.
-
-TEO: For the lift? Give me that.
-
-He signs. Then he reads the list with real attention.
-
-TEO: Twenty-eight. You don't have the night nurse. She sleeps in the day, and nobody ever asks her anything. Go at seven. Take her this.
-
-He wraps a warm piece of focaccia. He wraps a second one, and puts it in her pocket.
-
-TEO: And that one's for the dog.
-
-VIOLA: What dog?
-
-TEO: The one you're feeding in secret, with my ham.
-
-**Page 33**
-
-The top of the street. A brown door, a cold flowerpot. An old grey dog lies outside, on the step, with his back against the wall.
-
-VIOLA: Good evening, Mayor.
-
-MAYOR lifts one ear.
-
-She gives him the focaccia and knocks at the door. Nobody.
-
-VIOLA: Still in the hills? He said two days.
-
-She finds the key under the flowerpot and opens the door a little, to be kind.
-
-VIOLA: Go in. It's warm.
-
-The dog looks at the dark gap. He gets up. He walks away from it, four steps down, and lies on the wet stone.
-
-VIOLA: ...You miss him that much?
-
-She closes the door. Behind her, on the opposite roof, there are more gulls than this morning. Two crows are sitting with them.
-
-**Page 34**
-
-The lift with the yellow door. Viola goes in and presses the button. The lift climbs one metre, thinks, and stops.
-
-VIOLA: It's all right, Carlo. Take your time.
-
-She sits on the floor and counts the signatures. Below, somebody hits a metal box twice with a spanner. The lift starts again.
-
-At the bottom the doors open. Dario is closing the box.
-
-VIOLA: You talk to him with a hammer. You could at least sign.
+VIOLA: Carlo. He goes up, he goes down, and he never complains. You can't close somebody who has a name.
 
 DARIO: I don't sign for lifts.
 
-VIOLA: Twenty-eight people did.
+VIOLA: He held Mr Costa until you came!
 
-A folded paper is stuck in the door of the lift. She opens it. It's her own note. Under *Carlo will still carry you*, in very neat handwriting, there is a name.
-
-VIOLA (quietly): The man with the blue door... Twenty-nine.
-
-**Page 35**
-
-She shows him the page: crooked names, a flour thumb, a coffee ring. At the bottom, a few empty lines.
-
-VIOLA: The nurse makes thirty. So I don't need you any more. But I'm keeping your line.
-
-He looks at it for longer than he wants to.
+He looks at the yellow door. Only for a second.
 
 DARIO: Did you eat?
 
-VIOLA: Did *you*?
+VIOLA: That's not an answer. ...No.
 
-He doesn't answer. Her eyes light up. It's terrible to see.
+**Page 42**
 
-VIOLA: I'll get Mum.
+The street, door by door. Bruna signs and leaves a thumb of flour. Osvaldo wants the lift to be called Osvaldo. Gemma signs for both of them.
+
+NARRATOR: The lift used to have an operator: Osvaldo. When his knees got bad, he gave his key to Dario.
+
+OSVALDO: Thirty years I took this street up. Nobody ever said thank you to the lift.
+
+A blue door. A man in a suit reads the whole page and gives it back.
+
+MAN: They'll close it anyway, little one.
+
+The door shuts. Viola writes something on a scrap of paper and pushes it under: *Carlo will still carry you.*
+
+The small bar on the corner. TEO, about forty, a dish towel on his shoulder, is serving six people. Not one of them has paid.
+
+TEO: Twenty-eight. You don't have the night nurse. She sleeps all day, so nobody ever asks her anything. Take her this. *(warm focaccia)* And this one's for the dog.
+
+VIOLA: What dog?
+
+TEO: The one you've been feeding with my ham.
+
+**Page 43**
+
+The top of the street. Elvio is locking his door, once, twice, then a new padlock. He has a big rucksack, boots, and something long wrapped in a blanket.
+
+VIOLA: Where are you going?
+
+ELVIO: For a walk.
+
+VIOLA: What's in the blanket?
+
+ELVIO: An umbrella.
+
+VIOLA: That's a very big umbrella.
+
+ELVIO: It's a very big hill. ...I've sold eleven families' Sunday lunch, Pio Pio, and I've only got enough for four.
+
+He signs her page. He holds out his hand for a coin, sees her face, and takes it back.
+
+On the opposite roof there are thirty gulls now, and some crows.
+
+**Page 44**
+
+Elvio crouches in front of the dog.
+
+ELVIO: Two days. You're in charge.
+
+He takes the dog's head in his hands and puts his forehead against it.
+
+ELVIO (very quietly): Lampo.
+
+VIOLA: What did you call him?
+
+He stands up quickly.
+
+ELVIO: Nothing. His old name. From when he was fast.
+
+ELVIO: If anybody wants a photo, it's one euro.
+
+He goes up towards the hills, small under his rucksack. Barone gets to his feet. He follows him for ten steps, twelve steps, on his bad legs. Then he can't.
+
+He sits down in the middle of the street and watches the corner, long after it's empty.
+
+Viola sits down too. She wraps her scarf around his neck.
+
+VIOLA: My papa's also late. You get used to it. You don't, but you get better at it.
 
 ---
 
-## PART 6. ONE CHAIR
+## PART 7. ONE CHAIR
 
-**Page 36**
+**Page 45**
 
-Dario's room. The pasta lands on the table in one piece, in the shape of the pot.
+*Saturday, evening.*
+
+Dario's room. The pasta lands on the table in one piece. It has the shape of the pot.
 
 ILARIA, in a big mustard cardigan, looks at it from the left. Then from the right.
 
 ILARIA: Did it suffer?
 
-She has the chair. Viola has the box. Dario is sitting on a bucket. They have one plate, one pot, and the lid of the pot.
+NARRATOR: Dario Ravecca can hear a broken valve through a closed door. He can't hear water boiling over.
 
-**Page 37**
+She has the chair. Viola has her box. Dario sits on a bucket.
+
+NARRATOR: He used to eat at their table every Thursday. He hasn't gone back since last November. So tonight, Viola has brought the table to him.
+
+**Page 46**
 
 They eat.
 
-Viola chews for a long time. She raises one finger, asking everyone to wait. She goes on chewing.
+Viola chews. She raises one finger, asking everyone to wait. She goes on chewing.
 
-Ilaria starts to laugh. She tries to stop, and it gets worse. Viola laughs because her mother is laughing, and that is a mistake, with that pasta in her mouth.
+Ilaria starts to laugh. She tries to stop, and it gets worse. Viola laughs because her mother is laughing. That's a mistake, with that pasta in her mouth.
 
-Dario looks at them both. A sound comes out of him: short, low, rusty. He seems surprised by it.
+A sound comes out of Dario. Short, low, rusty. He seems surprised by it.
 
-Nothing else happens on this page.
+**Page 47**
 
-**Page 38**
+VIOLA (walking around with a fork): Why have you got a hundred tomatoes and one cup? Is Elvio back? He said two days, it's two days. What's that paper?
 
-VIOLA (walking around with a fork): Why have you got eleven kilos of tomatoes and one cup? What's this key? What's that paper?
+The last hook. She's on her toes. She has moved the paper in front.
 
-The last hook. The yellow corner.
+VIOLA: It starts with V. Like me.
 
-DARIO: An old job.
+Ilaria turns her head.
 
-VIOLA: Is it finished?
+DARIO: Seven o'clock. The night nurse.
 
-DARIO: Eat.
+VIOLA: THE NURSE!
 
-VIOLA: I *can't*, it's one single pasta.
+She grabs her notebook and is gone. Her boots go up the steps, very fast.
 
-She remembers something and hits her forehead.
+The paper in front swings back into its place.
 
-VIOLA: Seven o'clock! The night nurse!
+**Page 48**
 
-She takes the notebook and disappears. Her boots go up the steps, very fast.
+*(The narrator is silent until the end of this part.)*
 
-**Page 39**
-
-Quiet. The rain has stopped. Ilaria puts a folded banknote under the cup.
+Quiet. Ilaria puts some banknotes under the cup.
 
 ILARIA: For my boiler. In October.
 
@@ -622,7 +868,7 @@ DARIO: You paid.
 
 ILARIA: Ten euros. I asked in a shop. It's a hundred and twenty. Write the real price. I'm a widow, not a charity.
 
-He takes a cloth and starts cleaning a spanner that is already clean.
+He takes a cloth and starts to clean a spanner that is already clean.
 
 ILARIA: The whole street thinks you're in love with me. You're not. I know what that looks like.
 
@@ -630,167 +876,243 @@ She leans forward.
 
 ILARIA: You look at me like you owe me money.
 
-**Page 40**
+**Page 49**
 
 The cloth stops.
 
-His other hand is in his pocket.
+She waits. There's no trap in her face. She's tired, and she wants to know.
 
-She waits. There is no trap in her face. She only wants to know.
+His hand goes into his pocket.
 
-The hand comes out, closed. He puts it on the table, between the plate and the lid.
+It comes out closed. He puts it on the table, between the plate and the lid of the pot.
 
-DARIO: Ilaria. The day he left—
+ILARIA: Dario?
+
+DARIO: The day he left.
+
+Her face changes.
+
+DARIO: I was in the lift. When I came back down, he asked me—
+
+The fingers begin to open.
+
+**Page 50**
 
 The door flies open.
 
-VIOLA: THIRTY! She CRIED! She said nobody ever asks her anything!
+VIOLA: THIRTY! She CRIED! She said nobody ever asks her anything! And the man with the blue door put it in my letterbox, he SIGNED, so it's THIRTY-ONE!
 
-Ilaria turns to catch her daughter, who arrives like a small orange train.
+She crashes into her mother like a small orange train. Ilaria catches her.
 
-When she turns back, his hand is in his pocket again.
+When she looks at Dario again, his hand is back in his pocket.
 
-ILARIA: What were you going to say?
+ILARIA: What did he ask you?
 
-DARIO: That you're right. About the price.
+Viola is looking up at him, out of breath, shining.
+
+DARIO: ...If Osvaldo was alive.
+
+Ilaria looks at him for a long moment. She gets up. She leaves the money where it is.
 
 ---
 
-## PART 7. LAST BOARDING
+## PART 8. LAST BOARDING
 
-**Page 41**
+**Page 51**
 
-Night. The street, lit window by window. A television. A pan. Somebody practising the trumpet, badly.
+Night. The street, lit window by window. A television. A frying pan. Somebody practising the trumpet, badly.
 
-Viola is sitting on the steps with the dog's head on her knees.
-
-VIOLA: You can sleep at our house. Mum will say no, then she'll put down a blanket. I know how she works.
-
-**Page 42**
+Viola is sitting on the steps with Barone's head on her knees.
 
 A bell strikes nine. A window opens. Ilaria leans out, one hand on the rail, the other beside her mouth.
 
 ILARIA: *Last boarding for Miss Viola Bruzzone. Last boarding. Miss Bruzzone is requested at gate three, with clean hands.*
 
-From the other windows:
+NARRATOR: Every night, at nine.
 
-GUALTIERO: She's delayed!
+OSVALDO (from his window): She's delayed!
 
-TEO: She's in customs!
+TEO (from the bar): She's in customs!
 
-INES: Has she eaten?
+GEMMA: Has she eaten?
 
-The trumpet plays three notes. They might be a ship's horn.
+The trumpet plays two notes. It might be a ship's horn.
 
-VIOLA (running up the steps, arms open, sleeves flying): I'M COMING! KEEP THE DOOR OPEN!
+VIOLA (running, sleeves flying): I'M COMING! DON'T CLOSE THE DOOR!
 
-**Page 43**
+**Page 52**
 
-In the workshop, Dario hears it all. He looks at the clock: nine. He puts down his tools, as he does every night when that window opens, and turns off the lamp.
+The workshop. Dario hears it all. He puts down his tools, as he does every night when that window opens. He turns off the lamp.
 
-For a moment he stands in the dark and listens to the street laughing.
+He stands in the dark and listens to the street laughing.
 
-Above him the window closes. One by one the others close too.
+Above him, the window closes. Then the others, one by one.
+
+NARRATOR: Twenty-one hundred hours. Wind from the south, light. Forty-three people live on Salita dell'Ancora. Forty-two of them are home. Elvio Traverso is still in the hills.
 
 ---
 
-## PART 8. HE'S HOME
+## PART 9. HE'S HOME
 
-**Page 44**
+**Page 53**
 
-A sound on the steps. Dario's head doesn't move, but his eyes do.
+*(The narrator is silent until the end.)*
+
+A sound on the steps. Dario's head doesn't move. His eyes do.
 
 A step. Then a drag. A step. Then a drag.
 
+It stops.
+
+He waits for the next one. It doesn't come. He counts. Ten seconds. Twenty. A minute.
+
 He goes out.
 
-A man is climbing the street, holding the wall. Mud to the waist. A torn jacket, a scarf tied round one leg, under the knee.
+**Page 54**
+
+A man is standing in the middle of the steps, with his back to him. Mud to the waist. No hat. No rucksack. No blanket under his arm. A scarf tied tightly round one leg, under the knee. His arms hang down.
+
+He isn't resting. He's just standing, like a machine that somebody has switched off.
 
 DARIO: Elvio.
 
-ELVIO, fifty, tries to smile.
+Nothing.
 
-ELVIO: Who else would come back here?
+DARIO: Elvio.
 
-**Page 45**
+The head turns. The eyes arrive a little later.
 
-Dario takes his arm. They climb. It's four degrees, and Elvio's hair is wet with sweat.
+ELVIO: ...Dario. Good. I was going home.
+
+**Page 55**
+
+Dario puts Elvio's arm over his shoulder, and nearly lets go. The heat goes through two layers of wool. It's four degrees, and Elvio's hair is wet.
 
 DARIO: What happened to the leg?
 
 ELVIO: I fell.
 
-Dario looks at the scarf. The knot is tight, and careful. He looks at Elvio's hands. He opens his mouth, then closes it.
+They climb. Dario offers his flask. Elvio looks at the water. His throat moves. He turns his face away, as if from a bad smell.
 
-DARIO: Drink something.
+DARIO: You need a doctor.
 
-He holds out his flask. Elvio looks at the water. His throat moves. He turns his face away.
+ELVIO: No. No doctor. They'll ask where I was. They'll take the... they'll fine me. I can't pay. I can't pay, Dario.
 
-ELVIO: Later.
+Dario looks at the leg. At the black line under the nails. At the mud, which is hill mud, red.
 
-They arrive at the brown door. The old dog is standing in front of it.
+ELVIO: I fell.
 
-ELVIO (his voice breaks): There's my boy. There he is.
+DARIO: You told me.
 
-The dog doesn't move his tail.
+ELVIO: Did I?
 
-**Page 46**
+**Page 56**
 
-Elvio takes one step. The dog's lips go up. A sound comes out of him that nobody in this street has ever heard.
+Elvio stops under the street lamp. With great difficulty he takes something out of his shirt. A roll of banknotes, held by a rubber band, with a list of names.
 
-ELVIO: Mayor. It's me.
+He pushes it into Dario's hand.
 
-The dog puts himself across the door. He is shaking. He is so old that his back legs slide, and he stands up again.
+ELVIO: Give it back to them. The eleven. There's no meat.
 
-Dario crouches, puts an arm around him and moves him to the side. It takes no strength. The dog doesn't bite him. He only looks at him.
+Dario looks at the money. He looks at Elvio.
 
-DARIO: He's angry. You didn't bring him a boar.
+ELVIO: Don't let them eat the meat.
 
-Something passes over Elvio's face, and goes.
+DARIO: You said there wasn't any.
 
-ELVIO: No. I didn't bring anything.
+Elvio's mouth stays open. He's looking for something, inside, and it isn't where he left it.
 
-He goes in.
+ELVIO: ...I was going home.
 
-DARIO: Someone should see that leg.
+**Page 57**
 
-ELVIO: No hospital.
+The brown door. The old dog is standing in front of it, with a striped scarf round his neck.
 
-A pause.
+Elvio's whole face breaks into a smile. For a moment, he is completely himself.
 
-ELVIO: Tomorrow. All right? Tomorrow.
+ELVIO: There's my boy. Look at him. Who gave you a scarf? Did you pay for that?
 
-DARIO: ...Tomorrow.
+The old tail starts to move. The dog comes to him on his bad legs. He pushes his nose into Elvio's hand. Then lower, to the leg, to the scarf.
 
-The door closes. The key turns twice.
+The tail stops.
 
-**Page 47**
+He goes backwards, one step at a time, until he touches the door. His lips go up over his teeth. A sound comes out of him that nobody on this street has ever heard.
 
-Dario on the step, one hand on the dog. In the other he has his phone. On the screen: *Dr Ferri*. His thumb is above the name.
+ELVIO: ...Barone?
 
-He looks at the time. He looks at the closed door. He puts the phone in his pocket, with the clamp.
+**Page 58**
 
-Behind the kitchen shutter, a light goes on.
+Elvio takes one step. The dog puts himself across the door. His back legs shake so badly that he slides down. He gets up. He slides. He gets up.
+
+ELVIO (very quietly): Lampo. It's me.
+
+The dog's ear moves. He stays where he is.
+
+Lights go on in two windows.
+
+ELVIO: Dario. Please. They'll come out. Please, I only want my bed.
+
+Dario crouches and puts one arm around the old dog's chest. There's almost no weight in him. The dog could bite him. He doesn't. He only pushes, with everything he has, towards the door.
+
+DARIO: He's angry. You didn't bring him any beef.
+
+Nobody laughs.
+
+Elvio passes behind them. In the doorway he stops, with his back to the light. He stands there. One second. Five. Ten.
+
+DARIO: Tomorrow, at seven. I'm bringing a doctor. I won't say where you were.
+
+ELVIO: Tomorrow.
+
+The door closes. The key turns.
+
+**Page 59**
+
+Dario on the step, one arm around the dog. In his other hand, his phone. *Dr Ferri.* His thumb is above the name.
+
+He looks at the time. 21:52. He looks at the door.
+
+He puts the phone back in his pocket. It knocks against something small, made of steel.
+
+Tok.
 
 The dog stops growling and looks up.
 
-Dario looks up.
+Tok. Tok.
 
-The whole roof is full. Gulls, crows, pigeons, wing against wing, on the tiles, on the wires, on the aerials. They don't make a sound. They don't look at him.
+A crow is hanging on to Elvio's kitchen shutter. It's pecking at the wood. Another one is pushing its beak into the gap. On the edge of the roof opposite sit about thirty gulls and crows, close together. They should be asleep.
 
-They are all looking at Elvio's kitchen.
+Dario claps his hands once. CLAP.
 
-**Page 48**
+They all fly up, screaming. They turn once over the street.
 
-A page of a school notebook, in round, untidy pencil.
+They come straight back. The same roof. The same shutter.
 
-> *Saturday. Wind: yes.*
+A smell comes through the gap in the wood, sweet and bad. Dario puts his sleeve over his nose.
+
+DARIO (to the dog): So there was meat.
+
+Tok. Tok. Tok.
+
+Behind the shutter, a light goes on. Through the slats we see the shape of a man, standing in the middle of his kitchen. His arms hang down.
+
+The birds are hitting the wood, right in front of his face.
+
+He doesn't move.
+
+**Page 60**
+
+A page from a school notebook. Round, untidy pencil.
+
+> *Saturday. Wind: a bit.*
 >
-> *Dear Papa, today Dario smiled 2 times and laughed 1 time. I have whitnesses.*
+> *Dear Papa, Dario smiled 1 time and laughed 1 time this week. I have whitnesses.*
 >
-> *Carlo has 30 names so on Monday he is safe. I'm keeping one line for Dario. You can have the one after.*
+> *Carlo has 31 names so on Monday he is safe. I'm keeping a line for Dario and one for you.*
 >
-> *I saw Elvio from the window!! He came back. So everybody is home now, exept you.*
+> *Elvio is back!! I saw him from my window. Barone was so happy he couldn't stand up.*
+>
+> *So now everybody is home exept you.*
 >
 > *I counted us twice.*
 

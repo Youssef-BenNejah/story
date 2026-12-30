@@ -182,7 +182,7 @@ export function alike(a: string, b: string): boolean {
 export const twinsOf = (codex: Codex, l: Love, key: "nature" | "obstacle" | "consequence") => own(codex.loveStories).filter((o) => o.id !== l.id && l[key] && o[key] && alike(l[key].text, o[key].text));
 
 export type Lane = { id: string | null; events: StoryEvent[] };
-/** The hero's line, then every distant story, and the causes that tie them together before they meet. */
+/** Dario's line, then every distant story, and the causes that tie them together before they meet. */
 export function lanesOf(codex: Codex) {
   const lines = own(codex.storyLines), events = own(codex.events);
   const lanes: Lane[] = [null, ...lines.map((l) => l.id)].map((id) => ({ id, events: events.filter((e) => e.storyLineId === id && e.chapters.length > 0) }));

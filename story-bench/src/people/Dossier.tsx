@@ -58,7 +58,7 @@ function Page({ person, codex, author, chapter }: { person: Person; codex: Codex
           <div className="min-w-0">
             <p className="print-only">{author ? "Author's copy. It contains secrets." : `What a reader knows in chapter ${chapter}.`}</p>
             <h2 id="who" className="who">{nameOf(person)}</h2>
-            {person.name && <p className="soft">{person.label}</p>}
+            {person.name && person.label !== person.name && <p className="soft">{person.label}</p>}
             <Editable button="Edit this card" name={nameOf(person)} form={(close) => <CardForm id={person.id} name={person.name} status={person.status} reveal={person.reveal} onClose={close} />}>
               {author && !person.name && <p className="soft">Real name not chosen yet</p>}
               <Marks status={person.status} reveal={person.reveal} />

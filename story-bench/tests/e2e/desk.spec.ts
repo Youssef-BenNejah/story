@@ -39,6 +39,7 @@ test("search opens with the keyboard, finds, goes there and gives the keyboard b
   await expect(page.getByRole("option").first()).toContainText("The Old Dog");
   await page.keyboard.press("Enter");
   await expect(page).toHaveURL(/people\/char_dog$/);
+  await expect(page.getByRole("heading", { name: "The Old Dog" }).first()).toBeVisible(); // the new page has its own search box
   await search(page, "go to chapter 12"); await page.keyboard.press("Enter");
   await expect(page).toHaveURL(/at=12/);
   await search(page, "show love lens"); await page.keyboard.press("Enter");

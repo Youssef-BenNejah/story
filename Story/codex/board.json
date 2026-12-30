@@ -1,12 +1,12 @@
 {
   "positions": {
     "char_father": [
-      3415,
-      1530
+      3420,
+      1471
     ],
     "char_mother": [
-      3885,
-      1530
+      3868,
+      1440
     ],
     "char_sibling": [
       1535,
@@ -41,8 +41,8 @@
       1161
     ],
     "event_mother": [
-      3375,
-      731
+      3605,
+      614
     ],
     "event_horde_shelter": [
       1025,
@@ -85,24 +85,24 @@
       731
     ],
     "char_hero": [
-      2006,
-      978
+      2399,
+      761
     ],
     "char_girl": [
-      2946,
-      978
+      3339,
+      761
     ],
     "char_friend": [
-      2006,
-      548
+      2399,
+      331
     ],
     "char_spouse_infected": [
-      2946,
-      548
+      3339,
+      331
     ],
     "char_spouse_hiding": [
-      2476,
-      548
+      2869,
+      331
     ],
     "char_love": [
       1535,

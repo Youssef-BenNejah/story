@@ -131,7 +131,7 @@ function Balance({ codex, who }: { codex: Codex; who: string }) {
   return (
     <section className="mt-14" aria-labelledby="balance"><h3 id="balance" className="sign mb-5">Balance</h3>
       <dl className="sheet balance">
-        <Row label="Chapters with the hero's group">{b.chapters ? <p>{b.withHome} of {b.chapters} that have events ({share}%). The target is about two thirds.</p> : <Soft>No event is in a chapter yet.</Soft>}</Row>
+        <Row label="Chapters with Dario's group">{b.chapters ? <p>{b.withHome} of {b.chapters} that have events ({share}%). The target is about two thirds.</p> : <Soft>No event is in a chapter yet.</Soft>}</Row>
         <Row label="Distant stories open together"><p>{b.mostStories} at most. The limit is 2.{b.mostStories > 2 && <strong> Too many.</strong>}</p></Row>
         <Row label="Away the longest">{b.away.some((a) => a.ago > 0) ? <p>{b.away.filter((a) => a.ago > 0).slice(0, 6).map((a, i) => <span key={a.person.id}>{i > 0 && ", "}<Link className="tie-link" to={personLink(a.person.id, who)}>{nameOf(a.person)}</Link> ({a.ago === 1 ? "1 chapter" : `${a.ago} chapters`})</span>)}</p> : <Soft>Nobody has been away yet.</Soft>}</Row>
         <Row label="In no chapter yet">{b.never.length ? <p>{people(b.never)}</p> : <p>Everybody has appeared.</p>}</Row>

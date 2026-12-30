@@ -78,7 +78,7 @@ How he looks, moves, dresses and shows emotion. His personality and past are in 
 - **Working:** fast hands, still face. He touches each part twice before closing the engine.
 - **In danger:** he becomes slower and more exact. No big gestures.
 - **Fighting:** short, practical movements. He uses doors, stairs and weight, not beautiful poses.
-- **With the girl:** he slows down to her speed and stands between her and the noise.
+- **With Viola:** he slows down to her speed and stands between her and the noise.
 
 ## 8. Expressions
 | Emotion | Face and body |
@@ -90,7 +90,7 @@ How he looks, moves, dresses and shows emotion. His personality and past are in 
 | Angry | Voice lower, jaw tight, no shouting |
 | Afraid | Total stillness, wider eyes, thumb pressed against the clamp in his pocket |
 | Lying | Looks at his hands and starts to repair something |
-| Guilty | Avoids the girl's eyes, answers too quickly |
+| Guilty | Avoids Viola's eyes, answers too quickly |
 | Tired | Leans on a wall, rubs his eyes with his wrist |
 | In pain | Breathes through the nose, hides the wound with his arm |
 | Sad | Very slow hands, unfinished coffee, silence |

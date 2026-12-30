@@ -109,5 +109,8 @@ Only when I type SYNC. The two "wait" steps are never skipped. Rules: BUILD.md 6
 - A click lights only the arrows of that card (`own` in `graph.ts`). Two or three steps still reach further.
 - When the wall cannot fit in a small window without becoming unreadable, a chosen card stands in the middle instead.
 - `/drafts/:n/(draft|blueprint|test)` shows `chapters/NN-draft.md`, `chapters/NN-blueprint.md` and `tests/NN-*.md` of the story folder, live and read only (`GET /api/papers`, `usePapers`). For the author only. Rules in `src/data/drafts.ts`, screens in `src/drafts/`.
+- The papers may have two layouts: with or without a place column in the scene table. `NARRATOR:` becomes a caption, a line in `*italics*` a date, `*(...)*` a remark. The newest reader test (`-v2`, `-v3`) comes first, older ones are folded. `chapters/old/` is not shown.
 - The frames on a draft page only group lines. They are not the page layout of the manga. A part of a file with an unknown shape is shown as plain text, never dropped.
+- Names: a card shows `name`, or `label` when there is no name yet. When a character gets a name, the label becomes the same name, or a tie such as "Viola's Father" (shown small under the name). Never write "the hero" or "the girl" in the app, in the data or in the md files: Dario, Viola. Appendix A of BUILD.md and the tests keep the first invented labels.
+- `char_spouse_infected` is Osvaldo and `char_spouse_hiding` is Gemma. The ids are older than the decision and say the opposite of the story (Gemma is infected, Osvaldo hides it): never read the story from an id.
 - `tests/papers.ts` has invented papers for the tests. Do not put real story text there.

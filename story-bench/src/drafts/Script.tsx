@@ -1,11 +1,11 @@
 // The draft, page by page. The frames only keep lines together that belong together.
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useLocation } from "react-router";
-import { cluesOf, framesOf, pictureFor, planOf, type DraftPage, type Frame, type Papers, type PlanClue } from "../data/drafts.ts";
+import { cluesOf, framesOf, openingOf, pictureFor, planOf, type DraftPage, type Frame, type Papers, type PlanClue } from "../data/drafts.ts";
 import type { Codex } from "../data/schema.ts";
 import { Face, PHASE, Strip, Words } from "./bits.tsx";
 
-const MACHINE = /^(RADIO|SPEAKERS?|PHONE|TV|TELEVISION|RECORDING)$/;
+const MACHINE = /^(RADIO|SPEAKERS?|PHONE|TV|TELEVISION|RECORDING|VOICE|(?:A )?MACHINE)$/;
 export function Script({ papers, codex, clues: showClues }: { papers: Papers; codex: Codex; clues: boolean }) {
   const plan = useMemo(() => planOf(papers.blueprint), [papers]), clues = useMemo(() => showClues ? cluesOf(papers.blueprint) : [], [papers, showClues]);
   const { hash, key } = useLocation(), [here, setHere] = useState(1), chosen = useRef(0);
@@ -31,12 +31,12 @@ export function Script({ papers, codex, clues: showClues }: { papers: Papers; co
     <>
       <Strip papers={papers} plan={plan} to={(n) => `${location.search}#p-${n}`} marks={marks} here={here} label="Pages of the draft" />
       {draft.parts.map((part) => {
-        const scene = plan.find((p) => p.number === part.number), picture = pictureFor(`${scene?.where ?? ""} ${part.title}`, codex.places.filter((p) => !p.sample));
+        const scene = plan.find((p) => p.number === part.number), opening = openingOf(part), when = scene?.where || opening.when, picture = pictureFor(`${scene?.where || opening.sees} ${part.title}`, codex.places.filter((p) => !p.sample));
         return (
           <section key={part.number} aria-labelledby={`part-${part.number}`} className="dr-part" data-phase={scene?.phase ?? undefined}>
             <header className="dr-part-head" data-picture={picture !== null}>
               {picture && <img src={`/api/images/${picture.src}`} alt={picture.alt} loading="lazy" />}
-              <div><p>Part {part.number}{scene?.phase && `, ${PHASE[scene.phase].toLowerCase()}`}</p><h3 id={`part-${part.number}`} className="sign">{part.title}</h3>{scene && <p>{scene.where}</p>}</div>
+              <div><p>Part {part.number}{scene?.phase && `, ${PHASE[scene.phase].toLowerCase()}`}</p><h3 id={`part-${part.number}`} className="sign">{part.title}</h3>{when && <p>{when}</p>}</div>
             </header>
             <div className="dr-pages">{part.pages.map((p) => <Page key={p.number} page={p} clues={clues.filter((c) => c.pages.includes(p.number))} />)}</div>
           </section>
@@ -59,6 +59,8 @@ function Page({ page, clues }: { page: DraftPage; clues: PlanClue[] }) {
 
 function FrameBox({ frame: f }: { frame: Frame }) {
   if (f.note) return <div className="dr-notebook">{f.note.map((l, i) => <p key={i}><Words text={l.replace(/^\*(.*)\*$/, "$1")} /></p>)}</div>;
+  if (f.told) return <div className="dr-told" role="group" aria-label="Narrator">{f.told.map((t, i) => <p key={i}><Words text={t} /></p>)}</div>;
+  if (f.mark) return <p className={f.mark.aside ? "dr-aside" : "dr-date"}>{f.mark.text}</p>;
   const first = f.said[0]?.who;
   return (
     <div className="dr-frame" data-wide={f.wide} data-black={f.action === "Black." || undefined}>

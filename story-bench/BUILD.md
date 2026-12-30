@@ -66,7 +66,7 @@ If my story folder has another path, ask me once and save it in `.env.local` as 
 
 ### 3.1 The idea
 
-The hero repairs boat engines. So this is not the usual brown cork board. It is **the back wall of his workshop**: painted boat plywood, sailcloth labels, engine tags, a marine chart, workshop drawings, and thread held by pins. A detective board made by a mechanic.
+Dario repairs boat engines. So this is not the usual brown cork board. It is **the back wall of his workshop**: painted boat plywood, sailcloth labels, engine tags, a marine chart, workshop drawings, and thread held by pins. A detective board made by a mechanic.
 
 Avoid the two easy versions: a brown cork texture with fake grunge, and a generic dark dashboard with glowing cards.
 
@@ -102,8 +102,8 @@ Self-host with Fontsource. No font requests to the internet.
 | Titles, tags, numbers | Big Shoulders | `@fontsource-variable/big-shoulders` |
 | Stencilled signs only (section names on the wall) | Big Shoulders Stencil | `@fontsource-variable/big-shoulders-stencil` |
 | Reading text | Atkinson Hyperlegible Next | `@fontsource-variable/atkinson-hyperlegible-next` |
-| The hero's notes | Kalam | `@fontsource/kalam` |
-| The girl's comments | Patrick Hand | `@fontsource/patrick-hand` |
+| Dario's notes | Kalam | `@fontsource/kalam` |
+| Viola's comments | Patrick Hand | `@fontsource/patrick-hand` |
 
 Handwriting is only for notes, comments and quotes, never for data. Reading text is at least 16 px, and labels at least 13 px. On the board, hide small text when zoomed out instead of shrinking it.
 
@@ -371,7 +371,7 @@ const Image = z.object({ src: z.string(), alt: z.string(), kind: z.enum(["portra
 
 const Base = z.object({
   id: Id,
-  label: z.string(),                          // always present, e.g. "The Hero"
+  label: z.string(),                          // always present, e.g. "Dario Ravecca"
   name: z.string().nullable(),                // real name, null until chosen
   status: Status,
   reveal: Reveal,
@@ -414,7 +414,7 @@ export const Event = Base.extend({
   order: z.number().nullable(),               // real order in the world. null = position not decided
   dateText: F,                                // "Day 12", "three weeks before", ...
   arcId: Id.nullable(), chapters: z.array(z.number().int().positive()), placeId: Id.nullable(),
-  storyLineId: Id.nullable(),                 // null = the hero's line
+  storyLineId: Id.nullable(),                 // null = Dario's line
   people: z.array(z.object({ characterId: Id, role: z.enum(["acts", "target", "witness", "affected"]), want: F })),
   action: Fact, causeIds: Ids, resultIds: Ids,
   readerLearns: F, readerBelieves: F, clueIds: z.array(z.string()),
@@ -500,7 +500,7 @@ This is the reason the app exists. Spend the most time here.
 +------+-----------------------------------------------------------------------+
 | Desk |                                                                       |
 | Board|     [photo]~~~~~~~~~~~~~[photo]                                       |
-| Cast |      Hero   ~protects~   Girl          +-------------+                |
+| Cast |      Dario  ~protects~   Viola         +-------------+                |
 | Arms |        \                  |            | HER GROUP   |                |
 | Dead |         \  caused loss    | daughter   |  [photo]    |                |
 | Time |          \               |             |  [photo]    |                |
@@ -568,7 +568,7 @@ Each type has a colour **and** a pattern **and** a small symbol, so colour is ne
 
 A board with 80 characters and 300 threads is unreadable. So:
 
-1. **First view:** the hero, the girl, and direct relations only.
+1. **First view:** Dario, Viola, and direct relations only.
 2. **Focus:** click a card. Its relations stay, and everything else fades to 15 percent.
 3. **Depth:** 1, 2 or 3 steps from the focused card.
 4. **Lens:** show one kind of relation at a time.
@@ -599,7 +599,7 @@ It changes the wall to the state of that chapter: who is alive, who is in which 
 - **Reader mode:** only what the reader has seen by chapter N.
 - **Compare:** the wall is divided. Left is what the reader believes. Right is the truth. This is the best tool for planning twists.
 
-A dead character's photo turns grey with one corner cut. A turned character's photo is replaced by a dark print. A missing one has an empty frame with the name.
+A dead character's photo turns grey with one corner cut. A turned character's photo is replaced by a dark print. A missing one has a dashed frame with the name, and the picture in it when there is one.
 
 Until chapters exist, entities with no chapter are shown on a shelf called "Not placed yet". They are not forced into chapter 1.
 
@@ -630,7 +630,7 @@ Photos sorted by group, importance, first chapter, or how complete they are. Fil
 
 ```
 +--------------------+-----------------------------------------------------------+
-|                    |  THE HERO                               name not chosen   |
+|                    |  DARIO RAVECCA                                            |
 |     portrait       |  about 32 . repairs boat engines . The Neighbours         |
 |                    |-----------------------------------------------------------|
 |                    |  WANT        To protect the people he loves               |
@@ -654,7 +654,7 @@ Photos sorted by group, importance, first chapter, or how complete they are. Fil
 - **Voice:** the style in one line, then sample lines in quotes.
 - **Knows / does not know:** two columns. When the chapter slider moves, a fact travels from the right column to the left.
 - **Story circle:** a ring with 8 parts for each arc: comfort, desire, enters the unknown, adapts, finds, pays, returns, changed. Empty parts stay empty.
-- **Notebook corner:** if the girl or the hero wrote about this person, show it in their handwriting.
+- **Notebook corner:** if Viola or Dario wrote about this person, show it in their handwriting.
 - **Compare:** open two characters side by side, to check that their voices and wants are different.
 
 ### 10.3 Portraits
@@ -697,7 +697,7 @@ Weapons hang on a tool wall with painted outlines behind them, like in a real wo
 - **The story rule must be visible:** every part has another use. When I select a battery, show what lost its power because of this weapon.
 - **Matchups** say why, not only good or bad: "Electric: sets a chemical zombie on fire".
 - **History:** versions, repairs, the day it was lost.
-- **Notebook view:** the same weapon as a hand-drawn workshop page, with the hero's explanation and the girl's comments. Made as SVG from the same parts data.
+- **Notebook view:** the same weapon as a hand-drawn workshop page, with Dario's explanation and Viola's comments. Made as SVG from the same parts data.
 
 ### 11.3 3D models
 
@@ -753,7 +753,7 @@ REAL ORDER      call --- boat --- silence ------- signs -- birds -- dog -- mothe
 READING ORDER   ch.1 ----- ch.2 ----- ch.3 ----- ch.4 ----- ch.5
 ```
 
-Threads connect the same event on both tracks, so I see flashbacks and hidden time at once. Zoom from hours to years. Each story line has its own lane: the hero, then each distant story.
+Threads connect the same event on both tracks, so I see flashbacks and hidden time at once. Zoom from hours to years. Each story line has its own lane: Dario, then each distant story.
 
 Filters: person, group, place, arc, structure step. Events without a date stay on the shelf "Not placed yet".
 
@@ -773,7 +773,7 @@ What happened, when, where, who was there and what each person wanted. Then thre
 - **Tension line:** one curve for the whole saga, with the climax of each arc. Only for chapters that have a value.
 - **Chapter card:** goal, obstacle, change, hook, clues planted, clues paid off, pages, state.
 - **Structure layers,** each with its own switch: classic structure for the arc, try and fail cycle for events, story circle for characters, four-part rhythm for the chapter.
-- **Balance check:** share of chapters with the hero's group (target: about two thirds), number of distant stories open at the same time (maximum: 2), days since each character last appeared.
+- **Balance check:** share of chapters with Dario's group (target: about two thirds), number of distant stories open at the same time (maximum: 2), days since each character last appeared.
 
 ### 13.4 Isometric explanations (iso-explainer)
 
@@ -849,7 +849,7 @@ A notebook with real survival tips: water, food, shelter, fire, navigation, hygi
 ### 15.5 Love stories and distant stories
 
 - **Love:** one page per couple: nature, obstacle, consequence, and a line of their important moments. A comparison table makes sure no two love stories are the same.
-- **Distant stories:** lanes that run beside the hero's story and show where they touch before they meet. Each one shows which piece of the truth it holds.
+- **Distant stories:** lanes that run beside Dario's story and show where they touch before they meet. Each one shows which piece of the truth it holds.
 
 ---
 
@@ -865,7 +865,7 @@ A notebook with real survival tips: water, food, shelter, fire, navigation, hygi
 
 No charts for decoration and no large numbers without a reason.
 
-**Search (Ctrl K):** names, facts, rules, events, clues. It also runs commands: "go to chapter 12", "show love lens", "path from the friend to the girl". It respects Reader mode.
+**Search (Ctrl K):** names, facts, rules, events, clues. It also runs commands: "go to chapter 12", "show love lens", "path from Teo to Viola". It respects Reader mode.
 
 **Export:** current board as PNG or SVG, one dossier as PDF through the print view, and a "safe to share" export that uses Reader mode at a chosen chapter. Before a safe export, show the list of what will be included.
 
@@ -972,7 +972,7 @@ Create this file in phase 1:
 ## 20. The app is done when
 
 1. In 10 seconds, I can find why Her Group hates The Neighbours.
-2. I can open the hero and see at once what is decided and what is missing.
+2. I can open Dario and see at once what is decided and what is missing.
 3. I can move to Reader mode at chapter 1, and no secret appears anywhere.
 4. I can take an object apart in 3D, select a part, and see what the group lost to build it.
 5. I can follow one clue from the scene where it is hidden to its payoff.

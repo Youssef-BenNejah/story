@@ -13,8 +13,8 @@ export const LIFE: Record<Life, string> = { alive: "Alive", missing: "Missing", 
 export function Print({ life, figure, image, lost = true, sign = true }: { life: Life; figure: Figure; image: { src: string; alt: string } | null; lost?: boolean; sign?: boolean }) {
   const [failed, setFailed] = useState<string | null>(null); // a picture file that is gone: the paper figure stands in
   return (
-    <div className="print" data-lost={lost && life === "missing"}>
-      {image && image.src !== failed && !(lost && life === "missing") ? <img src={`/api/images/${image.src}`} alt={image.alt} draggable={false} onError={() => setFailed(image.src)} /> : (
+    <div className="print" data-lost={lost && life === "missing" && (!image || image.src === failed)}>
+      {image && image.src !== failed ? <img src={`/api/images/${image.src}`} alt={image.alt} draggable={false} onError={() => setFailed(image.src)} /> : (
         <svg viewBox="0 0 200 160" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d={FIGURE[figure]} /></svg>
       )}
       {sign && life !== "alive" && <span className="life">{LIFE[life]}</span>}

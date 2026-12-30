@@ -58,7 +58,7 @@ function Tracks({ codex, events, zoom, author, chapter, filtered }: { codex: Cod
   for (const l of line.lanes) { tops.push(y); y += l.rows * (TAG.h + TAG.stack + 28) - 28 + (line.lanes.length > 1 ? 64 : 24); }
   const real = y, reading = real + 150, height = reading + 64, width = line.width + PAD * 2;
   const top = (s: { lane: number; row: number }) => tops[s.lane]! + (line.lanes[s.lane]!.rows - 1 - s.row) * (TAG.h + TAG.stack + 28); // the first one hangs nearest to the line
-  const lineName = (id: string | null) => (id === null ? "The hero" : nameOf(codex.storyLines.find((l) => l.id === id) ?? { name: null, label: "A distant story" }));
+  const lineName = (id: string | null) => (id === null ? "Dario" : nameOf(codex.storyLines.find((l) => l.id === id) ?? { name: null, label: "A distant story" }));
   const untold = line.spots.filter((s) => s.event.chapters.length === 0).length;
   const title = (id: string) => nameOf(events.find((e) => e.id === id)!);
   return (

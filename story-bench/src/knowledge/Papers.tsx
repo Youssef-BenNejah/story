@@ -61,11 +61,11 @@ export function LovePage() {
 export const Distant = () => <Shelf title="Distant stories">{(seen) => <Lanes {...seen} />}</Shelf>;
 function Lanes({ codex, author, chapter, who }: Seen) {
   const { lines, lanes, touches, last } = lanesOf(codex), row = 92, top = 46;
-  const y = (id: string | null) => top + lanes.findIndex((l) => l.id === id) * row, name = (id: string | null) => { const l = lines.find((x) => x.id === id); return l ? nameOf(l) : "The hero's story"; };
+  const y = (id: string | null) => top + lanes.findIndex((l) => l.id === id) * row, name = (id: string | null) => { const l = lines.find((x) => x.id === id); return l ? nameOf(l) : "Dario's story"; };
   const placed = touches.filter((t) => t.from.chapters.length && t.to.chapters.length);
   return (
     <Page title="Distant stories">
-      {lines.length === 0 ? <Empty author={author}>No distant stories yet. Each one will get its own lane beside the hero's story, with the piece of the truth that it holds.</Empty> : <>
+      {lines.length === 0 ? <Empty author={author}>No distant stories yet. Each one will get its own lane beside Dario's story, with the piece of the truth that it holds.</Empty> : <>
         <div className="chart-scroll" tabIndex={0} role="region" aria-label="All stories side by side"><div className="lanes" style={{ height: top + lanes.length * row }}>
           <Ruler last={last} />
           <svg aria-hidden="true" width="100%" height="100%">

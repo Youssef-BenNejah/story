@@ -3,12 +3,12 @@
 export type Block = { kind: "table"; head: string[]; rows: string[][] } | { kind: "list"; ordered: boolean; items: string[] } | { kind: "text"; text: string } | { kind: "quote"; lines: string[] };
 export type Section = { title: string; blocks: Block[] };
 export type Paper = { title: string; intro: Block[]; sections: Section[] };
-export type Beat = { kind: "say"; who: string; note: string | null; text: string } | { kind: "do"; text: string } | { kind: "note"; lines: string[] };
+export type Beat = { kind: "say"; who: string; note: string | null; text: string } | { kind: "do"; text: string } | { kind: "tell"; text: string } | { kind: "mark"; text: string; /** A remark for me in brackets. Otherwise a date or a time. */ aside: boolean } | { kind: "note"; lines: string[] };
 export type DraftPage = { number: number; beats: Beat[] };
 export type DraftPart = { number: number; title: string; pages: DraftPage[] };
 export type Draft = { title: string; status: string | null; parts: DraftPart[] };
 export type Phase = "introduce" | "develop" | "turn" | "resolve";
-export type PlanPart = { number: number; phase: Phase | null; /** Written in the file, not carried on from the part before. */ says: string | null; from: number; to: number; where: string; wants: string; happens: string; result: string };
+export type PlanPart = { number: number; phase: Phase | null; /** Written in the file, not carried on from the part before. */ says: string | null; /** The name of the part, when the file gives one. */ title: string | null; from: number; to: number; where: string; wants: string; happens: string; result: string };
 export type PlanClue = { id: string; sees: string; seems: string; means: string; pages: number[]; page: string; paid: string };
 export type Papers = { number: number; draft: Draft | null; blueprint: Paper | null; tests: Paper[] };
 
@@ -31,7 +31,7 @@ export function blocksOf(text: string): Block[] {
       const ordered = item[1] !== undefined;
       if (last?.kind === "list" && last.ordered === ordered) last.items.push(item[2]!); else out.push({ kind: "list", ordered, items: [item[2]!] });
     } else if (last?.kind === "list") last.items[last.items.length - 1] += ` ${line}`;
-    else if (last?.kind === "text") last.text += ` ${line}`;
+    else if (last?.kind === "text" && !/^\*\*[^*]+:\*\*/.test(line)) last.text += ` ${line}`;
     else out.push({ kind: "text", text: line });
     open = true;
   }
@@ -50,7 +50,10 @@ export function paperOf(text: string): Paper {
 // "VIOLA (delighted): ..." and "A WOMAN, in French: ...". A sentence that only starts with a capital is not a speaker.
 const SPEECH = /^([A-ZÀ-Þ][A-ZÀ-Þ'’]*(?: [A-ZÀ-Þ][A-ZÀ-Þ'’]*)*)(?:\s*\(([^)]*)\)|, ([^:.]{1,40}))?:\s+(.+)$/s;
 export function beatOf(text: string): Beat {
+  const mark = /^\*(?!\*)(\()?([^*]+?)\)?\*$/.exec(text);
+  if (mark) return { kind: "mark", text: mark[2]!, aside: mark[1] !== undefined };
   const m = SPEECH.exec(text);
+  if (m?.[1] === "NARRATOR") return { kind: "tell", text: m[4]! };
   return m && m[1]!.length > 1 ? { kind: "say", who: m[1]!, note: m[2] ?? m[3] ?? null, text: m[4]! } : { kind: "do", text };
 }
 
@@ -75,7 +78,7 @@ export function pagesIn(text: string): number[] {
 }
 
 const PHASES: Phase[] = ["introduce", "develop", "turn", "resolve"];
-const isPlan = (b: Block) => b.kind === "table" && /^part\b/i.test(b.head[0] ?? "") && b.head.length >= 5;
+const isPlan = (b: Block) => b.kind === "table" && /^part\b/i.test(b.head[0] ?? "") && b.head.some((h) => /happens/i.test(h));
 const isClues = (b: Block) => b.kind === "table" && b.head.length >= 6 && /reader sees/i.test(b.head[1] ?? "");
 /** Which picture a table of the blueprint gets. Every other table stays a table. */
 export const tableKind = (b: Block): "plan" | "clues" | null => isPlan(b) ? "plan" : isClues(b) ? "clues" : null;
@@ -83,28 +86,41 @@ export const tableKind = (b: Block): "plan" | "clues" | null => isPlan(b) ? "pla
 export function planOf(paper: Paper | null): PlanPart[] {
   const table = paper?.sections.flatMap((s) => s.blocks).find(isPlan);
   if (table?.kind !== "table") return [];
+  const at = (r: string[], name: RegExp) => { const i = table.head.findIndex((h) => name.test(h)); return i > 0 ? r[i] ?? "" : ""; };
   let phase: Phase | null = null;
   return table.rows.flatMap((r, i) => {
     const m = /^\*\*(\d+)\.\s*([^*]*)\*\*\s*(\d+)(?:\s*[-–]\s*(\d+))?/.exec(r[0] ?? "");
     if (!m) return [];
-    phase = PHASES.find((p) => m[2]!.toLowerCase().startsWith(p)) ?? phase;
-    return [{ number: Number(m[1]) || i + 1, phase, says: m[2]!.trim() || null, from: Number(m[3]), to: Number(m[4] ?? m[3]), where: r[1] ?? "", wants: r[2] ?? "", happens: r[3] ?? "", result: r[4] ?? "" }];
+    // "INTRODUCE", "RESOLVE, wrong note: he's home" or only a name: "Carlo".
+    const own = PHASES.find((p) => m[2]!.toLowerCase().startsWith(p)), cut = m[2]!.indexOf(":");
+    phase = own ?? phase;
+    const says = own ? (cut < 0 ? m[2]! : m[2]!.slice(0, cut)).trim() : null, title = (own ? (cut < 0 ? "" : m[2]!.slice(cut + 1)) : m[2]!).trim() || null;
+    return [{ number: Number(m[1]) || i + 1, phase, says, title, from: Number(m[3]), to: Number(m[4] ?? m[3]), where: at(r, /^where/i), wants: at(r, /wants/i), happens: at(r, /happens/i), result: at(r, /^result/i) }];
   });
 }
 export function cluesOf(paper: Paper | null): PlanClue[] {
   const table = paper?.sections.flatMap((s) => s.blocks).find(isClues);
   return table?.kind === "table" ? table.rows.map((r) => ({ id: r[0] ?? "", sees: r[1] ?? "", seems: r[2] ?? "", means: r[3] ?? "", page: r[4] ?? "", pages: pagesIn(r[4] ?? ""), paid: r[5] ?? "" })) : [];
 }
-/** "Tullio: save his boat. Dario: finish the hose": one wish for each person. Null when the text is written another way. */
+/** "Nico: save his boat. Dario: finish the hose": one wish for each person. Null when the text is written another way. */
 export function wantsOf(text: string): { who: string; want: string }[] | null {
   const parts = text.split(/(?:^|(?<=[.!?]) )(?=(?:The \p{L}+|[A-ZÀ-Þ][\p{L}'’]+): )/u).filter(Boolean).map((p) => /^([^:]+): (.+)$/s.exec(p));
   return parts.length > 0 && parts.every((p) => p) ? parts.map((p) => ({ who: p![1]!, want: p![2]!.trim() })) : null;
 }
 
-/** All papers, by chapter. A file name starts with the number of its chapter. */
+/** Animals of the blueprint: "Rex the dog". */
+export const dogsIn = (paper: Paper | null): Set<string> => new Set([...JSON.stringify(paper ?? "").matchAll(/(\p{Lu}\p{L}+) the dog\b/gu)].map((m) => m[1]!));
+/** When a part begins, if its first page says so, and the first thing we see there. */
+export function openingOf(part: DraftPart | undefined): { when: string | null; sees: string } {
+  const beats = part?.pages[0]?.beats ?? [], date = beats.find((b) => b.kind === "mark" && !b.aside), first = beats.find((b) => b.kind === "do");
+  return { when: date?.kind === "mark" ? date.text.replace(/\.$/, "") : null, sees: first?.kind === "do" ? first.text : "" };
+}
+const version = (path: string) => Number(/-v(\d+)\.md$/i.exec(path)?.[1] ?? 1);
+
+/** All papers, by chapter. The newest reader test comes first. A file name starts with the number of its chapter. */
 export function papersOf(files: { path: string; text: string }[]): Papers[] {
   const all = new Map<number, Papers>();
-  for (const f of [...files].sort((a, b) => a.path.localeCompare(b.path))) {
+  for (const f of [...files].sort((a, b) => version(b.path) - version(a.path) || a.path.localeCompare(b.path))) {
     const m = /^(chapters|tests)\/(\d+)-(.+)\.md$/i.exec(f.path);
     if (!m) continue;
     const n = Number(m[2]), here = all.get(n) ?? { number: n, draft: null, blueprint: null, tests: [] };
@@ -118,15 +134,17 @@ export function papersOf(files: { path: string; text: string }[]): Papers[] {
 }
 
 /** Lines that belong together: one thing that happens, and what is said right after it. Only a help for reading, not the layout of the manga. */
-export type Frame = { action: string | null; said: Extract<Beat, { kind: "say" }>[]; note: string[] | null; wide: boolean };
+export type Frame = { action: string | null; said: Extract<Beat, { kind: "say" }>[]; note: string[] | null; /** The narrator. */ told: string[] | null; mark: { text: string; aside: boolean } | null; wide: boolean };
 export function framesOf(beats: Beat[]): Frame[] {
-  const out: Frame[] = [];
+  const out: Frame[] = [], none = { action: null, said: [], note: null, told: null, mark: null, wide: false };
   for (const b of beats) {
     const last = out.at(-1);
-    if (b.kind === "note") out.push({ action: null, said: [], note: b.lines, wide: true });
-    else if (b.kind === "do") out.push({ action: b.text, said: [], note: null, wide: false });
-    else if (last && !last.note && last.said.length < 3) last.said.push(b);
-    else out.push({ action: null, said: [b], note: null, wide: false });
+    if (b.kind === "note") out.push({ ...none, note: b.lines, wide: true });
+    else if (b.kind === "mark") out.push({ ...none, mark: { text: b.text, aside: b.aside }, wide: true });
+    else if (b.kind === "tell") { if (last?.told) last.told.push(b.text); else out.push({ ...none, told: [b.text], wide: true }); }
+    else if (b.kind === "do") out.push({ ...none, action: b.text, said: [] });
+    else if (last && !last.note && !last.told && !last.mark && last.said.length < 3) last.said.push(b);
+    else out.push({ ...none, said: [b] });
   }
   // Two short frames share a row. A long one, or one without a neighbour, takes the whole row.
   const size = (f: Frame) => (f.action?.length ?? 0) + f.said.reduce((n, s) => n + s.text.length + 25, 0);
