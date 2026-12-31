@@ -62,14 +62,14 @@
     },
     {
       "id": "hint_004",
-      "surface": "One unsigned repair paper, starting with V",
+      "surface": "One repair paper, starting with V, is hidden behind another and has no signature",
       "truth": "Proof that the repair of the Viola was never finished",
       "type": "object",
       "importance": "main",
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.15, Dario's room",
+        "scene": "p.45, Dario's room",
         "note": "Hidden behind another paper"
       },
       "resolved": {
@@ -89,7 +89,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.18, Bruna's landing",
+        "scene": "p.18, Loredana's landing",
         "note": "A funny, too polite habit"
       },
       "resolved": {
@@ -109,7 +109,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.31, The Costas' bathroom",
+        "scene": "p.29, The Costas' bathroom",
         "note": "A comic flood"
       },
       "resolved": {
@@ -142,7 +142,7 @@
     },
     {
       "id": "hint_008",
-      "surface": "The dog has slept outside since Tuesday",
+      "surface": "The dog has slept outside since Sunday",
       "truth": "He smells the infected meat in the kitchen",
       "type": "character-behavior",
       "importance": "main",
@@ -169,7 +169,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.27, Elvio's door",
+        "scene": "p.26, Elvio's door",
         "note": "Seems to be another small cheat"
       },
       "resolved": {
@@ -189,7 +189,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.33, The Costas' door",
+        "scene": "p.31, The Costas' door",
         "note": "A joke about Elvio cheating"
       },
       "resolved": {
@@ -202,8 +202,8 @@
     },
     {
       "id": "hint_011",
-      "surface": "Gulls stand with their backs to the wind",
-      "truth": "They face the smell from Elvio's kitchen",
+      "surface": "Gulls stand with their backs to the wind, watching one window. \"I threw them something once\"",
+      "truth": "Elvio threw infected boar scraps out of that window, and they wait for more",
       "type": "symbol",
       "importance": "main",
       "status": "planted",
@@ -229,7 +229,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.37, The ferry",
+        "scene": "p.35, The ferry",
         "note": "An embarrassing joke"
       },
       "resolved": {
@@ -249,7 +249,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.38, Ticket desk",
+        "scene": "p.36, Ticket desk",
         "note": "Oranges roll across the floor"
       },
       "resolved": {
@@ -269,7 +269,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.39, Staff room",
+        "scene": "p.37, Staff room",
         "note": "Seems to be about a new life"
       },
       "resolved": {
@@ -289,7 +289,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.51, Ilaria's window",
+        "scene": "p.49, Ilaria's window",
         "note": "A joyful game"
       },
       "resolved": {
@@ -303,13 +303,13 @@
     {
       "id": "hint_016",
       "surface": "Elvio is hot, refuses water, repeats himself and stands still",
-      "truth": "The signs before turning",
+      "truth": "The signs before turning. Elvio is the first on the street to turn, that same night",
       "type": "world-rule",
       "importance": "main",
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.55, The steps",
+        "scene": "p.53, The steps",
         "note": "Fever, fear and shame"
       },
       "resolved": {
@@ -329,7 +329,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.56, Under the street lamp",
+        "scene": "p.54, Under the street lamp",
         "note": "Sounds confused"
       },
       "resolved": {
@@ -409,7 +409,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.26, Elvio sells meat",
+        "scene": "p.25, Elvio sells meat",
         "note": "Hidden in a joke"
       },
       "resolved": {
@@ -429,7 +429,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.54, The steps",
+        "scene": "p.52, The steps",
         "note": "One missing object among many signs"
       },
       "resolved": {
@@ -449,7 +449,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.33, Osvaldo's door",
+        "scene": "p.31, Osvaldo's door",
         "note": "Sounds like a touching old story"
       },
       "resolved": {
@@ -469,7 +469,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.44, The goodbye, and p.58",
+        "scene": "p.42, The goodbye, and p.56",
         "note": "Sounds like tenderness"
       },
       "resolved": {
@@ -489,7 +489,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.29, The water heater",
+        "scene": "p.28, The water heater",
         "note": "Sounds like an ordinary joke"
       },
       "resolved": {
@@ -499,6 +499,126 @@
       },
       "abandoned_reason": null,
       "created_at": "2026-12-30T10:00:00"
+    },
+    {
+      "id": "hint_026",
+      "surface": "Loredana: \"I AM the fire brigade! I answer the phone!\"",
+      "truth": "She answers emergency calls: she took Gemma's call a year ago, and makes the warning calls on Day 3",
+      "type": "dialogue",
+      "importance": "subplot",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.18, The burned rabbit",
+        "note": "Hidden in a joke"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-30T14:00:00"
+    },
+    {
+      "id": "hint_027",
+      "surface": "Teo about Agnese, the night nurse: \"nobody ever asks her anything\". Six customers don't pay. He refuses an old man's coins, beside a letter that says before 30 November",
+      "truth": "He's also talking about himself. The bar is closing. He told only Osvaldo, who didn't hear",
+      "type": "dialogue",
+      "importance": "subplot",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.40, The bar",
+        "note": "Sounds like simple kindness, beside a joke"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-30T23:00:00"
+    },
+    {
+      "id": "hint_028",
+      "surface": "Behind the shutter, Elvio ignores the crow but turns his head towards the voice on Dario's phone. Then a step, without the drag",
+      "truth": "He is about 90% turned: he follows voices, and his leg doesn't hurt him any more",
+      "type": "character-behavior",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.61, Elvio's kitchen shutter",
+        "note": "Last page of the chapter"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-30T23:30:00"
+    },
+    {
+      "id": "hint_029",
+      "surface": "Ilaria's port voice makes Elvio stop and turn to her",
+      "truth": "Zombies follow sounds. On Day 7, the same voice draws the hordes",
+      "type": "character-behavior",
+      "importance": "main",
+      "status": "planned",
+      "planted": {
+        "chapter": 2,
+        "scene": "Elvio's door, Day 1",
+        "note": "Not written yet"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-30T23:55:00"
+    },
+    {
+      "id": "hint_030",
+      "surface": "Barone won't go near Ilaria's arm, and her sleeve stays down",
+      "truth": "He smells the bite",
+      "type": "character-behavior",
+      "importance": "main",
+      "status": "planned",
+      "planted": {
+        "chapter": 2,
+        "scene": "Elvio's door, Day 1",
+        "note": "Not written yet"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-30T23:55:00"
+    },
+    {
+      "id": "hint_031",
+      "surface": "Loredana and Agnese, the night nurse, are called to work on a Saturday night, and everybody asks which hospital is still open",
+      "truth": "The infection is already in Genoa",
+      "type": "dialogue",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.58, Elvio's step",
+        "note": "Explains why nobody answers the phone"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-30T23:58:00"
     }
   ]
 }

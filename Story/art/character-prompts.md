@@ -5,7 +5,7 @@ General file: it works for every character of the saga. It contains no facts abo
 **How to use it:** give this file and the character's look file to an AI chat, then write:
 
 ```text
-Follow art/character-prompts.md for [CHARACTER NAME]. The look file is wiki/[name].md.
+Follow art/character-prompts.md for [CHARACTER NAME]. The look file is wiki/looks/[name].md.
 ```
 
 **Result:** exactly 3 long, complete prompts.
@@ -23,7 +23,7 @@ You describe. You never design. The look file decides everything about the chara
 ## 2. Files to read first
 
 1. This file, completely.
-2. The character's look file: `wiki/[name].md`. **This is the only source for the character's appearance.**
+2. The character's look file: `wiki/looks/[name].md`. **This is the only source for the character's appearance.**
 3. `art/image-guide.md`: only to check whether the general art style has changed. If its style block is different
    from section 6 here, tell me in one line and follow the newer one for line, colour and shading.
 

@@ -1,5 +1,5 @@
 import { EdgeLabelRenderer, type Edge, type EdgeProps } from "@xyflow/react";
-import { memo, type CSSProperties } from "react";
+import { memo, useMemo, type CSSProperties } from "react";
 import type { Thread } from "./graph.ts";
 import { along, type Route, type Spot } from "./routes.ts";
 import { DASH, draw, LOOK } from "./threads.ts";
@@ -10,11 +10,19 @@ export type ThreadData = {
 };
 export type ThreadEdgeType = Edge<ThreadData, "thread">;
 
+const flat = ({ a, b, c, d }: Route) => [a.x, a.y, b.x, b.y, c.x, c.y, d.x, d.y];
+/** Nothing that can be seen is different. */
+export const sameThread = (p: ThreadData, q: ThreadData): boolean =>
+  p.thread === q.thread && p.size === q.size && p.faded === q.faded && p.named === q.named && p.tarps === q.tarps && p.label === q.label
+  && p.spot.t === q.spot.t && p.spot.dx === q.spot.dx && p.spot.dy === q.spot.dy && p.spot.free === q.spot.free
+  && (p.route === q.route || flat(p.route).every((v, i) => v === flat(q.route)[i]));
+
 const ThreadEdge = memo(({ id, data }: EdgeProps<ThreadEdgeType>) => {
-  if (!data) return null;
+  const shape = useMemo(() => data && draw(data.route, LOOK[data.thread.kind].pattern), [data?.route, data?.thread.kind]);
+  if (!data || !shape) return null;
   const { thread, route, spot, size, faded, named, tarps, label } = data;
   const look = LOOK[thread.kind], color = `var(--color-${thread.blood ? "rust" : look.color})`, width = thread.blood ? 4 : look.width;
-  const { paths, tip } = draw(route, look.pattern), d = paths.join(""), p = along(route, spot.t);
+  const { paths, tip } = shape, d = paths.join(""), p = along(route, spot.t);
   return (
     <>
       <g className="thread" data-faded={faded} data-named={named} data-tarps={tarps} data-kind={thread.kind} data-id={id} fill="none" strokeLinecap="round" strokeLinejoin="round" style={{ "--thick": `${width}px` } as CSSProperties}>

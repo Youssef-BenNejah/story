@@ -45,6 +45,6 @@ export const along = (chapter: number, last: number) => 2 + (96 * (chapter - 1))
 export function Ruler({ last }: { last: number }) {
   const step = last <= 12 ? 1 : last <= 30 ? 5 : last <= 60 ? 10 : 20;
   const numbers = [1, ...Array.from({ length: Math.floor(last / step) }, (_, i) => (i + 1) * step)].filter((n, i, all) => all.indexOf(n) === i && (n === 1 || n >= step));
-  return <div className="ruler" aria-hidden="true">{numbers.map((n) => <span key={n} style={{ left: `${along(n, last)}%` }}>{n === 1 ? "Ch. 1" : n}</span>)}</div>;
+  return <div className="ruler" aria-hidden="true">{numbers.map((n) => <span key={n} style={{ insetInlineStart: `${along(n, last)}%` }}>{n === 1 ? "Ch. 1" : n}</span>)}</div>;
 }
-export const Now = ({ chapter, last }: { chapter: number | null; last: number }) => chapter && chapter <= last ? <span className="now-line" style={{ left: `${along(chapter, last)}%` }} aria-hidden="true" /> : null;
+export const Now = ({ chapter, last }: { chapter: number | null; last: number }) => chapter && chapter <= last ? <span className="now-line" style={{ insetInlineStart: `${along(chapter, last)}%` }} aria-hidden="true" /> : null;

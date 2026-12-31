@@ -42,8 +42,8 @@ function Tracks({ rows, last, chapter }: { rows: ClueRow[]; last: number; chapte
           <details><summary><span className="clue-id">{clue.id}</span> {clue.surface ?? "What the reader sees is not written yet"}</summary>
             <dl className="two-sides"><div><dt>What it seems to mean</dt><dd>{clue.surface ?? "Not decided yet"}</dd></div><div><dt>What it really means</dt><dd>{clue.truth ?? "Not decided yet"}</dd></div>
               {(clue.planted.scene || clue.planted.note) && <div><dt>Where it hides</dt><dd>{[clue.planted.scene, clue.planted.note].filter(Boolean).join(". ")}</dd></div>}</dl></details>
-          <div className="track">{from && to && <span className="wire-line" style={{ left: `${along(from.chapter, last)}%`, right: `${100 - along(to.chapter, last)}%` }} />}<Now chapter={chapter} last={last} />
-            {marks.map((m) => <span key={`${m.kind}${m.chapter}`} className="at" style={{ left: `${along(m.chapter, last)}%` }} title={`Chapter ${m.chapter}`}><Sign kind={m.kind} /><span className="sr-only">in chapter {m.chapter}</span></span>)}
+          <div className="track">{from && to && <span className="wire-line" style={{ insetInlineStart: `${along(from.chapter, last)}%`, insetInlineEnd: `${100 - along(to.chapter, last)}%` }} />}<Now chapter={chapter} last={last} />
+            {marks.map((m) => <span key={`${m.kind}${m.chapter}`} className="at" style={{ insetInlineStart: `${along(m.chapter, last)}%` }} title={`Chapter ${m.chapter}`}><Sign kind={m.kind} /><span className="sr-only">in chapter {m.chapter}</span></span>)}
             {marks.length === 0 && <span className="text-steel">In no chapter yet</span>}</div>
         </li>); })}</ul>
     </div>

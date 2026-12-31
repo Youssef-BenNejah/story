@@ -1,4 +1,5 @@
 // The one copy of the story data in the browser, and the only way to change it.
+import { arabic } from "../i18n/say.ts";
 import { papersOf, type Papers } from "./drafts.ts";
 import { useEffect, useMemo, useState } from "react";
 import { create } from "zustand";
@@ -98,7 +99,7 @@ export type AllPapers = { list: Papers[]; error: string | null };
 const usePaperStore = create<{ papers: AllPapers | null }>(() => ({ papers: null }));
 async function loadPapers(): Promise<void> {
   try {
-    const res = await fetch("/api/papers"), body = await res.json();
+    const res = await fetch(arabic ? "/api/papers?in=ar" : "/api/papers"), body = await res.json();
     if (!res.ok) throw new Error(body.error);
     usePaperStore.setState({ papers: { list: papersOf(body.files), error: null } });
   } catch (e) { usePaperStore.setState((s) => ({ papers: { list: s.papers?.list ?? [], error: `The drafts could not be read. ${e instanceof Error ? e.message : ""}` } })); }

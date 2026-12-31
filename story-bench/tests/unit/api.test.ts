@@ -53,6 +53,21 @@ it("gives the chapter papers, and nothing else from those folders", async () => 
   for (const d of ["chapters", "tests"]) mkdirSync(join(root, d));
   writeFileSync(join(root, "chapters", "01-draft.md"), "# One"); writeFileSync(join(root, "chapters", "private.md"), "TOP SECRET"); writeFileSync(join(root, "tests", "01-blind-test.md"), "# Test");
   expect((await call("/api/papers")).body).toEqual({ files: [{ path: "chapters/01-draft.md", text: "# One" }, { path: "tests/01-blind-test.md", text: "# Test" }] });
+  mkdirSync(join(root, "final")); writeFileSync(join(root, "final", "chapter-01-book.md"), "# Book"); writeFileSync(join(root, "final", "notes.md"), "TOP SECRET");
+  expect((await call("/api/papers")).body.files).toContainEqual({ path: "final/chapter-01-book.md", text: "# Book" });
+  expect((await call("/api/papers")).body.files).toHaveLength(3);
+});
+
+it("gives the Arabic words and papers, and says when the English is newer", async () => {
+  expect((await call("/api/arabic")).body).toEqual({ words: {} });
+  for (const d of ["chapters", "codex/arabic/chapters"]) mkdirSync(join(root, d), { recursive: true });
+  writeFileSync(join(root, "codex", "arabic", "words.json"), JSON.stringify({ Wall: "الجدار" })); expect((await call("/api/arabic")).body).toEqual({ words: { Wall: "الجدار" } });
+  writeFileSync(join(root, "chapters", "01-draft.md"), "# One"); writeFileSync(join(root, "chapters", "02-draft.md"), "# Two"); writeFileSync(join(root, "codex", "arabic", "chapters", "01-draft.md"), "# واحد");
+  writeFileSync(join(root, "codex", "arabic", "sources.json"), JSON.stringify({ "chapters/01-draft.md": "of an older text" }));
+  const { files } = (await call("/api/papers?in=ar")).body;
+  expect(files[0]).toMatchObject({ path: "chapters/01-draft.md", text: "# واحد", old: true }); expect(files[1]).toMatchObject({ text: "# Two" });
+  expect((await call("/api/papers")).body.files[0].text).toBe("# One");
+  writeFileSync(join(root, "codex", "arabic", "words.json"), "{"); expect((await call("/api/arabic")).status).toBe(422);
 });
 
 it("refuses other websites and other host names", async () => {

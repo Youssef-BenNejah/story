@@ -1,3 +1,4 @@
+import { arabic, speak } from "../i18n/say.ts";
 import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from "react";
 import { Link, NavLink, useLocation, useSearchParams } from "react-router";
 import { lookedAt, opened } from "../data/seen.ts";
@@ -33,17 +34,18 @@ export function TopBar({ viewer, onChange, children }: { viewer: Viewer; onChang
         {author && <NavLink to={`/desk${who}`} className="screen">Desk</NavLink>}
         <NavLink to={`/people${who}`} className="screen">People</NavLink>
         <NavLink to={`/time${who}`} className="screen">Time</NavLink>
-        <NavLink to={`/chapters${who}`} className="screen">Chapters</NavLink>
+        <NavLink to={`/arcs${who}`} className="screen">Arcs</NavLink>
         {author && <NavLink to={`/drafts${who}`} className="screen">Drafts</NavLink>}
         <NavLink to={`/weapons${who}`} className="screen">Weapons</NavLink>
         <NavLink to={`/creatures${who}`} className="screen">Creatures</NavLink>
         <Link to={`/map${who}`} className={KNOWLEDGE.test(pathname) ? "screen active" : "screen"} aria-current={KNOWLEDGE.test(pathname) ? "true" : undefined}>Knowledge</Link>
         <NavLink to={`/list${who}`} className="screen">List</NavLink>
       </nav>
-      <button type="button" className="screen cursor-pointer max-lg:-order-1 max-lg:ml-auto" aria-keyshortcuts="Control+K" onClick={(e) => { before.current = e.currentTarget; setSearching(true); }}>Search</button>
+      <button type="button" className="screen cursor-pointer max-lg:-order-1 max-lg:ms-auto" aria-keyshortcuts="Control+K" onClick={(e) => { before.current = e.currentTarget; setSearching(true); }}>Search</button>
+      <button type="button" className="screen cursor-pointer max-lg:-order-1" translate="no" lang={arabic ? "en" : "ar"} aria-label={arabic ? "Read in English" : "اقرأ بالعربية"} onClick={() => speak(arabic ? "en" : "ar")}>{arabic ? "English" : "العربية"}</button>
       <ViewerSwitch viewer={viewer} onChange={onChange} />
       {children}
-      {viewer.mode === "author" && waiting > 0 && <Link to={`/changes${who}`} className="tie-link text-steel lg:ml-auto" title="Not in the wiki yet">{waiting === 1 ? "1 edit" : `${waiting} edits`}<span className="long"> not in the wiki yet</span></Link>}
+      {viewer.mode === "author" && waiting > 0 && <Link to={`/changes${who}`} className="tie-link text-steel lg:ms-auto" title="Not in the wiki yet">{waiting === 1 ? "1 edit" : `${waiting} edits`}<span className="long"> not in the wiki yet</span></Link>}
     </header>
     {searching && <Suspense fallback={null}><Search onClose={() => { setSearching(false); requestAnimationFrame(() => before.current?.isConnected && before.current.focus({ preventScroll: true })); }} /></Suspense>}
     {author && <SavedNote />}

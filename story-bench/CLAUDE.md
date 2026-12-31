@@ -110,8 +110,28 @@ Only when I type SYNC. The two "wait" steps are never skipped. Rules: BUILD.md 6
 - When the wall cannot fit in a small window without becoming unreadable, a chosen card stands in the middle instead.
 - `/drafts/:n/(draft|blueprint|test)` shows `chapters/NN-draft.md`, `chapters/NN-blueprint.md` and `tests/NN-*.md` of the story folder, live and read only (`GET /api/papers`, `usePapers`). For the author only. Rules in `src/data/drafts.ts`, screens in `src/drafts/`.
 - The papers may have two layouts: with or without a place column in the scene table. `NARRATOR:` becomes a caption, a line in `*italics*` a date, `*(...)*` a remark. The newest reader test (`-v2`, `-v3`) comes first, older ones are folded. `chapters/old/` is not shown.
+- `/drafts/:n/(manga|book)` shows the two final versions, `final/chapter-NN-manga.md` and `final/chapter-NN-book.md`. The manga uses the same screen as the draft. The book is `src/drafts/BookView.tsx` (screen) and `src/data/book.ts` (pure rules: parts, sides, bookmark). A missing version says so, nothing is made up.
+- The book measures the text in a hidden copy and cuts it into pages. It has as many pages as the manga version (61 in chapter 1): `printFor` finds the letters, and then the space between words, that give this number. Letters never go under 12.5 pixels: then the book gets longer. The bookmark is therefore a place in the text, not a page number. Every word must be on exactly one page: a test checks it.
 - The frames on a draft page only group lines. They are not the page layout of the manga. A part of a file with an unknown shape is shown as plain text, never dropped.
 - Names: a card shows `name`, or `label` when there is no name yet. When a character gets a name, the label becomes the same name, or a tie such as "Viola's Father" (shown small under the name). Never write "the hero" or "the girl" in the app, in the data or in the md files: Dario, Viola. Appendix A of BUILD.md and the tests keep the first invented labels.
-- `char_spouse_infected` is Osvaldo and `char_spouse_hiding` is Gemma. The ids are older than the decision and say the opposite of the story (Gemma is infected, Osvaldo hides it): never read the story from an id.
+- `char_spouse_infected` is Osvaldo and `char_spouse_hiding` is Gemma. The ids are older than the decision and say the opposite of the story (Gemma isn't bitten, and nobody hides anything): never read the story from an id. `char_bruna` is Loredana: Bruna was her working name.
 - The 22 points of `wiki/character-rules.md` are the 22 of "decided" (`decidedOf`). Seventeen are fields. Group, love, family, weapon and state are links, and `answers` holds the words of the sheet beside them, so "None, she's a child" counts as decided.
 - `tests/papers.ts` has invented papers for the tests. Do not put real story text there.
+
+## Notes on the Arabic
+
+- The story is written in English. Arabic is only what the screen shows. The button in the top bar changes the language (`src/i18n/say.ts`, kept in this browser). Every element passes through `src/i18n/jsx-runtime.ts`, so a component never asks for a translation, and never compares a translated word.
+- Screen texts: `src/i18n/ar.txt`, `English => Arabic`. `{n}` is a number, `{}` is anything, `{1| يحمي| تحمي}` chooses the verb for a man or a woman (names of women in `SHE`). Story texts: `<story>/codex/arabic/words.json`. Papers: the same path inside `codex/arabic/`.
+- After a SYNC, or when a paper changes: `node scripts/arabic.ts missing` lists what has no Arabic yet. Translate with the skill `fusha-translator`, with the names already used in `words.json`. After a paper, `node scripts/arabic.ts stamp`. Stamp only a paper that was really translated again.
+- A text without Arabic stays in English. `notTranslated()` in the console of the browser lists them for the open screen.
+- Editing, the safe file and everything that is saved stay in English.
+- In Arabic the pages read from right to left (`arabic.css`), but the wall, the map and the time line keep their places.
+
+## Notes on the arcs
+
+- `/arcs` (`src/time/Arcs.tsx`) replaced the Chapters screen: each arc opens and holds its own chapters (`arcId`). `/chapters` still leads there. Only the newest arc with chapters is open at first, and closed arcs draw nothing.
+
+## Notes on the PDF of a chapter
+
+- "Save as PDF" (or Ctrl P) on every screen of `/drafts/:n` opens the print window of the browser (`src/drafts/pdf.ts`). Nothing leaves the PC. The name of the file is title, chapter, version, in the language of the screen.
+- The book is laid out again for paper by `PaperBook` in `BookView.tsx`: 148 by 210 mm, one page on each sheet, as many pages as the manga. `SideOf` draws a page for the screen and for paper. The other versions print on A4, and a page of the script is never cut in two (end of `drafts.css`).

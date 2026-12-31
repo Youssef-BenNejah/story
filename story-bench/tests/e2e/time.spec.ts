@@ -99,7 +99,7 @@ test("compare: belief on the left, truth on the right, and both halves move toge
 
 test("chapters: layers, tension and balance", async ({ page }) => {
   await give(page, loaded());
-  await page.goto("/chapters");
+  await page.goto("/arcs");
   await expect(page.locator(".section")).toHaveCount(7);
   await expect(page.getByRole("img", { name: /chapter 1, 7 of 10/ })).toBeVisible();
   await expect(page.locator(".layer")).toHaveCount(0);
@@ -130,7 +130,7 @@ for (const chapter of [1, 100]) test(`leak test on the time screens: reader at c
   await expect(page.locator(".etag").first()).toBeVisible();
   await expect(page).not.toHaveURL(/person=|arc=|step=/);
   await check("time");
-  await page.goto(`/chapters?${q}&show=classic,rhythm`);
+  await page.goto(`/arcs?${q}&show=classic,rhythm`);
   await expect(page.locator(".chapter")).toHaveCount(1);
   await expect(page).not.toHaveURL(/show=/);
   await check("chapters");
@@ -146,11 +146,22 @@ for (const chapter of [1, 100]) test(`leak test on the time screens: reader at c
   }
 });
 
+test("each arc holds its own chapters, and an old address still finds one", async ({ page }) => {
+  const c = loaded(); c.chapters.push({ ...structuredClone(c.chapters[0]!), id: "chapter_020", label: "Chapter 20", name: "Second arc", number: 20, arcId: "arc_2" });
+  await give(page, c); await page.goto("/chapters#chapter-1");
+  await expect(page).toHaveURL(/\/arcs#chapter-1$/);
+  const first = page.locator("#arc_1"), second = page.locator("#arc_2"), third = page.locator("#arc_3");
+  await expect(first.locator(".chapter")).toHaveCount(2); await expect(second.locator(".chapter")).toHaveCount(1); await expect(second.locator(".chapter")).toContainText("Second arc");
+  await expect(third.getByRole("button")).toHaveAttribute("aria-expanded", "false"); await expect(third).toContainText("No chapter yet");
+  await third.getByRole("button").click(); await expect(third).toContainText("No chapter is planned yet.");
+  await first.getByRole("button", { name: /2 chapters/ }).click(); await expect(first.locator(".chapter")).toHaveCount(0);
+});
+
 test("an edit on an event page and a chapter opens a form", async ({ page }) => {
   await page.goto("/events/event_birds");
   await page.getByRole("button", { name: "Decide this: What the reader wrongly believes" }).click();
   await expect(page.getByRole("textbox", { name: "What the reader wrongly believes" })).toBeFocused();
-  await page.goto("/chapters");
+  await page.goto("/arcs");
   await page.getByRole("button", { name: "Decide this: Chapter 1, goal" }).click();
   await expect(page.getByRole("textbox", { name: "Chapter 1, goal" })).toBeFocused();
 });
@@ -176,7 +187,7 @@ test("changing the chapter is fast, also in a very large story", async ({ page }
   }
 });
 
-for (const width of [1920, 1280, 390]) for (const [name, path] of [["timeline", "time"], ["timeline-reader", "time?as=reader&chapter=1"], ["event", "events/event_dog"], ["event-reader", "events/event_dog?as=reader&chapter=1"], ["chapters", "chapters"], ["wall-compare", "?compare=on&at=1"]] as const) {
+for (const width of [1920, 1280, 390]) for (const [name, path] of [["timeline", "time"], ["timeline-reader", "time?as=reader&chapter=1"], ["event", "events/event_dog"], ["event-reader", "events/event_dog?as=reader&chapter=1"], ["chapters", "arcs"], ["wall-compare", "?compare=on&at=1"]] as const) {
   test(`time screens fit and photograph: ${name} at ${width}`, async ({ page }) => {
     await ownBoard(page);
     await page.setViewportSize({ width, height: width === 390 ? 844 : width === 1280 ? 720 : 1080 });

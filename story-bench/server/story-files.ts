@@ -2,6 +2,7 @@
 import { createHash, randomUUID } from "node:crypto";
 import { promises as fs } from "node:fs";
 import path from "node:path";
+import { z } from "zod";
 import { compareCodex, editsOf, lostEdits, sayPath, type Difference, type LoggedEdit } from "../src/data/changes.ts";
 import { Codex } from "../src/data/schema.ts";
 
@@ -214,15 +215,26 @@ export class StoryFiles {
     return text;
   }
 
-  /** The drafts, blueprints and reader tests of the chapters. Read only: they belong to the writer session. */
-  async readPapers(): Promise<{ path: string; text: string }[]> {
-    const out: { path: string; text: string }[] = [];
-    for (const area of ["chapters", "tests"]) {
+  /** The drafts, blueprints, reader tests and final versions of the chapters. Read only: they belong to the writer session. */
+  /** With `arabic`, each paper comes in Arabic when somebody has translated it. `old` says that the English changed after that. */
+  async readPapers(arabic = false): Promise<{ path: string; text: string; english?: string; old?: boolean }[]> {
+    const out: { path: string; text: string; english?: string; old?: boolean }[] = [], from: Record<string, string> = arabic ? await this.readList("sources.json") : {};
+    for (const area of ["chapters", "tests", "final"]) {
       let names: string[];
       try { names = await fs.readdir(await this.resolve(area, ".")); } catch (e) { if (missing(e)) continue; throw e; }
-      for (const name of names.filter((n) => /^\d+-[\w-]+\.md$/i.test(n)).sort()) { const text = await this.readText(area, name); if (text !== null) out.push({ path: `${area}/${name}`, text }); }
+      for (const name of names.filter((n) => (area === "final" ? /^chapter-\d+-(manga|book)\.md$/i : /^\d+-[\w-]+\.md$/i).test(n)).sort()) {
+        const text = await this.readText(area, name), path = `${area}/${name}`; if (text === null) continue;
+        const said = arabic ? await this.readText("codex/arabic", path) : null;
+        out.push(said === null ? { path, text } : from[path] === fingerprint(text) ? { path, text: said, english: text } : { path, text: said, english: text, old: true });
+      }
     }
     return out;
+  }
+  /** English text to Arabic text, for everything in codex.json and hints.json. */
+  readArabic(): Promise<Record<string, string>> { return this.readList("words.json"); }
+  private async readList(name: string): Promise<Record<string, string>> {
+    const text = await this.readText("codex/arabic", name); if (text === null) return {};
+    try { return z.record(z.string(), z.string()).parse(JSON.parse(text)); } catch { throw new ApiError(422, `codex/arabic/${name} cannot be read.`); }
   }
 
   async addImage(entityId: string, data: Buffer): Promise<string> {
@@ -290,3 +302,6 @@ function setAt(entity: Record<string, unknown>, { path: keys, value }: Edit): un
   holder[last] = value;
   return old;
 }
+
+/** Windows line ends do not make a text new. */
+export const fingerprint = (text: string) => createHash("sha256").update(text.replaceAll("\r\n", "\n")).digest("hex").slice(0, 16);

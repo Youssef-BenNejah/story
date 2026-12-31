@@ -121,11 +121,11 @@ My answers so far. Provisional until I say "Approved" after the last round.
 - Dario's true love (no name yet): her group has good reasons to hate his. Two reasons together: walkers following someone in
   his group reached her people's shelter, and his group refused to let her people in one night, out of
   fear. Some of them died outside.
-- Other love stories: Gemma and Osvaldo Costa, an old married couple, Gemma is infected, Osvaldo hides it from the group (decided 2026-12-30).
+- Other love stories: Gemma and Osvaldo Costa, an old married couple. Changed 2026-12-30: Gemma isn't bitten, nothing happens to her, and she stays alive.
   The others will be discussed later.
 - Human enemies, in order ("for now"): people who use living relatives as bait; then a safe, fair community
-  that sends away anyone followed by a walker who loved them; then Teo, a friend from his own group. Teo
-  is there from the beginning, changes slowly through every arc, and becomes an enemy only at the end.
+  that sends away anyone followed by a walker who loved them; then a last enemy, not decided yet.
+- Teo: decided 2026-12-30, for now he doesn't betray the group. He stays a loyal friend. (The earlier idea was that he became the last enemy.)
 - Death: anyone can die except Dario and Viola until the final arc. Every death changes a
   survivor's choices, and some important characters leave alive.
 
@@ -138,6 +138,7 @@ My answers so far. Provisional until I say "Approved" after the last round.
   work, and Elvio, who is a bit greedy, with his dog, Barone.
 - An ordinary repair becomes vital later: Gemma and Osvaldo's water heater.
 - Only the end goes wrong: Elvio comes home half turned, Barone won't let him in, and the birds gather.
+- Elvio turns, and he is the first one on the street (decided 2026-12-30).
 - A narrator explains things to the reader. Rules in CLAUDE.md.
 - Approved version (2026-12-29): `chapters/01-blueprint.md` and `chapters/01-draft.md`, version 2, 60 pages.
 - The birds stay, but believable: about thirty, some pecking at the shutter because they smell the meat.
@@ -219,6 +220,7 @@ My answers so far. Provisional until I say "Approved" after the last round.
 - Heart of the story: not yet. Left open, to look for again in the CONCEPT job.
 - Length: about 100 chapters in 6 or 7 arcs, with the ending known from the start. "For now".
 - Language: simple, natural English.
+- Two final versions of every chapter (decided 2026-12-31), in `final/`: a manga version, full of dialogue, the same as the draft; and a book version, where the narrator describes everything.
 - Age: 16 and over. Hard and frightening, but not extreme.
 - Violence: a mix of direct and frequent danger, and consequences shown more than the act.
 - Fixed limits: no sexual violence shown, and no detailed violence against children.

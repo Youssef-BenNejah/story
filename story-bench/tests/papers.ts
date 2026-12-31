@@ -11,3 +11,9 @@ export const PAPERS2 = [
   { path: "tests/01-blind-test.md", text: `# The first test\n\nOld words.\n` },
   { path: "tests/01-blind-test-v2.md", text: `# The second test\n\n| Reader | Text | Would continue |\n|---|---|---|\n| 2, small | Full | 8.5/10 |\n` },
 ];
+/** The two final versions of one chapter. The book is long enough for several pages. */
+export const FINALS = [
+  ...PAPERS,
+  { path: "final/chapter-01-manga.md", text: `# Chapter 1: "A Test Title" (manga version)\n\nFinal test.\n\n## PART 1. THE FIRST PART\n\n**Page 1**\n\nA small dock.\n\nVIOLA: Final hello?\n` },
+  { path: "final/chapter-01-book.md", text: `# Chapter 1: A Test Title\n\n## 1. The First Part\n\nIt *was* a "test".\n\n---\n\n${Array.from({ length: 60 }, (_, i) => `Line ${i + 1} is a plain sentence that is long enough to fill more than a single row of a page in a book of the usual size.`).join("\n\n")}\n\n---\n\n## 2. The Second Part\n\nHello again.\n\n> *Dear diary.*\n>\n> *Bye.*\n\n---\n\n**END OF CHAPTER 1**\n` },
+];

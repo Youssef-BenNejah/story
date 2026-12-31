@@ -86,7 +86,7 @@ function Tracks({ codex, events, zoom, author, chapter, filtered }: { codex: Cod
                   <EventTag event={s.event} note={line.flashbacks.has(s.event.id) ? "Told later" : null} />
                 </li>
               ))}</ol>
-              <ol aria-label="Reading order">{line.chapters.map((c) => <li key={c.number} className="stop" style={{ left: PAD + c.x, top: reading - 22 }}><Link to={`/chapters${who}#chapter-${c.number}`} aria-label={`Chapter ${c.number}${c.events.length ? `: ${c.events.map(title).join(", ")}` : ""}`}>{c.number}</Link></li>)}</ol>
+              <ol aria-label="Reading order">{line.chapters.map((c) => <li key={c.number} className="stop" style={{ left: PAD + c.x, top: reading - 22 }}><Link to={`/arcs${who}#chapter-${c.number}`} aria-label={`Chapter ${c.number}${c.events.length ? `: ${c.events.map(title).join(", ")}` : ""}`}>{c.number}</Link></li>)}</ol>
             </div>
           </div>
           <h3 className="sign">Reading order</h3>

@@ -1,5 +1,5 @@
-import { ReactFlow, ReactFlowProvider, useReactFlow, useViewport, useViewportStore, ViewportPortal, type NodeChangeset, type Viewport } from "@xyflow/react";
-import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState, type CSSProperties, type FocusEvent, type ReactNode, type RefObject } from "react";
+import { ReactFlow, ReactFlowProvider, useReactFlow, useViewport, useReactFlowStoreApi, ViewportPortal, type NodeChangeset, type Viewport } from "@xyflow/react";
+import { useCallback, useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type FocusEvent, type ReactNode, type RefObject } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router";
 import { ProblemNote } from "../app/ProblemNote.tsx";
 import { TopBar } from "../app/TopBar.tsx";
@@ -16,7 +16,7 @@ import { buildGraph, fold, LENSES, look, pathBetween, type Graph, type Lens } fr
 import { boxOf, firstLayout, plainLayout, shelve, tarpBox, type Box, type Positions } from "./layout.ts";
 import { places as placeWords, routes, type Spot } from "./routes.ts";
 import { tidy, TIDY_MOST } from "./tidy.ts";
-import { edgeTypes, type ThreadEdgeType } from "./ThreadEdge.tsx";
+import { edgeTypes, sameThread, type ThreadEdgeType } from "./ThreadEdge.tsx";
 import { SavePicture } from "./SavePicture.tsx";
 import { useBoard, type Board, type Undone } from "./useBoard.ts";
 import "@xyflow/react/base.css";
@@ -111,12 +111,40 @@ const zoomName = (z: number) => (z < 0.36 ? "far" : z < 0.95 ? "middle" : "near"
 const FEW = 14;
 const wordSize = (z: number) => Math.max(16, Math.round(14.2 / 1.12 ** Math.floor(Math.log(z) / Math.log(1.12) + 1e-6)));
 
+/** Names and words change size in small steps. A new size at every moment of a zoom would restyle the whole wall each time. */
+const nameStep = (z: number) => (1.08 ** Math.floor(Math.log(z) / Math.log(1.08) + 1e-6)).toFixed(3);
+
+/** How near I am, once the zoom rests. While it runs, the wall only grows or shrinks as one picture: names and words are not placed again at every moment. */
+function useCalmZoom(): number {
+  const now = useReactFlowStoreApi().viewportStore, [calm, setCalm] = useState(() => now.getState().transform[2]);
+  useEffect(() => {
+    let z = now.getState().transform[2], last = -Infinity, wait: ReturnType<typeof setTimeout> | undefined;
+    setCalm(z);
+    const stop = now.subscribe((s) => {
+      if (s.transform[2] === z) return;
+      z = s.transform[2];
+      const t = performance.now(), jump = t - last > 250; // a single step, or the start of a zoom
+      last = t;
+      clearTimeout(wait);
+      if (jump) setCalm(z); else wait = setTimeout(() => setCalm(z), 120);
+    });
+    return () => { stop(); clearTimeout(wait); };
+  }, [now]);
+  return calm;
+}
+
+/** The same function for as long as the wall hangs. A new one at every drawing would make every card and thread draw again. */
+function useSteady<A extends unknown[]>(does: (...a: A) => void): (...a: A) => void {
+  const newest = useRef(does);
+  useLayoutEffect(() => { newest.current = does; });
+  return useCallback((...a: A) => newest.current(...a), []);
+}
+
 type Hung = { graph: Graph; /** Every card of the story, also those not in this view: they move too when I tidy up. */ whole?: Graph | null; board: Board; viewer: Viewer; save: ((b: Board, tidied?: boolean) => void) | null; undo?: () => Undone | "empty" | null; pair: RefObject<Pair> | null; side: "reader" | "truth" | null; known?: Graph | null; beside?: ReactNode; drawer?: ReactNode };
 function Hanging({ graph, whole = null, board, viewer, save, undo, pair, side, known = null, beside, drawer }: Hung) {
   const [params, setParams] = useSearchParams();
   const flow = useReactFlow();
-  const zoom = useViewportStore((s) => zoomName(s.transform[2]));
-  const size = useViewportStore((s) => wordSize(s.transform[2]));
+  const near = useCalmZoom(), zoom = zoomName(near), size = wordSize(near);
   const wall = useRef<HTMLDivElement>(null);
 
   // What I look at is part of the address. A name in the address that this viewer may not know is removed.
@@ -170,14 +198,21 @@ function Hanging({ graph, whole = null, board, viewer, save, undo, pair, side, k
     const inView = (id: string) => visible.has(id) && !shelf.has(id);
     return new Map<string, Box>([...graph.cards.values()].map((c) => [c.id, c.kind === "tarp" ? tarpBox(graph, c, all, folded.has(c.id), folded.has(c.id) ? () => true : inView) : boxOf(c, all[c.id]!)]));
   }, [graph, all, folded, shelf, visible]);
+  const hungBefore = useRef(new Map<string, CardNode>());
   const nodes = useMemo(() => {
+    const kept: typeof hungBefore.current = new Map();
     const list: (CardNode | SignNode)[] = [...visible].map((id) => {
-      const b = boxes.get(id)!, data = datas.get(id)!;
-      return {
-        id, type: data.card.kind, position: { x: b.x, y: b.y }, width: b.w, height: b.h, measured: { width: b.w, height: b.h }, zIndex: data.card.kind === "tarp" ? 0 : id === focus ? 30 : 20, data,
+      const b = boxes.get(id)!, data = datas.get(id)!, zIndex = data.card.kind === "tarp" ? 0 : id === focus ? 30 : 20;
+      // Only a card that moved or changed is drawn again.
+      const old = hungBefore.current.get(id);
+      const node: CardNode = old && old.data === data && old.zIndex === zIndex && old.position.x === b.x && old.position.y === b.y && old.width === b.w && old.height === b.h ? old : {
+        id, type: data.card.kind, position: { x: b.x, y: b.y }, width: b.w, height: b.h, measured: { width: b.w, height: b.h }, zIndex, data,
         ariaLabel: `${{ photo: "Character", tag: "Event", tarp: "Group" }[data.card.kind]}: ${data.card.title}${data.fresh ? ", changed" : ""}`,
       };
+      kept.set(id, node);
+      return node;
     });
+    hungBefore.current = kept;
     if (sign && lens === "all" && viewer.mode === "author") list.push({ id: "shelf-sign", type: "sign", position: sign, width: 600, height: 50, measured: { width: 600, height: 50 }, draggable: false, focusable: false, data: {} });
     return list;
   }, [visible, boxes, datas, sign, lens, viewer.mode, focus]);
@@ -197,7 +232,7 @@ function Hanging({ graph, whole = null, board, viewer, save, undo, pair, side, k
     if (shown.threads.length <= FEW) for (const s of found.values()) s.free = true;
     return (settled.current = found);
   }, [moved, large, visible, graph, boxes, lit, shown, ways, blocks, size]);
-  const drawn = useRef(new Map<string, { key: string; edge: ThreadEdgeType }>());
+  const drawn = useRef(new Map<string, ThreadEdgeType>());
   const threads = useMemo(() => {
     const bright = lit && new Set(lit.threads.map((t) => t.id)), next: typeof drawn.current = new Map();
     const list = shown.threads.map((thread): ThreadEdgeType => {
@@ -207,9 +242,9 @@ function Hanging({ graph, whole = null, board, viewer, save, undo, pair, side, k
         tarps: graph.cards.get(thread.from)!.kind === "tarp" || graph.cards.get(thread.to)!.kind === "tarp", label: !large || isNamed || sees === "near",
       };
       // Only a thread that changed is drawn again.
-      const key = JSON.stringify(data), old = drawn.current.get(thread.id);
-      const edge = old?.key === key ? old.edge : { id: thread.id, type: "thread" as const, source: thread.from, target: thread.to, zIndex: isNamed ? 11 : 10, focusable: false, data };
-      next.set(thread.id, { key, edge });
+      const old = drawn.current.get(thread.id);
+      const edge = old?.data && sameThread(old.data, data) ? old : { id: thread.id, type: "thread" as const, source: thread.from, target: thread.to, zIndex: isNamed ? 11 : 10, focusable: false, data };
+      next.set(thread.id, edge);
       return edge;
     });
     drawn.current = next;
@@ -226,13 +261,13 @@ function Hanging({ graph, whole = null, board, viewer, save, undo, pair, side, k
     for (const m of members.length > 0 ? members : [id]) next[m] = { x: from[m]!.x + dx, y: from[m]!.y + dy };
     return next;
   }, [graph]);
-  const onNodesChange = useCallback((changes: NodeChangeset<CardNode | SignNode>) => {
+  const onNodesChange = useSteady((changes: NodeChangeset<CardNode | SignNode>) => {
     if (!save) return;
     for (const c of changes) if (c.type === "position" && c.position && c.dragging) {
       const box = boxes.get(c.id);
       if (box) { latest.current = move(c.id, c.position.x - box.x, c.position.y - box.y); setMoved(latest.current); }
     }
-  }, [save, boxes, move]);
+  });
 
   // Show the whole view when the view changes, but on a small screen photos and threads come before "all of it".
   // A click on a card never moves the wall.
@@ -361,25 +396,31 @@ function Hanging({ graph, whole = null, board, viewer, save, undo, pair, side, k
     return () => removeEventListener("keydown", onKey);
   });
 
+  const onMove = useSteady((e: unknown, v: Viewport) => { if (pair && side && (e || !follows)) pair.current[follows ? "truth" : "reader"]?.(v); });
+  const onDrop = useSteady(() => { if (save) save({ ...board, positions: latest.current }); });
+  const onCard = useSteady((_: unknown, n: CardNode | SignNode) => { if (n.type !== "sign") choose({ focus: n.id }); });
+  const onCardTwice = useSteady((_: unknown, n: CardNode | SignNode) => { if (n.type === "photo" || n.type === "tag") open(n.id); });
+  const onWall = useSteady(() => { choose({ focus: null }); setNamed(null); });
+  const onThread = useSteady((_: unknown, t: ThreadEdgeType) => setNamed(t.id)), offThread = useSteady(() => setNamed(null));
+  const signs = useMemo(() => <ViewportPortal>{[...visible].filter((id) => graph.cards.get(id)!.kind === "tarp").map((id) => { const b = boxes.get(id)!; return <TarpSign key={id} data={datas.get(id)!} x={b.x} y={b.y} width={b.w} />; })}</ViewportPortal>, [visible, graph, boxes, datas]);
+
   const card = focus ? graph.cards.get(focus)! : null;
   const isEmpty = shown.cards.size === 0;
   const hanging = (
-        <div ref={wall} className="wall min-h-0 min-w-0 flex-1" data-zoom={zoom} data-focus={lit !== null} onFocus={follow}>
+        <div ref={wall} className="wall min-h-0 min-w-0 flex-1" data-zoom={zoom} data-focus={lit !== null} style={{ "--zoom": nameStep(near) } as CSSProperties} onFocus={follow}>
           <Plywood />
           <ReactFlow<CardNode | SignNode, ThreadEdgeType>
-            id={side ?? "wall"} onMove={(e, v) => { if (pair && side && (e || !follows)) pair.current[follows ? "truth" : "reader"]?.(v); }}
-            nodes={nodes} edges={edges} nodeTypes={nodeTypes} edgeTypes={edgeTypes} onNodesChange={onNodesChange}
-            onNodeDragStop={() => { if (save) save({ ...board, positions: latest.current }); }}
-            onNodeClick={(_, n) => { if (n.type !== "sign") choose({ focus: n.id }); }} onNodeDoubleClick={(_, n) => { if (n.type === "photo" || n.type === "tag") open(n.id); }} onPaneClick={() => { choose({ focus: null }); setNamed(null); }}
-            onEdgeClick={(_, t) => setNamed(t.id)} onEdgeMouseEnter={(_, t) => setNamed(t.id)} onEdgeMouseLeave={() => setNamed(null)}
+            id={side ?? "wall"} onMove={onMove}
+            nodes={nodes} edges={edges} nodeTypes={nodeTypes} edgeTypes={edgeTypes} onNodesChange={onNodesChange} onNodeDragStop={onDrop}
+            onNodeClick={onCard} onNodeDoubleClick={onCardTwice} onPaneClick={onWall} onEdgeClick={onThread} onEdgeMouseEnter={onThread} onEdgeMouseLeave={offThread}
             nodesDraggable={save !== null} nodesConnectable={false} elementsSelectable={false} edgesFocusable={false} disableKeyboardA11y
             zIndexMode="manual" minZoom={0.25} maxZoom={2} zoomOnDoubleClick={false} deleteKeyCode={null} nodeDragThreshold={4} ariaLabelConfig={ARIA} onlyRenderVisibleElements={large}
           >
-            <ViewportPortal>{[...visible].filter((id) => graph.cards.get(id)!.kind === "tarp").map((id) => { const b = boxes.get(id)!; return <TarpSign key={id} data={datas.get(id)!} x={b.x} y={b.y} width={b.w} />; })}</ViewportPortal>
+            {signs}
           </ReactFlow>
           {isEmpty && <p role="status" className="absolute inset-x-0 top-1/3 px-6 text-center text-xl">{EMPTY[lens]}</p>}
           {save && lens === "all" && !way && shelf.size > 0 && !shelfSeen && <button type="button" className="act absolute bottom-4 left-4" onClick={showShelf}>{shelf.size === 1 ? "1 new card waits" : `${shelf.size} new cards wait`} below the wall. Show</button>}
-          {shown.threads.length > TOO_MANY && lens === "all" && !focus && <p role="status" className="absolute top-4 left-4 bg-sail px-4 py-2 text-ink">{shown.threads.length} threads are hard to read. Choose one kind below, for example Family.</p>}
+          {shown.threads.length > TOO_MANY && lens === "all" && !focus && <p role="status" className="absolute top-4 start-4 bg-sail px-4 py-2 text-ink">{shown.threads.length} threads are hard to read. Choose one kind below, for example Family.</p>}
         </div>
   );
   if (follows) return hanging;
@@ -400,7 +441,7 @@ function Hanging({ graph, whole = null, board, viewer, save, undo, pair, side, k
         <Choices name="depth" legend="Steps" disabled={lens !== "all" && !focus} options={DEPTHS.map((d) => ({ value: String(d), label: Number.isFinite(d) ? String(d) : "Everything" }))} value={String(depth)}
           onChange={(v) => choose({ depth: v === "1" ? null : v === "Infinity" ? "all" : v })} />
         {viewer.mode === "author" && <label className={side ? "choice" : "choice max-md:hidden"}><input type="checkbox" className="sr-only" checked={side !== null} onChange={() => choose(side ? { compare: null } : { compare: "on", at: params.get("at") ?? "1" })} />Compare with the reader</label>}
-        <div className="flex lg:ml-auto">
+        <div className="flex lg:ms-auto">
           <button type="button" className="choice sign-button" aria-label="Zoom out" onClick={() => void flow.zoomOut({ duration: 150 })}>−</button>
           <button type="button" className="choice sign-button" aria-label="Zoom in" onClick={() => void flow.zoomIn({ duration: 150 })}>+</button>
           <button type="button" className="choice" onClick={() => show(lit ? lit.cards : visible)}>Fit</button>
@@ -418,7 +459,7 @@ function Hanging({ graph, whole = null, board, viewer, save, undo, pair, side, k
 function Choices({ name, legend, disabled = false, options, value, onChange }: { name: string; legend: string; disabled?: boolean; options: { value: string; label: string }[]; value: string; onChange: (v: string) => void }) {
   return (
     <fieldset disabled={disabled}>
-      <legend className="float-left pr-2 text-steel">{legend}</legend>
+      <legend className="float-start pe-2 text-steel">{legend}</legend>
       {options.map((o) => <label key={o.value} className="choice"><input type="radio" name={name} className="sr-only" checked={value === o.value} onChange={() => onChange(o.value)} />{o.label}</label>)}
     </fieldset>
   );
@@ -427,9 +468,6 @@ function Choices({ name, legend, disabled = false, options, value, onChange }: {
 const SHEET = `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="960"><path d="M0 1H1500M1 0V960" stroke="#000" stroke-opacity=".16" stroke-width="3"/><g fill="#000" fill-opacity=".2"><circle cx="34" cy="34" r="6"/><circle cx="1466" cy="34" r="6"/><circle cx="34" cy="926" r="6"/><circle cx="1466" cy="926" r="6"/><circle cx="760" cy="34" r="6"/></g><g fill="none" stroke="#fff" stroke-opacity=".022" stroke-width="5"><path d="M0 130C420 90 700 190 1500 120M0 300C500 360 900 250 1500 310M0 520C380 480 860 600 1500 500M0 700C520 660 980 770 1500 690M0 850C450 890 1000 800 1500 870"/></g></svg>`)}")`;
 /** The painted plywood moves with the cards, because they hang on it. */
 function Plywood() {
-  const { x, y, zoom } = useViewport(), me = useRef<HTMLDivElement>(null);
-  // Names change size in small steps. A new size at every moment of a zoom would restyle the whole wall each time.
-  const step = (1.08 ** Math.floor(Math.log(zoom) / Math.log(1.08) + 1e-6)).toFixed(3);
-  useEffect(() => { me.current?.closest<HTMLElement>(".wall")?.style.setProperty("--zoom", step); }, [step]);
-  return <div ref={me} className="plywood" aria-hidden="true" style={{ backgroundImage: SHEET, backgroundSize: `${1500 * zoom}px ${960 * zoom}px`, backgroundPosition: `${x}px ${y}px` } as CSSProperties} />;
+  const { x, y, zoom } = useViewport();
+  return <div className="plywood" aria-hidden="true" style={{ backgroundImage: SHEET, backgroundSize: `${1500 * zoom}px ${960 * zoom}px`, backgroundPosition: `${x}px ${y}px` } as CSSProperties} />;
 }

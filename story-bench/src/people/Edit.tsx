@@ -1,4 +1,5 @@
 // Changing one fact at a time. Only the author gets these buttons.
+import { arabic, say } from "../i18n/say.ts";
 import { createContext, useContext, useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from "react";
 import type { Fact, Status } from "../data/selectors.ts";
 import { add, CONFLICT, overwrite, replace, save, swap, type Change, type Path, type Result } from "../data/useCodex.ts";
@@ -50,6 +51,7 @@ export function Form({ onSave, onClose, children, extra, ready = true }: { onSav
   return (
     <form className="edit" onSubmit={(e: FormEvent) => { e.preventDefault(); void send(false); }}
       onKeyDown={(e) => { if (e.key === "Escape") { e.stopPropagation(); onClose(); } else if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); void send(false); } }}>
+      {arabic && <p className="soft">The story is written in English. Save here in English: the Arabic shows it after the next translation.</p>}
       {children}
       {trouble && (
         <div role="alert" className="trouble">
@@ -80,7 +82,7 @@ function FactForm({ name, start, knowledge = false, clear, onSave, onClose }: { 
   const value = (): Known | null => empty ? null : { text: text.trim(), status, reveal, ...(knowledge ? { learnsInChapter: learns } : {}) };
   return (
     <Form onClose={onClose} onSave={(force) => onSave(value(), force)} ready={empty || text.trim() !== ""}
-      extra={start && clear && <label className="tick ml-auto"><input type="checkbox" checked={empty} onChange={(e) => setEmpty(e.target.checked)} />{clear}</label>}>
+      extra={start && clear && <label className="tick ms-auto"><input type="checkbox" checked={empty} onChange={(e) => setEmpty(e.target.checked)} />{clear}</label>}>
       <label className="ask">{name}<textarea ref={box} rows={Math.min(8, Math.max(2, Math.ceil(text.length / 60)))} value={text} disabled={empty} onChange={(e) => setText(e.target.value)} /></label>
       <div className="flex flex-wrap items-end gap-3">
         <label className="ask">How sure<select value={status} disabled={empty} onChange={(e) => setStatus(e.target.value as Status)}>{STATUS.map((s) => <option key={s.value} value={s.value}>{s.label}</option>)}</select></label>
@@ -155,7 +157,7 @@ function Item({ id, path, fact, name, knowledge, voice }: { id: string; path: Pa
     return value ? add(path, value) : { path, next: (now) => now ?? CONFLICT }; // someone already removed it
   };
   return (
-    <Editable name={`${name}: ${fact.text.slice(0, 40)}`} button="Edit"
+    <Editable name={`${name}: ${say(fact.text).slice(0, 40)}`} button="Edit"
       form={(close) => <Remember value={fact} into={first}><FactForm name={name} start={fact} knowledge={knowledge} clear="Remove it" onClose={close} onSave={(value, force) => save(id, [change(value, force)])} /></Remember>}>
       <FactView fact={fact} voice={voice} />
     </Editable>

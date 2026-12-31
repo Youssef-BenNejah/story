@@ -40,7 +40,7 @@ function Scenes({ plan, papers, codex, page }: { plan: PlanPart[] } & Props) {
   const dogs = dogsIn(papers.blueprint);
   return (
     <ol className="dr-scenes">{plan.map((p) => {
-      const part = papers.draft?.parts.find((x) => x.number === p.number), title = part?.title || p.title, opening = openingOf(part), where = p.where || opening.when, picture = pictureFor(`${p.where || opening.sees} ${title ?? ""}`, codex.places.filter((x) => !x.sample)), wants = wantsOf(p.wants);
+      const part = papers.draft?.parts.find((x) => x.number === p.number), title = part?.title || p.title, opening = openingOf(part), where = p.where || opening.when, picture = pictureFor(p.where ? `${p.where} ${title ?? ""}` : papers.scenes.get(p.number) ?? title ?? "", codex.places.filter((x) => !x.sample)), wants = wantsOf(p.wants);
       return (
         <li key={p.number} className="sheet dr-scene" data-phase={p.phase ?? undefined}>
           <header>
@@ -65,7 +65,7 @@ function Clues({ clues, last, page }: { clues: PlanClue[]; last: number; page: (
       <li key={c.id} className="sheet">
         <span className="dr-number" aria-hidden="true">{c.id}</span>
         <div className="dr-masks"><div><h5>The reader sees</h5><p><Words text={c.sees} /></p></div><div><h5>It seems to mean</h5><p><Words text={c.seems} /></p></div><div className="dr-truth"><h5>It really means</h5><p><Words text={c.means} /></p></div></div>
-        <div className="dr-track"><span className="dr-line">{c.pages.map((n) => <Link key={n} to={page(n)} aria-label={`Clue ${c.id}, page ${n}`} style={{ left: `${(100 * (n - 0.5)) / last}%` }} />)}</span><p>{c.pages.length > 1 ? "Pages" : "Page"} {c.page}. Paid off: <b>{c.paid}</b></p></div>
+        <div className="dr-track"><span className="dr-line">{c.pages.map((n) => <Link key={n} to={page(n)} aria-label={`Clue ${c.id}, page ${n}`} style={{ insetInlineStart: `${(100 * (n - 0.5)) / last}%` }} />)}</span><p>{c.pages.length > 1 ? "Pages" : "Page"} {c.page}. Paid off: <b>{c.paid}</b></p></div>
       </li>
     ))}</ol>
   );

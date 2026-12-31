@@ -40,7 +40,7 @@ The secret stands between them and what they WANT. The CONTRADICTION is how othe
 **Decide:** body shape, face, hair, clothes, and three details that are always there.
 **Good:** "Thick rectangular glasses, brass buttons, hearing aid behind the left ear." **Weak:** "A kind face."
 **Check:** the black silhouette alone is enough to know who it is. No other character has the same three details.
-Main and secondary characters also get their own full description file, like `gemma.md`.
+Main and secondary characters also get their own full description file, like `looks/gemma.md`.
 
 ---
 

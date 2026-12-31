@@ -37,7 +37,7 @@ export function EntityList() {
 
   return (
     <>
-      <a href="#list" className="absolute -top-20 left-2 z-20 bg-sail p-3 text-ink focus:top-2">Skip to the list</a>
+      <a href="#list" className="absolute -top-20 start-2 z-20 bg-sail p-3 text-ink focus:top-2">Skip to the list</a>
       <TopBar viewer={viewer} onChange={setViewer}>
         <fieldset className="flex flex-wrap">
           <legend className="sr-only">Show by status</legend>

@@ -256,7 +256,22 @@ lonely faces and compressed crowds.
 
 ## 12. People
 
-**Designed characters:** Dario (`wiki/dario.md`) and Viola (`wiki/viola.md`). Follow their files exactly. Any character
+**Designed characters:** each one has a look file in `wiki/looks/`. Follow it exactly.
+
+| Character | Look file |
+|---|---|
+| Dario | `wiki/looks/dario.md` |
+| Viola | `wiki/looks/viola.md` |
+| Ilaria, Viola's mother | `wiki/looks/ilaria.md` |
+| Nico, Viola's father | `wiki/looks/nico.md` |
+| Elvio, the hunter | `wiki/looks/elvio.md` |
+| Barone, Elvio's dog | `wiki/looks/barone.md` |
+| Gemma | `wiki/looks/gemma.md` |
+| Osvaldo, Gemma's husband | `wiki/looks/osvaldo.md` |
+| Loredana | `wiki/looks/loredana.md` |
+| Teo | `wiki/looks/teo.md` |
+
+Any character
 without a look file is shown from behind, far away, or as a silhouette. Never decide a face.
 
 **General drawing style**

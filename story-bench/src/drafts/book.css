@@ -1,0 +1,91 @@
+@layer components {
+  .bk-room { position: relative; margin-inline: -0.75rem; min-height: 30rem; } @media (width >= 64rem) { .bk-room { margin-inline: 0; } }
+  .bk-room:fullscreen { margin: 0; padding: 20px 1rem 0; background: var(--color-hull); overflow: auto; }
+  .bk-wait { padding: 3rem 0; text-align: center; }
+  .bk-table { display: grid; place-items: center; overflow: clip; overflow-clip-margin: 2rem; padding-block: 8px 14px; }
+  @media (width < 64rem) { .bk-table { overflow-clip-margin: 0; } }
+
+  /* The book. */
+  .bk { position: relative; width: calc(var(--w) * 2); height: var(--h); perspective: 2600px; perspective-origin: 50% 35%; transition: translate 0.8s; touch-action: pan-y pinch-zoom; }
+  [data-wide="false"] > .bk-table > .bk { width: var(--w); perspective-origin: 80% 40%; }
+  .bk[data-closed="front"] { translate: calc(var(--w) / -2); } .bk[data-closed="back"] { translate: calc(var(--w) / 2); }
+  .bk-side { position: absolute; top: 0; width: var(--w); height: var(--h); }
+  .bk-side[data-where="left"] { left: 0; } .bk-side[data-where="right"] { right: 0; }
+  /* The cover under the pages, and the edges of all the other pages: thick on the side that is still to read. */
+  .bk-side::before { content: ""; position: absolute; inset: -7px 0; background: var(--color-rust-ink); box-shadow: 0 14px 26px rgb(0 0 0 / 0.45); }
+  .bk-side[data-where="left"]::before { left: -16px; border-radius: 5px 0 0 5px; } .bk-side[data-where="right"]::before { right: -16px; border-radius: 0 5px 5px 0; }
+  .bk-side::after { content: ""; position: absolute; top: 1px; bottom: 1px; background: repeating-linear-gradient(90deg, var(--color-sail) 0 1px, var(--color-steel) 1px 2px); }
+  .bk-side[data-where="left"]::after { right: 100%; width: calc(1px + 10px * var(--read)); } .bk-side[data-where="right"]::after { left: 100%; width: calc(1px + 10px * (1 - var(--read))); }
+  .bk-side[data-hard]::before { inset: 0; box-shadow: 0 14px 26px rgb(0 0 0 / 0.45); border-radius: 0 5px 5px 0; } .bk-side[data-hard][data-where="left"]::before { border-radius: 5px 0 0 5px; } .bk-side[data-hard]::after { display: none; }
+  .bk-side > div { position: absolute; inset: 0; }
+  .bk-shade { position: absolute; inset: 0; pointer-events: none; opacity: 0; }
+  [data-turning] > .bk-side[data-where="left"] > .bk-shade { opacity: var(--left); background: linear-gradient(270deg, rgb(0 0 0 / 0.45), transparent 75%); }
+  [data-turning] > .bk-side[data-where="right"] > .bk-shade { opacity: var(--right); background: linear-gradient(90deg, rgb(0 0 0 / 0.45), transparent 75%); }
+  .bk-edge { position: absolute; top: 0; bottom: 0; width: 11%; cursor: grab; } .bk-edge:active { cursor: grabbing; }
+  .bk-edge[data-way="1"] { right: 0; } .bk-edge[data-way="-1"] { left: 0; }
+  .bk-edge::after { content: ""; position: absolute; inset: 0; opacity: 0; transition: opacity 0.2s; } @media (hover: hover) { .bk-edge:hover::after { opacity: 1; } }
+  .bk-edge[data-way="1"]::after { background: linear-gradient(90deg, transparent, rgb(0 0 0 / 0.16)); } .bk-edge[data-way="-1"]::after { background: linear-gradient(270deg, transparent, rgb(0 0 0 / 0.16)); }
+
+  /* The sheet that turns. */
+  .bk-leaf { position: absolute; top: 0; right: 0; width: var(--w); height: var(--h); transform-style: preserve-3d; pointer-events: none; }
+  .bk-strip { position: absolute; top: 0; left: var(--strip); width: var(--strip); height: 100%; transform-style: preserve-3d; transform-origin: 0 50%; transform: rotateY(var(--bend)); } .bk-strip[data-first] { left: 0; transform: rotateY(var(--turn)); }
+  .bk-front, .bk-back { position: absolute; top: 0; left: 0; width: calc(var(--strip) + 1px); height: 100%; overflow: hidden; backface-visibility: hidden; } .bk-back { transform: rotateY(180deg); }
+  .bk-strip > :is(.bk-front, .bk-back) > div { position: absolute; top: 0; width: var(--w); height: var(--h); } .bk-strip > :is(.bk-front, .bk-back) > div > div { position: absolute; inset: 0; }
+  .bk-strip > :is(.bk-front, .bk-back)::after { content: ""; position: absolute; inset: 0; background: rgb(0 0 0 / 0.2); opacity: var(--lift); }
+  .bk-board { position: absolute; inset: 0; transform-style: preserve-3d; transform-origin: 0 50%; transform: rotateY(var(--flat)); } .bk-board > div { width: 100%; background: var(--color-rust-ink); } .bk-board > div > div { position: absolute; inset: 0; }
+
+  /* What is printed. */
+  .bk-paper { background: var(--color-sail); color: var(--color-ink); overflow: hidden; }
+  [data-where="left"] > .bk-paper, .bk-back .bk-paper { background: linear-gradient(270deg, rgb(0 0 0 / 0.26), rgb(0 0 0 / 0.07) 4%, transparent 14%) var(--color-sail); }
+  [data-where="right"] > .bk-paper, .bk-front .bk-paper { background: linear-gradient(90deg, rgb(0 0 0 / 0.26), rgb(0 0 0 / 0.07) 4%, transparent 14%) var(--color-sail); }
+  .bk-words { width: var(--tw); font-size: var(--font); line-height: var(--lead); word-spacing: var(--words, 0); hyphens: manual; hyphenate-limit-chars: 7 3 3; orphans: 2; widows: 2; overflow-wrap: break-word; }
+    /* Even edges need long lines. On a narrow page they would tear holes between the words. */
+  [data-even="true"] .bk-words { text-align: justify; hyphens: auto; } [data-even="true"] .bk-words > [data-cut] { text-align-last: justify; }
+  .bk-measure { position: absolute; top: 0; left: 0; height: var(--th); column-width: var(--tw); column-gap: 40px; column-fill: auto; visibility: hidden; contain: strict; overflow: hidden; }
+  .bk-page > .bk-words { position: absolute; left: calc((var(--w) - var(--tw)) / 2); top: calc(var(--h) * 0.075); height: var(--th); }
+  .bk-page > .bk-words > :first-child { margin-top: 0; }
+  .bk-running, .bk-folio { position: absolute; left: 0; right: 0; text-align: center; font: 600 0.875rem/1 var(--font-title); color: var(--color-ink-soft); }
+  .bk-running { top: calc(var(--h) * 0.03); } .bk-folio { bottom: calc(var(--h) * 0.026); }
+  .bk-text { text-indent: 1.4em; } .bk-text[data-opens], .bk-text[data-more] { text-indent: 0; }
+  .bk-text[data-opens="part"]::first-letter { float: left; margin: 0.06em 0.09em 0 0; font: 800 3.15em/0.82 var(--font-title); }
+  .bk-words > .bk-note { padding-inline: 1.2em; font: 400 1.2em/1.45 var(--font-girl); text-align: left; } .bk-note em { font-style: normal; } .bk-text + .bk-note, .bk-break + .bk-note { margin-top: 0.8em; } .bk-note + .bk-note { margin-top: 0.45em; } .bk-note + .bk-text { margin-top: 0.8em; } [data-even="true"] .bk-words > .bk-note[data-cut] { text-align-last: auto; }
+  .bk-break { display: grid; place-items: center; height: calc(2em * var(--lead)); break-inside: avoid; } .bk-break svg { width: 2.6em; fill: none; stroke: var(--color-ink-soft); stroke-width: 1.6; }
+  .bk-end { margin-top: 2em; text-align: center; font: 700 1.15em/1.4 var(--font-title); }
+  .bk-head { break-before: column; break-inside: avoid; break-after: avoid; padding: 3.2em 0 1.4em; text-align: center; hyphens: none; } .bk-head[data-picture="true"] { padding-top: 0; }
+  .bk-head img { display: block; width: 100%; height: 11.5em; margin-bottom: 1.1em; object-fit: cover; }
+  .bk-head p { font: 700 1.3em/1 var(--font-title); color: var(--color-rust-ink); } .bk-head h3 { margin-top: 0.25em; font: 800 2.1em/1.05 var(--font-title); text-wrap: balance; }
+
+  .bk-cover { overflow: hidden; background: var(--color-rust-ink); color: var(--color-sail); border-radius: 0 5px 5px 0; }
+  .bk-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .bk-cover > div { position: absolute; left: 0; right: 0; bottom: 9%; padding: calc(var(--h) * 0.03) 8%; background: var(--color-rust-ink); } .bk-cover p { font: 700 calc(var(--w) * 0.055)/1.2 var(--font-title); } .bk-cover h3 { font: 800 calc(var(--w) * 0.17)/0.95 var(--font-sign); text-wrap: balance; }
+  /* The fold beside the spine of the cover. */
+  .bk-cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(0 0 0 / 0.35), rgb(255 255 255 / 0.14) 2.5%, rgb(0 0 0 / 0.28) 4.5%, transparent 7%); }
+  .bk-behind { border-radius: 5px 0 0 5px; } .bk-behind::after { transform: scaleX(-1); }
+  .bk-lining { background: linear-gradient(90deg, transparent 80%, rgb(0 0 0 / 0.25)) var(--color-foam); } [data-where="right"] > .bk-lining, .bk-front .bk-lining { background: linear-gradient(270deg, transparent 80%, rgb(0 0 0 / 0.25)) var(--color-foam); }
+  .bk-title { display: grid; align-content: center; justify-items: center; gap: 0.75rem; padding: 0 10% 12%; text-align: center; } .bk-title p { font: 700 1.4rem/1 var(--font-title); color: var(--color-ink-soft); } .bk-title h3 { font: 800 calc(var(--w) * 0.13)/1 var(--font-title); text-wrap: balance; }
+  .bk-contents { padding: calc(var(--h) * 0.09) 11%; overflow-y: auto; } .bk-contents h3 { margin-bottom: 0.6em; font: 800 2rem/1 var(--font-title); }
+  .bk-contents :is(button, a) { display: flex; align-items: baseline; gap: 0.6rem; width: 100%; min-height: 2.6rem; text-align: left; cursor: pointer; font-size: calc(var(--font) * 1.02); } .bk-contents :is(button, a) > :first-child { min-width: 1rem; color: var(--color-rust-ink); font-weight: 700; } .bk-contents b { font-weight: 500; } .bk-contents :is(button, a):hover b { text-decoration: underline; text-underline-offset: 0.2em; }
+  .bk-contents i { flex: 1; min-width: 1rem; border-bottom: 2px dotted var(--color-steel); }
+
+  .bk-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.25rem 0.75rem; max-width: 62rem; margin: 0.75rem auto 0; }
+  .bk-bar button:disabled { opacity: 0.45; cursor: default; } .bk-slide { flex: 1 1 16rem; display: grid; min-width: 0; } .bk-slide > span { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 0.75rem; min-height: 1.5rem; } .bk-slide span > span { color: var(--color-steel); } .bk-slide input { width: 100%; height: 1.5rem; accent-color: var(--color-signal); cursor: pointer; }
+  @media (width < 48rem) { .bk-slide { order: -1; flex-basis: 100%; } }
+
+  /* The book needs the height: its name already stands on the cover. */
+  .dr[data-view="book"] { padding-block: 1rem 1.5rem; overflow-x: clip; } .dr[data-view="book"] .dr-head { align-items: center; margin-bottom: 0.5rem; } .dr[data-view="book"] .dr-head > div:first-child { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.9rem; } .dr[data-view="book"] .know-title { margin: 0; font-size: 1.6rem; line-height: 1.2; }
+  /* An Arabic book opens on the other side. The whole book is mirrored, then what is printed is mirrored back. */
+  [dir="rtl"] .bk { scale: -1 1; } [dir="rtl"] .bk[data-closed="front"] { translate: calc(var(--w) / 2); } [dir="rtl"] .bk[data-closed="back"] { translate: calc(var(--w) / -2); }
+  [dir="rtl"] :is(.bk-paper, .bk-cover) > * { scale: -1 1; }
+  [dir="rtl"] .bk-words { hyphens: none; } [dir="rtl"] .bk-text[data-opens="part"]::first-letter { float: none; font: inherit; margin: 0; }
+  [dir="rtl"] .bk-words > .bk-note { text-align: right; } [dir="rtl"] .bk-contents :is(button, a) { text-align: right; } [dir="rtl"] .bk-measure { left: auto; right: 0; }
+  @media (prefers-reduced-motion: reduce) { .bk { transition: none; } }
+
+  /* The book on paper. It is laid out out of sight, and only the printer shows it. */
+  .bk-print { position: absolute; top: 0; left: 0; width: 0; height: 0; overflow: hidden; visibility: hidden; text-rendering: geometricPrecision; }
+  .bk-sheet { position: relative; width: 148mm; height: 210mm; overflow: hidden; } .bk-sheet > div { position: absolute; inset: 0; border-radius: 0; } .bk-sheet > .bk-cover::after { display: none; }
+  [dir="rtl"] .bk-sheet > :is(.bk-paper, .bk-cover) > * { scale: none; }
+}
+@media print {
+  body:has(> .bk-print) > :not(.bk-print) { display: none !important; }
+  .bk-print { position: static; width: auto; height: auto; overflow: visible; visibility: visible; } .bk-sheet { break-after: page; break-inside: avoid; } .bk-sheet:last-child { break-after: auto; }
+}

@@ -1,0 +1,29 @@
+/* Reading from right to left. Nothing here changes the English pages. Arabic letters come from the fonts of this PC. */
+[dir="rtl"] {
+  --font-title: "Big Shoulders Variable", "Segoe UI", Tahoma, sans-serif;
+  --font-sign: "Big Shoulders Stencil Variable", "Segoe UI", Tahoma, sans-serif;
+  --font-read: "Atkinson Hyperlegible Next Variable", "Segoe UI", Tahoma, sans-serif;
+  --font-hero: "Kalam", "Segoe UI", Tahoma, sans-serif;
+  --font-girl: "Patrick Hand", "Segoe UI", Tahoma, sans-serif;
+  /* Joined letters must never be pulled apart, and their dots need more room above and below. */
+  & * { letter-spacing: 0 !important; }
+  & :is(h1, h2, h3, h4, h5, h6, .sign, .sub, .who, .name, .title, .know-title, .count, .tarp-name, .shelf-sign, .chart-name, .date, .lane-name, .dr-people strong, .herrings strong, .bk-head p, .bk-running, .bk-title p, .bk-cover p) { line-height: 1.4; }
+  & body { line-height: 1.7; }
+  & em, & i, & cite { font-style: normal; }
+  & input:not([type="range"]), & textarea { unicode-bidi: plaintext; }
+  /* The drawings keep their places: left stays left on the wall, on the map and along time. Only their words turn round. */
+  & :is(.wall, .chart-scroll, .stage-box, .stage-flat, .lanes, .tracks, svg) { direction: ltr; }
+  & :is(.hung, .tarp-sign, .etag, .chart-name, .lane, .lane-name, .stage-tools, .pins span, .span, .stop) { direction: rtl; }
+  & svg text { direction: rtl; unicode-bidi: plaintext; }
+  & .tarp-sign { left: 0; right: 0; }
+  & .line { line-height: 1.5; } & .line p { -webkit-line-clamp: 2; }
+  & :is(.dr-line a, .ruler span, .track > .at) { translate: 50% -50%; } & .ruler span { translate: 50% 0; } & .ruler span:first-child { translate: 20% 0; }
+  & .dr-notebook, & .leaf { background-position: right top; }
+}
+
+/* A file name reads from left to right, also in the middle of an Arabic sentence. */
+[dir="rtl"] :is(code, kbd, samp) { direction: ltr; unicode-bidi: isolate; }
+/* Arabic words are wider: a little less room around them keeps the top bar on one line. */
+@media (width >= 64rem) { [dir="rtl"] header:has(> .screens) { column-gap: 0.6rem; & h1 { font-size: 1.7rem; } & .screen { padding-inline: 0.26rem; font-size: 1.12rem; } } }
+@media (width >= 64rem) and (width < 88rem) { [dir="rtl"] header:has(> .screens) { column-gap: 0.4rem; & h1 { font-size: 1.4rem; } & .screen { padding-inline: 0.12rem; font-size: 1rem; } } }
+@media (width >= 116rem) { [dir="rtl"] header:has(> .screens) { column-gap: 1rem; & h1 { font-size: 2rem; } & .screen { padding-inline: 0.5rem; font-size: 1.25rem; } } }

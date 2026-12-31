@@ -1,5 +1,6 @@
 // The wall as a real drawing: an SVG with text and lines, not a photo of the screen (BUILD.md 9.8).
 // It gets only the cards and threads that hang there now, so a reader's wall gives a safe picture.
+import { say } from "../i18n/say.ts";
 import { FIGURE, LIFE } from "../ui/Print.tsx";
 import { STAMP } from "../ui/Stamp.tsx";
 import { tiltOf } from "../ui/Card.tsx";
@@ -31,13 +32,13 @@ export function wrap(text: string, room: number, most: number, width: (t: string
 
 export function drawWall({ cards, threads, caption }: Shot, { color, width, pictures, fonts }: Tools): { svg: string; w: number; h: number } {
   const all = around(cards.map((c) => c.box))!, pad = 90, x0 = all.x - pad, y0 = all.y - pad, w = all.w + pad * 2, h = all.h + pad * 2 + 70;
-  const text = (t: string, x: number, y: number, size: number, weight: number, family: string, fill: string, more = "") => `<text x="${n(x)}" y="${n(y)}" font-family="${family}" font-size="${size}" font-weight="${weight}" fill="${fill}"${more}>${safe(t)}</text>`;
+  const text = (t: string, x: number, y: number, size: number, weight: number, family: string, fill: string, more = "") => `<text x="${n(x)}" y="${n(y)}" font-family="${family}" font-size="${size}" font-weight="${weight}" fill="${fill}"${more}>${safe(say(t))}</text>`;
   const lines = (list: string[], x: number, y: number, size: number, step: number, weight: number, family: string, fill: string) => list.map((l, i) => text(l, x, y + i * step, size, weight, family, fill)).join("");
-  const fit = (t: string, room: number, most: number, size: number, weight: number, family: string) => wrap(t, room, most, (s) => width(s, `${weight} ${size}px ${family}`));
+  const fit = (t: string, room: number, most: number, size: number, weight: number, family: string) => wrap(say(t), room, most, (s) => width(s, `${weight} ${size}px ${family}`));
   const pin = (x: number, y: number, name: string) => `<circle cx="${n(x)}" cy="${n(y)}" r="11" fill="${color(name)}" stroke="#000" stroke-opacity=".35" stroke-width="2"/>`;
   const stamp = (status: CardData["card"]["status"], x: number, y: number, fill: string) => {
     if (status === "confirmed") return "";
-    const word = STAMP[status], room = width(word, `800 20px ${TITLE}`) + 14, check = status === "to-check";
+    const word = STAMP[status], room = width(say(word), `800 20px ${TITLE}`) + 14, check = status === "to-check";
     return `<g transform="rotate(-3 ${n(x)} ${n(y)})"><rect x="${n(x)}" y="${n(y - 21)}" width="${n(room)}" height="27" fill="${check ? color("signal") : "none"}" stroke="${check ? color("ink") : fill}" stroke-width="2"${status === "for-now" ? ' stroke-dasharray="6 4"' : ""}/>${text(word, x + 7, y - 1, 20, 800, TITLE, check ? color("ink") : fill)}</g>`;
   };
   const secret = ({ card, viewer }: CardData, x: number, y: number, fill: string) => { const note = secrecyNote(card.reveal, viewer); return note ? text(note, x, y, 14, 400, READ, fill) : ""; };
@@ -53,7 +54,7 @@ export function drawWall({ cards, threads, caption }: Shot, { color, width, pict
     const frame = `x="${n(box.x + 12)}" y="${n(top)}" width="${room}" height="${n(tall)}"`;
     if (card.life === "missing") out += `${image ? `<rect ${frame} fill="${color("steel")}"/><image ${frame} preserveAspectRatio="xMidYMid slice" href="${image}"/>` : ""}<rect ${frame} fill="none" stroke="${color("ink-soft")}" stroke-width="3" stroke-dasharray="12 8"/>`;
     else out += `<rect ${frame} fill="${color(dark ? "ink" : "steel")}"/>${image ? `<image ${frame} preserveAspectRatio="xMidYMid slice" href="${image}"${dark ? ' opacity=".35"' : ""}/>` : `<svg ${frame} viewBox="0 0 200 160" preserveAspectRatio="xMidYMax slice"><path d="${FIGURE[card.figure]}" fill="${color(dark ? "ink-soft" : "hull")}"/></svg>`}`;
-    if (card.life !== "alive") { const word = LIFE[card.life]; out += `<rect x="${n(box.x + 12)}" y="${n(top + tall - 36)}" width="${n(width(word, `700 28px ${TITLE}`) + 16)}" height="36" fill="${color("hull-deep")}"/>${text(word, box.x + 20, top + tall - 8, 28, 700, TITLE, color("sail"))}`; }
+    if (card.life !== "alive") { const word = LIFE[card.life]; out += `<rect x="${n(box.x + 12)}" y="${n(top + tall - 36)}" width="${n(width(say(word), `700 28px ${TITLE}`) + 16)}" height="36" fill="${color("hull-deep")}"/>${text(word, box.x + 20, top + tall - 8, 28, 700, TITLE, color("sail"))}`; }
     out += lines(title, box.x + 12, y, 28, 29, 700, TITLE, ink); y += title.length * 29 - 6;
     out += lines(line, box.x + 12, y, 16, 20, 400, READ, card.line ? ink : color(open ? "steel" : "ink-soft")); y += line.length * 20 + 14;
     if (card.status !== "confirmed") { out += stamp(card.status, box.x + 12, y, ink); y += 26; }

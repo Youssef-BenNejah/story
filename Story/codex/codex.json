@@ -7,7 +7,7 @@
       "name": "Dario Ravecca",
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: DARIO RAVECCA (hero). dario.md: physical description. The 22 points",
+      "source": "characters.md: DARIO RAVECCA (hero). looks/dario.md: physical description. The 22 points",
       "images": [
         {
           "src": "char_hero/portrait.webp",
@@ -257,7 +257,7 @@
         "reveal": "public"
       },
       "background": {
-        "text": "He opens the workshop early, drinks bad coffee and listens to the sea forecast.\nHe repairs engines, but also heaters, locks and scooters for the whole street.\nHe works only from the dock, never on a boat. When customers ask why, he changes the subject.\nNeighbours leave him their spare keys. They find him cold, but trust him completely. His rule: knock three times, say your name, wait, then use the key.",
+        "text": "He opens the workshop early, drinks bad coffee and listens to the sea forecast.\nHe repairs engines, but also heaters, locks and scooters for the whole street.\nHe works only from the dock, never on a boat. When customers ask why, he changes the subject.\nNeighbours leave him their spare keys. They find him cold, but trust him completely. His rule: knock three times, say your name, wait, then use the key.\nIn his room stands a jukebox from 1962 that he found in the rubbish. He repairs it only for pleasure. It has never played a whole song.",
         "status": "confirmed",
         "reveal": "public"
       },
@@ -293,6 +293,11 @@
           "text": "The sea forecast",
           "status": "confirmed",
           "reveal": "public"
+        },
+        {
+          "text": "The 1962 jukebox in his room: it plays a few seconds of a love song, then stops",
+          "status": "confirmed",
+          "reveal": "public"
         }
       ],
       "dislikes": [
@@ -313,7 +318,7 @@
         "reveal": "unset"
       },
       "want": {
-        "text": "First: a quiet life. Then: keep Viola alive.",
+        "text": "First: a quiet life. Then: keep Viola alive.\nA small wish of his own: to hear his old jukebox play one whole song.",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -479,6 +484,12 @@
         },
         {
           "text": "Wrongly believes, like everyone: every bitten person turns, with no exception",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        },
+        {
+          "text": "Day 1: he hears that something is wrong in Ilaria's voice when she says \"It's nothing\", and doesn't ask again.",
           "status": "confirmed",
           "reveal": "unset",
           "learnsInChapter": null
@@ -906,6 +917,17 @@
               "reveal": "author"
             }
           ]
+        },
+        {
+          "area": "inside",
+          "title": "Teo",
+          "facts": [
+            {
+              "text": "The only bar where he pays every time. He never asks him a question.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
         }
       ],
       "answers": {
@@ -942,7 +964,7 @@
       "name": "Viola Bruzzone",
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: VIOLA BRUZZONE (the girl). viola.md: physical description. The 22 points",
+      "source": "characters.md: VIOLA BRUZZONE (the girl). looks/viola.md: physical description. The 22 points",
       "images": [
         {
           "src": "char_girl/portrait.webp",
@@ -1395,7 +1417,13 @@
           "learnsInChapter": null
         },
         {
-          "text": "Day 1, morning: her mother has a bandage and says, \"It's nothing. Don't bother Dario with it.\" Viola believes her.",
+          "text": "Day 1, 7:00: she shouts Elvio's name, and he turns towards her. Her mother's voice draws him away. She never tells anyone about her shout.",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        },
+        {
+          "text": "Day 1, morning: she sees the marks of the teeth on her mother's arm. \"It's nothing. Don't bother Dario with it.\" Viola believes her.",
           "status": "confirmed",
           "reveal": "unset",
           "learnsInChapter": null
@@ -1931,7 +1959,7 @@
       "name": "Nico Bruzzone",
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: NICOLÒ \"NICO\" BRUZZONE (Viola's father). nico.md: physical description. The 22 points",
+      "source": "characters.md: NICOLÒ \"NICO\" BRUZZONE (Viola's father). looks/nico.md: physical description. The 22 points",
       "images": [
         {
           "src": "char_father/portrait.webp",
@@ -2731,7 +2759,7 @@
       "name": "Ilaria Parodi",
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: ILARIA PARODI (Viola's mother). ilaria.md: physical description. The 22 points",
+      "source": "characters.md: ILARIA PARODI (Viola's mother). looks/ilaria.md: physical description. The 22 points",
       "images": [
         {
           "src": "char_mother/portrait.webp",
@@ -3090,7 +3118,7 @@
           "reveal": "public"
         },
         {
-          "text": "Viola pays for her pride and her tiredness.",
+          "text": "When Viola talks about her father as if he's coming back, she can be unfair.",
           "status": "confirmed",
           "reveal": "unset"
         }
@@ -3197,7 +3225,7 @@
           "from": null,
           "state": "bitten",
           "note": {
-            "text": "Day 1, morning: on the arm, while helping someone",
+            "text": "Day 1, about 7:10: on the left arm, by Elvio",
             "status": "confirmed",
             "reveal": "unset"
           }
@@ -3206,7 +3234,7 @@
           "from": null,
           "state": "turned",
           "note": {
-            "text": "Day 1, evening: behind the closed glass door of her kitchen. Viola sees it.",
+            "text": "Day 1, about 19:00: behind the closed glass door of her kitchen. Viola sees it.",
             "status": "confirmed",
             "reveal": "unset"
           }
@@ -3321,7 +3349,18 @@
               "reveal": "unset"
             },
             {
-              "text": "Day 0: she tells him, \"You look at me like you owe me money.\" He almost tells her the truth. He will never have another chance.",
+              "text": "Day 0: she tells him, \"You look at me like you owe me money.\" He almost tells her the truth. She asks, \"Then is it for me, or for you?\" and he closes his hand. He will never have another chance.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Her unfair moment",
+          "facts": [
+            {
+              "text": "Viola draws her father into the boat on the glass, and Ilaria wipes the whole boat away. \"The glass was dirty.\" Two days later she draws it again, with three people. She never says sorry aloud.",
               "status": "confirmed",
               "reveal": "unset"
             }
@@ -3332,7 +3371,7 @@
           "title": "Her last day (Day 1)",
           "facts": [
             {
-              "text": "Morning: bitten on the arm while helping someone. \"It's nothing. Don't bother Dario with it.\"",
+              "text": "Morning, about 7:10: Elvio turns towards Viola. Ilaria draws him away with her port voice, and he bites her left arm. \"It's nothing. Don't bother Dario with it.\"",
               "status": "confirmed",
               "reveal": "unset"
             },
@@ -3342,7 +3381,7 @@
               "reveal": "unset"
             },
             {
-              "text": "Evening: through the glass door, she makes funny announcements so Viola won't be scared. They become slower and confused. Then silence.",
+              "text": "Evening: through the glass door, she makes funny announcements so Viola won't be scared. They become slower and confused. At about 19:00, silence.",
               "status": "confirmed",
               "reveal": "unset"
             },
@@ -3566,7 +3605,7 @@
           "reveal": "unset"
         },
         "state": {
-          "text": "At the end of chapter 1: alive, not bitten. She's bitten on Day 1, in the morning.",
+          "text": "At the end of chapter 1: alive, not bitten. Elvio bites her on Day 1, at about 7:10.",
           "status": "confirmed",
           "reveal": "unset"
         }
@@ -3711,65 +3750,413 @@
       "id": "char_friend",
       "label": "Teo",
       "name": "Teo",
-      "status": "for-now",
+      "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: OTHER PEOPLE IN CHAPTER 1, Teo. project.md: Round 4",
-      "images": [],
+      "source": "characters.md: TEO. looks/teo.md: physical description. The 22 points. project.md: Round 4",
+      "images": [
+        {
+          "src": "char_friend/portrait.webp",
+          "alt": "Portrait of Teo, with a shaved head, a short black beard with a grey patch and a striped towel on his shoulder",
+          "kind": "portrait",
+          "reveal": "public",
+          "label": null,
+          "note": null
+        },
+        {
+          "src": "char_friend/standing.webp",
+          "alt": "Teo lifting the steel shutter of his bar with one hand and offering a cup of coffee with the other",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Opening the bar",
+          "note": {
+            "text": "Left hand holding out a small white cup, right hand lifting the steel shutter above his head. Small welcoming smile.",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_friend/view-front.webp",
+          "alt": "Teo seen from the front",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Front",
+          "note": null
+        },
+        {
+          "src": "char_friend/view-front-left.webp",
+          "alt": "Teo seen from the front, turned a little to the left of the picture",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Turned left",
+          "note": null
+        },
+        {
+          "src": "char_friend/view-front-right.webp",
+          "alt": "Teo seen from the front, turned a little to the right of the picture",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Turned right",
+          "note": null
+        },
+        {
+          "src": "char_friend/view-left.webp",
+          "alt": "Teo seen from the side, facing left",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Left profile",
+          "note": null
+        },
+        {
+          "src": "char_friend/view-right.webp",
+          "alt": "Teo seen from the side, facing right",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Right profile",
+          "note": null
+        },
+        {
+          "src": "char_friend/view-back.webp",
+          "alt": "Teo seen from behind",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Back",
+          "note": null
+        },
+        {
+          "src": "char_friend/view-above.webp",
+          "alt": "Teo seen from above",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "From above",
+          "note": null
+        },
+        {
+          "src": "char_friend/view-below.webp",
+          "alt": "Teo seen from below",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "From below",
+          "note": null
+        },
+        {
+          "src": "char_friend/expression-normal.webp",
+          "alt": "Teo, calm",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Normal",
+          "note": {
+            "text": "Eyes on you, small closed smile, head tilted to his left",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_friend/expression-attentive.webp",
+          "alt": "Teo, listening, eyes a little narrow",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Attentive",
+          "note": {
+            "text": "Eyes slightly narrow, completely still, leaning forward",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_friend/expression-amused.webp",
+          "alt": "Teo, a small smile",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Amused",
+          "note": {
+            "text": "Eyes narrow, right eyebrow up, a wider closed smile",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_friend/expression-laughing.webp",
+          "alt": "Teo, laughing",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Laughing",
+          "note": {
+            "text": "Eyes closed, mouth open, left hand pulling the towel over his mouth",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_friend/expression-proud.webp",
+          "alt": "Teo, a warm closed smile",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Proud",
+          "note": {
+            "text": "Eyes warm, looking down, left hand flat on the counter",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_friend/expression-angry.webp",
+          "alt": "Teo, eyebrows low, mouth straight",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Angry",
+          "note": {
+            "text": "Eyes fixed, mouth straight. Still, his voice lower",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_friend/expression-afraid.webp",
+          "alt": "Teo, eyes wide",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Afraid",
+          "note": {
+            "text": "Eyes wide, looking at the door, right hand holding the towel tightly",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_friend/expression-sad.webp",
+          "alt": "Teo, looking down, no smile",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Sad",
+          "note": {
+            "text": "Eyes on one point, the smile almost gone, hands empty",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_friend/expression-hiding-something.webp",
+          "alt": "Teo, looking away",
+          "kind": "expression",
+          "reveal": "unset",
+          "label": "Hiding something",
+          "note": {
+            "text": "Eyes too bright, a fast smile, left hand offering a plate",
+            "status": "for-now",
+            "reveal": "unset"
+          }
+        },
+        {
+          "src": "char_friend/expression-tired.webp",
+          "alt": "Teo, eyelids low",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Tired",
+          "note": {
+            "text": "Eyelids low, both hands on the counter, head down",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_friend/expression-tender.webp",
+          "alt": "Teo, a small, uncertain smile",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Tender",
+          "note": {
+            "text": "Eyes soft, a small uncertain smile, right hand on the back of his neck",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_friend/expression-determined.webp",
+          "alt": "Teo, looking straight ahead, mouth firm",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Determined",
+          "note": {
+            "text": "Eyes straight ahead, chin up, sleeves pushed higher",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        }
+      ],
       "sample": false,
       "kind": "human",
       "tier": "main",
       "age": {
-        "text": "About 40",
+        "text": "41",
         "status": "confirmed",
         "reveal": "public"
       },
       "job": {
-        "text": "Owns the small bar",
+        "text": "Owns the small bar on the corner. He has opened it at five every morning for 14 years.",
         "status": "confirmed",
         "reveal": "public"
       },
-      "look": null,
-      "background": {
-        "text": "Part of Dario's own group from the beginning",
-        "status": "for-now",
+      "look": {
+        "text": "1.76 m, medium build, shaved head, short black beard with a grey patch, striped dish towel on his shoulder, dark green apron",
+        "status": "confirmed",
         "reveal": "public"
       },
-      "habits": [],
-      "likes": [],
-      "dislikes": [],
-      "favouriteFood": null,
-      "want": null,
-      "fear": null,
-      "secret": null,
-      "falseBelief": null,
-      "contradiction": null,
-      "wound": null,
-      "skills": [],
-      "weaknesses": [],
-      "neverDoes": [],
+      "background": {
+        "text": "Part of Dario's own group from the beginning",
+        "status": "confirmed",
+        "reveal": "public"
+      },
+      "habits": [
+        {
+          "text": "Makes your coffee before you order",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "He hates coffee. Only Viola knows, since Thursday.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
+      "likes": [
+        {
+          "text": "Guessing someone's mood from how they open the door",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "The street at five in the morning",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "dislikes": [
+        {
+          "text": "\"We must have dinner sometime.\"",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "People who talk to their phone while he serves them",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "favouriteFood": {
+        "text": "The first focaccia of the day, shared with Agnese on her way home",
+        "status": "confirmed",
+        "reveal": "public"
+      },
+      "want": {
+        "text": "For someone to ask him one real question",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "fear": {
+        "text": "To disappear without anyone noticing",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "secret": {
+        "text": "None that he hides. The bar closes at the end of the month. He said it once, to Osvaldo, whose hearing aid was off.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "falseBelief": {
+        "text": "\"They come for what I give, not for me\"",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "contradiction": {
+        "text": "He never asks anyone to pay, but he knows exactly what each person owes.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "wound": {
+        "text": "At 19, he broke his leg in the storeroom of the bar where he worked. He lay there for nineteen hours. Customers knocked, found it closed, and went to another bar.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "skills": [
+        {
+          "text": "Knows what people need before they speak",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Remembers everything",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Limit: he never says what he needs himself",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
+      "weaknesses": [
+        {
+          "text": "Says important things once, quietly, then is hurt when nobody hears",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "An old leg injury, in the cold",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "neverDoes": [
+        {
+          "text": "He never asks for what he's owed.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "One day, he will.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
       "voice": {
-        "style": null,
-        "sampleLines": []
+        "style": {
+          "text": "Light, quick, always about the other person",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "sampleLines": [
+          {
+            "text": "You're not tired. You're Wednesday tired.",
+            "status": "confirmed",
+            "reveal": "public"
+          },
+          {
+            "text": "Sit. You've been standing since yesterday.",
+            "status": "confirmed",
+            "reveal": "public"
+          },
+          {
+            "text": "Me? I'm fine. What are you having?",
+            "status": "confirmed",
+            "reveal": "public"
+          }
+        ]
       },
       "knows": [],
       "doesNotKnow": [],
       "change": {
-        "start": {
-          "text": "A true friend in the first group",
-          "status": "for-now",
-          "reveal": "public"
-        },
-        "turningPoint": {
-          "text": "Changes slowly through every arc",
-          "status": "for-now",
-          "reveal": "unset"
-        },
+        "start": null,
+        "turningPoint": null,
         "end": {
-          "text": "Becomes an enemy, only at the end",
+          "text": "He stays a loyal friend, and doesn't betray the group.",
           "status": "for-now",
           "reveal": "author"
         },
-        "proofChoice": null
+        "proofChoice": {
+          "text": "On Day 1, every shutter on the street goes down. His goes up.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
       },
       "groups": [
         {
@@ -3786,8 +4173,56 @@
           "note": null
         }
       ],
-      "storyCircle": [],
-      "weaponIds": [],
+      "storyCircle": [
+        {
+          "arcId": "arc_1",
+          "steps": [
+            {
+              "text": "His bar, his guesses, everybody's coffee",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "To be noticed",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Day 1: the street runs, and he opens his door",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "His bar feeds and hides people behind its steel shutter",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Everyone needs him",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Nobody asks about Agnese, who is at the hospital",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "To an empty bar",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "For the first time, he says aloud what he needs",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        }
+      ],
+      "weaponIds": [
+        "weapon_coffee_handle"
+      ],
       "lossAndGain": null,
       "details": [
         {
@@ -3800,14 +4235,253 @@
               "reveal": "public"
             }
           ]
+        },
+        {
+          "area": "inside",
+          "title": "In one line",
+          "facts": [
+            {
+              "text": "He says the important things once, quietly, and nobody hears.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Chapter 1",
+          "facts": [
+            {
+              "text": "\"Nobody ever asks her anything\": he says it about Agnese, the night nurse, and also means himself.\nSix customers don't pay. It looks like a joke. It's why the bar is closing.\nA letter from the bank, folded, stops the coffee machine from shaking. One line can be read: \"before 30 November\".\nAn old man wants to pay for eleven coffees with everything in his pocket. Teo looks at the letter, and pushes the coins back: \"Tomorrow.\"",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Loyal, for now",
+          "facts": [
+            {
+              "text": "He won't betray the group. He isn't petty with people who forget him.",
+              "status": "for-now",
+              "reveal": "author"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Dario",
+          "facts": [
+            {
+              "text": "The only one who pays every time. He repairs the coffee machine and never asks a question. Teo likes him and is a little hurt by him.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Viola",
+          "facts": [
+            {
+              "text": "On Thursday she asks, \"And you? What do you drink?\" Nobody had ever asked. \"Water. I hate coffee.\" She keeps it secret.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Agnese",
+          "facts": [
+            {
+              "text": "He brings her scooter to be repaired and cleans the mirrors. She doesn't know who did it.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Barone",
+          "facts": [
+            {
+              "text": "Teo has always known where the ham goes.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Elvio",
+          "facts": [
+            {
+              "text": "He \"tests\" the coffee, every day, for free.",
+              "status": "confirmed",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Body",
+          "facts": [
+            {
+              "text": "About 76 kg, medium, solid, not athletic. Back slightly bent from leaning over a counter. Strong forearms. He puts less weight on his right leg.\nWarm olive skin, a little pale from working indoors. Left-handed.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Face",
+          "facts": [
+            {
+              "text": "Oval, soft cheeks, high forehead. Dark grey-brown eyes, slightly turned down, attentive. Thick straight black eyebrows. A small closed smile. No scars.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Hair and beard",
+          "facts": [
+            {
+              "text": "Head shaved completely, with a light grey-blue shadow. Full short black beard, clean edges, one clear grey patch on his left side of the chin.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Hands",
+          "facts": [
+            {
+              "text": "Warm, clean, slightly red from hot water. One small old burn mark inside his left wrist, from the coffee machine. No rings, no watch.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Clothes",
+          "facts": [
+            {
+              "text": "Cream shirt, sleeves rolled to just below the elbows. Dark green apron to the knees, with a coffee spoon in the front pocket.\nWhite dish towel with thin red stripes, always over his left shoulder. Charcoal trousers, black work shoes with coffee drops on the left one.",
+              "status": "for-now",
+              "reveal": "public"
+            },
+            {
+              "text": "Outside, in the cold: a dark brown wool jacket, open, over the same clothes. The towel stays.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "After the first days",
+          "facts": [
+            {
+              "text": "Creased shirt, longer beard, a shadow of short black hair on the head.",
+              "status": "for-now",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "How he moves",
+          "facts": [
+            {
+              "text": "Leans forward, both hands flat on the counter. Walks quietly. In the cold, a very small limp on the right leg.\nListening: he stops everything and looks at the person. Serving: the cup is on the counter before you sit down.",
+              "status": "for-now",
+              "reveal": "public"
+            },
+            {
+              "text": "Hiding something: he offers food. Alone: the smile goes, slowly.",
+              "status": "for-now",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Easy to recognise",
+          "facts": [
+            {
+              "text": "Silhouette: round shaved head, long apron, towel on one shoulder.\nThree details: grey patch in the beard, striped towel, dark green apron.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Next to the others",
+          "facts": [
+            {
+              "text": "The top of his head reaches Dario's forehead. Loredana's reaches his eyes, and Viola's just below his shoulders.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Colours",
+          "facts": [
+            {
+              "text": "Beard #26221F, grey patch #A7A5A1, eyes #4E463E, skin #D2A27E, shirt #EDE4D1, apron #2F5243, towel #F3F0E9 and #B8433B, trousers #434347, shoes #262424, jacket #51402F",
+              "status": "for-now",
+              "reveal": "author"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Never draw him as",
+          "facts": [
+            {
+              "text": "A suspicious man, a future villain, a gangster, a fashionable barista, or a sad clown.\nWith hidden looks, dark shadows on the face, tattoos, a hat, or a long beard.",
+              "status": "for-now",
+              "reveal": "author"
+            }
+          ]
         }
       ],
       "answers": {
-        "group": null,
-        "love": null,
-        "family": null,
-        "weapon": null,
-        "state": null
+        "group": {
+          "text": "The street. His bar is where everyone meets, and he's the one nobody thanks.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "love": {
+          "text": "Agnese, the night nurse. He has never told her.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "family": {
+          "text": "His mother, in Cuneo. She often calls him by his brother's name.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "weapon": {
+          "text": "The heavy metal handle of the coffee machine",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "state": {
+          "text": "At the end of chapter 1: alive, not bitten.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
       }
     },
     {
@@ -3816,7 +4490,7 @@
       "name": "Osvaldo Costa",
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: GEMMA COSTA and OSVALDO COSTA. osvaldo.md: physical description. The 22 points",
+      "source": "characters.md: GEMMA COSTA and OSVALDO COSTA. looks/osvaldo.md: physical description. The 22 points",
       "images": [
         {
           "src": "char_spouse_infected/portrait.webp",
@@ -4122,7 +4796,7 @@
         "reveal": "unset"
       },
       "secret": {
-        "text": "He lent Elvio the money for the new heater, and never told Gemma.\nFrom Day 1: Gemma is bitten. He is the only one who knows, and he hides it from the group.",
+        "text": "He lent Elvio the heater money, and never told Gemma. A small, funny secret.",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -4132,7 +4806,7 @@
         "reveal": "unset"
       },
       "contradiction": {
-        "text": "He reads out every disaster, but can't say the one in his own home",
+        "text": "Loves bad news in the newspaper, can't bear it about people he knows",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -4165,7 +4839,7 @@
           "reveal": "public"
         },
         {
-          "text": "He hides problems until they grow",
+          "text": "Waits until small problems are big ones",
           "status": "confirmed",
           "reveal": "unset"
         }
@@ -4175,11 +4849,6 @@
           "text": "He never gives good news that isn't true.",
           "status": "confirmed",
           "reveal": "public"
-        },
-        {
-          "text": "He breaks this on Day 3: \"Your mother's asleep.\"",
-          "status": "confirmed",
-          "reveal": "unset"
         }
       ],
       "voice": {
@@ -4206,14 +4875,7 @@
           }
         ]
       },
-      "knows": [
-        {
-          "text": "Gemma is bitten. She shows only him.",
-          "status": "confirmed",
-          "reveal": "unset",
-          "learnsInChapter": null
-        }
-      ],
+      "knows": [],
       "doesNotKnow": [
         {
           "text": "What saving him cost: Nico's boat",
@@ -4226,6 +4888,12 @@
           "status": "confirmed",
           "reveal": "unset",
           "learnsInChapter": null
+        },
+        {
+          "text": "That Teo's bar closes at the end of the month. Teo told him once, but his hearing aid was off.",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
         }
       ],
       "change": {
@@ -4233,7 +4901,7 @@
         "turningPoint": null,
         "end": null,
         "proofChoice": {
-          "text": "He stays alive, although he always planned to go first.",
+          "text": "He tells the group to go up without him. Gemma sits down next to him, so they all carry him.",
           "status": "confirmed",
           "reveal": "unset"
         }
@@ -4263,37 +4931,37 @@
               "reveal": "unset"
             },
             {
-              "text": "To keep her",
+              "text": "One more ordinary day with her",
               "status": "confirmed",
               "reveal": "unset"
             },
             {
-              "text": "The secret",
+              "text": "The bad news is outside his own door",
               "status": "confirmed",
               "reveal": "unset"
             },
             {
-              "text": "He goes silent",
+              "text": "He explains the lift, its shaft and its machine room",
               "status": "confirmed",
               "reveal": "unset"
             },
             {
-              "text": "One more day",
+              "text": "Someone needs the old operator again",
               "status": "confirmed",
               "reveal": "unset"
             },
             {
-              "text": "He put the group in danger",
+              "text": "He slows everybody down, and knows it",
               "status": "confirmed",
               "reveal": "unset"
             },
             {
-              "text": "To a table with an empty chair",
+              "text": "To his newspaper, a week old",
               "status": "confirmed",
               "reveal": "unset"
             },
             {
-              "text": "He invents good news for Viola",
+              "text": "He says something kind while looking at her",
               "status": "confirmed",
               "reveal": "unset"
             }
@@ -4362,10 +5030,10 @@
         },
         {
           "area": "inside",
-          "title": "What happens to Gemma",
+          "title": "Marta's call",
           "facts": [
             {
-              "text": "Day 1: she is bitten on the left calf. She shows only Osvaldo.\nDay 2: they hide it. Some bitten people still seem fine, so his hope is honest.\nDay 3, before the power fails: she turns.\nDay 3, night: Marta calls, just before the phones die. He says, \"Your mother's asleep.\"",
+              "text": "Day 3, night: Marta calls, just before the phones die. All three of them argue about salt until the line goes silent.",
               "status": "confirmed",
               "reveal": "unset"
             }
@@ -4571,7 +5239,7 @@
       "name": "Gemma Costa",
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: GEMMA COSTA and OSVALDO COSTA. gemma.md: physical description. The 22 points",
+      "source": "characters.md: GEMMA COSTA and OSVALDO COSTA. looks/gemma.md: physical description. The 22 points",
       "images": [
         {
           "src": "char_spouse_hiding/portrait.webp",
@@ -4882,7 +5550,7 @@
         "reveal": "unset"
       },
       "secret": {
-        "text": "She knows where the heater money went.\nFrom Day 1: she is bitten on the left calf. She shows only Osvaldo.",
+        "text": "She knows where the heater money went. A small, funny secret.",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -4892,7 +5560,7 @@
         "reveal": "unset"
       },
       "contradiction": {
-        "text": "She sees that everyone else is thin or tired, and hides her own pain",
+        "text": "Complains about her husband all day, and checks at night that he's breathing",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -4925,7 +5593,7 @@
           "reveal": "public"
         },
         {
-          "text": "Hides her own pain",
+          "text": "Gives away too much",
           "status": "confirmed",
           "reveal": "unset"
         }
@@ -4972,12 +5640,6 @@
           "status": "confirmed",
           "reveal": "unset",
           "learnsInChapter": null
-        },
-        {
-          "text": "She is bitten",
-          "status": "confirmed",
-          "reveal": "unset",
-          "learnsInChapter": null
         }
       ],
       "doesNotKnow": [
@@ -4993,7 +5655,7 @@
         "turningPoint": null,
         "end": null,
         "proofChoice": {
-          "text": "She tells Dario herself, and asks him to lock her door with their spare key.",
+          "text": "She gives the last full plate to someone else, then says it aloud: \"Now I'm hungry too.\"",
           "status": "confirmed",
           "reveal": "unset"
         }
@@ -5011,24 +5673,6 @@
           "from": null,
           "state": "alive",
           "note": null
-        },
-        {
-          "from": null,
-          "state": "bitten",
-          "note": {
-            "text": "Day 1: on the left calf. She shows only Osvaldo.",
-            "status": "confirmed",
-            "reveal": "unset"
-          }
-        },
-        {
-          "from": null,
-          "state": "turned",
-          "note": {
-            "text": "Day 3, before the power fails",
-            "status": "confirmed",
-            "reveal": "unset"
-          }
         }
       ],
       "storyCircle": [
@@ -5046,12 +5690,12 @@
               "reveal": "unset"
             },
             {
-              "text": "The bite",
+              "text": "The shops are empty",
               "status": "confirmed",
               "reveal": "unset"
             },
             {
-              "text": "Cooks for everyone, sitting down",
+              "text": "She counts jars and writes names on them",
               "status": "confirmed",
               "reveal": "unset"
             },
@@ -5061,17 +5705,17 @@
               "reveal": "unset"
             },
             {
-              "text": "She can't eat with them",
+              "text": "For the first time, someone leaves her table hungry",
               "status": "confirmed",
               "reveal": "unset"
             },
             {
-              "text": "To her kitchen, to label the last jars",
+              "text": "To her kitchen, for the last jars",
               "status": "confirmed",
               "reveal": "unset"
             },
             {
-              "text": "She lets others look after her",
+              "text": "She sits down, and lets others serve her",
               "status": "confirmed",
               "reveal": "unset"
             }
@@ -5132,7 +5776,7 @@
           "title": "What happens to her",
           "facts": [
             {
-              "text": "Day 1: she is bitten on the left calf. She shows only Osvaldo.\nDay 2: they hide it. Some bitten people still seem fine, so his hope is honest.\nDay 3, before the power fails: she turns.\nDay 3, night: Marta calls, just before the phones die. He says, \"Your mother's asleep.\"",
+              "text": "She isn't bitten and doesn't turn. Nothing happens to her.\nAfter the fall, she becomes the kitchen of the group.",
               "status": "confirmed",
               "reveal": "unset"
             }
@@ -5140,39 +5784,12 @@
         },
         {
           "area": "inside",
-          "title": "Why her",
+          "title": "Marta's call",
           "facts": [
             {
-              "text": "Everyone watches Osvaldo's weak heart. Nobody watches the strong one.",
+              "text": "Day 3, night: Marta calls, just before the phones die. All three of them argue about salt until the line goes silent.",
               "status": "confirmed",
-              "reveal": "author"
-            }
-          ]
-        },
-        {
-          "area": "inside",
-          "title": "Clues for later chapters",
-          "facts": [
-            {
-              "text": "He stops reading bad news aloud. She stops drinking and tasting her food. She sits down. Barone sits in front of their door.",
-              "status": "confirmed",
-              "reveal": "author"
-            }
-          ]
-        },
-        {
-          "area": "inside",
-          "title": "Their last conversation",
-          "facts": [
-            {
-              "text": "No big farewell.",
-              "status": "confirmed",
-              "reveal": "author"
-            },
-            {
-              "text": "An argument about soup.",
-              "status": "proposed",
-              "reveal": "author"
+              "reveal": "unset"
             }
           ]
         },
@@ -5271,17 +5888,6 @@
         },
         {
           "area": "look",
-          "title": "When she is bitten",
-          "facts": [
-            {
-              "text": "The same clothes. Pale, red cheeks, sweat at the hairline. The bite is hidden under the stocking and a folded kitchen cloth. No open wound is visible.",
-              "status": "for-now",
-              "reveal": "unset"
-            }
-          ]
-        },
-        {
-          "area": "look",
           "title": "How she moves",
           "facts": [
             {
@@ -5363,7 +5969,7 @@
           "reveal": "unset"
         },
         "state": {
-          "text": "At the end of chapter 1: alive, not bitten. She's bitten on Day 1.",
+          "text": "At the end of chapter 1: alive, not bitten. She stays alive.",
           "status": "confirmed",
           "reveal": "unset"
         }
@@ -5375,7 +5981,7 @@
       "name": "Elvio Traverso",
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: ELVIO TRAVERSO (the hunter). elvio.md: physical description. The 22 points",
+      "source": "characters.md: ELVIO TRAVERSO (the hunter). looks/elvio.md: physical description. The 22 points",
       "images": [
         {
           "src": "char_neighbour_hills/portrait.webp",
@@ -5831,9 +6437,18 @@
           "from": null,
           "state": "bitten",
           "note": {
-            "text": "On the left leg, on Friday. Almost turned.",
+            "text": "On the left leg, on Friday.",
             "status": "confirmed",
             "reveal": "author"
+          }
+        },
+        {
+          "from": null,
+          "state": "turned",
+          "note": {
+            "text": "During Saturday night, Day 0, in his kitchen. At the end of chapter 1 he's about 90% turned. The first one on the street.",
+            "status": "confirmed",
+            "reveal": "unset"
           }
         }
       ],
@@ -6142,10 +6757,10 @@
         },
         {
           "area": "look",
-          "title": "If he turns",
+          "title": "When he turns",
           "facts": [
             {
-              "text": "The clothes from his return, and the same person. Pale grey skin, clouded eyes, empty face. The boar's tooth is still there, so that everyone recognises him. When and how: not decided.",
+              "text": "The clothes from his return, and the same person. Pale grey skin, clouded eyes, empty face. The boar's tooth is still there, so that everyone recognises him. When and how this is shown: not decided.",
               "status": "for-now",
               "reveal": "author"
             }
@@ -6207,9 +6822,9 @@
           "reveal": "author"
         },
         "state": {
-          "text": "At the end of chapter 1: bitten, almost turned. Dario knows only that he's ill.",
+          "text": "At the end of chapter 1: about 90% turned, in his kitchen. He finishes turning during the night. The first one on the street. Nobody knows yet.",
           "status": "confirmed",
-          "reveal": "author"
+          "reveal": "unset"
         }
       }
     },
@@ -6219,11 +6834,11 @@
       "name": "Barone",
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: BARONE (Elvio's dog). barone.md: physical description. The 22 points",
+      "source": "characters.md: BARONE (Elvio's dog). looks/barone.md: physical description. The 22 points",
       "images": [
         {
           "src": "char_dog/portrait.webp",
-          "alt": "Portrait of Barone, an old grey dog with a white muzzle",
+          "alt": "Portrait of Barone, an old shaggy grey dog with a white beard and eyebrows",
           "kind": "portrait",
           "reveal": "public",
           "label": null,
@@ -6231,12 +6846,12 @@
         },
         {
           "src": "char_dog/standing.webp",
-          "alt": "Barone standing across an open space, showing his front teeth",
+          "alt": "Barone standing sideways, his head turned towards us, showing his front teeth",
           "kind": "full-body",
           "reveal": "public",
           "label": "Guarding the way",
           "note": {
-            "text": "Front legs wide and firm, head low, lips raised, ears back. He is guarding, not attacking",
+            "text": "Front legs wide and firm, head low, moustache lifted over the front teeth, ears back. He is guarding, not attacking",
             "status": "for-now",
             "reveal": "public"
           }
@@ -6319,7 +6934,7 @@
         },
         {
           "src": "char_dog/expression-attentive.webp",
-          "alt": "Barone, listening",
+          "alt": "Barone, eyes open and fixed",
           "kind": "expression",
           "reveal": "public",
           "label": "Attentive",
@@ -6355,7 +6970,7 @@
         },
         {
           "src": "char_dog/expression-bored.webp",
-          "alt": "Barone, lying down, looking up",
+          "alt": "Barone, bored, eyes half closed",
           "kind": "expression",
           "reveal": "public",
           "label": "Bored",
@@ -6367,7 +6982,7 @@
         },
         {
           "src": "char_dog/expression-hungry.webp",
-          "alt": "Barone, his tongue on his nose",
+          "alt": "Barone, hungry, his tongue out",
           "kind": "expression",
           "reveal": "public",
           "label": "Hungry",
@@ -6379,7 +6994,7 @@
         },
         {
           "src": "char_dog/expression-smelling-danger.webp",
-          "alt": "Barone, ears stiff, looking to the side",
+          "alt": "Barone, still, looking straight ahead",
           "kind": "expression",
           "reveal": "unset",
           "label": "Smelling danger",
@@ -6403,7 +7018,7 @@
         },
         {
           "src": "char_dog/expression-afraid.webp",
-          "alt": "Barone, afraid, ears back",
+          "alt": "Barone, afraid, eyes wide",
           "kind": "expression",
           "reveal": "public",
           "label": "Afraid",
@@ -6415,7 +7030,7 @@
         },
         {
           "src": "char_dog/expression-sad.webp",
-          "alt": "Barone, sad, looking down",
+          "alt": "Barone, sad, eyebrows raised in the middle",
           "kind": "expression",
           "reveal": "public",
           "label": "Sad",
@@ -6427,7 +7042,7 @@
         },
         {
           "src": "char_dog/expression-tired.webp",
-          "alt": "Barone, asleep, lying down",
+          "alt": "Barone, tired, eyes almost closed",
           "kind": "expression",
           "reveal": "public",
           "label": "Tired",
@@ -6439,7 +7054,7 @@
         },
         {
           "src": "char_dog/expression-tender.webp",
-          "alt": "Barone, eyes closed",
+          "alt": "Barone, soft eyes, mouth slightly open",
           "kind": "expression",
           "reveal": "public",
           "label": "Tender",
@@ -6464,12 +7079,12 @@
         "reveal": "public"
       },
       "look": {
-        "text": "Thin, dark grey, white muzzle, a piece missing from his left ear, a bell that no longer rings",
+        "text": "Shaggy, wolf grey, white beard and eyebrows, thin under the hair, a piece missing from his left ear, a bell that no longer rings",
         "status": "confirmed",
         "reveal": "public"
       },
       "background": {
-        "text": "Elvio's old dog, a mix, mostly Maremma hound. He hunted beside Elvio for eleven years.\nThe street calls him Barone, because he does nothing all day and everybody has to walk around him.\nHe blocks the door when Elvio comes home.",
+        "text": "Elvio's old dog, a Griffon Nivernais, a shaggy French boar hound. He hunted beside Elvio for eleven years.\nThe street calls him Barone, because he does nothing all day and everybody has to walk around him.\nHe blocks the door when Elvio comes home.",
         "status": "confirmed",
         "reveal": "public"
       },
@@ -6802,7 +7417,7 @@
           "title": "Body",
           "facts": [
             {
-              "text": "56 cm at the shoulder, about 22 kg, too thin. Once an athlete: deep chest, narrow waist, visible ribs.\nStrong front legs with wide paws. Thin, weak, bent back legs. Long thin tail, carried low.",
+              "text": "58 cm at the shoulder, about 22 kg. The long hair hides how thin he is. Once an athlete: deep chest, narrow waist. The ribs can be felt, not seen.\nStrong front legs with wide paws. Thin, weak, bent back legs. Shaggy tail of medium length, carried low.",
               "status": "for-now",
               "reveal": "public"
             }
@@ -6813,7 +7428,7 @@
           "title": "Head",
           "facts": [
             {
-              "text": "Long and narrow, long square muzzle. Oval amber eyes, a little cloudy. Two small tufts of white hair for eyebrows.\nLong, soft, hanging ears. The left one has a triangular piece missing, old and healed. Large dry black nose. Yellow, worn teeth.",
+              "text": "Long and narrow, almost flat on top, long straight muzzle. Oval amber eyes, a little cloudy, always visible under long bushy white eyebrows.\nThick white moustache and an untidy white beard, about 6 cm. Hanging ears with short hair. The left one has a triangular piece missing, old and healed. Large dry black nose. Yellow, worn teeth.",
               "status": "for-now",
               "reveal": "public"
             }
@@ -6824,7 +7439,7 @@
           "title": "Coat",
           "facts": [
             {
-              "text": "Short, rough and thick. Dark grey, with a darker line along the back.\nWhite from age: the muzzle, around the eyes, chest, belly, paws, the tip of the tail.",
+              "text": "Long, about 6 cm, shaggy, rough and dry, untidy, in points. A small messy crest on top of the head. Wolf grey, darker at the ends, with a darker line along the back.\nWhite from age: eyebrows, moustache, beard, a patch on the chest, paws, the tip of the tail.\nWet: the hair sticks to the body, and everyone suddenly sees how thin he is.",
               "status": "for-now",
               "reveal": "public"
             }
@@ -6862,7 +7477,7 @@
           "title": "Easy to recognise",
           "facts": [
             {
-              "text": "Silhouette: thin old hound, long hanging ears, low tail, weak back legs.\nThree details: white muzzle, cut left ear, silent bell.",
+              "text": "Silhouette: shaggy, untidy outline, beard, hanging ears, low tail, thin back legs.\nThree details: white beard and eyebrows, cut left ear, silent bell.",
               "status": "for-now",
               "reveal": "public"
             }
@@ -6884,7 +7499,7 @@
           "title": "Colours",
           "facts": [
             {
-              "text": "Coat #55565A, line on the back #3B3C40, white parts #DCD8CF, eyes #A8742F, collar #5E3F28, bell #A8873F, scar #D7AFA3",
+              "text": "Coat #6B6C6E, hair ends and ears #444549, line on the back #3B3C40, white parts #DCD8CF, belly #B5B2AC, eyes #A8742F, collar #5E3F28, bell #A8873F, scar #D7AFA3",
               "status": "for-now",
               "reveal": "author"
             }
@@ -6895,7 +7510,7 @@
           "title": "Never draw him as",
           "facts": [
             {
-              "text": "A puppy, a wolf, a fat dog, a cartoon dog, or a fighting dog.\nStanding on two legs, smiling like a human, or wearing anything not listed.\nWith an open wound, blood, red or glowing eyes.",
+              "text": "A puppy, a wolf, a fat dog, a cartoon dog, a fighting dog, or a small terrier.\nWith smooth short hair, silky or curly hair, a groomed coat, or hair that hides both eyes.\nStanding on two legs, smiling like a human, or wearing anything not listed.\nWith an open wound, blood, red or glowing eyes.",
               "status": "for-now",
               "reveal": "author"
             }
@@ -6932,47 +7547,417 @@
     },
     {
       "id": "char_bruna",
-      "label": "Bruna",
-      "name": "Bruna",
+      "label": "Loredana",
+      "name": "Loredana",
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: OTHER PEOPLE IN CHAPTER 1, Bruna",
-      "images": [],
+      "source": "characters.md: LOREDANA. looks/loredana.md: physical description. The 22 points",
+      "images": [
+        {
+          "src": "char_bruna/portrait.webp",
+          "alt": "Portrait of Loredana, with a high blonde bun, gold hoops and a pink quilted collar",
+          "kind": "portrait",
+          "reveal": "public",
+          "label": null,
+          "note": null
+        },
+        {
+          "src": "char_bruna/standing.webp",
+          "alt": "Loredana, calm on the phone, holding a smoking frying pan away from her",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Calm on the phone",
+          "note": {
+            "text": "Right hand holding a phone to her ear, face perfectly calm. Left hand holding a smoking frying pan behind her.",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_bruna/view-front.webp",
+          "alt": "Loredana seen from the front",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Front",
+          "note": null
+        },
+        {
+          "src": "char_bruna/view-front-left.webp",
+          "alt": "Loredana seen from the front, turned a little to the left of the picture",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Turned left",
+          "note": null
+        },
+        {
+          "src": "char_bruna/view-front-right.webp",
+          "alt": "Loredana seen from the front, turned a little to the right of the picture",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Turned right",
+          "note": null
+        },
+        {
+          "src": "char_bruna/view-left.webp",
+          "alt": "Loredana seen from the side, facing left",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Left profile",
+          "note": null
+        },
+        {
+          "src": "char_bruna/view-right.webp",
+          "alt": "Loredana seen from the side, facing right",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Right profile",
+          "note": null
+        },
+        {
+          "src": "char_bruna/view-back.webp",
+          "alt": "Loredana seen from behind",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Back",
+          "note": null
+        },
+        {
+          "src": "char_bruna/view-above.webp",
+          "alt": "Loredana seen from above",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "From above",
+          "note": null
+        },
+        {
+          "src": "char_bruna/view-below.webp",
+          "alt": "Loredana seen from below",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "From below",
+          "note": null
+        },
+        {
+          "src": "char_bruna/expression-normal.webp",
+          "alt": "Loredana, about to speak",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Normal",
+          "note": {
+            "text": "Eyes bright, eyebrows high, mouth half open, about to speak",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_bruna/expression-on-a-call.webp",
+          "alt": "Loredana, calm, a phone at her ear",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "On a call",
+          "note": {
+            "text": "Eyes on one point, mouth closed, completely still",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_bruna/expression-curious.webp",
+          "alt": "Loredana, eyes wide, looking to the side",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Curious",
+          "note": {
+            "text": "Eyes wide, looking to her left, head pushed forward",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_bruna/expression-laughing.webp",
+          "alt": "Loredana, laughing, a hand on her chest",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Laughing",
+          "note": {
+            "text": "Eyes closed, mouth wide open, right hand on her chest",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_bruna/expression-proud.webp",
+          "alt": "Loredana, smiling, touching her hair",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Proud",
+          "note": {
+            "text": "Eyes half closed, eyebrows high, right hand touching the bun",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_bruna/expression-angry.webp",
+          "alt": "Loredana, shouting, hands on her hips",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Angry",
+          "note": {
+            "text": "Eyebrows low, mouth open, shouting, both hands on her hips",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_bruna/expression-panic.webp",
+          "alt": "Loredana, eyes huge, both hands up",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Panic",
+          "note": {
+            "text": "Eyes huge, mouth wide open and square, both hands in the air",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_bruna/expression-afraid.webp",
+          "alt": "Loredana, eyes wide, holding a phone against her chest",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Afraid",
+          "note": {
+            "text": "Eyes wide, not moving, both hands holding the phone against her chest",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_bruna/expression-sad.webp",
+          "alt": "Loredana, crying, a hand at her mouth",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Sad",
+          "note": {
+            "text": "Eyes wet, mascara running, left hand over her mouth",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_bruna/expression-guilty.webp",
+          "alt": "Loredana, looking away, biting her lip",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Guilty",
+          "note": {
+            "text": "Eyes down to her right, biting the lower lip, both hands pulling the belt",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_bruna/expression-tired.webp",
+          "alt": "Loredana, her cheek on her hand",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Tired",
+          "note": {
+            "text": "Eyelids heavy, violet shadows stronger, cheek on her right hand",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_bruna/expression-tender.webp",
+          "alt": "Loredana, a small closed smile",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Tender",
+          "note": {
+            "text": "Eyes soft, small closed smile, right hand fixing someone's collar",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        }
+      ],
       "sample": false,
       "kind": "human",
-      "tier": "minor",
-      "age": null,
-      "job": null,
+      "tier": "secondary",
+      "age": {
+        "text": "48",
+        "status": "confirmed",
+        "reveal": "public"
+      },
+      "job": {
+        "text": "Emergency call operator for 20 years. She sleeps, cooks and panics between shifts.",
+        "status": "confirmed",
+        "reveal": "public"
+      },
       "look": {
-        "text": "Large",
+        "text": "Large, bleached blonde bun with dark roots, big gold hoops, pink quilted dressing gown, slippers",
         "status": "confirmed",
         "reveal": "public"
       },
       "background": null,
-      "habits": [],
-      "likes": [],
-      "dislikes": [],
-      "favouriteFood": null,
-      "want": null,
-      "fear": null,
-      "secret": null,
-      "falseBelief": null,
-      "contradiction": null,
-      "wound": null,
-      "skills": [],
-      "weaknesses": [],
-      "neverDoes": [],
-      "voice": {
-        "style": null,
-        "sampleLines": []
+      "habits": [
+        {
+          "text": "Answers her own phone with \"Emergency, where are you?\"",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "likes": [
+        {
+          "text": "Weddings of people she doesn't know",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Flour on her hands when she can't sleep",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "dislikes": [
+        {
+          "text": "\"Calm down\": she becomes louder.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Phones that ring only once",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "favouriteFood": {
+        "text": "Rabbit with olives, cooked by Samuele. She practises it for him, and always burns it.",
+        "status": "confirmed",
+        "reveal": "public"
       },
-      "knows": [],
-      "doesNotKnow": [],
+      "want": {
+        "text": "To have her son Samuele at her table on Sunday",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "fear": {
+        "text": "A line that goes silent while she's still talking",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "secret": {
+        "text": "None. She tells everybody about the man in the flood, usually while eating.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "falseBelief": {
+        "text": "\"The truth can't hurt anyone if you tell it in time\"",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "contradiction": {
+        "text": "She repeats every piece of gossip on the street, but never one word from a caller. On Day 1, she breaks that rule.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "wound": {
+        "text": "Autumn 2019, a flood. A man was trapped in his car. She'd been told to say, \"Five minutes, stay there.\" She knew it would be forty. He stayed.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "skills": [
+        {
+          "text": "Gets the facts in three questions",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Guides people by voice",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Limit: only when she can't see the danger",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
+      "weaknesses": [
+        {
+          "text": "Says everything, to everyone, at once",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Loud, and short of breath on the steps",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "neverDoes": [
+        {
+          "text": "She never says \"help is coming\" unless it's true.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
+      "voice": {
+        "style": {
+          "text": "Shouts at home, whispers never. On a call: slow, low, perfect.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "sampleLines": [
+          {
+            "text": "I'm calm! THIS IS ME CALM!",
+            "status": "confirmed",
+            "reveal": "public"
+          },
+          {
+            "text": "I'm not telling you anything. Sit down.",
+            "status": "confirmed",
+            "reveal": "public"
+          },
+          {
+            "text": "Tell me where you are. Not what happened. Where you are.",
+            "status": "confirmed",
+            "reveal": "public"
+          }
+        ]
+      },
+      "knows": [
+        {
+          "text": "Strange calls all week, about patients who bite. She was ordered not to talk about it.",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        }
+      ],
+      "doesNotKnow": [
+        {
+          "text": "One year ago she answered Gemma's call and told her, \"Twenty-five minutes. Who has the key?\" That sent Gemma to Dario. She has no idea what it cost.",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        },
+        {
+          "text": "That she was wrong when she told Dario that Elvio could wait: Dario hid the leg.",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        }
+      ],
       "change": {
         "start": null,
         "turningPoint": null,
         "end": null,
-        "proofChoice": null
+        "proofChoice": {
+          "text": "On the night of Day 3, before the phones die, she stops trying to reach Samuele and calls number after number with one sentence: \"Don't let anyone bitten inside.\"",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
       },
       "groups": [
         {
@@ -6989,7 +7974,53 @@
           "note": null
         }
       ],
-      "storyCircle": [],
+      "storyCircle": [
+        {
+          "arcId": "arc_1",
+          "steps": [
+            {
+              "text": "Gossip, shifts, burned rabbits",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Samuele home on Sunday",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Day 1: the calls don't stop",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "She tells the whole street the truth, badly and too fast",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Everyone listens to her",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Some neighbours run in panic, because of her",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Day 3, to a phone with a few hours left",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "She learns which truth to say, and how",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        }
+      ],
       "weaponIds": [],
       "lossAndGain": null,
       "details": [
@@ -7006,6 +8037,17 @@
         },
         {
           "area": "inside",
+          "title": "In one line",
+          "facts": [
+            {
+              "text": "She tells everybody everything, except what her callers tell her.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
           "title": "Chapter 1",
           "facts": [
             {
@@ -7014,14 +8056,993 @@
               "reveal": "unset"
             }
           ]
+        },
+        {
+          "area": "inside",
+          "title": "Dario",
+          "facts": [
+            {
+              "text": "She tells him everything, he tells her nothing. She thinks it's a conversation.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Saturday night: she asks him her three questions. He hides the leg, so she says that Elvio can wait.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Samuele",
+          "facts": [
+            {
+              "text": "On Wednesday he writes that he can't come on Sunday. \"Good! I hadn't cooked anything anyway.\" She lays the new tablecloth for one.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Fabio",
+          "facts": [
+            {
+              "text": "A new operator. On her day off he calls her at home when a child won't talk to him. In chapter 1, she helps Luca, whose mother fell from a ladder. \"When it's coming, I'll tell you, and it'll be true.\" Afterwards she tells Dario that it was \"nobody\".",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Ilaria",
+          "facts": [
+            {
+              "text": "Two professional voices who judge each other's work. Opposites: Ilaria controls a crowd and hides the truth at home. Loredana helps one person at a time and can't hide anything.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Idea, not decided",
+          "facts": [
+            {
+              "text": "The ferry stranded on Day 7 could be Samuele's.",
+              "status": "proposed",
+              "reveal": "author"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Body",
+          "facts": [
+            {
+              "text": "1.66 m, about 92 kg. Large, soft, wide, full of energy. Round belly, strong calves, arms always moving.\nLight warm skin, pink at the cheeks when she shouts. Right-handed.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Face",
+          "facts": [
+            {
+              "text": "Wide oval, full cheeks, soft chin. Large green eyes with light violet shadows from night shifts, smudged mascara, thin high eyebrows drawn with a pencil.\nCoral lipstick. One small dark beauty spot above her right upper lip.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Hair",
+          "facts": [
+            {
+              "text": "Bleached blonde with 3 cm of dark brown roots, in a large loose bun high on her head, held by a turquoise band. One lock falls in front of each ear.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Hands",
+          "facts": [
+            {
+              "text": "Soft, coral nails, chipped on her right thumb. White flour on the fingertips. No rings, no watch.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Clothes",
+          "facts": [
+            {
+              "text": "Bright pink quilted dressing gown to just below the knees, always closed, belt tied at the front. A phone in a yellow case in the right pocket.\nWhite T-shirt, loose dark purple trousers, turquoise fluffy slippers.",
+              "status": "for-now",
+              "reveal": "public"
+            },
+            {
+              "text": "The burned rabbit, chapter 1: the same, with a paper bag and a loaf of bread under her left arm. Her black work headset hangs around her neck, forgotten after the night shift.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "At work",
+          "facts": [
+            {
+              "text": "Navy polo shirt, dark trousers, white trainers, black headset. Straight back, still hands.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Called to work at night",
+          "facts": [
+            {
+              "text": "Chapter 1: a coat over the pink dressing gown, slippers, the headset going on. One slipper stays on the steps.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Night of Day 3",
+          "facts": [
+            {
+              "text": "The dressing gown, no lipstick, smudged mascara, hair half fallen from the bun.",
+              "status": "for-now",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "How she moves",
+          "facts": [
+            {
+              "text": "Weight on one leg, one hand on her hip, the other one talking. Fast short steps, slippers slapping on the stone.\nOn the steps she stops every fifteen to breathe, but not to stop talking.\nTelling news: looks left and right, leans in, then says it far too loudly. On a call, everything stops: she looks like another person.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Easy to recognise",
+          "facts": [
+            {
+              "text": "Silhouette: large, round, high bun, hoops, bell-shaped dressing gown.\nThree details: gold hoops, pink quilted gown, blonde bun with dark roots.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Next to the others",
+          "facts": [
+            {
+              "text": "The top of her head reaches Dario's mouth. Gemma's reaches her nose, and Viola's just above her shoulders.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Colours",
+          "facts": [
+            {
+              "text": "Hair #E3C173, roots #4A3323, band and slippers #3FA7A3, eyes #6B8B4E, skin #EFC4A6, lipstick #E0604F, hoops #D9B045, gown #E46A97, trousers #4C3A5C, phone case #F0C73C",
+              "status": "for-now",
+              "reveal": "author"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Never draw her as",
+          "facts": [
+            {
+              "text": "A joke about her weight, a vulgar woman, a rich lady, or a witch.\nWith an open gown, bare shoulders, a cigarette, glasses, or curlers.",
+              "status": "for-now",
+              "reveal": "author"
+            }
+          ]
         }
       ],
       "answers": {
-        "group": null,
-        "love": null,
-        "family": null,
-        "weapon": null,
-        "state": null
+        "group": {
+          "text": "The street. She's its alarm, and also its panic.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "love": {
+          "text": "Divorced from Sandro, without drama. He still calls to ask how the washing machine works.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "family": {
+          "text": "Her son Samuele, 23, a cook on the Barcelona ferry",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "weapon": {
+          "text": "None. Her voice can call zombies away from someone, but it brings them to her.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "state": {
+          "text": "At the end of chapter 1: alive, not bitten. Called to work on Saturday, about 22:00.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      }
+    },
+    {
+      "id": "char_agnese",
+      "label": "Agnese Oneto",
+      "name": "Agnese Oneto",
+      "status": "confirmed",
+      "reveal": "public",
+      "source": "characters.md: AGNESE ONETO. looks/agnese.md: physical description",
+      "images": [
+        {
+          "src": "char_agnese/portrait.webp",
+          "alt": "Portrait of Agnese, with straight black hair to the chin, sunglasses on her head and a plum coat",
+          "kind": "portrait",
+          "reveal": "public",
+          "label": null,
+          "note": null
+        },
+        {
+          "src": "char_agnese/standing.webp",
+          "alt": "Agnese walking, two fingers on her sunglasses, a red helmet hanging from her arm",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "On her way home",
+          "note": {
+            "text": "A slow step forward. Right hand on the sunglasses, about to pull them down. The helmet hangs from the bend of her left arm. A very small closed smile.",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_agnese/view-front.webp",
+          "alt": "Agnese seen from the front",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Front",
+          "note": null
+        },
+        {
+          "src": "char_agnese/view-front-left.webp",
+          "alt": "Agnese seen from the front, turned a little to the left of the picture",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Turned left",
+          "note": null
+        },
+        {
+          "src": "char_agnese/view-front-right.webp",
+          "alt": "Agnese seen from the front, turned a little to the right of the picture",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Turned right",
+          "note": null
+        },
+        {
+          "src": "char_agnese/view-left.webp",
+          "alt": "Agnese seen from the side, facing left",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Left profile",
+          "note": null
+        },
+        {
+          "src": "char_agnese/view-right.webp",
+          "alt": "Agnese seen from the side, facing right",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Right profile",
+          "note": null
+        },
+        {
+          "src": "char_agnese/view-back.webp",
+          "alt": "Agnese seen from behind",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "Back",
+          "note": null
+        },
+        {
+          "src": "char_agnese/view-above.webp",
+          "alt": "Agnese seen from above",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "From above",
+          "note": null
+        },
+        {
+          "src": "char_agnese/view-below.webp",
+          "alt": "Agnese seen from below",
+          "kind": "full-body",
+          "reveal": "public",
+          "label": "From below",
+          "note": null
+        },
+        {
+          "src": "char_agnese/expression-normal.webp",
+          "alt": "Agnese, calm",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Normal",
+          "note": {
+            "text": "Eyelids heavy, eyebrows level, mouth closed and straight",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_agnese/expression-listening.webp",
+          "alt": "Agnese, looking to the side",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Listening",
+          "note": {
+            "text": "Eyes looking down to her left, not moving, head turned a little to her right",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_agnese/expression-amused.webp",
+          "alt": "Agnese, a very small smile",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Amused",
+          "note": {
+            "text": "Eyelids lower, small lines under the eyes, both corners of the mouth slightly up",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_agnese/expression-laughing.webp",
+          "alt": "Agnese, laughing behind her hand",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Laughing",
+          "note": {
+            "text": "Eyes closed, mouth open a little, right hand covering her chin",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_agnese/expression-angry.webp",
+          "alt": "Agnese, lips pressed thin",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Angry",
+          "note": {
+            "text": "Eyebrows level, lips pressed thin, head completely still",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_agnese/expression-afraid.webp",
+          "alt": "Agnese, eyes wide, a hand around her watch",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Afraid",
+          "note": {
+            "text": "Eyes wide, looking straight ahead, right hand closed around the watch",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_agnese/expression-sad.webp",
+          "alt": "Agnese, looking down",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Sad",
+          "note": {
+            "text": "Eyes wet, corners of the mouth down, head slightly down",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_agnese/expression-crying.webp",
+          "alt": "Agnese, crying, with a small smile",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Crying",
+          "note": {
+            "text": "Tears on both cheeks, a surprised small smile",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_agnese/expression-guilty.webp",
+          "alt": "Agnese, looking away",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Guilty",
+          "note": {
+            "text": "Eyes looking away to her right, biting the inside of her lower lip",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_agnese/expression-tired.webp",
+          "alt": "Agnese, eyes half closed",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Tired",
+          "note": {
+            "text": "Eyes half closed, violet shadows stronger, head tilted to her left",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_agnese/expression-tender.webp",
+          "alt": "Agnese, a small closed smile",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Tender",
+          "note": {
+            "text": "Eyes soft, small closed smile, head tilted to her right",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        },
+        {
+          "src": "char_agnese/expression-determined.webp",
+          "alt": "Agnese, looking straight at you",
+          "kind": "expression",
+          "reveal": "public",
+          "label": "Determined",
+          "note": {
+            "text": "Eyes fixed on the viewer, mouth firm, chin level",
+            "status": "for-now",
+            "reveal": "public"
+          }
+        }
+      ],
+      "sample": false,
+      "kind": "human",
+      "tier": "secondary",
+      "age": {
+        "text": "38",
+        "status": "confirmed",
+        "reveal": "public"
+      },
+      "job": {
+        "text": "Night nurse in a Genoa hospital for 15 years, always nights. She can hear in the dark when someone's breathing changes.",
+        "status": "confirmed",
+        "reveal": "public"
+      },
+      "look": {
+        "text": "1.76 m, as tall as Teo. Thin, long arms, straight black hair to the chin. Sunglasses in the daytime, even in the rain; a watch pinned upside down on her chest; a red scooter helmet",
+        "status": "confirmed",
+        "reveal": "public"
+      },
+      "background": null,
+      "habits": [
+        {
+          "text": "Says \"good morning\" at eight in the evening",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "On her door, a sign: \"Asleep from 8 to 16. Ring only for fire.\"",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "likes": [
+        {
+          "text": "The street at five in the morning, when only two lights are on: hers and Teo's",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Clean sheets",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "A patient who snores: \"He's fine\"",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "dislikes": [
+        {
+          "text": "Doorbells",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "People who say \"you're lucky, you're free all day\"",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "favouriteFood": {
+        "text": "Farinata, a thin chickpea pancake. Her father brought it home on Fridays, wrapped in newspaper.",
+        "status": "confirmed",
+        "reveal": "public"
+      },
+      "want": {
+        "text": "To work by day. The request has been filled in for two years. It's folded in her coat pocket, and she has never given it to anyone.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "fear": {
+        "text": "That a phone call from her will kill somebody",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "secret": {
+        "text": "On the night her father died, she was the one who told him to hurry. Her mother believes that he was just tired. Nobody else knows.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "falseBelief": {
+        "text": "\"Bad news can wait until morning\"",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "contradiction": {
+        "text": "She tells her patients the truth, straight to their faces. But she never wakes a family with it.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "wound": {
+        "text": "At 17, one winter night, her grandmother couldn't breathe. Agnese called her father at work: \"Come now. Run.\" He drove too fast in the rain and died at 3:40. At breakfast, her grandmother was better and asked for coffee.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "skills": [
+        {
+          "text": "Stays calm at three in the morning",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Knows from a person's breathing how bad it is",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Moves without a sound",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Limit: she can't rest when other people are awake",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
+      "weaknesses": [
+        {
+          "text": "She decides alone what people are ready to hear",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "After a night of work, she's slow and clumsy in daylight",
+          "status": "confirmed",
+          "reveal": "public"
+        }
+      ],
+      "neverDoes": [
+        {
+          "text": "She never calls anyone before sunrise with bad news. On the night of Day 3, she will.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
+      "voice": {
+        "style": {
+          "text": "Low and soft, because somebody is always asleep. Short questions with a number in them. Never says \"don't worry\".",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "sampleLines": [
+          {
+            "text": "Good morning. Yes, I know it's dark. That's when it's morning.",
+            "status": "confirmed",
+            "reveal": "public"
+          },
+          {
+            "text": "Breathe out. Slower. I've got all night, and you've got nowhere to go.",
+            "status": "confirmed",
+            "reveal": "public"
+          },
+          {
+            "text": "Let them sleep. I'll call when it's light.",
+            "status": "confirmed",
+            "reveal": "public"
+          }
+        ]
+      },
+      "knows": [
+        {
+          "text": "The hospital is full. On Saturday night, she sees patients with bites who stop drinking.",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        },
+        {
+          "text": "In three nights, she learns that people bitten on the neck turn first, then the arms, then the legs. She's the one who sees the rule.",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        }
+      ],
+      "doesNotKnow": [
+        {
+          "text": "That Elvio is bitten, five steps below her own door. On Saturday she ran up to the corner, not down, so she never saw Dario on the step.",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        },
+        {
+          "text": "Who cleaned her mirrors. She suspects Osvaldo, because he polishes everything.",
+          "status": "confirmed",
+          "reveal": "unset",
+          "learnsInChapter": null
+        }
+      ],
+      "change": {
+        "start": null,
+        "turningPoint": null,
+        "end": null,
+        "proofChoice": {
+          "text": "She has one call left before the phones die. It's three in the morning. She could call Teo. She calls Loredana, with the rule.",
+          "status": "proposed",
+          "reveal": "author"
+        }
+      },
+      "groups": [
+        {
+          "groupId": "group_neighbours",
+          "from": null,
+          "to": null,
+          "role": null
+        }
+      ],
+      "states": [
+        {
+          "from": null,
+          "state": "alive",
+          "note": null
+        }
+      ],
+      "storyCircle": [
+        {
+          "arcId": "arc_1",
+          "steps": [
+            {
+              "text": "Her nights, his focaccia, the form in her pocket",
+              "status": "proposed",
+              "reveal": "author"
+            },
+            {
+              "text": "A life by day",
+              "status": "proposed",
+              "reveal": "author"
+            },
+            {
+              "text": "Saturday night: the first patients with bites",
+              "status": "proposed",
+              "reveal": "author"
+            },
+            {
+              "text": "She writes down where each bite is, and what time each person turns",
+              "status": "proposed",
+              "reveal": "author"
+            },
+            {
+              "text": "She understands the rule, and could warn everybody",
+              "status": "proposed",
+              "reveal": "author"
+            },
+            {
+              "text": "On Sunday, she waits for the sun before she calls. It rises at about 7:25. Elvio's door was opened at 7:00.",
+              "status": "proposed",
+              "reveal": "author"
+            },
+            {
+              "text": "Not to the street: to the phone",
+              "status": "proposed",
+              "reveal": "author"
+            },
+            {
+              "text": "On the night of Day 3 she calls Loredana in the dark: \"Wake them. Wake all of them.\"",
+              "status": "proposed",
+              "reveal": "author"
+            }
+          ]
+        }
+      ],
+      "weaponIds": [
+        "weapon_drip_stand"
+      ],
+      "lossAndGain": null,
+      "details": [
+        {
+          "area": "inside",
+          "title": "In one line",
+          "facts": [
+            {
+              "text": "She stays awake so that everybody else can sleep, and she lets them sleep too long.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Chapter 1",
+          "facts": [
+            {
+              "text": "On Thursday evening she walks past Teo's bar in sunglasses, with her helmet. He watches her go.\nWhen Viola rings on Saturday at seven, she says good morning and cries.\nSaturday is her free night. At nine she's wide awake, doing a crossword. Then she's called in, and runs up to her scooter with one arm in her coat.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "The chain",
+          "facts": [
+            {
+              "text": "She called, and her father died. \"Bad news can wait until morning.\" She's afraid of her own calls. She hides why she never makes them. She stays on the night shift, alone, and never gives in the form.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Teo",
+          "facts": [
+            {
+              "text": "He's sure that she doesn't see him. She walks slowly from his corner to her door, all eight steps.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Dr Ferri",
+          "facts": [
+            {
+              "text": "They don't work together. For years they've talked by phone at night about his patients in her hospital. When one dies, she tells him in the morning. He knows what it means when she calls after sunrise.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Loredana",
+          "facts": [
+            {
+              "text": "Lives below her and shouts while she sleeps. Agnese knocks on the floor with a shoe. On the phone at work, they're perfect together: three questions, three answers.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Viola",
+          "facts": [
+            {
+              "text": "The first person in years to ring for something that wasn't a fire. Agnese signed name number thirty.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Dario",
+          "facts": [
+            {
+              "text": "He repairs her scooter. They greet each other like two people who both know the street at night.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "In a burning house",
+          "facts": [
+            {
+              "text": "She doesn't shout. She goes from bed to bed and carries people out one by one, and forgets to wake the ones who could walk.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Body",
+          "facts": [
+            {
+              "text": "1.76 m, about 58 kg. Thin, long bones, narrow straight shoulders, long neck, straight back.\nVery pale, cool skin, from sleeping all day. Right-handed.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Face",
+          "facts": [
+            {
+              "text": "Long oval, high cheekbones, narrow chin. Long, light grey eyes with heavy eyelids and clear violet shadows under them. Thin black eyebrows, almost straight.\nLong, straight nose, thin lips. One short vertical line between the eyebrows. No make-up, no scars.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Hair",
+          "facts": [
+            {
+              "text": "Black, with a cool blue shine. Completely straight, exactly to the chin all around, centre parting, no fringe.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Hands",
+          "facts": [
+            {
+              "text": "Long, thin fingers, very short clean nails, skin a little dry and red on the knuckles from washing. No rings.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Clothes",
+          "facts": [
+            {
+              "text": "Large, square, black sunglasses. Long, dark plum wool coat to the middle of the calves, worn open.\nPale blue-green nurse's tunic and trousers, white trainers. A small steel watch pinned upside down on her left side.\nA bright red open-face scooter helmet, hanging from the bend of her left elbow. No bag, no scarf.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Free night",
+          "facts": [
+            {
+              "text": "Plain dark blue cotton pyjamas, the watch pinned upside down on the left side, bare feet, no sunglasses.",
+              "status": "for-now",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "How she moves",
+          "facts": [
+            {
+              "text": "Standing: straight and still, weight on both feet. In the street: slow and silent, long steps. In the hospital: the same silence, but quick. In sunlight: clumsy, one hand in front of her eyes.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Easy to recognise",
+          "facts": [
+            {
+              "text": "Silhouette: tall, narrow, long open coat, straight hair cut in one line, a round helmet at the elbow.\nThree details: sunglasses, upside-down watch, red helmet.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Next to the others",
+          "facts": [
+            {
+              "text": "Exactly as tall as Teo, and much thinner. The top of Loredana's head reaches her eyes. Viola's reaches just below her shoulders.",
+              "status": "for-now",
+              "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Colours",
+          "facts": [
+            {
+              "text": "Hair #1E1F24, eyes #A3ABB0, shadows #9A86A0, skin #EBD3C8, lips #C98F8C, coat #4A3042, tunic #A9CFC8, watch #A9AFB3, sunglasses #19191C, helmet #C8322B, trainers #F1EFEA",
+              "status": "for-now",
+              "reveal": "author"
+            }
+          ]
+        },
+        {
+          "area": "look",
+          "title": "Never draw her as",
+          "facts": [
+            {
+              "text": "A vampire, a glamorous nurse, a sick person, or a mystery villain.\nIn a skirt, a nurse's cap, high heels, or with a syringe.",
+              "status": "for-now",
+              "reveal": "author"
+            }
+          ]
+        }
+      ],
+      "answers": {
+        "group": {
+          "text": "The street. She guards its nights, but she knows its people mostly by their windows.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "love": {
+          "text": "Teo. She thinks he keeps the first focaccia for any customer who comes at five. A day job would mean no more mornings with him. That's one reason why the request stays in her pocket.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "family": {
+          "text": "Her mother, in Savona. They call every Sunday and never talk about that night. Her grandmother died years later, asleep.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        "weapon": {
+          "text": "A drip stand from the hospital",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        "state": {
+          "text": "At the end of chapter 1: alive, not bitten. Called to the hospital on Saturday at about 22:00.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
       }
     }
   ],
@@ -7400,24 +9421,7 @@
       "eventId": null,
       "fromChapter": null,
       "toChapter": null,
-      "source": "Round 4: PEOPLE",
-      "sample": false
-    },
-    {
-      "id": "rel_011",
-      "from": "char_friend",
-      "to": "char_hero",
-      "type": "betrays",
-      "text": {
-        "text": "Becomes an enemy at the end",
-        "status": "for-now",
-        "reveal": "author"
-      },
-      "mutual": false,
-      "eventId": null,
-      "fromChapter": null,
-      "toChapter": null,
-      "source": "Round 4: PEOPLE",
+      "source": "characters.md: TEO. project.md: Round 4",
       "sample": false
     },
     {
@@ -7431,23 +9435,6 @@
         "reveal": "public"
       },
       "mutual": true,
-      "eventId": null,
-      "fromChapter": null,
-      "toChapter": null,
-      "source": "characters.md: GEMMA COSTA and OSVALDO COSTA",
-      "sample": false
-    },
-    {
-      "id": "rel_013",
-      "from": "char_spouse_infected",
-      "to": "group_neighbours",
-      "type": "hides-from",
-      "text": {
-        "text": "Gemma is bitten on the leg, and he hides it",
-        "status": "confirmed",
-        "reveal": "unset"
-      },
-      "mutual": false,
       "eventId": null,
       "fromChapter": null,
       "toChapter": null,
@@ -7511,7 +9498,7 @@
       "to": "char_hero",
       "type": "hides-from",
       "text": {
-        "text": "Dario sees the limp, the sweat and Barone's behaviour. Elvio says, \"I fell.\" Dario lets him in and warns nobody.",
+        "text": "Dario sees the limp, the sweat and Barone's behaviour. Elvio says, \"I fell.\" Dario lets him in, and stays on the step all night.",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -7742,6 +9729,227 @@
       "toChapter": null,
       "source": "characters.md: GEMMA COSTA and OSVALDO COSTA",
       "sample": false
+    },
+    {
+      "id": "rel_031",
+      "from": "char_bruna",
+      "to": "char_hero",
+      "type": "unknown",
+      "text": {
+        "text": "She tells him everything, he tells her nothing. She thinks it's a conversation.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "mutual": false,
+      "eventId": null,
+      "fromChapter": null,
+      "toChapter": null,
+      "source": "characters.md: LOREDANA, 3",
+      "sample": false
+    },
+    {
+      "id": "rel_032",
+      "from": "char_bruna",
+      "to": "char_mother",
+      "type": "unknown",
+      "text": {
+        "text": "Two professional voices who judge each other's work",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "mutual": false,
+      "eventId": null,
+      "fromChapter": null,
+      "toChapter": null,
+      "source": "characters.md: LOREDANA, 3",
+      "sample": false
+    },
+    {
+      "id": "rel_033",
+      "from": "char_spouse_hiding",
+      "to": "char_bruna",
+      "type": "friend",
+      "text": {
+        "text": "She saves her dinners",
+        "status": "confirmed",
+        "reveal": "public"
+      },
+      "mutual": false,
+      "eventId": null,
+      "fromChapter": null,
+      "toChapter": null,
+      "source": "characters.md: LOREDANA, 3",
+      "sample": false
+    },
+    {
+      "id": "rel_034",
+      "from": "char_girl",
+      "to": "char_bruna",
+      "type": "friend",
+      "text": {
+        "text": "Loredana's best source of news",
+        "status": "confirmed",
+        "reveal": "public"
+      },
+      "mutual": false,
+      "eventId": null,
+      "fromChapter": null,
+      "toChapter": null,
+      "source": "characters.md: LOREDANA, 3",
+      "sample": false
+    },
+    {
+      "id": "rel_035",
+      "from": "char_neighbour_hills",
+      "to": "char_friend",
+      "type": "unknown",
+      "text": {
+        "text": "He \"tests\" the coffee, every day, for free",
+        "status": "confirmed",
+        "reveal": "public"
+      },
+      "mutual": false,
+      "eventId": null,
+      "fromChapter": null,
+      "toChapter": null,
+      "source": "characters.md: TEO, 3",
+      "sample": false
+    },
+    {
+      "id": "rel_036",
+      "from": "char_friend",
+      "to": "char_dog",
+      "type": "unknown",
+      "text": {
+        "text": "He has always known where the ham goes",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "mutual": false,
+      "eventId": null,
+      "fromChapter": null,
+      "toChapter": null,
+      "source": "characters.md: TEO, 3",
+      "sample": false
+    },
+    {
+      "id": "rel_037",
+      "from": "char_hero",
+      "to": "char_bruna",
+      "type": "hides-from",
+      "text": {
+        "text": "Loredana asks, \"Is he hurt anywhere?\" and he says only, \"He has a fever.\"",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "mutual": false,
+      "eventId": "event_dog",
+      "fromChapter": null,
+      "toChapter": null,
+      "source": "characters.md: DARIO RAVECCA. LOREDANA, 3",
+      "sample": false
+    },
+    {
+      "id": "rel_038",
+      "from": "char_girl",
+      "to": "char_friend",
+      "type": "unknown",
+      "text": {
+        "text": "The first one to ask what he drinks. She keeps his answer secret.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "mutual": false,
+      "eventId": null,
+      "fromChapter": null,
+      "toChapter": null,
+      "source": "characters.md: TEO, 3",
+      "sample": false
+    },
+    {
+      "id": "rel_039",
+      "from": "char_friend",
+      "to": "char_agnese",
+      "type": "love",
+      "text": {
+        "text": "He has never told her. He's sure that she doesn't see him.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "mutual": false,
+      "eventId": null,
+      "fromChapter": null,
+      "toChapter": null,
+      "source": "characters.md: AGNESE ONETO, 4",
+      "sample": false
+    },
+    {
+      "id": "rel_040",
+      "from": "char_agnese",
+      "to": "char_friend",
+      "type": "love",
+      "text": {
+        "text": "She walks slowly from his corner to her door, all eight steps. She thinks he keeps the first focaccia for any customer who comes at five.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "mutual": false,
+      "eventId": null,
+      "fromChapter": null,
+      "toChapter": null,
+      "source": "characters.md: AGNESE ONETO, 4",
+      "sample": false
+    },
+    {
+      "id": "rel_041",
+      "from": "char_agnese",
+      "to": "char_bruna",
+      "type": "unknown",
+      "text": {
+        "text": "Loredana lives below her and shouts while she sleeps. On the phone at work, they're perfect together.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "mutual": false,
+      "eventId": null,
+      "fromChapter": null,
+      "toChapter": null,
+      "source": "characters.md: AGNESE ONETO, 4",
+      "sample": false
+    },
+    {
+      "id": "rel_042",
+      "from": "char_girl",
+      "to": "char_agnese",
+      "type": "unknown",
+      "text": {
+        "text": "The first person in years to ring for something that wasn't a fire. Agnese signed name number thirty.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "mutual": false,
+      "eventId": null,
+      "fromChapter": null,
+      "toChapter": null,
+      "source": "characters.md: AGNESE ONETO, 4",
+      "sample": false
+    },
+    {
+      "id": "rel_043",
+      "from": "char_hero",
+      "to": "char_agnese",
+      "type": "unknown",
+      "text": {
+        "text": "He repairs her scooter. They greet each other like two people who both know the street at night.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "mutual": false,
+      "eventId": null,
+      "fromChapter": null,
+      "toChapter": null,
+      "source": "characters.md: AGNESE ONETO, 4",
+      "sample": false
     }
   ],
   "events": [
@@ -7751,7 +9959,7 @@
       "name": null,
       "status": "confirmed",
       "reveal": "unset",
-      "source": "Round 3: PROTAGONIST",
+      "source": "Round 3: PROTAGONIST. characters.md: LOREDANA",
       "images": [],
       "sample": false,
       "order": 10,
@@ -7784,10 +9992,15 @@
           "characterId": "char_father",
           "role": "affected",
           "want": null
+        },
+        {
+          "characterId": "char_bruna",
+          "role": "acts",
+          "want": null
         }
       ],
       "action": {
-        "text": "Dario is repairing the engine of the Viola, Nico's boat. One clamp is missing. Gemma calls for help: Osvaldo's heart has stopped in the stuck lift, and only Dario has the key. He puts the clamp in his pocket, runs, and keeps Osvaldo alive for about twenty minutes. He comes back sure that the repair is done, and shouts to Nico, \"Finished! Go!\"",
+        "text": "Dario is repairing the engine of the Viola, Nico's boat. One clamp is missing. Gemma calls for help: Osvaldo's heart has stopped in the stuck lift, and only Dario has the key. He puts the clamp in his pocket, runs, and keeps Osvaldo alive for about twenty minutes. He comes back sure that the repair is done, and shouts to Nico, \"Finished! Go!\" The emergency operator who took Gemma's call was Loredana: \"Twenty-five minutes. Who has the key?\"",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -7987,7 +10200,7 @@
       },
       "peopleBelieve": null,
       "truth": {
-        "text": "Elvio hunted illegally. Meat from an infected boar is hanging in his kitchen. The birds smell it and gather facing his window, before anyone understands. During the week, a few gulls already stood facing it.",
+        "text": "Elvio hunted illegally. Meat from an infected boar is hanging in his kitchen. He threw the scraps out of the window on Sunday, so gulls stand facing that window all week, waiting for more. They don't smell it from far away. On Day 0 about thirty gulls and crows gather.",
         "status": "confirmed",
         "reveal": "author"
       }
@@ -8064,12 +10277,12 @@
       "name": null,
       "status": "confirmed",
       "reveal": "unset",
-      "source": "characters.md: ILARIA PARODI, 7. Her last day",
+      "source": "characters.md: ILARIA PARODI, 7. Her last day. world.md: Infection rules",
       "images": [],
       "sample": false,
       "order": 75,
       "dateText": {
-        "text": "Day 1, evening",
+        "text": "Day 1, about 19:00",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -8095,7 +10308,7 @@
         }
       ],
       "action": {
-        "text": "Through the glass door of the kitchen, Ilaria makes funny announcements so Viola won't be scared. They become slower and confused. Then silence. At nine o'clock there is no voice at the window. Dario notices the silence, takes the key and goes. Viola sees her mother through the glass. She has turned. Dario takes Viola away.",
+        "text": "In the afternoon Ilaria has a fever and can't swallow water. Afraid that Viola will catch it, she shuts herself in the kitchen. Through the glass door of the kitchen, Ilaria makes funny announcements so Viola won't be scared. They become slower and confused. At about 19:00, silence. At nine o'clock there is no voice at the window. Dario notices the silence, takes the key and goes. Viola sees her mother through the glass. She has turned. Dario takes Viola away.",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -8295,51 +10508,6 @@
       "action": {
         "text": "The survivors discover that a very small number of bitten people come back.",
         "status": "confirmed",
-        "reveal": "author"
-      },
-      "causeIds": [],
-      "resultIds": [],
-      "readerLearns": null,
-      "readerBelieves": null,
-      "clueIds": [],
-      "weaponIds": [],
-      "structure": {
-        "classic": null,
-        "tryFail": null
-      },
-      "peopleBelieve": null,
-      "truth": null
-    },
-    {
-      "id": "event_friend_enemy",
-      "label": "Teo becomes the enemy",
-      "name": null,
-      "status": "for-now",
-      "reveal": "author",
-      "source": "Round 4: PEOPLE",
-      "images": [],
-      "sample": false,
-      "order": null,
-      "dateText": null,
-      "arcId": null,
-      "chapters": [],
-      "placeId": null,
-      "storyLineId": null,
-      "people": [
-        {
-          "characterId": "char_friend",
-          "role": "acts",
-          "want": null
-        },
-        {
-          "characterId": "char_hero",
-          "role": "target",
-          "want": null
-        }
-      ],
-      "action": {
-        "text": "After changing slowly through every arc, Teo becomes an enemy at the end.",
-        "status": "for-now",
         "reveal": "author"
       },
       "causeIds": [],
@@ -8631,7 +10799,13 @@
       "chapters": [],
       "placeId": "place_city",
       "storyLineId": null,
-      "people": [],
+      "people": [
+        {
+          "characterId": "char_bruna",
+          "role": "acts",
+          "want": null
+        }
+      ],
       "causeIds": [],
       "resultIds": [],
       "peopleBelieve": {
@@ -8648,9 +10822,9 @@
         "classic": null,
         "tryFail": null
       },
-      "source": "world.md: The fall: one week",
+      "source": "world.md: The fall: one week. characters.md: LOREDANA",
       "action": {
-        "text": "Phones die: the antenna batteries are empty. The last calls carry the warning: \"Don't let anyone bitten inside.\"",
+        "text": "Phones die: the antenna batteries are empty. The last calls carry the warning: \"Don't let anyone bitten inside.\" Many of them are Loredana's.",
         "status": "confirmed",
         "reveal": "unset"
       }
@@ -8802,7 +10976,7 @@
       "sample": false,
       "order": 47,
       "dateText": {
-        "text": "Monday night, before Day 0",
+        "text": "Saturday night, one week before Day 0",
         "status": "confirmed",
         "reveal": "author"
       },
@@ -8834,7 +11008,7 @@
       },
       "source": "world.md: SECRET: the birds in chapter 1",
       "action": {
-        "text": "A young boar stands still, drooling, and doesn't run. Elvio knows it is sick. He shoots it, takes the meat, and hangs it in his kitchen on Tuesday. He tells nobody, because the hunt was illegal.",
+        "text": "A young boar stands still, drooling, and doesn't run. Elvio knows it is sick. He shoots it and takes the meat. On Sunday it hangs in his kitchen. He throws the scraps out of the window, and gulls eat them. Barone refuses to go inside. He tells nobody, because the hunt was illegal.",
         "status": "confirmed",
         "reveal": "author"
       }
@@ -8868,7 +11042,8 @@
         "event_young_boar"
       ],
       "resultIds": [
-        "event_dog"
+        "event_dog",
+        "event_elvio_turns"
       ],
       "peopleBelieve": null,
       "truth": {
@@ -8930,7 +11105,7 @@
         }
       ],
       "action": {
-        "text": "Ilaria tells Dario, \"You look at me like you owe me money.\" He almost tells her the truth. Then Viola runs in with her signatures for Carlo, and the moment is gone. He will never have another chance.",
+        "text": "Ilaria tells Dario, \"You look at me like you owe me money.\" He almost tells her the truth. She asks, \"Then is it for me, or for you?\" and he closes his hand. He will never have another chance.",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -8952,149 +11127,140 @@
       "label": "Ilaria is bitten",
       "name": null,
       "status": "confirmed",
-      "reveal": "unset",
-      "source": "characters.md: ILARIA PARODI, 7. Her last day",
+      "reveal": 2,
+      "source": "events.md: D1-1. characters.md: ILARIA PARODI, 7. Her last day",
       "images": [],
       "sample": false,
       "order": 72,
       "dateText": {
-        "text": "Day 1, morning",
+        "text": "Sunday, Day 1, 7:00",
         "status": "confirmed",
-        "reveal": "unset"
+        "reveal": 2
       },
       "arcId": "arc_1",
-      "chapters": [],
-      "placeId": null,
+      "chapters": [
+        2
+      ],
+      "placeId": "place_neighbour_home",
       "storyLineId": null,
       "people": [
         {
           "characterId": "char_mother",
           "role": "target",
+          "want": {
+            "text": "To bring Viola her jacket: she ran out without it",
+            "status": "confirmed",
+            "reveal": "unset"
+          }
+        },
+        {
+          "characterId": "char_neighbour_hills",
+          "role": "acts",
           "want": null
         },
         {
           "characterId": "char_girl",
           "role": "witness",
-          "want": null
-        }
-      ],
-      "action": {
-        "text": "Ilaria is bitten on the arm while helping someone. She tells Viola, \"It's nothing. Don't bother Dario with it.\" In the afternoon she has a fever and can't swallow water. Afraid that Viola will catch it, she shuts herself in the kitchen.",
-        "status": "confirmed",
-        "reveal": "unset"
-      },
-      "causeIds": [],
-      "resultIds": [
-        "event_mother"
-      ],
-      "peopleBelieve": null,
-      "truth": null,
-      "readerLearns": null,
-      "readerBelieves": null,
-      "clueIds": [],
-      "weaponIds": [],
-      "structure": {
-        "classic": null,
-        "tryFail": null
-      }
-    },
-    {
-      "id": "event_gemma_bite",
-      "label": "Gemma is bitten",
-      "name": null,
-      "status": "confirmed",
-      "reveal": "unset",
-      "source": "characters.md: GEMMA COSTA and OSVALDO COSTA, 6",
-      "images": [],
-      "sample": false,
-      "order": 73,
-      "dateText": {
-        "text": "Day 1",
-        "status": "confirmed",
-        "reveal": "unset"
-      },
-      "arcId": "arc_1",
-      "chapters": [],
-      "placeId": null,
-      "storyLineId": null,
-      "people": [
-        {
-          "characterId": "char_spouse_hiding",
-          "role": "target",
-          "want": null
+          "want": {
+            "text": "To bring breakfast to Elvio, Dario and Barone, as a surprise",
+            "status": "confirmed",
+            "reveal": "unset"
+          }
         },
         {
-          "characterId": "char_spouse_infected",
+          "characterId": "char_hero",
+          "role": "witness",
+          "want": {
+            "text": "To help Elvio without telling his secret",
+            "status": "confirmed",
+            "reveal": "unset"
+          }
+        },
+        {
+          "characterId": "char_dog",
           "role": "witness",
           "want": null
         }
       ],
       "action": {
-        "text": "Gemma is bitten on the left calf. She shows only Osvaldo. On Day 2 they hide it from the group. Some bitten people still seem fine, so his hope is honest.",
+        "text": "Elvio's door. Dario knocks three times, says his name and waits. From inside comes one knock, then another. He no longer has the key, so he forces the lock.\nDr Ferri goes in first, and Elvio bites his neck. Nobody understands what they're seeing.\nViola arrives, happy: \"ELVIO!\" He turns towards the sound. Barone pulls her back by her sleeve. Ilaria, on the steps, is too far away to reach her. She uses her port voice: \"Ladies and gentlemen.\" Elvio turns to her. She keeps talking, softly, walking backwards, and holds out her hand to him.\nHe bites her left arm, at about 7:10. Dario pulls him off, pushes him inside and blocks the door.\nDario asks, \"Are you hurt?\" She pulls her sleeve down. \"It's nothing.\"",
+        "status": "confirmed",
+        "reveal": 2
+      },
+      "causeIds": [
+        "event_dog",
+        "event_elvio_turns"
+      ],
+      "resultIds": [
+        "event_mother"
+      ],
+      "peopleBelieve": {
+        "text": "Dr Ferri comes to see a man with a fever. Ilaria thinks that Elvio is ill. Her arm looks like nothing.",
         "status": "confirmed",
         "reveal": "unset"
       },
-      "causeIds": [],
-      "resultIds": [
-        "event_gemma_turns"
-      ],
-      "peopleBelieve": null,
-      "truth": null,
+      "truth": {
+        "text": "Elvio finished turning during the night. On Day 0, Dario let him in and told Loredana only about the fever, not about the leg. Loredana called Dr Ferri herself, so nobody told him about the leg.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
       "readerLearns": null,
-      "readerBelieves": null,
+      "readerBelieves": {
+        "text": "She's safe. She won the scene, and the wound is small.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
       "clueIds": [],
       "weaponIds": [],
       "structure": {
         "classic": null,
-        "tryFail": null
+        "tryFail": "unexpected"
       }
     },
     {
-      "id": "event_gemma_turns",
-      "label": "Gemma turns",
+      "id": "event_elvio_turns",
+      "label": "Elvio turns",
       "name": null,
       "status": "confirmed",
       "reveal": "unset",
-      "source": "characters.md: GEMMA COSTA and OSVALDO COSTA, 6",
+      "source": "world.md: Infection rules. project.md: Chapter 1",
       "images": [],
       "sample": false,
-      "order": 79,
+      "order": 65,
       "dateText": {
-        "text": "Day 3, before the power fails",
+        "text": "Day 0, Saturday night",
         "status": "confirmed",
         "reveal": "unset"
       },
       "arcId": "arc_1",
-      "chapters": [],
-      "placeId": null,
+      "chapters": [
+        1
+      ],
+      "placeId": "place_neighbour_home",
       "storyLineId": null,
       "people": [
         {
-          "characterId": "char_spouse_hiding",
-          "role": "target",
-          "want": null
-        },
-        {
-          "characterId": "char_spouse_infected",
-          "role": "affected",
-          "want": null
-        },
-        {
-          "characterId": "char_hero",
-          "role": "affected",
+          "characterId": "char_neighbour_hills",
+          "role": "acts",
           "want": null
         }
       ],
       "action": {
-        "text": "Gemma tells Dario herself, and asks him to lock her door with their spare key. She turns, never more than 48 hours after the bite. That night their daughter Marta calls, just before the phones die. Osvaldo says, \"Your mother's asleep.\"",
+        "text": "Elvio turns in his kitchen during the night. He is the first person on the street to turn. At the end of chapter 1 he's about 90% turned: behind his kitchen shutter, he turns his head towards the voice on Dario's phone.",
         "status": "confirmed",
         "reveal": "unset"
       },
-      "causeIds": [],
+      "causeIds": [
+        "event_boar_bite"
+      ],
       "resultIds": [],
       "peopleBelieve": null,
       "truth": null,
-      "readerLearns": null,
+      "readerLearns": {
+        "text": "The reader sees it without understanding.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
       "readerBelieves": null,
       "clueIds": [],
       "weaponIds": [],
@@ -9255,10 +11421,10 @@
     {
       "id": "chapter_001",
       "label": "Chapter 1",
-      "name": null,
+      "name": "Ten Seconds",
       "status": "confirmed",
       "reveal": "public",
-      "source": "Round 3: PROTAGONIST",
+      "source": "final/chapter-01-manga.md. final/chapter-01-book.md. 01-blueprint.md, version 10",
       "images": [],
       "sample": false,
       "number": 1,
@@ -9268,13 +11434,13 @@
       "change": null,
       "readerFeels": null,
       "hook": {
-        "text": "The birds, Barone at the door, and Dario holding him back",
+        "text": "Elvio's shape behind the shutter, and one step without a drag",
         "status": "confirmed",
-        "reveal": "public"
+        "reveal": 1
       },
       "tension": null,
-      "state": "idea",
-      "pages": null,
+      "state": "approved",
+      "pages": 61,
       "rhythm": {
         "introduce": null,
         "develop": null,
@@ -9350,7 +11516,7 @@
       "name": "Salita dell'Ancora",
       "status": "confirmed",
       "reveal": "public",
-      "source": "world.md: Neighbourhood",
+      "source": "world.md: Neighbourhood. world.md: Who lives where",
       "images": [
         {
           "src": "place_steps/steps.webp",
@@ -9381,6 +11547,26 @@
         },
         {
           "text": "The sea is visible at the bottom, the green hills at the top. This direction never changes.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "212 steps, 43 people. Step 0 is the dock, step 212 is the top corner, where the hill path starts. Left and right are for someone who stands on the dock and looks up.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "The church is at step 100, right side, on a small square.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "The man in the suit lives at step 120, left side, behind the blue door.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "A narrow road reaches the top corner, behind Teo's bar.",
           "status": "confirmed",
           "reveal": "unset"
         }
@@ -9526,7 +11712,7 @@
       "name": null,
       "status": "confirmed",
       "reveal": "unset",
-      "source": "world.md: Neighbourhood",
+      "source": "world.md: Neighbourhood. world.md: Who lives where",
       "images": [
         {
           "src": "place_dock/dock.webp",
@@ -9562,6 +11748,11 @@
           "text": "At the bottom of Salita dell'Ancora.",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "Step 0. Dario's workshop is on the left side, on the ground floor, and he lives in one room above it. A small service lane goes along the sea to the port.",
+          "status": "confirmed",
+          "reveal": "unset"
         }
       ],
       "x": 52,
@@ -9571,6 +11762,10 @@
         {
           "characterId": "char_hero",
           "role": "works"
+        },
+        {
+          "characterId": "char_hero",
+          "role": "lives"
         }
       ]
     },
@@ -9650,7 +11845,7 @@
       "name": null,
       "status": "confirmed",
       "reveal": "unset",
-      "source": "world.md: Neighbourhood",
+      "source": "world.md: Neighbourhood. world.md: Who lives where",
       "images": [
         {
           "src": "place_lift/lift.webp",
@@ -9681,6 +11876,11 @@
         },
         {
           "text": "Old, with a yellow door. The city wants to close it on Monday, the day after Day 1.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "The lower door is at step 5, the upper door at step 90, on the right side.",
           "status": "confirmed",
           "reveal": "unset"
         }
@@ -9762,7 +11962,7 @@
       "name": null,
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: VIOLA BRUZZONE",
+      "source": "characters.md: VIOLA BRUZZONE. world.md: Who lives where",
       "images": [],
       "sample": false,
       "kind": "home",
@@ -9788,9 +11988,9 @@
           "reveal": "unset"
         },
         {
-          "text": "Which house on the street is not decided. Its place on the map is only a drawing.",
-          "status": "open",
-          "reveal": "author"
+          "text": "Step 165, right side, second floor. From the window, Viola sees Elvio's door and the dock.",
+          "status": "confirmed",
+          "reveal": "unset"
         }
       ],
       "x": 69,
@@ -9813,7 +12013,7 @@
       "name": null,
       "status": "confirmed",
       "reveal": "public",
-      "source": "project.md: End of chapter 1, world.md: SECRET: the birds in chapter 1",
+      "source": "project.md: End of chapter 1, world.md: SECRET: the birds in chapter 1. world.md: Who lives where",
       "images": [],
       "sample": false,
       "kind": "home",
@@ -9824,12 +12024,17 @@
           "reveal": "public"
         },
         {
-          "text": "Meat from an infected boar is hanging in his kitchen. The birds smell it and gather facing his window. The meat has been there since Tuesday.",
+          "text": "Meat from an infected boar has been hanging in his kitchen since Sunday. He threw the scraps out of the window on Sunday, so gulls stand facing that window all week, waiting for more. They don't smell it from far away.",
           "status": "confirmed",
           "reveal": "unset"
         },
         {
           "text": "The brown door at the top of Salita dell'Ancora.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Step 195, left side, ground floor.",
           "status": "confirmed",
           "reveal": "unset"
         }
@@ -9854,7 +12059,7 @@
       "name": null,
       "status": "confirmed",
       "reveal": "public",
-      "source": "01-draft.md: pages 28 to 34. characters.md: GEMMA COSTA and OSVALDO COSTA",
+      "source": "01-draft.md: pages 28 to 34. characters.md: GEMMA COSTA and OSVALDO COSTA. world.md: Who lives where",
       "images": [],
       "sample": false,
       "kind": "home",
@@ -9875,9 +12080,9 @@
           "reveal": "unset"
         },
         {
-          "text": "Which house on the street is not decided. Its place on the map is only a drawing.",
-          "status": "open",
-          "reveal": "author"
+          "text": "Step 95, left side, first floor, opposite the upper door of the lift.",
+          "status": "confirmed",
+          "reveal": "unset"
         }
       ],
       "x": 33,
@@ -9890,6 +12095,83 @@
         },
         {
           "characterId": "char_spouse_infected",
+          "role": "lives"
+        }
+      ]
+    },
+    {
+      "id": "place_bar",
+      "label": "Teo's Bar",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "public",
+      "source": "world.md: Who lives where",
+      "images": [],
+      "sample": false,
+      "kind": "home",
+      "facts": [
+        {
+          "text": "The small bar on the top corner of Salita dell'Ancora.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Step 208, left side. Teo lives above it.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
+      "x": 42,
+      "y": 9,
+      "daysLasted": null,
+      "residents": [
+        {
+          "characterId": "char_friend",
+          "role": "works"
+        },
+        {
+          "characterId": "char_friend",
+          "role": "lives"
+        }
+      ]
+    },
+    {
+      "id": "place_green_door",
+      "label": "Loredana and Agnese's House",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "public",
+      "source": "world.md: Who lives where",
+      "images": [],
+      "sample": false,
+      "kind": "home",
+      "facts": [
+        {
+          "text": "A house near the top of Salita dell'Ancora, with a green door.",
+          "status": "confirmed",
+          "reveal": "public"
+        },
+        {
+          "text": "Step 200, right side, almost opposite Elvio. Loredana lives on the first floor, behind the green door. Agnese lives above her, on the second floor.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Samuele, Loredana's son, sleeps here when his ship is in Genoa.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
+      "x": 69,
+      "y": 15,
+      "daysLasted": null,
+      "residents": [
+        {
+          "characterId": "char_bruna",
+          "role": "lives"
+        },
+        {
+          "characterId": "char_agnese",
           "role": "lives"
         }
       ]
@@ -10510,6 +12792,82 @@
       "inventedInEventId": null,
       "model": null,
       "lostInEventId": "event_boar_bite"
+    },
+    {
+      "id": "weapon_coffee_handle",
+      "label": "The Coffee Machine Handle",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "unset",
+      "source": "characters.md: TEO. The 22 points, 21",
+      "images": [],
+      "sample": false,
+      "ownerId": "char_friend",
+      "inventorId": null,
+      "groupId": "group_neighbours",
+      "problem": null,
+      "principle": {
+        "text": "Heavy metal, strong",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "weakness": {
+        "text": "He must be very close.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "dayItFails": null,
+      "usefulOutsideFights": null,
+      "history": [
+        {
+          "text": "From the coffee machine of his bar.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
+      "parts": [],
+      "matchups": [],
+      "inventedInEventId": null,
+      "model": null,
+      "lostInEventId": null
+    },
+    {
+      "id": "weapon_drip_stand",
+      "label": "The Drip Stand",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "unset",
+      "source": "characters.md: AGNESE ONETO. The 22 points, 21",
+      "images": [],
+      "sample": false,
+      "ownerId": "char_agnese",
+      "inventorId": null,
+      "groupId": "group_neighbours",
+      "problem": null,
+      "principle": {
+        "text": "A long metal pole on wheels. It keeps one zombie away.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "weakness": {
+        "text": "Its wheels make noise.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "dayItFails": null,
+      "usefulOutsideFights": null,
+      "history": [
+        {
+          "text": "From the hospital.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
+      "parts": [],
+      "matchups": [],
+      "inventedInEventId": null,
+      "model": null,
+      "lostInEventId": null
     }
   ],
   "twists": [],
@@ -12044,7 +14402,7 @@
       "options": [],
       "blocks": [],
       "answer": {
-        "text": "On Monday night he shoots a young boar that he knows is sick, and takes the meat. On Thursday he goes back for a second one. On Friday he finds the mother, standing where her young one fell. He lowers the gun, and she bites his left leg. He comes home on Saturday (Day 0), already ill, and hides the bite because it would expose his hunting.",
+        "text": "On Saturday night, one week before Day 0, he shoots a young boar that he knows is sick, and takes the meat. On Thursday he goes back for a second one. On Friday he finds the mother, standing where her young one fell. He lowers the gun, and she bites his left leg. He comes home on Saturday (Day 0), already ill, and hides the bite because it would expose his hunting.",
         "status": "confirmed",
         "reveal": "author"
       }
@@ -12237,22 +14595,24 @@
       "id": "question_024",
       "label": "Who bit Ilaria?",
       "name": null,
-      "status": "open",
+      "status": "confirmed",
       "reveal": "author",
-      "source": "world.md: Infection rules",
+      "source": "events.md: D1-1",
       "images": [],
       "sample": false,
       "kind": "author",
       "question": {
         "text": "Who bit Ilaria?",
-        "status": "open",
+        "status": "confirmed",
         "reveal": "author"
       },
       "options": [],
-      "blocks": [
-        "EVENTS"
-      ],
-      "answer": null
+      "blocks": [],
+      "answer": {
+        "text": "Elvio, on Day 1, at about 7:10, at his own door. Her port voice draws him away from Viola. Approved on 2026-12-30.",
+        "status": "confirmed",
+        "reveal": "author"
+      }
     },
     {
       "id": "question_025",
@@ -12291,7 +14651,7 @@
       "options": [],
       "blocks": [],
       "answer": {
-        "text": "Gemma is infected. Osvaldo hides it from the group.",
+        "text": "Neither. Changed on 2026-12-30: Gemma isn't bitten, and she stays alive.",
         "status": "confirmed",
         "reveal": "author"
       }
@@ -12318,17 +14678,162 @@
       "answer": null
     },
     {
-      "id": "question_028",
-      "label": "Who bites Gemma?",
+      "id": "question_029",
+      "label": "Who is the last human enemy?",
       "name": null,
       "status": "open",
       "reveal": "author",
-      "source": "characters.md: GEMMA COSTA and OSVALDO COSTA, 6",
+      "source": "project.md: Round 4",
       "images": [],
       "sample": false,
       "kind": "author",
       "question": {
-        "text": "Who bites Gemma?",
+        "text": "Who is the last human enemy?",
+        "status": "open",
+        "reveal": "author"
+      },
+      "options": [],
+      "blocks": [],
+      "answer": null
+    },
+    {
+      "id": "question_030",
+      "label": "What happens to Dr Ferri's body?",
+      "name": null,
+      "status": "open",
+      "reveal": "author",
+      "source": "events.md: D1-1, Not decided",
+      "images": [],
+      "sample": false,
+      "kind": "author",
+      "question": {
+        "text": "What happens to Dr Ferri's body? With a neck bite, he turns in under an hour.",
+        "status": "open",
+        "reveal": "author"
+      },
+      "options": [],
+      "blocks": [
+        "EVENTS"
+      ],
+      "answer": null
+    },
+    {
+      "id": "question_031",
+      "label": "Teo opens at five, 13 steps from Dario on Elvio's step. What happens when he sees him?",
+      "name": null,
+      "status": "open",
+      "reveal": "author",
+      "source": "events.md: Two gaps that chapter 2 must answer",
+      "images": [],
+      "sample": false,
+      "kind": "author",
+      "question": {
+        "text": "Teo opens at five, 13 steps from Dario on Elvio's step. What happens when he sees him?",
+        "status": "open",
+        "reveal": "author"
+      },
+      "options": [],
+      "blocks": [
+        "EVENTS"
+      ],
+      "answer": null
+    },
+    {
+      "id": "question_032",
+      "label": "Why did Loredana, almost opposite Elvio, say nothing about the smell or the closed shutter?",
+      "name": null,
+      "status": "open",
+      "reveal": "author",
+      "source": "events.md: Two gaps that chapter 2 must answer",
+      "images": [],
+      "sample": false,
+      "kind": "author",
+      "question": {
+        "text": "Why did Loredana, almost opposite Elvio, say nothing about the smell or the closed shutter?",
+        "status": "open",
+        "reveal": "author"
+      },
+      "options": [],
+      "blocks": [
+        "EVENTS"
+      ],
+      "answer": null
+    },
+    {
+      "id": "question_033",
+      "label": "Does Agnese come back to the street, and does Teo ever tell her?",
+      "name": null,
+      "status": "open",
+      "reveal": "author",
+      "source": "characters.md: AGNESE ONETO, 8",
+      "images": [],
+      "sample": false,
+      "kind": "author",
+      "question": {
+        "text": "Does Agnese come back to the street, and does Teo ever tell her?",
+        "status": "open",
+        "reveal": "author"
+      },
+      "options": [],
+      "blocks": [
+        "CHARACTER"
+      ],
+      "answer": null
+    },
+    {
+      "id": "question_034",
+      "label": "What is the name of Agnese's hospital?",
+      "name": null,
+      "status": "open",
+      "reveal": "author",
+      "source": "characters.md: AGNESE ONETO, 8",
+      "images": [],
+      "sample": false,
+      "kind": "author",
+      "question": {
+        "text": "What is the name of Agnese's hospital?",
+        "status": "open",
+        "reveal": "author"
+      },
+      "options": [],
+      "blocks": [
+        "WORLD"
+      ],
+      "answer": null
+    },
+    {
+      "id": "question_035",
+      "label": "What is the name of the man in the suit?",
+      "name": null,
+      "status": "open",
+      "reveal": "author",
+      "source": "world.md: Who lives where, Still open",
+      "images": [],
+      "sample": false,
+      "kind": "author",
+      "question": {
+        "text": "What is the name of the man in the suit?",
+        "status": "open",
+        "reveal": "author"
+      },
+      "options": [],
+      "blocks": [
+        "CHARACTER"
+      ],
+      "answer": null
+    },
+    {
+      "id": "question_036",
+      "label": "Who lives in the other houses, and which eleven families paid Elvio for the meat?",
+      "name": null,
+      "status": "open",
+      "reveal": "author",
+      "source": "world.md: Who lives where, Still open",
+      "images": [],
+      "sample": false,
+      "kind": "author",
+      "question": {
+        "text": "Who lives in the other houses, and which eleven families paid Elvio for the meat?",
         "status": "open",
         "reveal": "author"
       },
@@ -12383,11 +14888,7 @@
         "status": "confirmed",
         "reveal": "unset"
       },
-      "obstacle": {
-        "text": "Gemma is infected. Osvaldo hides it from the group.",
-        "status": "confirmed",
-        "reveal": "unset"
-      },
+      "obstacle": null,
       "consequence": null
     }
   ],
@@ -12467,6 +14968,104 @@
     }
   ],
   "movements": [],
-  "decisions": [],
+  "decisions": [
+    {
+      "id": "decision_001",
+      "label": "Teo doesn't betray the group",
+      "name": null,
+      "images": [],
+      "sample": false,
+      "status": "for-now",
+      "reveal": "author",
+      "source": "project.md: Round 4",
+      "decision": {
+        "text": "For now, Teo doesn't betray the group. He stays a loyal friend.",
+        "status": "for-now",
+        "reveal": "author"
+      },
+      "date": "2026-12-30",
+      "replaces": [
+        {
+          "text": "Teo changes slowly through every arc, and becomes the last enemy only at the end.",
+          "status": "for-now",
+          "reveal": "author"
+        }
+      ]
+    },
+    {
+      "id": "decision_002",
+      "label": "Gemma stays alive",
+      "name": null,
+      "images": [],
+      "sample": false,
+      "status": "confirmed",
+      "reveal": "author",
+      "source": "characters.md: GEMMA COSTA and OSVALDO COSTA, 6. project.md: Round 4",
+      "decision": {
+        "text": "Gemma isn't bitten and doesn't turn. Nothing happens to her, and she stays alive.",
+        "status": "confirmed",
+        "reveal": "author"
+      },
+      "date": "2026-12-30",
+      "replaces": [
+        {
+          "text": "Gemma is bitten on Day 1, Osvaldo hides it, and she turns on Day 3.",
+          "status": "confirmed",
+          "reveal": "author"
+        }
+      ]
+    },
+    {
+      "id": "decision_003",
+      "label": "Elvio is the first on the street to turn",
+      "name": null,
+      "images": [],
+      "sample": false,
+      "status": "confirmed",
+      "reveal": "author",
+      "source": "world.md: Infection rules. project.md: Chapter 1",
+      "decision": {
+        "text": "Elvio is the first person on the street to turn: during Saturday night, Day 0, in his kitchen. At the end of chapter 1 he's about 90% turned (changed 2026-12-31).",
+        "status": "confirmed",
+        "reveal": "author"
+      },
+      "date": "2026-12-30",
+      "replaces": []
+    },
+    {
+      "id": "decision_004",
+      "label": "Two final versions of every chapter",
+      "name": null,
+      "images": [],
+      "sample": false,
+      "status": "confirmed",
+      "reveal": "author",
+      "source": "project.md",
+      "decision": {
+        "text": "Every chapter gets two final versions: a manga version, full of dialogue, the same as the draft; and a book version, where the narrator describes everything.",
+        "status": "confirmed",
+        "reveal": "author"
+      },
+      "date": "2026-12-31",
+      "replaces": []
+    },
+    {
+      "id": "decision_005",
+      "label": "Dr Ferri never appears in chapter 1",
+      "name": null,
+      "images": [],
+      "sample": false,
+      "status": "confirmed",
+      "reveal": "author",
+      "source": "draft-dr-ferri.md: Rule",
+      "decision": {
+        "text": "He is not shown and not heard. People only say his name. Readers first see him in chapter 2, where Elvio bites his neck.",
+        "status": "confirmed",
+        "reveal": "author"
+      },
+      "date": "2026-12-31",
+      "replaces": []
+    }
+  ],
   "contradictions": []
 }

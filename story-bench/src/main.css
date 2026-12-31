@@ -5,6 +5,7 @@
 @import "./time/time.css";
 @import "./objects/objects.css";
 @import "./desk/desk.css";
+@import "./i18n/arabic.css";
 
 @layer base {
   html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
@@ -32,8 +33,8 @@
   .card[data-status="open"] .soft { color: var(--color-steel); }
   .card[data-status="open"] .secret { color: var(--color-violet); }
   /* Engine tag: a hole for the wire. */
-  .card[data-kind="events"] { padding-left: 3.25rem; }
-  .card[data-kind="events"]::before { content: ""; position: absolute; left: 1.1rem; top: 50%; width: 1.1rem; height: 1.1rem; translate: 0 -50%; border-radius: 50%; background: var(--color-hull); box-shadow: 0 0 0 3px var(--color-steel); }
+  .card[data-kind="events"] { padding-inline-start: 3.25rem; }
+  .card[data-kind="events"]::before { content: ""; position: absolute; inset-inline-start: 1.1rem; top: 50%; width: 1.1rem; height: 1.1rem; translate: 0 -50%; border-radius: 50%; background: var(--color-hull); box-shadow: 0 0 0 3px var(--color-steel); }
   /* Chart piece, folded note: one turned corner. */
   .card:is([data-kind="places"], [data-kind="groups"], [data-kind="chapters"]):not([data-status="open"])::after { content: ""; position: absolute; right: 0; bottom: 0; border: 0.7rem solid; border-color: var(--color-steel) var(--color-hull) var(--color-hull) var(--color-steel); }
 

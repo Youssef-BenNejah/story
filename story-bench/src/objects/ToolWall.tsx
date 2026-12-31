@@ -45,7 +45,7 @@ export function ToolWall() {
             {tools.length === 0 && <p role="status" className="mt-10 text-xl">{seen.weapons.some((w) => !w.sample) ? "No weapon fits these filters. Choose All in one of them." : "No weapons yet. They hang here when the story has them."}</p>}
             <ul className="tool-wall">
               {tools.map((w) => { const lost = lostAt(seen, w, chapter); return <Tool key={w.id} weapon={w} who={who} author={author} lost={lost !== null}><Marks status={w.status} reveal={w.reveal} />{lost && <p className="text-label">Lost: {nameOf(lost)}</p>}</Tool>; })}
-              {chosen.demo === "on" && demos.map((w) => <Tool key={w.id} weapon={w} who={who} author lost={false}><p className="text-label">Not part of the story</p><button type="button" className="quiet -ml-3" onClick={() => void deleteDemo(w.id)}>Delete the demo</button></Tool>)}
+              {chosen.demo === "on" && demos.map((w) => <Tool key={w.id} weapon={w} who={who} author lost={false}><p className="text-label">Not part of the story</p><button type="button" className="quiet -ms-3" onClick={() => void deleteDemo(w.id)}>Delete the demo</button></Tool>)}
             </ul>
             {lessonsFor(seen, "weapons").map((l) => <LessonFrame key={l.lesson.id} {...l} wanted={params.get("lesson")} author={author} />)}
           </main>

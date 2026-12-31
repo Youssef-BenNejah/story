@@ -57,7 +57,7 @@ function Page({ creature: c, codex, author }: { creature: Creature; codex: Codex
           <Editable button="Edit this card" name={nameOf(c)} form={(close) => <CardForm id={c.id} name={c.name} status={c.status} reveal={c.reveal} onClose={close} />}><Marks status={c.status} reveal={c.reveal} /></Editable>
           {headline(codex) && <p className="motto">The body becomes what it goes through.</p>}
           <dl>{fact("how", "What happened to it")}{fact("changesDailyLife", "How it changes daily life")}{fact("strength", "Strength")}{fact("weakPoint", "Weak point")}{fact("warningSign", "Warning sign")}{fact("goodWeapon", "What works against it")}{fact("badWeapon", "What fails against it")}
-            {arc && <Row label="First seen in"><p><Link className="tie-link" to={`/chapters${who}`}>{nameOf(arc)}</Link></p></Row>}
+            {arc && <Row label="First seen in"><p><Link className="tie-link" to={`/arcs${who}#${arc.id}`}>{nameOf(arc)}</Link></p></Row>}
             {weapons.length > 0 && <Row label="Weapons"><ul>{weapons.map(({ w, m }) => <li key={w.id}><Link className="tie-link" to={`/weapons/${w.id}${who}`}>{nameOf(w)}</Link>: {EFFECT[m.effect]}{m.why && `. ${m.why.text}`}</li>)}</ul></Row>}
           </dl>
         </div>

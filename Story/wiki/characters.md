@@ -1,7 +1,7 @@
 # Characters
 
-Personality, past, relationships and change. Physical descriptions: `dario.md`, `viola.md`, `ilaria.md`,
-`nico.md`, `elvio.md`, `barone.md`, `gemma.md`, `osvaldo.md`.
+Personality, past, relationships and change. Physical descriptions: `looks/dario.md`, `looks/viola.md`, `looks/ilaria.md`,
+`looks/nico.md`, `looks/elvio.md`, `looks/barone.md`, `looks/gemma.md`, `looks/osvaldo.md`, `looks/loredana.md`, `looks/teo.md`.
 Contains story secrets. Every character answers the 22 points of `character-rules.md`.
 
 ---
@@ -10,9 +10,10 @@ Contains story secrets. Every character answers the 22 points of `character-rule
 
 ## 1. Identity
 - Age: 32.
+- Home: step 0, right side of the steps, on the dock. One room above his workshop, on Salita dell'Ancora. Map: `world.md`.
 - Job: repairs boat engines in a small dock workshop at the bottom of Salita dell'Ancora, Genoa.
 - Look: lean and strong, dark hair he cuts himself, a burn scar on his right hand, an old navy jumper with a
-  repaired elbow. Calm eyes that move before his head does. Full description: `dario.md`.
+  repaired elbow. Calm eyes that move before his head does. Full description: `looks/dario.md`.
 - Presence: cold, quiet, controlled. When he speaks, people stop talking.
 - Habit: he never says a repair is "finished". He says "It works today."
 - Always carries: a small steel clamp from the accident.
@@ -23,6 +24,7 @@ Contains story secrets. Every character answers the 22 points of `character-rule
 - He works only from the dock, never on a boat. When customers ask why, he changes the subject.
 - Neighbours leave him their spare keys. They find him cold, but trust him completely. His rule: knock three times, say your
   name, wait, then use the key.
+- In his room stands a jukebox from 1962 that he found in the rubbish. He repairs it only for pleasure. It has never played a whole song.
 - He never takes the lift. On the dock, he always stops one stone before the edge.
 
 ## 3. The wound (SECRET: nobody knows step 7)
@@ -86,6 +88,7 @@ Rule: one strong line for an important moment, never in every sentence.
 - Suspects: that Elvio is lying about his limp.
 - Doesn't know: that it's a bite, that the meat is infected, that a few people survive a bite, or whether
   Nico is alive.
+- Day 1: he hears that something is wrong in Ilaria's voice when she says "It's nothing", and doesn't ask again.
 - Learns on Day 3, like everyone: bitten people turn. He then remembers Elvio's limp and "I fell."
 - Wrongly believes, like everyone: every bitten person turns, with no exception.
 
@@ -96,10 +99,12 @@ Rule: one strong line for an important moment, never in every sentence.
   hurt him.
 - Nico, Viola's father: lost at sea, body never found.
 - Elvio: Dario sees the limp, the sweat and Barone's behaviour. Elvio says, "I fell." Dario
-  holds Barone, makes a dry joke, lets him in and warns nobody.
+  holds Barone, makes a dry joke and lets him in. Loredana asks, "Is he hurt anywhere?" and he says only, "He has a fever." He stays on the step
+  all night.
 - The neighbours: they call him first when something breaks.
 - His brother or sister: lives in another city, no contact. The cause is open.
-- Still to create: the woman he will love. Teo needs a full sheet.
+- Teo: the only bar where he pays every time. He never asks him a question.
+- Still to create: the woman he will love.
 
 ## 10. Story circle in arc 1
 | Step | What happens |
@@ -131,8 +136,8 @@ with him.
 |---|---|---|
 | 1 | Age | 32 |
 | 2 | Job | Repairs boat engines in the dock workshop, and everything else for the street |
-| 3 | Look | Lean, dark hair he cuts himself, burn scar on the right hand, navy jumper with a repaired elbow. `dario.md` |
-| 4 | Want | First a quiet life. Then to keep Viola alive |
+| 3 | Look | Lean, dark hair he cuts himself, burn scar on the right hand, navy jumper with a repaired elbow. `looks/dario.md` |
+| 4 | Want | First a quiet life. Then to keep Viola alive. A small wish of his own: to hear his old jukebox play one whole song |
 | 5 | Fear | Losing Viola's trust |
 | 6 | Secret | He never told anyone that the repair wasn't finished |
 | 7 | False belief | "If I carry it alone, nobody else gets hurt" |
@@ -142,7 +147,7 @@ with him.
 | 11 | Weaknesses | Notices everything, says too little. Ignores his own injuries. Others pay for his silence |
 | 12 | Never does | Never breaks his word. Never abandons someone in his care |
 | 13 | Way of speaking | Deep, slow, few words, dry humour. Sample lines: section 7 |
-| 14 | Likes | An engine that starts first time after a long winter. The sea forecast |
+| 14 | Likes | An engine that starts first time after a long winter. The sea forecast. The 1962 jukebox in his room, found in the rubbish: it plays a few seconds of a love song, then stops |
 | 15 | Dislikes | Being thanked: he looks for something to repair. People who say "it's probably nothing" |
 | 16 | Favourite food | Ilaria's baked anchovies with potatoes, every Thursday. The last plate was Nico's. He never ate it |
 | 17 | Habits | Says "It works today", never "finished". Stops one stone before the edge of the dock |
@@ -158,10 +163,10 @@ with him.
 
 ## 1. Identity
 - Age: 10, "ten and three quarters".
-- Home: a flat on Salita dell'Ancora, Genoa, with her mother.
+- Home: step 165 of Salita dell'Ancora, Genoa, right side, second floor, with her mother. From her window she sees Elvio's door. Map: `world.md`.
 - Personality: talkative, funny, curious, smart, affectionate, very cute, stubborn.
 - Look: big brown eyes, short chestnut curls with one tiny off-centre ponytail on top, her father's orange sailing jacket made smaller. Full
-  description: `viola.md`.
+  description: `looks/viola.md`.
 - Nickname: the neighbours call her "Pio Pio", like a chick, because she never stops talking.
 - In one line: Dario never promises anything. Viola promises everything, even for him.
 
@@ -213,7 +218,8 @@ Fast, full of questions, completely serious, which makes her funny.
 Rule: when she stops asking questions, something is wrong.
 
 ## 7. What she knows, and when
-- Day 1, morning: her mother has a bandage and says, "It's nothing. Don't bother Dario with it." Viola believes her.
+- Day 1, 7:00: she shouts Elvio's name, and he turns towards her. Her mother's voice draws him away. She never tells anyone about her shout.
+- Day 1, morning: she sees the marks of the teeth on her mother's arm. "It's nothing. Don't bother Dario with it." Viola believes her.
 - Day 1, evening: her mother turns. Viola sees it. Nobody understands why.
 - Day 3: everyone learns that bitten people turn. She understands, and says nothing.
 - Doesn't know: that Dario's repair wasn't finished.
@@ -265,7 +271,7 @@ By the end, he has learned to promise, and she has learned when not to.
 |---|---|---|
 | 1 | Age | 10, "ten and three quarters" |
 | 2 | Job | Schoolgirl. Inspects Dario's engines without being invited |
-| 3 | Look | Big brown eyes, short curls with one tiny ponytail, orange sailing jacket. `viola.md` |
+| 3 | Look | Big brown eyes, short curls with one tiny ponytail, orange sailing jacket. `looks/viola.md` |
 | 4 | Want | To keep everyone she loves together |
 | 5 | Fear | Being the one left behind |
 | 6 | Secret | From Day 1: she saw her mother's bite and told nobody |
@@ -292,9 +298,10 @@ By the end, he has learned to promise, and she has learned when not to.
 
 ## 1. Identity
 - Age: 34. She keeps her own surname.
+- Home: step 165, right side, second floor, with Viola. Her window looks up to Elvio's door and down to the dock. Map: `world.md`.
 - Job: ticket desk at the ferry port. She is also the recorded voice of the ferry announcements.
 - Look: Viola's curls cut short, warm brown eyes with dark circles, a dark blue port uniform, quick hands.
-  Full description: `ilaria.md`.
+  Full description: `looks/ilaria.md`.
 - Personality: warm, sharp, funny, proud, impatient, bad at accepting help.
 - Habit: she says "It's nothing" when it's something.
 
@@ -327,8 +334,10 @@ Quick and ironic. When she's nervous, she uses her port voice.
   Viola doesn't.
 - Nico, her husband: she loved him and remembers him with love.
 - Dario: she notices that he charges too little. The street thinks he's in love with her.
-- Day 0: she tells him, "You look at me like you owe me money." He almost tells her the truth. Then Viola runs in with
-  her signatures for Carlo, and the moment is gone. He will never have another chance.
+- Day 0: she tells him, "You look at me like you owe me money." He almost tells her the truth. She asks,
+  "Then is it for me, or for you?" and he closes his hand. He will never have another chance.
+- Her unfair moment: Viola draws her father into the boat on the glass, and Ilaria wipes the whole boat away. "The glass was dirty." Two
+  days later she draws it again, with three people. She never says sorry aloud.
 
 ## 6. What she knows
 - Knows: her fever is rising. She thinks it's flu, or an infected wound.
@@ -337,9 +346,9 @@ Quick and ironic. When she's nervous, she uses her port voice.
 ## 7. Her last day
 | Time, Day 1 | What happens |
 |---|---|
-| Morning | Bitten on the arm while helping someone. "It's nothing. Don't bother Dario with it" |
+| Morning, about 7:10 | Elvio turns towards Viola. Ilaria draws him away with her port voice, and he bites her left arm. "It's nothing. Don't bother Dario with it." Scene: `events.md` |
 | Afternoon | Fever. She can't swallow water. Afraid that Viola will catch it, she shuts herself in the kitchen |
-| Evening | Through the glass door, she makes funny announcements so Viola won't be scared. They become slower and confused. Then silence |
+| Evening | Through the glass door, she makes funny announcements so Viola won't be scared. They become slower and confused. At about 19:00, silence |
 | Nine o'clock | No voice at the window. Dario notices the silence, takes the key and goes |
 | After | Viola sees her mother through the glass. She has turned |
 
@@ -366,7 +375,7 @@ daughter's life, and she never knows it.
 |---|---|---|
 | 1 | Age | 34 |
 | 2 | Job | Ticket desk at the ferry port, and the recorded voice of the ferry announcements |
-| 3 | Look | Short curls, tired warm eyes, dark blue port uniform. `ilaria.md` |
+| 3 | Look | Short curls, tired warm eyes, dark blue port uniform. `looks/ilaria.md` |
 | 4 | Want | To start again, far from the sea |
 | 5 | Fear | That Viola will wait for her father all her life |
 | 6 | Secret | The job in Bologna and the two tickets. On Day 1: how ill she is |
@@ -374,7 +383,7 @@ daughter's life, and she never knows it.
 | 8 | Contradiction | Her voice guides thousands of strangers, but she can't tell her daughter one sentence |
 | 9 | Wound | The eleven days before the boot was found. Viola watched her face for news. Ilaria cried once, and Viola stopped eating for two days |
 | 10 | Skills | Calms a crowd with her voice. Speaks French, and a brave, terrible Arabic. Limit: it works on strangers, not at home |
-| 11 | Weaknesses | Pride, and she's always tired. Viola pays for both |
+| 11 | Weaknesses | Pride, and she's always tired. When Viola talks about her father as if he's coming back, she can be unfair |
 | 12 | Never does | Never lets Viola see her cry. On Day 1 she makes jokes through the door instead |
 | 13 | Way of speaking | Quick, ironic, port voice when nervous. Sample lines: section 4 |
 | 14 | Likes | The empty terminal after the last ship. Trains |
@@ -385,7 +394,7 @@ daughter's life, and she never knows it.
 | 19 | Love | Nico |
 | 20 | Family | Viola. Nico, whom she believes dead. Her parents: not decided yet |
 | 21 | Weapon | None. Her voice, and one shoe |
-| 22 | State now | Alive, not bitten. She's bitten on Day 1, in the morning |
+| 22 | State now | Alive, not bitten. Elvio bites her on Day 1, at about 7:10 |
 
 ---
 
@@ -395,10 +404,11 @@ daughter's life, and she never knows it.
 
 ## 1. Identity
 - Age: 38 on the day of the accident, 39 now. Everyone calls him Nico.
+- Home: until the accident, step 165, right side, second floor, with Ilaria and Viola. Map: `world.md`.
 - Name: Saint Nicholas is the protector of sailors. Nobody ever explains it.
 - Job: takes tourists along the coast in summer, carries small deliveries in winter, on his boat, the *Viola*.
 - Look: very big, reddish-brown beard, Viola's freckles, the tip of his left little finger missing. Full description:
-  `nico.md`.
+  `looks/nico.md`.
 - Personality: loud, generous, warm, funny, bad with money.
 - Habit: he whistles the same three notes when he comes home.
 - In one line: he tells the truth while laughing, so nobody believes him.
@@ -463,7 +473,7 @@ He leaves as a man who jokes about everything. He comes back as a man who no lon
 |---|---|---|
 | 1 | Age | 38 on the day of the accident, 39 now |
 | 2 | Job | Tourist trips in summer, small deliveries in winter, on his boat |
-| 3 | Look | Very big, reddish-brown beard, freckles, short left little finger. `nico.md` |
+| 3 | Look | Very big, reddish-brown beard, freckles, short left little finger. `looks/nico.md` |
 | 4 | Want | To give his family a good life with his boat |
 | 5 | Fear | To be the reason they become poor |
 | 6 | Secret | The boat wasn't insured. He told Ilaria only as a joke |
@@ -492,12 +502,12 @@ He leaves as a man who jokes about everything. He comes back as a man who no lon
 the second.
 
 ## 1. Identity
-- Age: 55. Home: the brown door at the top of Salita dell'Ancora, alone with Barone.
+- Age: 55. Home: step 195, left side, ground floor: the brown door at the top of Salita dell'Ancora, alone with Barone. Map: `world.md`.
 - Job: boar hunter, like his father. In 2022 swine fever arrived and hunting was banned, so he lost his living. The authorised
   teams refused him: he argues with everyone and won't follow orders.
 - Now: he sells and rents anything he can: ladders, parking, photos of Barone. That is where the greed comes from.
 - Look: thin, large ears, thin grey moustache, always dressed as a hunter: old green hat with a blue feather, brown hunting jacket,
-  a boar's tooth on a cord. Full description: `elvio.md`.
+  a boar's tooth on a cord. Full description: `looks/elvio.md`.
 - Personality: quick, sly, funny, proud, secretly tender.
 
 ## 2. His two rules, from his father
@@ -563,7 +573,7 @@ The choice that proves him: he lowers the gun. It's the best thing he does, and 
 |---|---|---|
 | 1 | Age | 55 |
 | 2 | Job | Boar hunter until the ban of 2022. Now he sells and rents anything he can |
-| 3 | Look | Thin, green hat with a blue feather, brown hunting jacket, boar's tooth. `elvio.md` |
+| 3 | Look | Thin, green hat with a blue feather, brown hunting jacket, boar's tooth. `looks/elvio.md` |
 | 4 | Want | To pay Osvaldo back, every cent |
 | 5 | Fear | To be useless, and pitied |
 | 6 | Secret | He hunts illegally and hides a bite. He knew that the young boar was sick |
@@ -582,7 +592,7 @@ The choice that proves him: he lowers the gun. It's the best thing he does, and 
 | 19 | Love | None. He says a dog is cheaper |
 | 20 | Family | His father is dead. The "cousin" who needs a key doesn't exist. Barone is his family |
 | 21 | Weapon | His hunting rifle, now loaded and lost in the hills |
-| 22 | State now | Bitten on the left leg on Friday, almost turned. Dario knows only that he's ill |
+| 22 | State now | At the end of chapter 1, about 90% turned, in his kitchen. He finishes turning during the night. The first one on the street. Nobody knows yet |
 
 ---
 
@@ -591,10 +601,11 @@ The choice that proves him: he lowers the gun. It's the best thing he does, and 
 In one line: the only one on the street who understands the danger, and the only one who can't explain it.
 
 ## 1. Identity
-- Age: 13. A mix, mostly Maremma hound. Once the best boar dog in the hills. Now he sleeps across the steps.
+- Age: 13. A Griffon Nivernais, a shaggy French boar hound. Once the best boar dog in the hills. Now he sleeps across the steps.
+- Home: step 195, left side, with Elvio. Since the Sunday before Day 0, he sleeps on the step outside. Map: `world.md`.
 - Name: the street calls him Barone, because he does nothing all day and everybody has to walk around him. His first name was
   Lampo, "lightning". Only Elvio uses it, when he thinks nobody can hear.
-- Look: thin, dark grey, white muzzle, a piece missing from his left ear, a bell that no longer rings. Full description: `barone.md`.
+- Look: shaggy, wolf grey, white beard and eyebrows, thin under the hair, a piece missing from his left ear, a bell that no longer rings. Full description: `looks/barone.md`.
 
 ## 2. Inside him
 | | |
@@ -650,7 +661,7 @@ The choice that proves him: he shows his teeth to Elvio, but never bites him.
 |---|---|---|
 | 1 | Age | 13 |
 | 2 | Job | Once the best boar dog in the hills. Now he sleeps across the steps |
-| 3 | Look | Thin, dark grey, white muzzle, cut left ear, silent bell. `barone.md` |
+| 3 | Look | Shaggy grey coat, white beard and eyebrows, cut left ear, silent bell. `looks/barone.md` |
 | 4 | Want | Elvio, a warm stone, ham |
 | 5 | Fear | Being left behind now that he can't follow |
 | 6 | Secret | None, he's a dog. But he knows something that nobody understands |
@@ -678,12 +689,14 @@ The choice that proves him: he shows his teeth to Elvio, but never bites him.
 **Contains secrets.** In one line: they argue all day, because silence would mean that one of them is gone.
 
 ## 1. Identity
+- Home: step 95, left side, first floor, opposite the upper door of the lift. Map: `world.md`.
+
 | | Gemma, 76 | Osvaldo, 80 |
 |---|---|---|
 | Old job | Cook in the port canteen: 300 meals a day for 35 years | Operator of the yellow lift for 30 years, until it became automatic |
 | Personality | Bossy, warm, never sits down | Dramatic, stubborn, soft-hearted |
 | Habit | Writes the date on every jar, about sixty jars a year | Reads bad news aloud, turns off his hearing aid to win arguments |
-| Look | `gemma.md` | `osvaldo.md` |
+| Look | `looks/gemma.md` | `looks/osvaldo.md` |
 
 - Married for 54 years. One daughter, Marta, in Trieste. She calls every Sunday.
 - The lift key was Osvaldo's. He gave it to Dario when his knees got bad, so he was saved with his own key.
@@ -694,8 +707,8 @@ The choice that proves him: he shows his teeth to Elvio, but never bites him.
 | Want | Everybody fed | One more ordinary day with her |
 | Fear | An empty chair at her table | Being the one who stays |
 | False belief | "If they're eating, they're all right" | "I'll go first. That's the arrangement" |
-| Contradiction | Sees that everyone else is thin or tired, and hides her own pain | Reads out every disaster, but can't say the one in his own home |
-| Flaw | She decides for everybody | He hides problems until they grow |
+| Contradiction | Complains about her husband all day, and checks at night that he's breathing | Loves bad news in the newspaper, can't bear it about people he knows |
+| Flaw | She decides for everybody, and gives away too much | He waits until small problems are big ones |
 
 ## 3. Their funny secret
 The 1,800 euros he lent Elvio was the money for their new water heater. He never told her, so he complains loudly about the old one
@@ -718,50 +731,41 @@ Osvaldo: loud, like a newspaper.
 - Viola: she eats there after school. Osvaldo taught her how the lift works.
 - Elvio: Osvaldo sees him as a friend and told him to pay when he can. Elvio sees only the debt.
 
-## 6. Gemma is bitten (approved)
-| When | What happens |
-|---|---|
-| Day 1 | She is bitten on the left calf. She shows only Osvaldo |
-| Day 2 | They hide it. Some bitten people still seem fine, so his hope is honest |
-| Day 3, before the power fails | She turns, never more than 48 hours after the bite |
-| Day 3, night | Marta calls, just before the phones die. He says, "Your mother's asleep" |
-
-- Why her: everyone watches Osvaldo's weak heart. Nobody watches the strong one.
-- Clues to plant in later chapters: he stops reading bad news aloud; she stops drinking and tasting her food; she sits down; Barone sits
-  in front of their door.
-- Who bites her: decide in EVENTS.
-- No big farewell. Their last conversation is an argument about soup (suggested).
+## 6. Gemma stays alive (decided 2026-12-30)
+- She isn't bitten and doesn't turn. Nothing happens to her. This replaces the earlier plan.
+- After the fall, she becomes the kitchen of the group.
+- Day 3, night: Marta calls, just before the phones die. All three of them argue about salt until the line goes silent.
 
 ## 7. Story circles in arc 1
 | Step | Gemma | Osvaldo |
 |---|---|---|
 | Comfort | Her kitchen | His newspaper |
-| Desire | To feed the whole street | To keep her |
-| Enters the unknown | The bite | The secret |
-| Adapts | Cooks for everyone, sitting down | Goes silent |
-| Finds what they wanted | Everyone at one table | One more day |
-| Pays a price | She can't eat with them | He put the group in danger |
-| Returns | To her kitchen, to label the last jars | To a table with an empty chair |
-| Is changed | She lets others look after her | He invents good news for Viola |
+| Desire | To feed the whole street | One more ordinary day with her |
+| Enters the unknown | The shops are empty | The bad news is outside his own door |
+| Adapts | She counts jars and writes names on them | He explains the lift, its shaft and its machine room |
+| Finds what they wanted | Everyone at one table | Someone needs the old operator again |
+| Pays a price | For the first time, someone leaves her table hungry | He slows everybody down, and knows it |
+| Returns | To her kitchen, for the last jars | To his newspaper, a week old |
+| Is changed | She sits down, and lets others serve her | He says something kind while looking at her |
 
-- Gemma's proving choice: she tells Dario herself, and asks him to lock her door with their spare key.
-- Osvaldo's proving choice: he stays alive, although he always planned to go first.
+- Gemma's proving choice: she gives the last full plate to someone else, then says it aloud: "Now I'm hungry too."
+- Osvaldo's proving choice: he tells the group to go up without him. Gemma sits down next to him, so they all carry him.
 
 ## The 22 points (approved 2026-12-30, state at the end of chapter 1)
 | # | Point | Gemma | Osvaldo |
 |---|---|---|---|
 | 1 | Age | 76 | 80 |
 | 2 | Job | Cook in the port canteen for 35 years, 300 meals a day. Retired | Operator of the yellow lift for 30 years. Retired |
-| 3 | Look | White curls, mustard cardigan, pencil in the apron pocket. `gemma.md` | Rectangular glasses, brass buttons, hearing aid behind the left ear. `osvaldo.md` |
+| 3 | Look | White curls, mustard cardigan, pencil in the apron pocket. `looks/gemma.md` | Rectangular glasses, brass buttons, hearing aid behind the left ear. `looks/osvaldo.md` |
 | 4 | Want | Everybody fed | One more ordinary day with her |
 | 5 | Fear | An empty chair at her table | Being the one who stays |
-| 6 | Secret | She knows where the heater money went. From Day 1: the bite | He lent Elvio the heater money. From Day 1: Gemma's bite |
+| 6 | Secret | She knows where the heater money went. A small, funny secret | He lent Elvio the heater money. A small, funny secret |
 | 7 | False belief | "If they're eating, they're all right" | "I'll go first. That's the arrangement" |
-| 8 | Contradiction | Sees that everyone else is thin or tired, and hides her own pain | Reads out every disaster, but can't say the one in his own home |
+| 8 | Contradiction | Complains about her husband all day, and checks at night that he's breathing | Loves bad news in the newspaper, can't bear it about people he knows |
 | 9 | Wound | She was seven when her little brother Piero fell ill and stopped eating. One morning he asked for soup, and he lived. That's why, beside the lift, she shouted, "I've made soup" | After his mother died, his father laid two plates every evening for six years. Osvaldo decided that he would never be the one who stays |
 | 10 | Skills | Feeds many people with very little, keeps food safe for months. Limit: she can't stop giving | Knows the lift, its shaft and its machine room. Remembers who lives on each floor. Limit: his knees |
-| 11 | Weaknesses | Decides for everybody. Hides her own pain | Hides problems until they grow. Weak heart |
-| 12 | Never does | Never throws food away, never lets anyone leave hungry. Rationing will force her to | Never gives good news that isn't true. He breaks this on Day 3: "Your mother's asleep" |
+| 11 | Weaknesses | Decides for everybody. Gives away too much | Waits until small problems are big ones. Weak heart, bad knees |
+| 12 | Never does | Never throws food away, never lets anyone leave hungry. Rationing will force her to | Never gives good news that isn't true |
 | 13 | Way of speaking | Short orders. Love sounds like a complaint. Sample lines: section 4 | Loud, like a newspaper. Sample lines: section 4 |
 | 14 | Likes | The small "pop" of a jar that has closed properly. Empty plates | Polishing his brass buttons. Being right about bad weather |
 | 15 | Dislikes | "I'm not hungry": she serves you anyway. Food eaten standing up, except by her | Buttons that do a person's job. People who skip to the sports page |
@@ -771,16 +775,236 @@ Osvaldo: loud, like a newspaper.
 | 19 | Love | Osvaldo, for 54 years | Gemma |
 | 20 | Family | Osvaldo, and their daughter Marta in Trieste. Her brother Piero: not decided yet | Gemma, and their daughter Marta in Trieste |
 | 21 | Weapon | The heavy iron lid of a canteen pot, used as a shield. After a few minutes, it's too heavy | The iron crank from the old lift. He can lift it for about two minutes |
-| 22 | State now | Alive, not bitten. She's bitten on Day 1 | Alive, with a weak heart |
+| 22 | State now | Alive, not bitten. She stays alive | Alive, with a weak heart |
 
 ---
 
-# OTHER PEOPLE IN CHAPTER 1: short notes, approved 2026-12-29
+# LOREDANA: approved 2026-12-30
 
-Not full sheets. Each one still needs a CHARACTER job.
+**Contains secrets.** In one line: she tells everybody everything, except what her callers tell her.
 
-## Teo
-- About 40, owns the small bar. Generous, notices the people nobody asks about. For now, only someone we like.
+- Home: step 200, right side, first floor, green door, almost opposite Elvio. Agnese, the night nurse, lives above her. Her son Samuele sleeps here when his ship is in Genoa. Map: `world.md`.
 
-## Bruna
-- Large, loud, quick to panic, quick to laugh. Her rabbit burned behind a locked door.
+## 1. Voice
+- Panic: "I'm calm! THIS IS ME CALM!"
+- Gossip: "I'm not telling you anything. Sit down."
+- On a call: "Tell me where you are. Not what happened. Where you are."
+
+## 2. What she knows
+- Knows: strange calls all week, about patients who bite. She was ordered not to talk about it.
+- Doesn't know: one year ago she answered Gemma's call and told her, "Twenty-five minutes. Who has the key?" That sent Gemma to Dario. She
+  has no idea what it cost.
+
+## 3. Relationships
+- Dario: she tells him everything, he tells her nothing. She thinks it's a conversation.
+- Ilaria: two professional voices who judge each other's work. Opposites: Ilaria controls a crowd and hides the truth at home; Loredana
+  helps one person at a time and can't hide anything.
+- Gemma: saves her dinners.
+- Samuele: on Wednesday he writes that he can't come on Sunday. "Good! I hadn't cooked anything anyway." She lays the new tablecloth for one.
+- Dario, Saturday night: she asks him her three questions. He hides the leg, so she says that Elvio can wait. She doesn't know that she was wrong.
+- Viola: her best source of news.
+- Fabio: a new operator. On her day off he calls her at home when a child won't talk to him. In chapter 1, she helps Luca, whose mother fell from a ladder (p.19). "When it's coming, I'll tell you, and it'll be true." Afterwards she tells Dario that it was "nobody".
+
+## 4. Story circle in arc 1
+| Step | What happens |
+|---|---|
+| Comfort | Gossip, shifts, burned rabbits |
+| Desire | Samuele home on Sunday |
+| Enters the unknown | Day 1: the calls don't stop |
+| Adapts | She tells the whole street the truth, badly and too fast |
+| Finds what she wanted | Everyone listens to her |
+| Pays a price | Some neighbours run in panic, because of her |
+| Returns | Day 3, to a phone with a few hours left |
+| Is changed | She learns which truth to say, and how |
+
+The choice that proves her: on the night of Day 3, before the phones die, she stops trying to reach Samuele and calls number after number
+with one sentence: "Don't let anyone bitten inside."
+
+Idea for EVENTS, not decided: the ferry stranded on Day 7 could be Samuele's.
+
+## The 22 points (approved 2026-12-30, state at the end of chapter 1)
+| # | Point | Answer |
+|---|---|---|
+| 1 | Age | 48 |
+| 2 | Job | Emergency call operator for 20 years. She sleeps, cooks and panics between shifts |
+| 3 | Look | Large, bleached blonde bun with dark roots, big gold hoops, pink quilted dressing gown, slippers. `looks/loredana.md` |
+| 4 | Want | To have her son Samuele at her table on Sunday |
+| 5 | Fear | A line that goes silent while she's still talking |
+| 6 | Secret | None. She tells everybody about the man in the flood, usually while eating |
+| 7 | False belief | "The truth can't hurt anyone if you tell it in time" |
+| 8 | Contradiction | She repeats every piece of gossip on the street, but never one word from a caller. On Day 1, she breaks that rule |
+| 9 | Wound | Autumn 2019, a flood. A man was trapped in his car. She'd been told to say, "Five minutes, stay there." She knew it would be forty. He stayed |
+| 10 | Skills | Gets the facts in three questions. Guides people by voice. Limit: only when she can't see the danger |
+| 11 | Weaknesses | Says everything, to everyone, at once. Loud, and short of breath on the steps |
+| 12 | Never does | Never says "help is coming" unless it's true |
+| 13 | Way of speaking | Shouts at home, whispers never. On a call: slow, low, perfect. Sample lines: section 1 |
+| 14 | Likes | Weddings of people she doesn't know. Flour on her hands when she can't sleep |
+| 15 | Dislikes | "Calm down": she becomes louder. Phones that ring only once |
+| 16 | Favourite food | Rabbit with olives, cooked by Samuele. She practises it for him, and always burns it |
+| 17 | Habits | Answers her own phone with "Emergency, where are you?" |
+| 18 | Group | The street. She's its alarm, and also its panic |
+| 19 | Love | Divorced from Sandro, without drama. He still calls to ask how the washing machine works |
+| 20 | Family | Samuele, 23, a cook on the Barcelona ferry |
+| 21 | Weapon | None. Her voice can call zombies away from someone, but it brings them to her |
+| 22 | State now | Alive, not bitten. Called to work on Saturday, about 22:00 |
+
+---
+
+# TEO: approved 2026-12-30
+
+**Contains secrets.** In one line: he says the important things once, quietly, and nobody hears.
+
+Decided 2026-12-30: for now, he is a loyal friend and won't betray the group. He isn't petty with people who forget him.
+
+- Home: step 208, left side, on the top corner. He lives above his bar. Map: `world.md`.
+
+## 1. Voice
+- Funny: "You're not tired. You're Wednesday tired."
+- Kind: "Sit. You've been standing since yesterday."
+- Hiding something: "Me? I'm fine. What are you having?"
+
+## 2. In chapter 1
+- "Nobody ever asks her anything": he says it about the nurse, and also means himself.
+- Six customers don't pay. It looks like a joke. It's why the bar is closing.
+- A letter from the bank, folded, stops the coffee machine from shaking. One line can be read: *before 30 November*.
+- An old man wants to pay for eleven coffees with everything in his pocket. Teo looks at the letter, and pushes the coins back: "Tomorrow." (p.40)
+
+## 3. Relationships
+- Dario: the only one who pays every time. He repairs the coffee machine and never asks a question. Teo likes him and is a little hurt by him.
+- Viola: on Thursday she asks, "And you? What do you drink?" Nobody had ever asked. "Water. I hate coffee." She keeps it secret.
+- Agnese, the night nurse: he brings her scooter to be repaired and cleans the mirrors. She doesn't know who did it.
+- Barone: Teo has always known where the ham goes.
+- Elvio: he "tests" the coffee, every day, for free.
+
+## 4. Story circle in arc 1
+| Step | What happens |
+|---|---|
+| Comfort | His bar, his guesses, everybody's coffee |
+| Desire | To be noticed |
+| Enters the unknown | Day 1: the street runs, and he opens his door |
+| Adapts | His bar feeds and hides people behind its steel shutter |
+| Finds what he wanted | Everyone needs him |
+| Pays a price | Nobody asks about Agnese, who is at the hospital |
+| Returns | To an empty bar |
+| Is changed | For the first time, he says aloud what he needs |
+
+The choice that proves him: on Day 1, every shutter on the street goes down. His goes up.
+
+## The 22 points (approved 2026-12-30, state at the end of chapter 1)
+| # | Point | Answer |
+|---|---|---|
+| 1 | Age | 41 |
+| 2 | Job | Owns the small bar on the corner. He has opened it at five every morning for 14 years |
+| 3 | Look | 1.76 m, medium build, shaved head, short black beard with a grey patch, striped dish towel on his shoulder, dark green apron. `looks/teo.md` |
+| 4 | Want | For someone to ask him one real question |
+| 5 | Fear | To disappear without anyone noticing |
+| 6 | Secret | None that he hides. The bar closes at the end of the month. He said it once, to Osvaldo, whose hearing aid was off |
+| 7 | False belief | "They come for what I give, not for me" |
+| 8 | Contradiction | He never asks anyone to pay, but he knows exactly what each person owes |
+| 9 | Wound | At 19, he broke his leg in the storeroom of the bar where he worked. He lay there for nineteen hours. Customers knocked, found it closed, and went to another bar |
+| 10 | Skills | Knows what people need before they speak. Remembers everything. Limit: he never says what he needs himself |
+| 11 | Weaknesses | Says important things once, quietly, then is hurt when nobody hears. An old leg injury in the cold |
+| 12 | Never does | Never asks for what he's owed. One day, he will |
+| 13 | Way of speaking | Light, quick, always about the other person. Sample lines: section 1 |
+| 14 | Likes | Guessing someone's mood from how they open the door. The street at five in the morning |
+| 15 | Dislikes | "We must have dinner sometime." People who talk to their phone while he serves them |
+| 16 | Favourite food | The first focaccia of the day, shared with Agnese on her way home |
+| 17 | Habits | Makes your coffee before you order. He hates coffee. Only Viola knows, since Thursday |
+| 18 | Group | The street. His bar is where everyone meets, and he's the one nobody thanks |
+| 19 | Love | Agnese, the night nurse. He has never told her |
+| 20 | Family | His mother, in Cuneo. She often calls him by his brother's name |
+| 21 | Weapon | The heavy metal handle of the coffee machine. Strong, but he must be very close |
+| 22 | State now | Alive, not bitten |
+
+---
+
+# AGNESE ONETO (the night nurse): approved 2026-12-31
+
+**Contains secrets.** Secondary character. In one line: she stays awake so that everybody else can sleep, and she lets them sleep too long.
+
+- Home: step 200, right side, second floor, above Loredana. Map: `world.md`.
+- Look: `looks/agnese.md`.
+
+## 1. The 22 points (state at the end of chapter 1)
+
+| # | Point | Answer |
+|---|---|---|
+| 1 | Age | 38 |
+| 2 | Job | Night nurse in a Genoa hospital for 15 years, always nights. She can hear in the dark when someone's breathing changes |
+| 3 | Look | 1.76 m, as tall as Teo. Thin, long arms, straight black hair to the chin. Three details: **sunglasses in the daytime, even in the rain; a watch pinned upside down on her chest; a red scooter helmet** |
+| 4 | Want | To work by day. The request has been filled in for two years. It's folded in her coat pocket, and she has never given it to anyone |
+| 5 | Fear | That a phone call from her will kill somebody |
+| 6 | Secret | On the night her father died, she was the one who told him to hurry. Her mother believes that he was just tired. Nobody else knows |
+| 7 | False belief | "Bad news can wait until morning" |
+| 8 | Contradiction | She tells her patients the truth, straight to their faces. But she never wakes a family with it |
+| 9 | Wound | At 17, one winter night, her grandmother couldn't breathe. Agnese called her father at work: "Come now. Run." He drove too fast in the rain and died at 3:40. At breakfast, her grandmother was better and asked for coffee |
+| 10 | Skills | Stays calm at three in the morning. Knows from a person's breathing how bad it is. Moves without a sound. Limit: she can't rest when other people are awake |
+| 11 | Weaknesses | She decides alone what people are ready to hear. After a night of work, she's slow and clumsy in daylight |
+| 12 | Never does | Never calls anyone before sunrise with bad news. On the night of Day 3, she will |
+| 13 | Way of speaking | Low and soft, because somebody is always asleep. Short questions with a number in them. Never says "don't worry". Sample lines: section 2 |
+| 14 | Likes | The street at five in the morning, when only two lights are on: hers and Teo's. Clean sheets. A patient who snores: "He's fine" |
+| 15 | Dislikes | Doorbells. People who say "you're lucky, you're free all day" |
+| 16 | Favourite food | *Farinata*, a thin chickpea pancake. Her father brought it home on Fridays, wrapped in newspaper |
+| 17 | Habits | Says "good morning" at eight in the evening. On her door, a sign: *Asleep from 8 to 16. Ring only for fire.* |
+| 18 | Group | The street. She guards its nights, but she knows its people mostly by their windows |
+| 19 | Love | Teo. She thinks he keeps the first focaccia for any customer who comes at five. A day job would mean no more mornings with him. That's one reason why the request stays in her pocket |
+| 20 | Family | Her mother, in Savona. They call every Sunday and never talk about that night. Her grandmother died years later, asleep |
+| 21 | Weapon | A drip stand from the hospital: a long metal pole on wheels. It keeps one zombie away, but its wheels make noise |
+| 22 | State now | Alive, not bitten. Called to the hospital on Saturday at about 22:00 |
+
+**The chain:** she called, and her father died > "bad news can wait until morning" > she's afraid of her own calls > she hides why she
+never makes them > she stays on the night shift, alone, and never gives in the form.
+
+## 2. Voice
+- Funny: "Good morning. Yes, I know it's dark. That's when it's morning."
+- Kind: "Breathe out. Slower. I've got all night, and you've got nowhere to go."
+- Hiding something: "Let them sleep. I'll call when it's light."
+
+## 3. In chapter 1
+- On Thursday evening she walks past Teo's bar in sunglasses, with her helmet. He watches her go (p.40).
+- She sleeps all day, so nobody ever asks her anything (p.40). When Viola asks, on Saturday at seven, she says good morning and cries (p.48).
+- Somebody cleaned her mirrors (p.48). She suspects Osvaldo, because he polishes everything.
+- Saturday is her free night. At nine she's wide awake, doing a crossword (p.49, 50). Then she's called in, and runs up to her scooter with one arm in her coat (p.58).
+
+## 4. Relationships
+- **Teo:** he's sure that she doesn't see him. She walks slowly from his corner to her door, all eight steps.
+- **Dr Ferri:** they don't work together. For years they've talked by phone at night about his patients in her hospital. When one dies, she tells him in the morning. He knows what it means when she calls after sunrise.
+- **Loredana:** lives below her and shouts while she sleeps. Agnese knocks on the floor with a shoe. On the phone at work, they're perfect together: three questions, three answers.
+- **Viola:** she was the first person in years to ring for something that wasn't a fire. Agnese signed name number thirty.
+- **Dario:** he repairs her scooter. They greet each other like two people who both know the street at night.
+
+## 5. What she knows
+- **Knows:** the hospital is full. On Saturday night, she sees patients with bites who stop drinking.
+- **Doesn't know:** that Elvio is bitten, five steps below her own door. On Saturday she ran up to the corner, not down, so she never saw Dario on the step.
+- **Learns in three nights:** people bitten on the neck turn first, then the arms, then the legs. She's the one who sees the rule.
+
+## 6. Story circle in arc 1 (suggestions, not approved events)
+
+| Step | What happens |
+|---|---|
+| Comfort | Her nights, his focaccia, the form in her pocket |
+| Desire | A life by day |
+| Enters the unknown | Saturday night: the first patients with bites |
+| Adapts | She writes down where each bite is, and what time each person turns |
+| Finds what she wanted | She understands the rule, and could warn everybody |
+| Pays a price | On Sunday, she waits for the sun before she calls. It rises at about 7:25. Elvio's door was opened at 7:00 |
+| Returns | Not to the street: to the phone |
+| Is changed | On the night of Day 3 she calls Loredana in the dark: "Wake them. Wake all of them." |
+
+**The choice that proves her:** she has one call left before the phones die. It's three in the morning. She could call Teo. She calls Loredana, with the rule.
+
+## 7. How she's different
+| Compared with | Difference |
+|---|---|
+| Dario | He's silent about his own mistake. She's silent to protect other people's sleep |
+| Loredana | Loredana tells everything at once. Agnese waits for the right hour |
+| Dr Ferri | He told someone to wait. She told someone to hurry |
+| Teo | He wants to be asked. She has stopped expecting it |
+
+**In a burning house:** she doesn't shout. She goes from bed to bed and carries people out one by one, and forgets to wake the ones who could walk.
+**One reason to love her:** she stays with people at the hour when nobody else does. **One reason to be angry:** she knew, and she let the street sleep.
+**If she's removed:** nobody shows us the hospital, and nobody discovers the rule about bites.
+
+## 8. Not decided yet
+- Whether she comes back to the street, and whether Teo ever tells her.
+- The name of the hospital.

@@ -1,4 +1,5 @@
 // Which way every thread goes. Pure. Each thread has its own place on the edge of a card, so threads never pile up on one pin.
+import { say } from "../i18n/say.ts";
 import type { Graph, Thread } from "./graph.ts";
 import type { Box, Point } from "./layout.ts";
 import { LOOK } from "./threads.ts";
@@ -87,9 +88,16 @@ export function routes(graph: Graph, threads: Thread[], boxOf: (id: string) => B
     let best = bent(0);
     if (careful) {
       const others = blocks.filter((k) => k.id !== t.from && k.id !== t.to);
-      const hits = (r: Route) => { let n = 0; for (let i = 1; i < 24; i++) { const p = along(r, i / 24); if (others.some((k) => inBox(p, k.box, 12))) n++; } return n; };
-      let least = hits(best);
-      for (const off of [70, -70, 140, -140, 220, -220, 320, -320, 440, -440]) { if (least === 0) break; const r = bent(off), h = hits(r); if (h < least) { least = h; best = r; } }
+      // A thread never leaves the frame around its four points, so only the cards in that frame can be in its way. `enough`: it is no better, so stop counting.
+      const hits = (r: Route, enough: number) => {
+        const x1 = Math.min(r.a.x, r.b.x, r.c.x, r.d.x) - 13, x2 = Math.max(r.a.x, r.b.x, r.c.x, r.d.x) + 13, y1 = Math.min(r.a.y, r.b.y, r.c.y, r.d.y) - 13, y2 = Math.max(r.a.y, r.b.y, r.c.y, r.d.y) + 13;
+        const near = others.filter(({ box: k }) => k.x < x2 && k.x + k.w > x1 && k.y < y2 && k.y + k.h > y1);
+        let n = 0;
+        if (near.length > 0) for (let i = 1; i < 24 && n < enough; i++) { const p = along(r, i / 24); if (near.some((k) => inBox(p, k.box, 12))) n++; }
+        return n;
+      };
+      let least = hits(best, Infinity);
+      for (const off of [70, -70, 140, -140, 220, -220, 320, -320, 440, -440]) { if (least === 0) break; const r = bent(off), h = hits(r, least); if (h < least) { least = h; best = r; } }
     }
     result.set(t.id, best);
   }
@@ -98,27 +106,42 @@ export function routes(graph: Graph, threads: Thread[], boxOf: (id: string) => B
 
 export type Spot = { t: number; /** How far the word stands beside its thread. It always touches it. */ dx: number; dy: number; /** It covers no card and no other word. */ free: boolean };
 /** Room a word needs on the wall, with its symbol. */
-export const plate = (t: Thread, size: number) => ({ w: t.label.length * size * 0.52 + size * (LOOK[t.kind].symbol ? 2.3 : 1.1), h: size * 1.6 });
+export const plate = (t: Thread, size: number) => ({ w: say(t.label).length * size * 0.52 + size * (LOOK[t.kind].symbol ? 2.3 : 1.1), h: size * 1.6 });
 const BESIDE = [[0, 0], [0.96, 0], [-0.96, 0], [0, 0.96], [0, -0.96], [0, 1.6], [0, -1.6]] as const;
+const CELL = 80;
 const TRY = [0.5, 0.44, 0.56, 0.38, 0.62, 0.32, 0.68, 0.26, 0.74, 0.2, 0.8, 0.15, 0.85];
 
 /** Every word gets a place on its own thread where it covers nothing. The shortest threads choose first, because they have the least room. */
 export function places(threads: Thread[], ways: Map<string, Route>, blocks: Box[], size: number): Map<string, Spot> {
   const taken: Box[] = [], result = new Map<string, Spot>();
   const order = threads.map((t) => { const r = ways.get(t.id)!; return { t, r, long: Math.hypot(r.b.x - r.a.x, r.b.y - r.a.y) }; }).sort((p, q) => p.long - q.long || (p.t.id < q.t.id ? -1 : 1));
-  const lines = order.map(({ t, r }) => ({ id: t.id, points: Array.from({ length: 19 }, (_, i) => along(r, (i + 0.5) / 19)) }));
+  const lines = order.map(({ r }) => Array.from({ length: 19 }, (_, i) => along(r, (i + 0.5) / 19)));
   const over = (p: Box, q: Box) => Math.max(0, Math.min(p.x + p.w, q.x + q.w) - Math.max(p.x, q.x)) * Math.max(0, Math.min(p.y + p.h, q.y + q.h) - Math.max(p.y, q.y));
-  for (const { t, r } of order) {
-    const { w, h } = plate(t, size), own = lines.find((l) => l.id === t.id)!.points;
+  const covered = (box: Box, list: Box[]) => { let n = 0; for (const k of list) n += over(box, k); return n; };
+  // The points of all threads, sorted into squares, so that a word looks only at the points around it.
+  const squares = new Map<number, { p: Point; of: number }[]>(), square = (x: number, y: number) => x * 100_003 + y;
+  lines.forEach((points, of) => { for (const p of points) { const k = square(Math.floor(p.x / CELL), Math.floor(p.y / CELL)), l = squares.get(k); if (l) l.push({ p, of }); else squares.set(k, [{ p, of }]); } });
+  const crossing = (box: Box, own: number) => {
+    let n = 0;
+    for (let x = Math.floor(box.x / CELL); x <= Math.floor((box.x + box.w) / CELL); x++) for (let y = Math.floor(box.y / CELL); y <= Math.floor((box.y + box.h) / CELL); y++)
+      for (const { p, of } of squares.get(square(x, y)) ?? []) if (of !== own && inBox(p, box, 0)) n++;
+    return n;
+  };
+  for (const [me, { t, r }] of order.entries()) {
+    const { w, h } = plate(t, size), own = lines[me]!;
     let best: { cost: number; t: number; dx: number; dy: number; box: Box; covers: number } | null = null;
     search: for (const [sx, sy] of BESIDE) for (const at of TRY) {
       const p = along(r, at), dx = sx * w * 0.5, dy = sy * h * 0.5, box = { x: p.x + dx - w / 2 - 5, y: p.y + dy - h / 2 - 5, w: w + 10, h: h + 10 };
-      const covers = taken.reduce((n, k) => n + over(box, k), 0) * 2 + blocks.reduce((n, k) => n + over(box, k), 0);
-      const crossed = lines.reduce((n, l) => n + (l.id === t.id ? 0 : l.points.filter((q) => inBox(q, box, 0)).length), 0);
+      const far = Math.abs(at - 0.5) * 6, beside = sx || sy ? 4 : 0;
+      if (best && far + beside > best.cost) continue; // whatever it covers, it is no better
+      const covers = covered(box, taken) * 2 + covered(box, blocks);
+      if (best && (covers / (w * h)) * 100 > best.cost) continue;
+      const crossed = crossing(box, me);
       // A word that hides most of its own arrow, or the arrowhead, hides the direction too. Then it stands beside the arrow.
       const plain = { x: box.x + 5, y: box.y + 5, w, h }, hides = own.filter((q) => inBox(q, plain, 0)).length > 9 || inBox(r.b, plain, sy === 0 ? size * 0.5 : 0);
-      const heads = order.filter((o) => o.t !== t && inBox(o.r.b, plain, size * 0.3)).length;
-      const cost = (hides ? 60 : 0) + heads * 15 + (covers / (w * h)) * 100 + crossed * 1.5 + Math.abs(at - 0.5) * 6 + (sx || sy ? 4 : 0);
+      let heads = 0;
+      for (const o of order) if (o.t !== t && inBox(o.r.b, plain, size * 0.3)) heads++;
+      const cost = (hides ? 60 : 0) + heads * 15 + (covers / (w * h)) * 100 + crossed * 1.5 + far + beside;
       if (!best || cost < best.cost) best = { cost, t: at, dx, dy, box, covers };
       if (cost < 0.5) break search;
     }

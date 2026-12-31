@@ -65,7 +65,7 @@ function Page({ event: e, codex, author, chapter }: { event: StoryEvent; codex: 
           <dl>
             {fact("dateText", "When")}
             {(author || place) && <Row label="Where">{place ? <p><Link className="tie-link" to={`/map${who ? `${who}&` : "?"}place=${place.id}`}>{nameOf(place)}</Link></p> : <Soft>Not decided yet</Soft>}</Row>}
-            {(author || e.chapters.length > 0) && <Row label="Chapter">{e.chapters.length ? <p>{e.chapters.map((n, i) => <span key={n}>{i > 0 && ", "}<Link className="tie-link" to={`/chapters${who}#chapter-${n}`}>{n}</Link></span>)}</p> : <Soft>Not in a chapter yet</Soft>}</Row>}
+            {(author || e.chapters.length > 0) && <Row label="Chapter">{e.chapters.length ? <p>{e.chapters.map((n, i) => <span key={n}>{i > 0 && ", "}<Link className="tie-link" to={`/arcs${who}#chapter-${n}`}>{n}</Link></span>)}</p> : <Soft>Not in a chapter yet</Soft>}</Row>}
             {(author || arcs.length > 0) && <Row label="Arc">{arcs.length ? <p>{arcs.map(nameOf).join(", ")}</p> : <Soft>Not decided yet</Soft>}</Row>}
             {author && <Row label="Structure step">{steps.length ? <p>{steps.join(", ")}</p> : <Soft>Not decided yet</Soft>}</Row>}
           </dl>

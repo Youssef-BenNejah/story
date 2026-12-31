@@ -10,7 +10,7 @@ export function ProblemNote({ problem, viewer, hasOldData, onRetry }: { problem:
         <>
           <p className="mt-1">{problem.message}</p>
           {problem.message.startsWith("codex.json") && <p className="mt-1">Repair the file, or copy the newest one from codex/backups over it. This page then opens it by itself.</p>}
-          {problem.issues.length > 0 && <ul className="mt-2 list-disc pl-5">{problem.issues.slice(0, 10).map((i) => <li key={i.path + i.message}><strong>{i.path}</strong>: {i.message}</li>)}</ul>}
+          {problem.issues.length > 0 && <ul className="mt-2 list-disc ps-5">{problem.issues.slice(0, 10).map((i) => <li key={i.path + i.message}><strong>{i.path}</strong>: {i.message}</li>)}</ul>}
         </>
       ) : <p className="mt-1">Switch to Author to see the reason.</p>}
       {hasOldData && <p className="mt-2">You are looking at the last version that worked. Your file was not changed.</p>}

@@ -51,7 +51,8 @@ SYNC               only when I type SYNC: follow "The SYNC job" in D:/Projects/s
 
 wiki/project.md (my decisions), wiki/truth.md (SECRET), wiki/world.md, wiki/characters.md,
 wiki/events.md, wiki/twists.md, wiki/timeline.md (real order, who knows what when), wiki/style.md,
-wiki/hints.json, wiki/character-rules.md (the 22 points of every character), chapters/, tests/.
+wiki/hints.json, wiki/character-rules.md (the 22 points of every character),
+wiki/looks/ (one look file for each character), chapters/, tests/.
 
 Read the files a job needs before starting. Save new work only after I approve it.
 Never put story secrets in CLAUDE.md. Never rely on chat memory for story facts.

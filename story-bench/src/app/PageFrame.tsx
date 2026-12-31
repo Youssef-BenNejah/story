@@ -1,3 +1,4 @@
+import { say } from "../i18n/say.ts";
 import { useEffect, useMemo, type ReactNode } from "react";
 import { useLocation } from "react-router";
 import { useCodex, type Problem } from "../data/useCodex.ts";
@@ -17,7 +18,7 @@ export function useSeen(whole = false) {
 }
 
 export function PageFrame({ viewer, setViewer, problem, retry, loaded, title, children }: { viewer: Viewer; setViewer: (v: Viewer) => void; problem: Problem | null; retry: () => void; loaded: boolean; title: string; children: ReactNode }) {
-  useEffect(() => { document.title = `${title}, Workbench`; return () => { document.title = "Workbench"; }; }, [title]);
+  useEffect(() => { document.title = say(`${title}, Workbench`); return () => { document.title = say("Workbench"); }; }, [title]);
   // A search result can point at one line of a long page.
   const { hash } = useLocation();
   useEffect(() => {

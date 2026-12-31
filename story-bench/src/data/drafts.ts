@@ -1,4 +1,5 @@
-// The working papers of a chapter: chapters/NN-draft.md, chapters/NN-blueprint.md and tests/NN-*.md.
+import { bookOf, type Book } from "./book.ts";
+// The working papers of a chapter: chapters/NN-draft.md, chapters/NN-blueprint.md, tests/NN-*.md and final/chapter-NN-(manga|book).md.
 // This only reads what the files say. A part that has another shape than expected is shown as plain text, never dropped.
 export type Block = { kind: "table"; head: string[]; rows: string[][] } | { kind: "list"; ordered: boolean; items: string[] } | { kind: "text"; text: string } | { kind: "quote"; lines: string[] };
 export type Section = { title: string; blocks: Block[] };
@@ -10,7 +11,7 @@ export type Draft = { title: string; status: string | null; parts: DraftPart[] }
 export type Phase = "introduce" | "develop" | "turn" | "resolve";
 export type PlanPart = { number: number; phase: Phase | null; /** Written in the file, not carried on from the part before. */ says: string | null; /** The name of the part, when the file gives one. */ title: string | null; from: number; to: number; where: string; wants: string; happens: string; result: string };
 export type PlanClue = { id: string; sees: string; seems: string; means: string; pages: number[]; page: string; paid: string };
-export type Papers = { number: number; draft: Draft | null; blueprint: Paper | null; tests: Paper[] };
+export type Papers = { number: number; draft: Draft | null; blueprint: Paper | null; tests: Paper[]; /** The two final versions. */ manga: Draft | null; book: Book | null; /** What part of the story each part of the script shows, in English: it finds the picture of the place. */ scenes: Map<number, string>; /** The English changed after the translation. */ old: Set<string> };
 
 const cells = (line: string) => line.trim().replace(/^\||\|$/g, "").split(/(?<!\\)\|/).map((c) => c.trim());
 
@@ -104,7 +105,7 @@ export function cluesOf(paper: Paper | null): PlanClue[] {
 }
 /** "Nico: save his boat. Dario: finish the hose": one wish for each person. Null when the text is written another way. */
 export function wantsOf(text: string): { who: string; want: string }[] | null {
-  const parts = text.split(/(?:^|(?<=[.!?]) )(?=(?:The \p{L}+|[A-ZÀ-Þ][\p{L}'’]+): )/u).filter(Boolean).map((p) => /^([^:]+): (.+)$/s.exec(p));
+  const parts = text.split(/(?:^|(?<=[.!?]) )(?=(?:The \p{L}+|[\p{Lu}\p{Lo}][\p{L}'’]+): )/u).filter(Boolean).map((p) => /^([^:]+): (.+)$/s.exec(p));
   return parts.length > 0 && parts.every((p) => p) ? parts.map((p) => ({ who: p![1]!, want: p![2]!.trim() })) : null;
 }
 
@@ -118,16 +119,21 @@ export function openingOf(part: DraftPart | undefined): { when: string | null; s
 const version = (path: string) => Number(/-v(\d+)\.md$/i.exec(path)?.[1] ?? 1);
 
 /** All papers, by chapter. The newest reader test comes first. A file name starts with the number of its chapter. */
-export function papersOf(files: { path: string; text: string }[]): Papers[] {
+export function papersOf(files: { path: string; text: string; /** The original, when `text` is a translation. */ english?: string; old?: boolean }[]): Papers[] {
   const all = new Map<number, Papers>();
   for (const f of [...files].sort((a, b) => version(b.path) - version(a.path) || a.path.localeCompare(b.path))) {
-    const m = /^(chapters|tests)\/(\d+)-(.+)\.md$/i.exec(f.path);
+    const m = /^(chapters|tests|final)\/(?:chapter-)?(\d+)-(.+)\.md$/i.exec(f.path);
     if (!m) continue;
-    const n = Number(m[2]), here = all.get(n) ?? { number: n, draft: null, blueprint: null, tests: [] };
+    const n = Number(m[2]), here: Papers = all.get(n) ?? { number: n, draft: null, blueprint: null, tests: [], manga: null, book: null, scenes: new Map(), old: new Set<string>() };
     if (m[1] === "tests") here.tests.push(paperOf(f.text));
+    else if (m[1] === "final") { if (m[3]!.toLowerCase() === "book") here.book = bookOf(f.text); else here.manga = draftOf(f.text); }
     else if (m[3]!.toLowerCase() === "draft") here.draft = draftOf(f.text);
     else if (m[3]!.toLowerCase() === "blueprint") here.blueprint = paperOf(f.text);
     else continue;
+    const kind = m[1] === "tests" ? "test" : m[3]!.toLowerCase();
+    if (f.old) here.old.add(kind);
+    if (kind === "manga" || (kind === "draft" && here.scenes.size === 0)) for (const p of draftOf(f.english ?? f.text).parts) here.scenes.set(p.number, `${openingOf(p).sees} ${p.title}`);
+    if (kind === "book") here.scenes.set(0, bookOf(f.english ?? f.text).items.flatMap((i) => i.kind === "text" ? [i.words.map((w) => w.t).join("")] : []).slice(0, 2).join(" "));
     all.set(n, here);
   }
   return [...all.values()].sort((a, b) => a.number - b.number);

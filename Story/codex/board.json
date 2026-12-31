@@ -50,23 +50,19 @@
     ],
     "event_refusal": [
       1965,
-      181
+      -60
     ],
     "event_signature_lost": [
       1025,
       1591
     ],
-    "event_friend_enemy": [
-      1495,
-      731
-    ],
     "event_ferry": [
-      3375,
-      181
+      3400,
+      -60
     ],
     "event_escape_boat": [
-      2435,
-      181
+      2290,
+      -60
     ],
     "event_young_boar": [
       85,
@@ -85,24 +81,24 @@
       731
     ],
     "char_hero": [
-      2399,
-      761
+      2265,
+      839
     ],
     "char_girl": [
-      3339,
-      761
+      3343,
+      848
     ],
     "char_friend": [
-      2399,
-      331
+      2403,
+      418
     ],
     "char_spouse_infected": [
-      3339,
-      331
+      3343,
+      418
     ],
     "char_spouse_hiding": [
-      2869,
-      331
+      2873,
+      418
     ],
     "char_love": [
       1535,
@@ -167,6 +163,18 @@
     "event_storms": [
       3600,
       2310
+    ],
+    "char_bruna": [
+      2873,
+      848
+    ],
+    "event_elvio_turns": [
+      555,
+      500
+    ],
+    "char_agnese": [
+      1933,
+      418
     ]
   },
   "folded": []

@@ -7,15 +7,15 @@
   .desk-part > header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem; margin-bottom: 0.75rem; min-height: 2.75rem; }
   .desk-part .sign { font-size: 2.1rem; }
   .desk-part > header > .quiet { margin-inline: -0.75rem; }
-  .path-note > .quiet { margin-left: -0.75rem; }
+  .path-note > .quiet { margin-inline-start: -0.75rem; }
   .next { padding: 0.5rem 1.5rem; }
   .next li { display: grid; gap: 0.5rem 1.5rem; padding: 1.1rem 0; border-bottom: 1px solid var(--color-steel); }
   .next li:last-child { border: 0; }
   .next .name { font-size: 1.65rem; line-height: 1.15; text-wrap: balance; }
   @media (width >= 48rem) { .next li { grid-template-columns: minmax(0, 1fr) auto; align-items: center; } }
   .news li, .last li { position: relative; padding: 0.5rem 0; border-bottom: 1px solid color-mix(in srgb, var(--color-steel) 40%, transparent); }
-  .news li { padding-left: 2rem; }
-  .news .pin { --pin: var(--color-signal); left: 0.25rem; top: 0.95rem; }
+  .news li { padding-inline-start: 2rem; }
+  .news .pin { --pin: var(--color-signal); inset-inline-start: 0.25rem; top: 0.95rem; }
   .desk :is(.news, .last) .tie-link { font: 700 1.35rem/1.25 var(--font-title); padding: 0.3rem 0; }
   .edits > li { padding: 0.9rem 1.25rem; border-bottom: 1px solid var(--color-steel); overflow-wrap: anywhere; }
   .edits > li:last-child { border: 0; }
@@ -35,7 +35,7 @@
   .finder [cmdk-item][data-selected="true"] { background: var(--color-hull-deep); color: var(--color-sail); }
   .finder [cmdk-item] strong { font-weight: 600; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
   .hit-kind { font-size: var(--text-label); } .hit-line { grid-column: 1 / -1; font-size: 0.95rem; opacity: 0.85; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .way { padding: 0.5rem 1.25rem; list-style: none; } .way ol { display: grid; gap: 0.5rem; padding-left: 1.25rem; list-style: decimal; }
+  .way { padding: 0.5rem 1.25rem; list-style: none; } .way ol { display: grid; gap: 0.5rem; padding-inline-start: 1.25rem; list-style: decimal; }
   .finder > .quiet { flex: none; align-self: flex-end; }
 
   .pointed { outline: 3px solid var(--color-signal); outline-offset: 4px; }
@@ -43,10 +43,10 @@
   .share-bar > p, .share-bar > .tick { min-height: 2.75rem; display: flex; align-items: center; }
   .share-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1rem; margin-bottom: 0.5rem; }
   .share-list { max-width: 64rem; padding: 0.25rem 1.25rem; } .share-list li { padding: 0.5rem 0; border-bottom: 1px solid var(--color-steel); overflow-wrap: anywhere; } .share-list li:last-child { border: 0; }
-  .share-lines { padding-left: 2.1rem; } .share-warning { border-left: 0.5rem solid var(--color-signal); padding: 0.25rem 0.75rem; margin: 0.25rem 0; }
+  .share-lines { padding-inline-start: 2.1rem; } .share-warning { border-inline-start: 0.5rem solid var(--color-signal); padding: 0.25rem 0.75rem; margin: 0.25rem 0; }
 
   .save-picture { position: relative; } .save-picture > summary { list-style: none; }
-  .save-picture > div { position: absolute; z-index: 20; right: 0; bottom: calc(100% + 0.5rem); display: flex; flex-wrap: wrap; align-items: center; width: 17rem; padding: 0.5rem; background: var(--color-hull-deep); border: 1px solid var(--color-steel); }
+  .save-picture > div { position: absolute; z-index: 20; inset-inline-end: 0; bottom: calc(100% + 0.5rem); display: flex; flex-wrap: wrap; align-items: center; width: 17rem; padding: 0.5rem; background: var(--color-hull-deep); border: 1px solid var(--color-steel); }
   .save-picture p { width: 100%; padding: 0.35rem 0.9rem; color: var(--color-steel); }
   .path-note { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.75rem; padding: 0.25rem 1rem; background: var(--color-sail); color: var(--color-ink); }
   .print-only { display: none; }

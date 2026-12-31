@@ -24,13 +24,13 @@ export function factsOf(entity: object): Said[] {
 }
 
 const PAGE: Partial<Record<Kind, string>> = { characters: "people", events: "events", groups: "groups", weapons: "weapons", creatures: "creatures", twists: "twists", loveStories: "love" };
-const LIST: Partial<Record<Kind, string>> = { arcs: "chapters", rules: "rules", tips: "notebook", decisions: "decisions", contradictions: "decisions", storyLines: "distant" };
+const LIST: Partial<Record<Kind, string>> = { arcs: "arcs", rules: "rules", tips: "notebook", decisions: "decisions", contradictions: "decisions", storyLines: "distant" };
 /** `who` keeps the reader or the chapter in the address. */
 export function linkOf(codex: Codex, kind: Kind, id: string, who: string): string {
   const e = (codex[kind] as { id: string }[]).find((x) => x.id === id) as Record<string, unknown> | undefined;
   const more = (k: string, v: string) => `${who ? `${who}&` : "?"}${k}=${v}`;
   if (PAGE[kind]) return `/${PAGE[kind]}/${id}${who}`;
-  if (kind === "chapters") return `/chapters${who}#chapter-${e?.number}`;
+  if (kind === "chapters") return `/arcs${who}#chapter-${e?.number}`;
   if (kind === "places") return `/map${more("place", id)}`;
   if (kind === "movements") return `/map${more("place", String(e?.placeId))}`;
   if (kind === "questions") return `/${e?.kind === "author" ? "undecided" : "questions"}${who}#${id}`;

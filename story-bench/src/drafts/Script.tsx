@@ -31,7 +31,7 @@ export function Script({ papers, codex, clues: showClues }: { papers: Papers; co
     <>
       <Strip papers={papers} plan={plan} to={(n) => `${location.search}#p-${n}`} marks={marks} here={here} label="Pages of the draft" />
       {draft.parts.map((part) => {
-        const scene = plan.find((p) => p.number === part.number), opening = openingOf(part), when = scene?.where || opening.when, picture = pictureFor(`${scene?.where || opening.sees} ${part.title}`, codex.places.filter((p) => !p.sample));
+        const scene = plan.find((p) => p.number === part.number), opening = openingOf(part), when = scene?.where || opening.when, picture = pictureFor(scene?.where ? `${scene.where} ${part.title}` : papers.scenes.get(part.number) ?? "", codex.places.filter((p) => !p.sample));
         return (
           <section key={part.number} aria-labelledby={`part-${part.number}`} className="dr-part" data-phase={scene?.phase ?? undefined}>
             <header className="dr-part-head" data-picture={picture !== null}>

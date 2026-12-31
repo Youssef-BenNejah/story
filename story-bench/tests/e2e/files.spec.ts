@@ -185,7 +185,7 @@ test("I decide facts on an event page and on a chapter, and take them back", asy
     await page.getByRole("textbox", { name: "What the reader wrongly believes" }).fill("Test belief");
     await page.keyboard.press("Control+Enter");
     await expect.poll(() => file().events.find((e: any) => e.id === "event_dog").readerBelieves?.text).toBe("Test belief");
-    await page.goto("/chapters?show=rhythm");
+    await page.goto("/arcs?show=rhythm");
     await page.getByRole("button", { name: "Decide this: Chapter 1, turn" }).click();
     await page.getByRole("textbox", { name: "Chapter 1, turn" }).fill("Test turn");
     await page.keyboard.press("Control+Enter");

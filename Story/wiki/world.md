@@ -38,6 +38,83 @@ Lift: old, with a yellow door. The city wants to close it on Monday, the day aft
 Custom: every home leaves a spare key with a neighbour. Since the accident, almost everyone has chosen Dario. After the fall, those keys decide who can open
 which door.
 
+## Who lives where (approved 2026-12-31)
+
+Step 0 is the dock, step 212 is the top corner. Left and right are for someone who stands on the dock and looks up.
+This position never changes.
+
+| Step | Left side | Right side |
+|---|---|---|
+| 212 | **The corner.** The hill path starts here. A narrow road reaches it, behind Teo's bar | |
+| 208 | **Teo's bar.** Teo lives above it | |
+| 200 | | **Loredana**, first floor, green door. **Agnese**, the night nurse, second floor |
+| 195 | **Elvio and Barone**, ground floor, brown door | |
+| 165 | | **Ilaria and Viola**, second floor |
+| 120 | **The man in the suit**, blue door | |
+| 100 | | **The church**, on a small square |
+| 95 | **Gemma and Osvaldo**, first floor | |
+| 90 | | **The lift**, upper end: a glass box on the street, with a yellow door |
+| 5 | | **The lift**, lower end: a small yellow door in a stone wall, between the workshop and the first house |
+| 0 | **The dock**, open to the sea | **Dario:** workshop on the ground floor, his room above it. Past the workshop, a small service lane goes along the sea to the port |
+
+The other neighbours, 43 people in all, live in the houses between these. Dr Ferri doesn't live on this street.
+
+### The lift, from bottom to top (approved 2026-12-31)
+
+| Part | Where | What we see |
+|---|---|---|
+| **Lower door** | Step 5, right side, in the gap between the workshop and the first house | A small yellow door in a stone wall, facing the steps. No glass |
+| **Tunnel** | Behind the lower door | A short, straight corridor into the hill, with old lamps |
+| **Shaft** | Inside the hill | Four dark floors, about 13 metres. Seen only when the upper door is open |
+| **Upper door** | Step 90, right side, opposite the Costas' house | A glass box standing on the street, with a yellow door. In the present, the city's paper is stuck on the glass |
+
+- **Why a tunnel:** the street moves forward as it climbs, so one straight shaft can't touch both ends.
+- **Chapter 1:** the lift is stuck at the upper door (p.8-10), so the street sees Osvaldo through the glass. The tunnel isn't mentioned.
+- **Images:** `Public lift.webp` (grey doors, indoors) doesn't match this design. Don't use it as a reference.
+
+### Each home, and why
+
+| Who | From the story | Decided on 2026-12-31 | Why it's logical |
+|---|---|---|---|
+| **Dario** | Workshop at the bottom, one room above it (p.16) | Right side of the steps, as in both dock images (changed 2026-12-31) | He sees the boats every day and never steps onto one |
+| **Ilaria and Viola** | A flat with a window on the street (p.49), a kitchen with a glass door, a letterbox (p.48) | Step 165, right side, second floor | Viola sees Elvio's door from her window (p.60). From the same window she could watch the sea on the night of the accident. Ilaria's voice reaches the dock |
+| **Elvio and Barone** | Brown door at the top (p.41, 55). Kitchen window on the street. Barone sleeps on the step outside | Step 195, left side. A small home on the ground floor | Dario can hear his steps through the door. The crow and the gulls can reach the kitchen shutter. The hills are close |
+| **Gemma and Osvaldo** | A flat with inside stairs (p.31), a window on the street (p.49) | Step 95, left side, first floor, opposite the upper lift door | Osvaldo's knees are bad, so he needs the lift. Gemma could run down to Dario in about a minute (p.7) |
+| **Loredana** | Green door on a landing (p.18), a kitchen window | Step 200, right side, first floor, almost opposite Elvio | On Saturday night she comes down past Elvio's step on her way to work (p.58) |
+| **Samuele, her son** | He works on the Barcelona ferry | He sleeps at her home when his ship is in Genoa | She lays the table for him on Sundays |
+| **Teo** | A bar "on the corner", "at the other end of the street" from the workshop (p.22) | Step 208, left side. He lives above it | Viola is at Elvio's door with ham from Teo still in her bag (p.41) |
+| **Agnese, the night nurse** | She lives on the street (p.50) | Step 200, above Loredana | On Saturday she runs up past Loredana to the corner, where she parks her scooter (p.58). So she never sees Dario on Elvio's step. She passes Teo's bar when she comes home |
+| **The man in the suit** | Blue door (p.39) | Step 120, left side. No name yet | He puts his signature in Viola's letterbox, 45 steps up |
+
+**Nico** lived with Ilaria and Viola until last November. Nobody has taken his place at home.
+
+### Checked against chapter 1
+
+| Page | Scene | Does it work? |
+|---|---|---|
+| 7-9 | The lift is stuck at its upper door, with four empty floors under it. Gemma runs down, Dario runs up | Yes. About 90 steps each way |
+| 17 | "Somewhere above, a woman shouts" | Yes. Loredana is 200 steps away, and Dario still hears her. That's the joke |
+| 21 | From the workshop, the gulls look up the hill | Yes. They're looking towards Elvio's kitchen, at the top |
+| 22 | Teo brings the red scooter to the dock | Yes, with the service lane. A scooter can't go down 212 steps |
+| 41 | The gulls on the opposite roof look at Elvio's window | Yes. They're on Loredana's roof |
+| 42 | Elvio leaves for the hills, and Barone watches the corner | Yes |
+| 49 | Viola sits with Barone. Ilaria calls, and she runs home | Yes. About 30 steps down |
+| 51-52 | Elvio lives at the top, but Dario hears him at the bottom | Yes, for a reason: he came back by the service lane, and red mud on the stones shows it. At the top corner, Teo's bar was still open, and people would see his leg |
+| 53-55 | They climb to the brown door | Yes. 195 slow steps, with one stop under the lamp |
+| 58 | Loredana runs down the steps | Yes. She takes the service lane to work |
+| 60 | Viola sees Dario on Elvio's step | Yes. Opposite side, a little higher |
+
+### Why it matters after chapter 1
+
+- **Sunday, 7:00:** Viola climbs 30 steps with breakfast. Ilaria follows with the jacket, and is still on the steps when Elvio turns towards Viola.
+- **Sunday, 21:00:** no voice at the window. Dario is at the bottom, and Viola is 165 steps above him.
+- **After the fall:** the food is at the top (Teo) and in the middle (Gemma). The tools are at the bottom (Dario). They must use the steps, the lift shaft or the roofs.
+- **Water:** the top floors lose it first, on Day 4. So Agnese, Teo and Ilaria's flat lose it before Gemma and Dario.
+
+### Still open
+- A name for the man in the suit.
+- Who lives in the other houses, and which eleven families paid Elvio for the meat.
+
 ## Zombie rules (classic type, the only type in arc 1)
 
 - Speed: a steady walk, with a short lunge when close. They never rest.
@@ -68,13 +145,14 @@ What people believe about bites
 |---|---|
 | Days 0 to 2 | Just a wound. Some people turn in an hour, others seem fine, so nobody sees a rule |
 | Day 3 | They understand: everyone bitten turns, only the time changes |
-| Day 3, night | The last phone calls carry the warning: "Don't let anyone bitten inside" |
+| Day 3, night | The last phone calls carry the warning: "Don't let anyone bitten inside". Many of them are Loredana's |
 | After that | "Show me your arms." Then up to 48 hours of waiting |
 
-- Ilaria, Viola's mother: bitten on the arm on Day 1 in the morning while helping someone, turns that evening behind
-  the closed glass door of her kitchen. Who bit her: decide in EVENTS. Full day: characters.md.
-- Gemma and Osvaldo Costa, the old married couple: Gemma is bitten on the leg on Day 1, they hide it, and she turns on Day 3
-  before the power fails. Full plan: characters.md.
+- Ilaria, Viola's mother: bitten on the left arm by Elvio on Day 1, at about 7:10, when her voice draws him away from Viola.
+  She turns at about 19:00, behind the closed glass door of her kitchen. Scene: `events.md`. Full day: `characters.md`.
+- **Elvio is the first person on the street to turn** (decided 2026-12-30): during Saturday night, Day 0. At the end of chapter 1
+  he's about 90% turned: behind his kitchen shutter, he turns his head towards the voice on Dario's phone (changed 2026-12-31).
+- Gemma and Osvaldo Costa: neither of them is bitten. Gemma stays alive (decided 2026-12-30).
 
 ## The fall: one week
 
@@ -133,16 +211,16 @@ checks the escape boat from the dock, without stepping on it, which is why some 
 
 ## SECRET: the birds in chapter 1
 
-Elvio Traverso hunted illegally. Meat from an infected boar is hanging in his kitchen. The birds smell
-it. During the week a few gulls stand facing his window. On Day 0 about thirty gulls and crows gather, and some peck at
+Elvio Traverso hunted illegally. Meat from an infected boar is hanging in his kitchen. He threw the
+scraps out of the window on Sunday, so gulls stand facing that window all week, waiting for more. They don't smell it from far away. On Day 0 about thirty gulls and crows gather, and some peck at
 his shutter (made more natural, 2026-12-29).
 
 How Elvio was infected (approved, updated 2026-12-29):
 
 | When | What happens |
 |---|---|
-| Monday night | A young boar stands still, drooling, and doesn't run. Elvio knows it is sick. He shoots it and takes the meat |
-| Tuesday | The meat hangs in his kitchen. Barone refuses to go inside |
+| Saturday night, one week before Day 0 | A young boar stands still, drooling, and doesn't run. Elvio knows it is sick. He shoots it and takes the meat |
+| Sunday | The meat hangs in his kitchen. He throws the scraps out of the window, and gulls eat them. Barone refuses to go inside |
 | Thursday | He leaves again. He has sold eleven meals and has four |
 | Friday | He finds the mother, standing where her young one fell. He aims and can't miss. He lowers the gun, because of his father's rule. She bites his left leg, then goes back to the same place |
 | Saturday night (Day 0) | He comes home, already ill, without his rucksack or his gun. He hides the bite because it would expose his hunting |

@@ -52,7 +52,7 @@ function Page({ weapon: w, codex, author }: { weapon: Weapon; codex: Codex; auth
         </div>
         <div className="weapon-facts">
           <h2 id="tool" className="who">{nameOf(w)}</h2>
-          {w.sample ? <p>Not part of the story. It only shows how a weapon page works. <button type="button" className="quiet -ml-3" onClick={() => void deleteDemo(w.id)}>Delete the demo</button></p>
+          {w.sample ? <p>Not part of the story. It only shows how a weapon page works. <button type="button" className="quiet -ms-3" onClick={() => void deleteDemo(w.id)}>Delete the demo</button></p>
             : <Editable button="Edit this card" name={nameOf(w)} form={(close) => <CardForm id={w.id} name={w.name} status={w.status} reveal={w.reveal} onClose={close} />}><Marks status={w.status} reveal={w.reveal} /></Editable>}
           <dl className="made">{line("Made by", person(w.inventorId))}{line("Used by", person(w.ownerId))}{line("Group", group && <Link className="tie-link" to={wallLink(group.id, who)}>{nameOf(group)}</Link>)}{w.inventedInEventId && line("Invented in", event(w.inventedInEventId))}{w.lostInEventId && line("Lost in", event(w.lostInEventId))}</dl>
           {rules.length > 0 && <ol className="five" aria-label={author ? "Five rules" : undefined}>
