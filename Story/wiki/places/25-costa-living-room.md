@@ -12,6 +12,9 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 28 |
 | Story time | Wednesday, about 16:00 |
 | Place on the map | Step 95, left side, first floor |
+| GPS of the place | 44.4044095, 8.8984410. Middle of the living room, 18.6 m above the sea. Room ([what this means](gps.md)) |
+| GPS of the camera | 44.4044095, 8.8984146, 20.1 m above the sea |
+| Camera looks | 90° (east), -4° up or down |
 | Format | 16:9 landscape |
 | Use as reference | Image [2](02-lift-upper-door.md) for the view through the window |
 
@@ -65,3 +68,9 @@ Position of the rooms, wall colour, lace, radio. Lens, colours and light details
 | [26. The Costas' bathroom](26-costa-bathroom.md) | The same flat |
 | [27. The Costas' stairs](27-costa-stairs.md) | The same flat, the door on the stairs |
 | [28. The Costas' bedroom](28-costa-bedroom.md) | The same flat, that night |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `The Costas' living room.webp` |
+| Result | Finished |

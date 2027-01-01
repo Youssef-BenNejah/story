@@ -12,6 +12,9 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 13 |
 | Story time | Thursday, 17:10, one year before |
 | Place on the map | At sea, out of sight of the street |
+| GPS of the place | 44.3770022, 8.8985000. The boat, about 3 km out, 0.0 m above the sea. New choice ([what this means](gps.md)) |
+| GPS of the camera | 44.3770022, 8.8988138, 1.0 m above the sea |
+| Camera looks | 270° (west), +10° up or down |
 | Format | 21:9 panorama |
 | Use as reference | `nico boat.webp`, `The sea and the storm coast.webp` for the water only |
 
@@ -27,7 +30,7 @@ Status: first version, 2026-12-31. Open to changes.
 
 ## 3. What we see, from near to far
 - **Near:** Black water and torn white foam, very close.
-- **Middle:** The white boat with the blue stripe, tilted, no more than one tenth of the image. A small torch light on it.
+- **Middle:** The white boat with the blue stripe (the old wooden boat of `nico boat.webp`: high wooden post at the front, rounded back, no metal rails), tilted, no more than one tenth of the image. A small torch light on it.
 - **Far:** A wave higher than the boat, hiding the last light of the day.
 
 ## 4. Fixed details, with their source
@@ -62,3 +65,12 @@ Wave height, camera direction. Lens, colours and light details are also new, unl
 |---|---|
 | [11. The dock, towards the sea](11-dock-towards-sea.md) | The empty place, and the reason |
 | [12. The dock before the storm](12-dock-before-storm.md) | The same boat, about twenty minutes later |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `The open sea.webp` |
+| Result | Finished |
+
+**To do by hand:**
+- The name on the boat: VIOLA in capital letters (p.2). The image has small letters.

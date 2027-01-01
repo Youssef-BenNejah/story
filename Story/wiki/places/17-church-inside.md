@@ -12,6 +12,9 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 15 |
 | Story time | The same day as image 16, one year before |
 | Place on the map | Step 100, right side |
+| GPS of the place | 44.4044500, 8.8987322. The photograph, in front of the altar, 16.2 m above the sea. Room ([what this means](gps.md)) |
+| GPS of the camera | 44.4044500, 8.8986318, 17.8 m above the sea |
+| Camera looks | 90° (east), +0° up or down |
 | Format | 16:9 landscape |
 | Use as reference | Image [16](16-church-outside.md), `nico 2.webp` for the photograph |
 
@@ -60,3 +63,9 @@ The whole inside. **The chapter gives only the photograph, the front row and the
 |---|---|
 | [11. The dock, towards the sea](11-dock-towards-sea.md) | The photograph in the church, and later the plaque at the dock |
 | [16. The church, outside](16-church-outside.md) | The door, from outside and from inside |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `The church, inside.webp` |
+| Result | Finished |

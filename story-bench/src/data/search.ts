@@ -40,7 +40,7 @@ export function searcher(docs: Doc[]) {
   });
 }
 
-const SCREENS: [string, string, boolean?][] = [["The Desk", "/desk", true], ["Wall", "/"], ["People", "/people"], ["Time", "/time"], ["Arcs and chapters", "/arcs"], ["Weapons", "/weapons"], ["Creatures", "/creatures"], ["Map", "/map"], ["Groups", "/groups"], ["Rules", "/rules"], ["Clues and twists", "/clues", true], ["Reader questions", "/questions"], ["Not decided yet", "/undecided", true], ["Decisions", "/decisions", true], ["Love stories", "/love"], ["Distant stories", "/distant"], ["Survival notebook", "/notebook"], ["List", "/list"], ["My edits", "/changes", true], ["Share safely", "/share", true]];
+const SCREENS: [string, string, boolean?][] = [["The Desk", "/desk", true], ["Wall", "/"], ["People", "/people"], ["Time", "/time"], ["Arcs and chapters", "/arcs"], ["Images", "/images"], ["Weapons", "/weapons"], ["Creatures", "/creatures"], ["Map", "/map"], ["Groups", "/groups"], ["Rules", "/rules"], ["Clues and twists", "/clues", true], ["Reader questions", "/questions"], ["Not decided yet", "/undecided", true], ["Decisions", "/decisions", true], ["Love stories", "/love"], ["Distant stories", "/distant"], ["Survival notebook", "/notebook"], ["List", "/list"], ["My edits", "/changes", true], ["Share safely", "/share", true]];
 /** `chapter` 0 means the whole story. */
 export type Command = { id: string; label: string; go?: string; chapter?: number; as?: "author" | "reader" };
 export function commandsFor(words: string, author: boolean, who: string): Command[] {

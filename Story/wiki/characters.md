@@ -10,7 +10,7 @@ Contains story secrets. Every character answers the 22 points of `character-rule
 
 ## 1. Identity
 - Age: 32.
-- Home: step 0, right side of the steps, on the dock. One room above his workshop, on Salita dell'Ancora. Map: `world.md`.
+- Home: step 0, right side of the steps, on the dock. One room above his workshop, on Salita dell'Ancora. Map: `world.md`. GPS: 44.4039631, 8.8985803.
 - Job: repairs boat engines in a small dock workshop at the bottom of Salita dell'Ancora, Genoa.
 - Look: lean and strong, dark hair he cuts himself, a burn scar on his right hand, an old navy jumper with a
   repaired elbow. Calm eyes that move before his head does. Full description: `looks/dario.md`.
@@ -163,7 +163,7 @@ with him.
 
 ## 1. Identity
 - Age: 10, "ten and three quarters".
-- Home: step 165 of Salita dell'Ancora, Genoa, right side, second floor, with her mother. From her window she sees Elvio's door. Map: `world.md`.
+- Home: step 165 of Salita dell'Ancora, Genoa, right side, second floor, with her mother. From her window she sees Elvio's door. Map: `world.md`. GPS: 44.4047424, 8.8985314.
 - Personality: talkative, funny, curious, smart, affectionate, very cute, stubborn.
 - Look: big brown eyes, short chestnut curls with one tiny off-centre ponytail on top, her father's orange sailing jacket made smaller. Full
   description: `looks/viola.md`.
@@ -298,7 +298,7 @@ By the end, he has learned to promise, and she has learned when not to.
 
 ## 1. Identity
 - Age: 34. She keeps her own surname.
-- Home: step 165, right side, second floor, with Viola. Her window looks up to Elvio's door and down to the dock. Map: `world.md`.
+- Home: step 165, right side, second floor, with Viola. Her window looks up to Elvio's door and down to the dock. Map: `world.md`. GPS: 44.4047424, 8.8985314.
 - Job: ticket desk at the ferry port. She is also the recorded voice of the ferry announcements.
 - Look: Viola's curls cut short, warm brown eyes with dark circles, a dark blue port uniform, quick hands.
   Full description: `looks/ilaria.md`.
@@ -404,7 +404,7 @@ daughter's life, and she never knows it.
 
 ## 1. Identity
 - Age: 38 on the day of the accident, 39 now. Everyone calls him Nico.
-- Home: until the accident, step 165, right side, second floor, with Ilaria and Viola. Map: `world.md`.
+- Home: until the accident, step 165, right side, second floor, with Ilaria and Viola. Map: `world.md`. GPS: 44.4047424, 8.8985314.
 - Name: Saint Nicholas is the protector of sailors. Nobody ever explains it.
 - Job: takes tourists along the coast in summer, carries small deliveries in winter, on his boat, the *Viola*.
 - Look: very big, reddish-brown beard, Viola's freckles, the tip of his left little finger missing. Full description:
@@ -502,7 +502,7 @@ He leaves as a man who jokes about everything. He comes back as a man who no lon
 the second.
 
 ## 1. Identity
-- Age: 55. Home: step 195, left side, ground floor: the brown door at the top of Salita dell'Ancora, alone with Barone. Map: `world.md`.
+- Age: 55. Home: step 195, left side, ground floor: the brown door at the top of Salita dell'Ancora, alone with Barone. Map: `world.md`. GPS: 44.4048594, 8.8984686.
 - Job: boar hunter, like his father. In 2022 swine fever arrived and hunting was banned, so he lost his living. The authorised
   teams refused him: he argues with everyone and won't follow orders.
 - Now: he sells and rents anything he can: ladders, parking, photos of Barone. That is where the greed comes from.
@@ -602,7 +602,7 @@ In one line: the only one on the street who understands the danger, and the only
 
 ## 1. Identity
 - Age: 13. A Griffon Nivernais, a shaggy French boar hound. Once the best boar dog in the hills. Now he sleeps across the steps.
-- Home: step 195, left side, with Elvio. Since the Sunday before Day 0, he sleeps on the step outside. Map: `world.md`.
+- Home: step 195, left side, with Elvio. Since the Sunday before Day 0, he sleeps on the step outside. Map: `world.md`. GPS: 44.4048594, 8.8984686.
 - Name: the street calls him Barone, because he does nothing all day and everybody has to walk around him. His first name was
   Lampo, "lightning". Only Elvio uses it, when he thinks nobody can hear.
 - Look: shaggy, wolf grey, white beard and eyebrows, thin under the hair, a piece missing from his left ear, a bell that no longer rings. Full description: `looks/barone.md`.
@@ -689,7 +689,7 @@ The choice that proves him: he shows his teeth to Elvio, but never bites him.
 **Contains secrets.** In one line: they argue all day, because silence would mean that one of them is gone.
 
 ## 1. Identity
-- Home: step 95, left side, first floor, opposite the upper door of the lift. Map: `world.md`.
+- Home: step 95, left side, first floor, opposite the upper door of the lift. Map: `world.md`. GPS: 44.4044437, 8.8984686.
 
 | | Gemma, 76 | Osvaldo, 80 |
 |---|---|---|
@@ -783,7 +783,7 @@ Osvaldo: loud, like a newspaper.
 
 **Contains secrets.** In one line: she tells everybody everything, except what her callers tell her.
 
-- Home: step 200, right side, first floor, green door, almost opposite Elvio. Agnese, the night nurse, lives above her. Her son Samuele sleeps here when his ship is in Genoa. Map: `world.md`.
+- Home: step 200, right side, first floor, green door, almost opposite Elvio. Agnese, the night nurse, lives above her. Her son Samuele sleeps here when his ship is in Genoa. Map: `world.md`. GPS: 44.4048819, 8.8985314.
 
 ## 1. Voice
 - Panic: "I'm calm! THIS IS ME CALM!"
@@ -856,7 +856,7 @@ Idea for EVENTS, not decided: the ferry stranded on Day 7 could be Samuele's.
 
 Decided 2026-12-30: for now, he is a loyal friend and won't betray the group. He isn't petty with people who forget him.
 
-- Home: step 208, left side, on the top corner. He lives above his bar. Map: `world.md`.
+- Home: step 208, left side, on the top corner. He lives above his bar. Map: `world.md`. GPS: 44.4049458, 8.8984686.
 
 ## 1. Voice
 - Funny: "You're not tired. You're Wednesday tired."
@@ -922,7 +922,7 @@ The choice that proves him: on Day 1, every shutter on the street goes down. His
 
 **Contains secrets.** Secondary character. In one line: she stays awake so that everybody else can sleep, and she lets them sleep too long.
 
-- Home: step 200, right side, second floor, above Loredana. Map: `world.md`.
+- Home: step 200, right side, second floor, above Loredana. Map: `world.md`. GPS: 44.4048819, 8.8985314.
 - Look: `looks/agnese.md`.
 
 ## 1. The 22 points (state at the end of chapter 1)

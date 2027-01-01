@@ -12,6 +12,9 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 31 |
 | Story time | Wednesday, evening |
 | Place on the map | Step 95, left side, inside the building |
+| GPS of the place | 44.4044437, 8.8984008. Top of the inside stairs, 18.6 m above the sea. Room ([what this means](gps.md)) |
+| GPS of the camera | 44.4044437, 8.8984611, 16.6 m above the sea |
+| Camera looks | 270° (west), +25° up or down |
 | Format | 2:3 portrait |
 | Use as reference | Image [25](25-costa-living-room.md) |
 
@@ -60,3 +63,9 @@ A straight stair, number of steps, door colour. Lens, colours and light details 
 | [4. Dario's room](04-dario-room.md) | The two jars and the cheese go from the stairs to this room |
 | [25. The Costas' living room](25-costa-living-room.md) | The same flat, the door on the stairs |
 | [28. The Costas' bedroom](28-costa-bedroom.md) | The same evening and night: the stairs, then the bedroom |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `The Costas' stairs.webp` |
+| Result | Finished |

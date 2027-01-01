@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { CHART, clueRows, clueWarnings, conflictsOf, decisionsOf, homesOf, lanesOf, membersOf, placeLabels, promptFor, readAgain, readerQuestions, rulesBy, staysAt, tipStatus, todo, twinsOf } from "../../src/data/knowledge.ts";
+import { clueRows, clueWarnings, conflictsOf, decisionsOf, homesOf, lanesOf, membersOf, promptFor, readAgain, readerQuestions, rulesBy, staysAt, tipStatus, todo, twinsOf } from "../../src/data/knowledge.ts";
 import { Clue } from "../../src/data/schema.ts";
 import { visibleCodex } from "../../src/data/visibility.ts";
 import { firstCodex } from "../helpers.ts";
@@ -63,12 +63,6 @@ describe("places and groups", () => {
     c.characters.find((x) => x.id === "char_girl")!.reveal = "unset";
     expect(visibleCodex(c, { mode: "reader", chapter: 100 }).places.find((x) => x.id === p.id)!.residents.map((r) => r.characterId)).toEqual(["char_hero"]);
   });
-  it("keeps every name on the paper and off the other names", () => {
-    const marks = Array.from({ length: 9 }, (_, i) => ({ id: `p${i}`, x: 400 + (i % 3) * 60, y: 300 + Math.floor(i / 3) * 45 }));
-    const all = placeLabels(marks, marks.map((m) => ({ id: m.id, at: m.id, text: "A name of a place" }))), h = CHART.text * 1.25;
-    for (const a of all) { expect(a.x).toBeGreaterThanOrEqual(0); expect(a.x + a.w).toBeLessThanOrEqual(CHART.w); }
-    for (const a of all) for (const b of all) if (a !== b) expect(a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + h && b.y < a.y + h).toBe(false);
-  });
   it("knows members and quarrels, each one once", () => {
     const c = firstCodex(); expect(membersOf(c, "group_neighbours", null).map((m) => m.person.id)).toContain("char_hero");
     const ids = conflictsOf(c, "group_neighbours").map((t) => t.relation.id); expect(new Set(ids).size).toBe(ids.length); expect(ids).toContain("rel_002");
@@ -88,7 +82,7 @@ describe("distant stories and secrets", () => {
   it("the title of a hidden detail and the text beside a face stay hidden too", () => {
     const c = firstCodex(), h = c.characters.find((x) => x.id === "char_hero")!, f = (text: string, reveal: "public" | "unset") => ({ text, status: "confirmed" as const, reveal });
     h.details = [{ area: "look", title: "Hidden title", facts: [f("a", "unset")] }, { area: "look", title: "Hair", facts: [f("b", "public"), f("c", "unset")] }];
-    h.images = [{ src: "a.png", alt: "a", kind: "expression", reveal: "public", label: "Afraid", note: f("the clamp", "unset") }, { src: "b.png", alt: "b", kind: "expression", reveal: "unset", label: "Lying", note: null }];
+    h.images = [{ src: "a.png", alt: "a", kind: "expression", reveal: "public", label: "Afraid", note: f("the clamp", "unset"), chapters: [], onPages: null, people: [] }, { src: "b.png", alt: "b", kind: "expression", reveal: "unset", label: "Lying", note: null, chapters: [], onPages: null, people: [] }];
     const s = visibleCodex(c, { mode: "reader", chapter: 100 }).characters.find((x) => x.id === "char_hero")!;
     expect(s.details).toMatchObject([{ title: "Hair", facts: [{ text: "b" }] }]); expect(s.images).toMatchObject([{ label: "Afraid", note: null }]);
   });

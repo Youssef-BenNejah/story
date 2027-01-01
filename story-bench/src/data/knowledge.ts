@@ -136,30 +136,6 @@ export function homesOf(codex: Codex): Home[] {
     .filter((h) => h.lives || h.works || h.person.groups.some((g) => settled.has(g.groupId)));
 }
 
-type Box = { x: number; y: number; w: number; h: number };
-const hits = (a: Box, b: Box) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
-export const CHART = { w: 1000, h: 640, text: 21, mark: 62 };
-export type Label = { id: string; x: number; y: number; w: number; from: { x: number; y: number } };
-/** Finds room for every name around its own place, so that no name covers a mark or another name. */
-export function placeLabels(marks: { id: string; x: number; y: number }[], names: { id: string; at: string; text: string }[]): Label[] {
-  const taken: Box[] = marks.map((m) => ({ x: m.x - CHART.mark / 2, y: m.y - CHART.mark / 2, w: CHART.mark, h: CHART.mark })), out: Label[] = [];
-  for (const n of names) {
-    const m = marks.find((x) => x.id === n.at);
-    if (!m) continue;
-    const w = n.text.length * CHART.text * 0.47 + 14, h = CHART.text * 1.25;
-    let best: Box | null = null;
-    for (let far = 0; far < 20 && !best; far++) {
-      const d = CHART.mark / 2 + 4 + far * (h * 0.7);
-      const tries = [[-w / 2, d - 3], [d, -h / 2], [-d - w, -h / 2], [-w / 2, -d - h], [d, d * 0.6], [-d - w, d * 0.6], [d, -d * 0.6 - h], [-d - w, -d * 0.6 - h]];
-      for (const [dx, dy] of tries) { const b = { x: m.x + dx!, y: m.y + dy!, w, h }; if (b.x >= 6 && b.y >= 6 && b.x + w <= CHART.w - 6 && b.y + h <= CHART.h - 6 && !taken.some((t) => hits(t, b))) { best = b; break; } }
-    }
-    best ??= { x: Math.min(Math.max(6, m.x - w / 2), CHART.w - w - 6), y: Math.min(m.y + CHART.mark, CHART.h - h - 6), w, h };
-    taken.push(best);
-    out.push({ id: n.id, x: best.x, y: best.y, w, from: { x: m.x, y: m.y } });
-  }
-  return out;
-}
-
 // ---- Groups ----
 const HOSTILE = new Set(["distrusts", "hates", "betrays", "kills", "causes-loss", "hides-from"]);
 export function membersOf(codex: Codex, id: string, chapter: number | null) {

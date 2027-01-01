@@ -55,7 +55,7 @@ describe("a person's page", () => {
 describe("what a reader gets of a person", () => {
   it("never a picture that is not revealed", () => {
     const c = firstCodex();
-    who("char_girl", c).images = (["unset", "author", 5, "public"] as const).map((reveal, i) => ({ src: `char_girl/${i}.png`, alt: `p${i}`, kind: "portrait" as const, reveal, label: null, note: null }));
+    who("char_girl", c).images = (["unset", "author", 5, "public"] as const).map((reveal, i) => ({ src: `char_girl/${i}.png`, alt: `p${i}`, kind: "portrait" as const, reveal, label: null, note: null, chapters: [], onPages: null, people: [] }));
     expect(who("char_girl", visibleCodex(c, reader(1))).images.map((i) => i.src)).toEqual(["char_girl/3.png"]);
     expect(who("char_girl", visibleCodex(c, reader(5))).images).toHaveLength(2);
   });

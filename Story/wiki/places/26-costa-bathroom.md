@@ -12,6 +12,9 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 28-30 |
 | Story time | Wednesday, late afternoon |
 | Place on the map | Step 95, left side, first floor |
+| GPS of the place | 44.4044032, 8.8983757. Middle of the bathroom, 18.6 m above the sea. Room ([what this means](gps.md)) |
+| GPS of the camera | 44.4044032, 8.8983908, 19.6 m above the sea |
+| Camera looks | 270° (west), +20° up or down |
 | Format | 2:3 portrait |
 | Use as reference | Image [25](25-costa-living-room.md) |
 
@@ -28,7 +31,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 3. What we see, from near to far
 - **Near:** A bucket, a soup pot and a glass vase on wet tiles.
 - **Middle:** A wooden ladder, and an old white bath on the right.
-- **Far:** High on the wall above the bath, a big round white water heater, with two pipes, a small tap and a switch.
+- **Far:** High in the corner, above the near end of the bath, a big round white water heater lying on its side, with two pipes, a small tap and a switch.
 
 ## 4. Fixed details, with their source
 | Detail | Source |
@@ -46,7 +49,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 5. Light, colours and size
 - **Light:** One round lamp above the mirror. A small high window with grey light.
 - **Colours:** White, pale green tiles, dull metal, warm wood. Accent: the flowered vase.
-- **Size:** Bathroom 2 m by 2.6 m. Tank 45 cm wide and 80 cm high, its bottom 1.9 m above the floor.
+- **Size:** Bathroom 2 m by 2.6 m. Tank lying on its side, 80 cm long and 45 cm thick, its bottom 1.9 m above the floor.
 
 ## 6. People and signs of life
 - **People:** Empty first. Later: Dario on the ladder, wet, his thumb on a pipe.
@@ -63,3 +66,12 @@ Position of bath and sink, tiles, sizes. Lens, colours and light details are als
 |---|---|
 | [5. Elvio's house, day](05-elvio-house-day.md) | The same ladder is on Elvio's wall, then in the bathroom |
 | [25. The Costas' living room](25-costa-living-room.md) | The same flat |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `The Costas' bathroom.webp` |
+| Result | Finished. Main reference for pages 28-30 |
+
+**Notes:**
+- The heater lies on its side in the corner. The small window is on the right wall.

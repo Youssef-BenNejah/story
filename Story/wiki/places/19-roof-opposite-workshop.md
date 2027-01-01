@@ -12,13 +12,16 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 21 |
 | Story time | Wednesday morning |
 | Place on the map | Step 0, left side: the small yellow house by the water |
+| GPS of the place | 44.4040135, 8.8983431. Top of the roof, 9.1 m above the sea. Exact ([what this means](gps.md)) |
+| GPS of the camera | 44.4039361, 8.8985565, 2.7 m above the sea |
+| Camera looks | 297° (north-west), +20° up or down |
 | Format | 16:9 landscape |
 | Use as reference | `old-dock.webp` (house on the left), `Rooftops.webp` (slate and gulls) |
 
 ## 2. Camera and perspective
 | | |
 |---|---|
-| Camera position | At the workshop doors, 1.5 m high |
+| Camera position | On the dock, 3 m in front of the workshop doors, 1.5 m high (closer, the corner of the workshop hides the roof) |
 | Direction | West and up, to the roof across the dock |
 | Angle | Low, looking up about 20 degrees |
 | Lens feeling | Long, about 70 mm |
@@ -42,7 +45,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 5. Light, colours and size
 - **Light:** Morning sun from behind the camera, on the left. The birds are clearly lit.
 - **Colours:** Blue-grey slate, yellow plaster, white and grey birds, clear blue sky.
-- **Size:** Ridge about 6 m long, 8 m above the dock.
+- **Size:** Ridge about 6 m long, 8 m above the dock. House 6 m by 6 m.
 
 ## 6. People and signs of life
 - **People:** Nobody.
@@ -60,3 +63,15 @@ Which house it is, sizes. Lens, colours and light details are also new, unless s
 | [11. The dock, towards the sea](11-dock-towards-sea.md) | The small yellow house stands beside this wall |
 | [20. The roof opposite Elvio's house](20-roof-opposite-elvio.md) | The same gulls: nine, then thirty |
 | [22. The workshop, looking in](22-workshop-looking-in.md) | Seen from the workshop doors |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `The roof opposite the workshop, nine gulls.webp` |
+| Result | Finished |
+
+**Notes:**
+- Only two gulls have messy feathers. The flying feathers and the clouds show the wind.
+
+**To do by hand:**
+- Optional: a few raised tufts on the other seven gulls, bending to the right.

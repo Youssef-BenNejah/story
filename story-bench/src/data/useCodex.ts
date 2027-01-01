@@ -4,6 +4,7 @@ import { papersOf, type Papers } from "./drafts.ts";
 import { useEffect, useMemo, useState } from "react";
 import { create } from "zustand";
 import { editsOf, type Edit, type LoggedEdit } from "./changes.ts";
+import { Gps } from "./atlas.ts";
 import { Clue, type Codex } from "./schema.ts";
 import { firstLook, mine, newsOf, useSeenStore, type News } from "./seen.ts";
 
@@ -92,6 +93,29 @@ export function useClues(wanted: boolean): Clues | null {
   }, [wanted]);
   const clues = useClueStore((s) => s.clues);
   return wanted ? clues : null;
+}
+
+/** The exact positions of wiki/places/gps.json. Read only. */
+export type Positions = { gps: Gps | null; error: string | null };
+const useGpsStore = create<{ positions: Positions | null }>(() => ({ positions: null }));
+async function loadGps(): Promise<void> {
+  try {
+    const res = await fetch("/api/gps"), body = await res.json();
+    if (!res.ok) throw new Error(body.error);
+    if (body === null) throw new Error("The file does not exist.");
+    const read = Gps.safeParse(body);
+    if (!read.success) throw new Error(`Look at ${read.error.issues[0]!.path.join(", ")}.`);
+    useGpsStore.setState({ positions: { gps: read.data, error: null } });
+  } catch (e) { useGpsStore.setState({ positions: { gps: null, error: e instanceof Error ? e.message : "" } }); }
+}
+export function useGps(): Positions | null {
+  useEffect(() => {
+    void loadGps();
+    const news = new EventSource("/api/events");
+    news.onmessage = (e) => { if (JSON.parse(e.data).file === "gps.json") void loadGps(); };
+    return () => news.close();
+  }, []);
+  return useGpsStore((s) => s.positions);
 }
 
 /** The working papers of the chapters. Read only, and only for the author: a reader's screen never asks for them. */

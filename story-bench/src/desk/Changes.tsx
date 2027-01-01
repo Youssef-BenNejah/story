@@ -1,3 +1,4 @@
+import { online } from "../online.ts";
 import { Navigate, useSearchParams } from "react-router";
 import { PageFrame, useSeen } from "../app/PageFrame.tsx";
 import { whoIn } from "../app/useViewer.ts";
@@ -31,7 +32,7 @@ export function Edits({ codex, list, who, undo = false }: { codex: Codex; list: 
       <li key={e.key}>
         <p><strong><CardLink codex={codex} id={e.entityId} who={who} /></strong>, {sayPath(e.path)}</p>
         <dl><dt>Was</dt><dd>{sayValue(from)}</dd><dt>Now</dt><dd>{sayValue(to)}</dd></dl>
-        <p className="edit-foot"><time dateTime={e.date} className="soft">{when(e.date)}</time>{undo && <button type="button" className="quiet" aria-label={`Take back: ${cardName(codex, e.entityId)}, ${sayPath(e.path)}`} onClick={() => void back(e)}>Take back</button>}</p>
+        <p className="edit-foot"><time dateTime={e.date} className="soft">{when(e.date)}</time>{undo && !online && <button type="button" className="quiet" aria-label={`Take back: ${cardName(codex, e.entityId)}, ${sayPath(e.path)}`} onClick={() => void back(e)}>Take back</button>}</p>
       </li>); })}</ul>
   );
 }

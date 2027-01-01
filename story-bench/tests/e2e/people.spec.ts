@@ -116,10 +116,10 @@ for (const width of [1920, 1280, 390]) for (const [name, path] of [["cast", "peo
 test("the model sheet: views and faces, and a reader never gets the hidden ones", async ({ page }) => {
   const c = firstCodex(), h = c.characters.find((x) => x.id === "char_hero")!, f = (text: string, reveal: "public" | "unset") => ({ text, status: "confirmed" as const, reveal });
   h.images = [
-    { src: "char_hero/a.webp", alt: "Main", kind: "portrait", reveal: "public", label: null, note: null },
-    { src: "char_hero/b.webp", alt: "From behind", kind: "full-body", reveal: "public", label: "Back", note: null },
-    { src: "char_hero/c.webp", alt: "Fear", kind: "expression", reveal: "public", label: "Afraid", note: f("Presses the zircon", "unset") },
-    { src: "char_hero/d.webp", alt: "Eyes down", kind: "expression", reveal: "unset", label: "Lying", note: null },
+    { src: "char_hero/a.webp", alt: "Main", kind: "portrait", reveal: "public", label: null, note: null, chapters: [], onPages: null, people: [] },
+    { src: "char_hero/b.webp", alt: "From behind", kind: "full-body", reveal: "public", label: "Back", note: null, chapters: [], onPages: null, people: [] },
+    { src: "char_hero/c.webp", alt: "Fear", kind: "expression", reveal: "public", label: "Afraid", note: f("Presses the zircon", "unset"), chapters: [], onPages: null, people: [] },
+    { src: "char_hero/d.webp", alt: "Eyes down", kind: "expression", reveal: "unset", label: "Lying", note: null, chapters: [], onPages: null, people: [] },
   ];
   h.details = [{ area: "look", title: "Hair", facts: [f("Dark", "public")] }, { area: "look", title: "Pocket", facts: [f("A zircon", "unset")] }];
   await page.route("/api/codex", (r) => r.fulfill({ json: { codex: c, version: "test", waiting: 0 } }));

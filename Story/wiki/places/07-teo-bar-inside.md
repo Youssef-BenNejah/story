@@ -12,6 +12,9 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 40 |
 | Story time | Thursday, sunset |
 | Place on the map | Step 208, left side, ground floor |
+| GPS of the place | 44.4049359, 8.8984184. Middle of the bar room, 32.4 m above the sea. Room ([what this means](gps.md)) |
+| GPS of the camera | 44.4049359, 8.8983807, 33.9 m above the sea |
+| Camera looks | 90° (east), -5° up or down |
 | Format | 16:9 landscape |
 | Use as reference | Image [9](09-top-corner.md) for the outside, `teo 1.webp` for the towel |
 
@@ -65,3 +68,15 @@ Direction of the counter, wall colours, chalk marks, sizes. Lens, colours and li
 | [3. The street at night, nine o'clock](03-street-at-night.md) | The bar's warm window at the top |
 | [5. Elvio's house, day](05-elvio-house-day.md) | Viola goes from the bar to Elvio's door, 13 steps down |
 | [9. The top corner, Teo's bar from outside](09-top-corner.md) | The same bar, inside and outside |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `Teo's bar, inside.webp` |
+| Result | Finished |
+
+**Notes:**
+- We see five stools. The sixth is outside the drawing, beside us.
+
+**To do by hand:**
+- The line *before 30 November* on the folded letter.

@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The street in 3D</title>
+<style>
+:root{--ink:#1d2326;--paper:#f3efe4;--line:#1d232633;--blue:#2c5a86}
+*{box-sizing:border-box}
+body{margin:0;height:100vh;display:grid;grid-template-columns:270px 1fr;font:14px/1.45 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+aside{overflow:auto;padding:16px 14px;border-right:1px solid var(--line)}
+h1{font-size:18px;margin:0 0 4px}
+h2{font-size:13px;margin:18px 0 6px}
+p{margin:0 0 8px}
+#views button{display:block;width:100%;text-align:left;border:0;background:none;padding:5px 8px;border-radius:4px;font:inherit;color:inherit;cursor:pointer}
+#views button:hover{background:#0000000d}
+#views button[aria-pressed=true]{background:var(--blue);color:#fff}
+button:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+label{display:block;margin:6px 0}
+main{position:relative;display:flex;min-width:0;background:#cfdde4}
+#stage{position:relative;flex:1;min-width:0;overflow:hidden}
+canvas{display:block;position:absolute;inset:0;margin:auto}
+#ours{flex:1;min-width:0;display:none;align-items:center;justify-content:center;background:#fff;border-left:1px solid var(--line)}
+#ours img{max-width:100%;max-height:100%}
+#ours p{padding:20px}
+main.cmp #ours{display:flex}
+#seen{white-space:pre-line;font-size:13px}
+@media(max-width:760px){body{grid-template-columns:1fr;grid-template-rows:45vh 1fr}aside{border:0;order:2}main{order:1}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}</script>
+</head>
+<body>
+<aside>
+<h1>The street in 3D</h1>
+<p>Built from the master map: 212 steps, each 15 cm high and 50 cm deep, street 5 m wide. Drag to turn, scroll to zoom.</p>
+<label><input type="checkbox" id="lab" checked> Show names</label>
+<label><input type="checkbox" id="cmp" checked> Show our image beside it</label>
+<h2>Views</h2><div id="views"></div>
+<h2>What this camera can really see</h2><div id="seen">Choose a view.</div>
+</aside>
+<main class="cmp"><div id="stage"></div><div id="ours"></div></main>
+<script type="module">
+import * as T from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+
+// ---------- the facts of 00-master-map.md, in metres ----------
+const RISE=.15, RUN=.5, HALF=2.5, FLOOR=3.2, BENDSTEP=100;
+const q=new URLSearchParams(location.search);
+const bend=T.MathUtils.degToRad(+(q.get('bend')??0)); // the street is straight; ?bend=10 only tests a curve at the church
+const C={ochre:0xd9a950,coral:0xdb8672,pale:0xe8d59a,brick:0xc0604f,cream:0xeee3c8,yellow:0xe0b45c,slate:0x68757c,stone:0xa39f94,stoneD:0x827f77,strip:0xa84f3c,green:0x2f6b4f,blue:0x2c5a86,brown:0x6a4630,door:0xe3b23c,steel:0x5f6f7a,sea:0x3f7391,hill:0x7c9463};
+
+const renderer=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+renderer.shadowMap.enabled=true; renderer.shadowMap.type=T.PCFSoftShadowMap;
+const stage=document.getElementById('stage'); stage.append(renderer.domElement);
+const scene=new T.Scene(); scene.background=new T.Color(0xcfe0e8); scene.fog=new T.Fog(0xcfe0e8,220,700);
+scene.add(new T.HemisphereLight(0xffffff,0x8a8577,1.7));
+const sun=new T.DirectionalLight(0xfff0d8,2.2); sun.position.set(-70,75,60); sun.castShadow=true;
+sun.shadow.mapSize.set(4096,4096); Object.assign(sun.shadow.camera,{left:-90,right:90,top:90,bottom:-90,near:1,far:320});
+sun.shadow.normalBias=.08; sun.target.position.set(0,12,-50); scene.add(sun,sun.target);
+const cam=new T.PerspectiveCamera(45,1,.05,1500);
+const ctl=new OrbitControls(cam,renderer.domElement);
+
+const ink=new T.LineBasicMaterial({color:0x20262a});
+const mats={}; const mat=c=>mats[c]??=new T.MeshLambertMaterial({color:c});
+let world, solids, targets;
+
+const P=(step,x=0)=>{ // point of the street: x is + to map right (east)
+  const d=step*RUN, b=BENDSTEP*RUN;
+  if(step<=BENDSTEP) return new T.Vector3(x,step*RISE,-d);
+  const s=d-b; return new T.Vector3(x*Math.cos(bend)-s*Math.sin(bend),step*RISE,-b-s*Math.cos(bend)-x*Math.sin(bend));
+};
+const yaw=step=>step>BENDSTEP?bend:0;
+function box(par,w,h,d,x,y,z,c,line=true){
+  const g=new T.BoxGeometry(w,h,d), m=new T.Mesh(g,mat(c)); m.position.set(x,y,z); m.castShadow=m.receiveShadow=true; par.add(m); solids.push(m);
+  if(line) m.add(new T.LineSegments(new T.EdgesGeometry(g),ink)); return m;
+}
+function gable(par,w,h,len,axis,x,y,z,c,wall){ // prism roof, ridge along axis
+  const o=.35, s=new T.Shape([new T.Vector2(-w/2-o,0),new T.Vector2(w/2+o,0),new T.Vector2(0,h)]);
+  const g=new T.ExtrudeGeometry(s,{depth:len+2*o,bevelEnabled:false}); g.translate(0,0,-len/2-o);
+  const m=new T.Mesh(g,[mat(wall??c),mat(c)]); if(axis==='x') m.rotation.y=Math.PI/2; m.position.set(x,y,z); m.castShadow=true; par.add(m); solids.push(m);
+  m.add(new T.LineSegments(new T.EdgesGeometry(g),ink)); return m;
+}
+function label(txt,v){
+  const c=document.createElement('canvas'),k=c.getContext('2d'); k.font='600 34px Segoe UI'; c.width=k.measureText(txt).width+28; c.height=52;
+  k.font='600 34px Segoe UI'; k.fillStyle='#f3efe4'; k.fillRect(0,0,c.width,52); k.fillStyle='#1d2326'; k.fillText(txt,14,37);
+  const s=new T.Sprite(new T.SpriteMaterial({map:new T.CanvasTexture(c),depthTest:false,sizeAttenuation:false})); s.scale.set(c.width/52*.034,.034,1); s.position.copy(v); s.userData.label=true; s.renderOrder=9; world.add(s);
+}
+function target(name,obj,normal){ targets.push({name,obj,normal}); }
+
+// A house. side +1 map right, -1 map left. Local x points into the house, local z runs downhill.
+function house({name,side,step,w=8,depth=9,floors=4,color,door=C.brown,doorZ=1.6,marks=[],set=0}){
+  const g=new T.Group(); g.position.copy(P(step,side*(HALF+set))); g.rotation.y=yaw(step); world.add(g); g.updateMatrixWorld(true);
+  const low=-(w/2)/RUN*RISE-1.5, top=floors*FLOOR+.4, X=v=>side*v;
+  box(g,depth,top-low,w,X(depth/2),(top+low)/2,0,color); gable(g,depth,1.7,w,'z',X(depth/2),top,0,C.slate,color);
+  const f=side*-.04, n=new T.Vector3(-side,0,0);
+  if(door!==null){const y=-doorZ/RUN*RISE; const m=box(g,.12,2.1,1,f,y+1.05,doorZ,door); if(marks.includes('door'))target(name+': door',m,n);}
+  for(let i=0;i<floors;i++)for(const z of [-w/4,w/4]){
+    if(i===0&&door!==null&&Math.abs(z-doorZ)<1.2)continue;
+    const y=i*FLOOR+(i?1.8:2.1), mk=marks.find(m=>m.f===i&&Math.sign(m.z)===Math.sign(z));
+    const m=box(g,.1,1.5,1.1,f,y,z,mk?0xffe08a:C.green,!!mk||floors<9); if(mk)target(mk.n,m,n);
+  }
+  if(name)label(name,g.localToWorld(new T.Vector3(X(1),top+2.6,0))); return g;
+}
+
+function build(){
+  if(world)scene.remove(world); world=new T.Group(); solids=[]; targets=[]; scene.add(world);
+  // ground on both sides of the steps
+  for(const s of [-1,1]){const pts=[],ix=[],xs=[HALF,14,70]; for(let n=0;n<=260;n+=4)for(const x of xs){const v=P(n,s*x);v.y-=.12;if(n>212)v.y=212*RISE+(n-212)*.22;pts.push(v.x,v.y,v.z);}
+    const r=pts.length/9; for(let i=0;i<r-1;i++)for(let j=0;j<2;j++){const a=i*3+j,b=a+1,c=a+3,d=a+4; s>0?ix.push(a,b,c,b,d,c):ix.push(a,c,b,b,c,d);}
+    const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(pts,3));g.setIndex(ix);g.computeVertexNormals();
+    const m=new T.Mesh(g,mat(C.hill));m.receiveShadow=true;world.add(m);solids.push(m);}
+  // steps, brick strip, handrail
+  const sg=new T.BoxGeometry(HALF*2+.1,1,RUN+.12), bg=new T.BoxGeometry(.8,1,RUN+.13), st=new T.InstancedMesh(sg,mat(C.stone),212), br=new T.InstancedMesh(bg,mat(C.strip),212), o=new T.Object3D(), eg=[];
+  for(let n=1;n<=212;n++){o.position.copy(P(n-.5));o.position.y=n*RISE-.5;o.rotation.y=yaw(n);o.updateMatrix();st.setMatrixAt(n-1,o.matrix);
+    o.position.y+=.012;o.updateMatrix();br.setMatrixAt(n-1,o.matrix); const a=P(n-1,-HALF),b=P(n-1,HALF);a.y=b.y=n*RISE+.005;eg.push(a,b);}
+  st.receiveShadow=br.receiveShadow=true;world.add(st,br);solids.push(st); world.add(new T.LineSegments(new T.BufferGeometry().setFromPoints(eg),ink));
+  const rail=[];for(let n=2;n<=212;n+=5){const p=P(n,.45);p.y+=.95;rail.push(p);const b=new T.Mesh(new T.CylinderGeometry(.03,.03,1),mat(C.brown));b.position.copy(p);b.position.y-=.48;world.add(b);}
+  world.add(new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(rail),220,.035,6),mat(C.brown)));
+
+  // the named houses
+  house({name:"Teo's bar 208",side:-1,step:207,w:7,floors:3,color:C.ochre,door:C.green,doorZ:-1.6,marks:['door']});
+  house({name:'Elvio 195',side:-1,step:194,w:6,floors:4,color:C.brick,doorZ:1.5,marks:['door',{f:0,z:-1,n:"Elvio: kitchen shutter"}]});
+  house({name:'Loredana, Agnese 200',side:1,step:200,w:8,floors:3,color:C.pale,marks:[{f:1,z:1,n:'Loredana: window'},{f:2,z:1,n:'Agnese: window'}]});
+  house({name:'Ilaria, Viola 165',side:1,step:161,w:8,floors:4,color:C.coral,door:C.green,marks:[{f:2,z:-1,n:'Ilaria: window'}]});
+  house({name:'Blue door 120',side:-1,step:120,w:8,floors:4,color:C.coral,door:C.blue,doorZ:0,marks:['door']});
+  house({name:'Costas 95',side:-1,step:95,w:8,floors:4,color:C.yellow,door:C.brown,doorZ:-1.8,marks:[{f:1,z:1,n:'Costas: window'}]});
+  // neighbours fill the rows
+  const cols=[C.ochre,C.coral,C.pale,C.yellow,C.coral]; let k=0;
+  const fill=(side,a,b)=>{const L=(b-a)*RUN,n=Math.max(1,Math.round(L/8)),w=L/n;for(let i=0;i<n;i++)house({name:'',side,step:a+(i+.5)*w/RUN,w,floors:3+(k%3===0?2:1),color:cols[k++%5]});};
+  fill(-1,14,87);fill(-1,103,112);fill(-1,128,188); fill(1,8,58);fill(1,109,153);fill(1,169,192);
+  for(let n=58;n<87;n+=4)box(world,1,3.2,2.05,HALF+.5,(n+2)*RISE-.5,-(n+2)*RUN,C.stoneD); // no house here: a low stone wall, as in images 2 and 3
+
+  // church square, step 92 to 108
+  const sq=new T.Group();sq.position.copy(P(100,0));world.add(sq);
+  box(sq,7+13,3,8,HALF+10,-1.5,0,C.stone);
+  const F=HALF+7; box(sq,12,8.5,8,F+6,4.25,0,C.cream);gable(sq,8,2.5,12,'x',F+6,8.5,0,C.slate,C.cream);
+  for(let i=0;i<5;i++)box(sq,.35*(5-i),.15,3.4,F-.175*(5-i),.075+.15*i,0,C.stone);
+  target('Church: door',box(sq,.12,3.5,2,F-.05,2.5,0,C.brown),new T.Vector3(-1,0,0));
+  const ck=new T.Mesh(new T.CylinderGeometry(.7,.7,.12,32),mat(0xffffff));ck.rotation.z=Math.PI/2;ck.position.set(F-.06,7.6,0);sq.add(ck);solids.push(ck);target('Church: clock',ck,new T.Vector3(-1,0,0));
+  box(sq,2.6,14,2.6,F+3,7,2.6,C.cream);const dm=new T.Mesh(new T.SphereGeometry(1.35,20,12,0,7,0,Math.PI/2),mat(C.slate));dm.position.set(F+3,14,2.6);sq.add(dm);solids.push(dm);
+  sq.updateMatrixWorld(true);label('Church 100',sq.localToWorld(new T.Vector3(F+3,17,2.6)));
+
+  // lift, upper door step 90
+  const lh=+(q.get('lift')??3.8), li=new T.Group();li.position.copy(P(90,HALF+.9));world.add(li);
+  box(li,3.4,2.4,2.4,1.2,-1.2,0,C.stoneD);
+  const gm=new T.Mesh(new T.BoxGeometry(2.2,lh,2.2),new T.MeshLambertMaterial({color:0xbfd8de,transparent:true,opacity:.55}));gm.position.set(1.1,lh/2,0);gm.add(new T.LineSegments(new T.EdgesGeometry(gm.geometry),ink));li.add(gm);solids.push(gm);
+  for(const x of[0,2.2])for(const z of[-1.1,1.1])box(li,.12,lh,.12,x,lh/2,z,C.steel,false);
+  target('Lift: yellow door',box(li,.1,2.1,.9,-.06,1.05,-.4,C.door),new T.Vector3(-1,0,0)); li.updateMatrixWorld(true);
+  target('Lift: top of the glass box',box(li,2.4,.12,2.4,1.1,lh,0,C.steel),null); label('Lift 90',li.localToWorld(new T.Vector3(1,lh+1.2,0)));
+  box(li,2.5,6,3.6,4.6,.6,0,C.stoneD);
+
+  // bottom: gap wall with the lower lift door, workshop, dock, berth, wall, lane
+  const bt=new T.Group();world.add(bt);
+  box(bt,8,5,.4,HALF+4,2.5,-3.9,C.stoneD); box(bt,.4,3.2,3.1,HALF+.2,1.6,-2.5,C.stoneD);
+  target('Lift: small lower door',box(bt,.12,1.9,.9,HALF-.06,1.7,-2.5,C.door),new T.Vector3(-1,0,0)); label('Lower lift door 5',new T.Vector3(HALF,4.2,-2.5));
+  const wx=HALF+.6+3.5; box(bt,7,4.2,5,wx,2.1,1.6,C.yellow);gable(bt,5,2.6,7,'x',wx,4.2,1.6,C.slate,C.yellow);
+  target('Workshop: green doors',box(bt,2.6,2.7,.12,wx-.2,1.35,4.14,C.green),new T.Vector3(0,0,1));
+  target('Workshop: attic window',box(bt,.12,1,.9,wx-3.55,4.6,1.6,C.green),new T.Vector3(-1,0,0)); label('Workshop 0',new T.Vector3(wx,8.2,1.6));
+  box(bt,19,2,4.6,8.5,-1,1.8,C.stone);box(bt,13,2,9,5.5,-1,8.5,C.stone);box(bt,6,2,3.2,-3.5,-1,1.2,C.stone);
+  box(bt,1.1,3.6,13,-7,.4,6,C.stoneD);box(bt,3.6,2.2,1.1,-4.4,1.1,-.6,C.stoneD);
+  target('Dock wall: plaque',box(bt,.08,.4,.6,-6.42,1.4,6.6,0xffffff),new T.Vector3(1,0,0)); label('Wall with plaque',new T.Vector3(-7,3.4,6.6));
+  const bo=new T.Group();bo.position.set(-3.1,-1,7);world.add(bo);box(bo,2.3,1.1,7,0,.35,0,0xf4f1e8);box(bo,2.34,.2,7.04,0,.72,0,C.blue,false);box(bo,1.4,1.7,2,0,1.7,-.6,0xf4f1e8);target('Berth of the white boat',bo.children[2],null);label('Berth',new T.Vector3(-3.1,3,7));
+  box(bt,6,6.3,6,-12.5,2.1,-1.5,C.yellow);target('Yellow house: roof',gable(bt,6,2.6,6,'z',-12.5,5.3,-1.5,C.slate,C.yellow),null);label('Small yellow house 0',new T.Vector3(-12.5,9.6,-1.5));
+  box(bt,70,2,2.6,45,-1,2.8,C.stone);box(bt,70,5,1,45,2.5,1,C.stoneD);label('Lane to the port',new T.Vector3(24,2,3));
+  const sea=new T.Mesh(new T.PlaneGeometry(3000,1500),mat(C.sea));sea.rotation.x=-Math.PI/2;sea.position.set(0,-1.2,744);world.add(sea);solids.push(sea);
+  // hills
+  for(const[x,z,r]of[[-60,-230,75],[30,-260,90],[110,-220,70]]){const h=new T.Mesh(new T.SphereGeometry(r,24,14),mat(C.hill));h.scale.y=.75;h.position.set(x,18,z);world.add(h);solids.push(h);}
+  world.updateMatrixWorld(true);
+}
+
+// ---------- the cameras, exactly as in section 2 of the place files ----------
+const rot=(step,x,z)=>{const y=yaw(step);return new T.Vector3(x*Math.cos(y)+z*Math.sin(y),0,-x*Math.sin(y)+z*Math.cos(y));};
+const N='The whole street from the top.webp';
+const V=[
+ {id:'over',t:'Overview',p:()=>new T.Vector3(-58,58,62),l:()=>new T.Vector3(4,9,-34),mm:28,img:'The whole city from the hills.webp'},
+ {id:'1',t:'1. From the top',s:212,x:0,h:3,d:[0,1],pitch:-20,mm:24,ar:2/3,img:N},
+ {id:'2',t:'2. Lift, upper door',s:89,x:-2.2,h:1.6,d:[1,-.05],pitch:2,mm:24,ar:2/3,img:'The lift, upper door on the street.webp'},
+ {id:'3',t:'3. The street at night',s:60,x:0,h:1.6,d:[0,-1],pitch:15,mm:24,ar:2/3,img:'The street at night.webp'},
+ {id:'5',t:"5. Elvio's house",s:195,x:2.3,h:1.6,d:[-1,0],pitch:3,mm:18,img:"Elvio's house, day.webp"},
+ {id:'9',t:'9. The top corner',s:188,x:.3,h:1.2,d:[0,-1],pitch:14,mm:28,ar:2/3,img:"The top corner, Teo's bar from outside.webp"},
+ {id:'10',t:'10. The bottom steps',s:0,x:0,z:4.5,h:1.5,d:[.08,-1],pitch:8,mm:28,ar:2/3,img:null},
+ {id:'11',t:'11. The dock, towards the sea',s:6,x:.6,h:1.6,d:[-.22,1],pitch:-8,mm:28,img:'The dock, towards the sea.webp'},
+ {id:'12',t:'12. The dock before the storm',s:8,x:0,h:1.6,d:[-.05,1],pitch:-12,mm:28,img:'The dock before the storm.webp'},
+ {id:'13',t:'13. The lane by the sea',s:0,x:7.9,z:4.6,h:1.6,d:[1,-.05],pitch:0,mm:35,img:'The lane by the sea.webp'},
+ {id:'16',t:'16. The church',s:100,x:-2.2,h:1.6,d:[1,0],pitch:14,mm:20,ar:2/3,img:'The church, outside.webp'},
+ {id:'18',t:'18. The blue door',s:120,x:.4,h:1.3,d:[-1,0],pitch:3,mm:28,ar:2/3,img:'The blue door.webp'},
+ {id:'19',t:'19. Nine gulls roof',s:0,x:4.5,z:7.1,h:1.5,d:[-1,-.5],pitch:20,mm:70,img:'The roof opposite the workshop, nine gulls.webp'},
+ {id:'20',t:'20. Roof opposite Elvio',s:196,x:-2.2,h:1.4,d:[1,-.1],pitch:50,mm:28,img:"The roof opposite Elvio's house.webp"},
+ {id:'21',t:"21. Ilaria's window",s:176,x:-2.2,h:1.6,d:[.65,.76],pitch:33,mm:45,ar:2/3,img:"Ilaria's window.webp"},
+ {id:'25',t:"25. From the Costas' window",s:91,x:-6.6,y:95*RISE+FLOOR,h:1.5,d:[1,0],pitch:-4,mm:28,img:"The Costas' living room.webp"},
+ {id:'30',t:"30. From Viola's window",s:165,x:2.3,y:165*RISE+2*FLOOR,h:1.2,d:[-.33,-1],pitch:-10,mm:35,img:"Viola's window.webp"},
+ {id:'a',t:'Old: The steps',s:20,x:.6,h:1.6,d:[-.05,-1],pitch:12,mm:28,ar:2/3,img:'The steps.webp'},
+ {id:'b',t:'Old: old-dock',p:()=>new T.Vector3(6,2.2,14),l:()=>new T.Vector3(1.5,3.6,-6),mm:28,img:'old-dock.webp'},
+ {id:'c',t:"Old: Nico's boat",p:()=>new T.Vector3(-3,1.8,19),l:()=>new T.Vector3(1,2.6,-6),mm:35,img:'nico boat.webp'},
+];
+let cur=V[0]; const seen=document.getElementById('seen'),ours=document.getElementById('ours'),M=document.querySelector('main');
+function place(v){
+  const ar=v.ar??16/9; cam.fov=2*T.MathUtils.radToDeg(Math.atan((ar<1?36:36/ar)/2/v.mm)); cam.aspect=ar;
+  if(v.p){cam.position.copy(v.p());ctl.target.copy(v.l());}
+  else{const p=P(v.s,v.x);if(v.z)p.z+=v.z;p.y=v.y??(v.z!==undefined?0:p.y)+v.h;cam.position.copy(p);const d=rot(v.s,v.d[0],v.d[1]).normalize(),a=T.MathUtils.degToRad(v.pitch);ctl.target.copy(p).addScaledVector(d,6*Math.cos(a));ctl.target.y+=6*Math.sin(a);}
+  cam.updateProjectionMatrix();ctl.update();cam.updateMatrixWorld(true);
+}
+function test(){ // which named things are inside the picture, facing us, and not hidden
+  const fr=new T.Frustum().setFromProjectionMatrix(new T.Matrix4().multiplyMatrices(cam.projectionMatrix,cam.matrixWorldInverse)), rc=new T.Raycaster(), out=[];
+  for(const t of targets){const b=new T.Box3().setFromObject(t.obj),c=b.getCenter(new T.Vector3()),sz=b.getSize(new T.Vector3());let hit=0,n=0,inF=0;
+    for(const u of[-.4,0,.4])for(const w of[-.4,0,.4]){const p=c.clone();p.y+=u*sz.y;if(sz.z>=sz.x)p.z+=w*sz.z;else p.x+=w*sz.x;if(t.normal)p.addScaledVector(t.normal.clone().applyQuaternion(t.obj.getWorldQuaternion(new T.Quaternion())),.12);
+      n++;if(!fr.containsPoint(p))continue;inF++;const d=p.clone().sub(cam.position),L=d.length();rc.set(cam.position,d.normalize());rc.far=L-.02;
+      const h=rc.intersectObjects(solids,false).filter(i=>i.object!==t.obj);if(!h.length)hit++;}
+    let ang=null;if(t.normal){const nn=t.normal.clone().applyQuaternion(t.obj.getWorldQuaternion(new T.Quaternion()));ang=Math.round(90-T.MathUtils.radToDeg(nn.angleTo(cam.position.clone().sub(c))));if(ang<=0)hit=0;}
+    if(inF)out.push({name:t.name,vis:Math.round(hit/n*100),ang});}
+  return out;
+}
+function size(){const w=stage.clientWidth,h=stage.clientHeight;let W=w,H=w/cam.aspect;if(H>h){H=h;W=h*cam.aspect;}renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(W,H);}
+function show(v){cur=v;place(v);size();document.querySelectorAll('#views button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===v.id));
+  ours.replaceChildren(Object.assign(document.createElement(v.img?'img':'p'),v.img?{src:'../Arc 1/places/'+encodeURIComponent(v.img),alt:v.img}:{textContent:'No image saved yet for this place.'}));
+  const r=test();seen.textContent=r.filter(x=>x.vis).map(x=>x.name+(x.ang===null?'':x.ang<15?': only a thin side view ('+x.ang+'°)':': clear ('+x.ang+'°)')).join('\n')||'None of the named places.';}
+V.forEach(v=>{const b=document.createElement('button');b.textContent=v.t;b.dataset.id=v.id;b.onclick=()=>show(v);document.getElementById('views').append(b);});
+const lab=document.getElementById('lab');
+const labels=()=>world.traverse(o=>{if(o.userData.label)o.visible=lab.checked;});
+lab.onchange=labels;document.getElementById('cmp').onchange=e=>{M.classList.toggle('cmp',e.target.checked);size();};
+new ResizeObserver(()=>size()).observe(stage);
+build();show(V.find(v=>v.id===q.get('view'))??V[0]);
+window.api={V,show,test,cam};window.ready=true;
+renderer.setAnimationLoop(()=>{ctl.update();renderer.render(scene,cam);});
+</script>
+</body>
+</html>

@@ -12,6 +12,9 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 11-12 |
 | Story time | Thursday, 16:48, one year before |
 | Place on the map | Step 0, seen from step 8 |
+| GPS of the place | 44.4039370, 8.8985377. Middle of the dock, 1.2 m above the sea. Exact ([what this means](gps.md)) |
+| GPS of the camera | 44.4040360, 8.8985000, 4.0 m above the sea |
+| Camera looks | 183° (south), -12° up or down |
 | Format | 16:9 landscape |
 | Use as reference | `nico boat.webp`, `old-dock.webp`, image [11](11-dock-towards-sea.md) |
 
@@ -23,7 +26,7 @@ Status: first version, 2026-12-31. Open to changes.
 | Angle | High, looking down about 12 degrees |
 | Lens feeling | Wide, about 28 mm |
 | Perspective | The steps open onto the dock like a stage. The dark horizon presses down on it. |
-| Left and right in the image | Image LEFT = the end wall of the workshop, with its small upper window. Its doors face the sea, so we don't see them. Image RIGHT = the stone wall where a child stands. |
+| Left and right in the image | Image LEFT = the end wall of the workshop, with its small upper window. Its doors face the sea, so we don't see them. Image RIGHT = the stone wall where a child stands. It goes straight down into the water, with no walkway in front of it. |
 
 ## 3. What we see, from near to far
 - **Near:** The last steps, and the end of the handrail.
@@ -41,12 +44,12 @@ Status: first version, 2026-12-31. Open to changes.
 | A radio on the dock | Chapter, p.3 |
 | A toolbox | Chapter, p.4 |
 | Wind from the sea | Chapter, p.13 |
-| The end wall of the workshop, yellow, with a small window with green shutters | Existing image |
+| The end wall of the workshop, yellow, with a small upper window with green shutters and no door. **It is the only building on the left** | Existing image |
 
 ## 5. Light, colours and size
 - **Light:** Cold green-grey light, one pale line on the horizon. The lamp in the workshop throws one warm patch on the stones.
 - **Colours:** Slate, dark teal sea, wet stone. Accent: one orange jacket.
-- **Size:** The boats are 3 to 4 m long, the white boat about 7 m.
+- **Size:** The boats are 3 to 4 m long, the white boat about 7 m. Dock 13 m wide, and 13 m from the steps to the open sea. Boat's place 5.5 m by 10 m. Stone wall 2.2 m higher than the dock. Workshop end wall 5 m wide, top of the roof 6.8 m.
 
 ## 6. People and signs of life
 - **People:** Empty first. Later: Nico in his jumper on the boat, Viola on the wall in a jacket down to her ankles, Dario with one arm raised.
@@ -67,3 +70,9 @@ Camera on step 8, sizes. Lens, colours and light details are also new, unless se
 | [14. The open sea](14-open-sea.md) | The same boat, about twenty minutes later |
 | [15. Inside the lift, the open shaft](15-inside-the-lift.md) | The same afternoon: first the lift, then the dock |
 | [22. The workshop, looking in](22-workshop-looking-in.md) | The workshop, seen from its end wall |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `The dock before the storm.webp` |
+| Result | Finished. Main reference for the boat at the dock |

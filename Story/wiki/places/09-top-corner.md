@@ -12,22 +12,25 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 40-42 |
 | Story time | Thursday, sunset |
 | Place on the map | Steps 195 to 212, looking up |
+| GPS of the place | 44.4049539, 8.8985000. The top corner, 33.0 m above the sea. Exact ([what this means](gps.md)) |
+| GPS of the camera | 44.4048459, 8.8985038, 30.6 m above the sea |
+| Camera looks | 0° (north), +14° up or down |
 | Format | 2:3 portrait |
-| Use as reference | Image [1](01-street-from-the-top.md), image [5](05-elvio-house-day.md), `The forest and hill paths.webp` |
+| Use as reference | Image [5](05-elvio-house-day.md), `The forest and hill paths.webp` |
 
 ## 2. Camera and perspective
 | | |
 |---|---|
-| Camera position | On step 195, beside Elvio's door, 1.2 m high, the height of a child |
+| Camera position | On step 188, in the middle of the street, 1.2 m high, the height of a child |
 | Direction | North, up to the corner |
-| Angle | Low, looking up about 10 degrees |
-| Lens feeling | Natural, about 35 mm |
+| Angle | Low, looking up about 14 degrees |
+| Lens feeling | Wide, about 28 mm |
 | Perspective | The last steps lead to a corner in the upper centre. After it there's only a path and trees. |
 | Left and right in the image | Image LEFT = the bar. Image RIGHT = Loredana and Agnese's house. |
 
 ## 3. What we see, from near to far
 - **Near:** A scratched stone step, with grey dog hair in a crack.
-- **Middle:** Left: the front of the bar, with a lit window on the steps and a door on the corner. Right: a pale yellow house with a door and two floors.
+- **Middle:** Left: the front of the bar, with a lit window on the steps and a door on the corner. **Two more floors with green shutters above the bar: Teo lives there.** The roof is grey slate. Right: a pale yellow house with a brown street door and two floors above the ground floor.
 - **Far:** The corner, the start of a path that climbs into dark green hills, and a big evening sky.
 
 ## 4. Fixed details, with their source
@@ -45,7 +48,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 5. Light, colours and size
 - **Light:** The last sun comes from behind the camera and from the left. It touches the right-hand house and the top of the hills. The steps are already blue.
 - **Colours:** Ochre bar front, dark green wood, pale yellow house, blue-green hills. Accent: the amber window.
-- **Size:** 17 steps from the camera to the corner: 2.5 m up, 8.5 m forward.
+- **Size:** 24 steps from the camera to the corner: 3.6 m up, 12 m forward. Teo's house 7 m wide, 3 floors. Loredana's house 8 m wide, 3 floors, with a brown street door.
 
 ## 6. People and signs of life
 - **People:** Empty first. Later: Elvio, small under his rucksack. Barone sitting in the middle of the street, seen from behind.
@@ -66,3 +69,9 @@ Colours of the bar, door on the corner, chairs outside. Lens, colours and light 
 | [13. The lane by the sea](13-lane-by-the-sea.md) | The two ends of the scooter's way home |
 | [20. The roof opposite Elvio's house](20-roof-opposite-elvio.md) | Loredana and Agnese's house, on the right of image 9 |
 | [23. Loredana's landing](23-loredana-landing.md) | The door to Loredana's stairs |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `The top corner, Teo's bar from outside.webp` |
+| Result | Finished. Main reference for the bar and Loredana's house |

@@ -7,7 +7,8 @@ Contains one SECRET section, at the end.
 
 - Steep hills behind, sea in front, few roads out.
 - Old town: a maze of very narrow alleys, mostly on foot.
-- Vertical: public lifts and a funicular link the port to the hills. When the power dies, they stop.
+- Vertical: public lifts link the port to the hills. A funicular links the top of Salita dell'Ancora, near the hills, to the city centre
+  (changed 2027-01-01). When the power dies, they all stop.
 - Several languages: ferries go to Tunis, Tangier, Barcelona, Palermo and Sardinia.
 - Real cover for the virus: wild boars enter the city, and African swine fever has been in the area since
   2022. So nobody worries about sick boars.
@@ -55,9 +56,27 @@ This position never changes.
 | 95 | **Gemma and Osvaldo**, first floor | |
 | 90 | | **The lift**, upper end: a glass box on the street, with a yellow door |
 | 5 | | **The lift**, lower end: a small yellow door in a stone wall, between the workshop and the first house |
-| 0 | **The dock**, open to the sea | **Dario:** workshop on the ground floor, his room above it. Past the workshop, a small service lane goes along the sea to the port |
+| 0 | **The dock**, open to the sea | **Dario:** workshop on the ground floor, his room above it. Past the workshop, the road to the port starts: a small service lane along the sea |
 
 The other neighbours, 43 people in all, live in the houses between these. Dr Ferri doesn't live on this street.
+
+### GPS of each home (2027-01-01)
+
+Zero point: the foot of the steps. All the other points: `places/gps.md`.
+
+| Who or what | Step | The point is | GPS |
+|---|---|---|---|
+| Dario | 0, right | Workshop door. His room is above | 44.4039631, 8.8985803 |
+| The lift, lower door | 5, right | Small yellow door | 44.4040225, 8.8985314 |
+| The lift, upper door | 90, right | Yellow door of the glass box | 44.4044050, 8.8985414 |
+| Gemma and Osvaldo | 95, left | Street door. Flat on the first floor | 44.4044437, 8.8984686 |
+| The church | 100, right | Church door | 44.4044500, 8.8986193 |
+| The man in the suit | 120, left | Blue door | 44.4045400, 8.8984686 |
+| Ilaria and Viola | 165, right | Their window, second floor | 44.4047424, 8.8985314 |
+| Elvio and Barone | 195, left | Brown door, ground floor | 44.4048594, 8.8984686 |
+| Loredana | 200, right | Her window, first floor | 44.4048819, 8.8985314 |
+| Agnese | 200, right | Her window, second floor | 44.4048819, 8.8985314 |
+| Teo | 208, left | Door of the bar. He lives above it | 44.4049458, 8.8984686 |
 
 ### The lift, from bottom to top (approved 2026-12-31)
 
@@ -114,6 +133,17 @@ The other neighbours, 43 people in all, live in the houses between these. Dr Fer
 ### Still open
 - A name for the man in the suit.
 - Who lives in the other houses, and which eleven families paid Elvio for the meat.
+
+## Two ways out of the street (decided by the user, 2027-01-01)
+
+| Way | From | To | Who uses it |
+|---|---|---|---|
+| **The road to the port** | Step 0, past the workshop | The ferry terminal, 1.2 km along the sea | Ilaria goes to work by this road. So do Loredana, and Teo with the scooter. It's the same small service lane as in chapter 1 |
+| **The funicular** | The upper station, 74 m past the top corner, towards the hills | The city centre, between the old town and Piazza De Ferrari, about 3 km of track | It will be the group's way to escape the street, in the next arc or in later chapters |
+
+- The funicular line is invented. It replaces the real Zecca-Righi line.
+- It isn't shown or named in chapter 1.
+- **Not decided:** the chapter of the escape, who goes, and how they use the funicular, because it stops when the power fails on Day 3.
 
 ## Zombie rules (classic type, the only type in arc 1)
 

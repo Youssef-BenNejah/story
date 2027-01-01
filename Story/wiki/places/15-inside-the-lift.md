@@ -12,6 +12,9 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 8-10 |
 | Story time | Thursday, 16:02, one year before |
 | Place on the map | Step 90, inside the glass box |
+| GPS of the place | 44.4044050, 8.8985565. Middle of the shaft, 14.7 m above the sea. Exact ([what this means](gps.md)) |
+| GPS of the camera | 44.4044050, 8.8985427, 15.6 m above the sea |
+| Camera looks | 90° (east), +10° up or down |
 | Format | 2:3 portrait |
 | Use as reference | Image [2](02-lift-upper-door.md), always |
 
@@ -23,10 +26,10 @@ Status: first version, 2026-12-31. Open to changes.
 | Angle | Low, so that we see both the cabin above and the dark below |
 | Lens feeling | Wide, about 24 mm |
 | Perspective | Two worlds, one above the other. The lit cabin floor is a hard horizontal line in the upper half. |
-| Left and right in the image | Image LEFT = uphill. Image RIGHT = downhill, with daylight through the glass. |
+| Left and right in the image | Image LEFT = uphill. Image RIGHT = downhill, with daylight through the glass. The steps outside go DOWN there. |
 
 ## 3. What we see, from near to far
-- **Near:** The edge of the landing, the open yellow door on the left, a small stone at the edge.
+- **Near:** The edge of the landing, the open yellow door on the left (a single door with a glass upper half and a long brass handle), a small stone at the edge.
 - **Middle:** The cabin, stopped too high: its floor is at the height of a man's chest. Its glass sides show an empty lit box.
 - **Far:** Under the cabin, an old brick shaft, cables, a metal ladder, then complete black.
 
@@ -62,3 +65,9 @@ Cabin size, stool, ladder and cables. Lens, colours and light details are also n
 |---|---|
 | [2. The lift, upper door on the street](02-lift-upper-door.md) | The same yellow door, closed and then open |
 | [12. The dock before the storm](12-dock-before-storm.md) | The same afternoon: first the lift, then the dock |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `Inside the lift, the open shaft.webp` |
+| Result | Finished. Main reference for the yellow door and the cabin |

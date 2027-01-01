@@ -1,3 +1,4 @@
+import { online } from "../online.ts";
 import { Fragment, useMemo, type ReactNode } from "react";
 import { Link, Navigate, useParams, useSearchParams } from "react-router";
 import { PageFrame, useSeen } from "../app/PageFrame.tsx";
@@ -100,7 +101,7 @@ function Page({ person, codex, author, chapter }: { person: Person; codex: Codex
         <div className="right">
           {fields("facts")}
           {has("inside") && <Part title="Inside">{fields("inside")}<More person={person} area="inside" /></Part>}
-          {hiddenPerson && author && <Part title="What the infection did">
+          {hiddenPerson && author && (person.lossAndGain || !online) && <Part title="What the infection did">
             {person.lossAndGain ? <dl>{([["loss", "It took"], ["gain", "It gave"], ["price", "The price"]] as const).map(([k, label]) => <Row key={k} label={label}><OneFact id={person.id} path={["lossAndGain", k]} fact={person.lossAndGain![k]} name={label} /></Row>)}</dl>
               : <button type="button" className="quiet" onClick={() => void save(person.id, [replace(["lossAndGain"], null, { loss: null, gain: null, price: null })])}>Start this part</button>}
           </Part>}

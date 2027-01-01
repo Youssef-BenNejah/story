@@ -68,5 +68,5 @@ test("the map without a place is not an empty chart", async ({ page }) => {
   await story(page, { ...(firstCodex() as any), places: [] });
   await page.goto("/map");
   await expect(page.getByText("No places yet.")).toBeVisible();
-  await expect(page.locator(".chart")).toHaveCount(0);
+  await expect(page.locator(".map-stage")).toHaveCount(0);
 });

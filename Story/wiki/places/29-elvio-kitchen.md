@@ -12,6 +12,9 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 61 |
 | Story time | Saturday, late |
 | Place on the map | Step 195, left side, ground floor |
+| GPS of the place | 44.4048864, 8.8984686. Elvio's kitchen shutter, 31.8 m above the sea. Exact ([what this means](gps.md)) |
+| GPS of the camera | 44.4048864, 8.8984724, 31.9 m above the sea |
+| Camera looks | 270° (west), +0° up or down |
 | Format | 16:9 landscape |
 | Use as reference | Images [5](05-elvio-house-day.md) and [6](06-elvio-house-night.md) |
 
@@ -26,8 +29,9 @@ Status: first version, 2026-12-31. Open to changes.
 | Left and right in the image | Image LEFT = the side of the front door. Image RIGHT = uphill. |
 
 ## 3. What we see, from near to far
-- **Near:** Three or four dark wooden slats, very big, one of them broken by a beak.
+- **Near:** Three or four dark wooden slats, very big, one of them with a small hole pecked by a beak.
 - **Middle:** The middle of the room, empty: a square of floor under a lamp.
+- **Sides:** On the left, a dark doorway to the front door, and rosemary on the wall. On the right, a table and a chair. The floor has red-brown tiles.
 - **Far:** A back wall with a few simple kitchen things, out of focus.
 
 ## 4. Fixed details, with their source
@@ -61,3 +65,13 @@ All the furniture. **The chapter doesn't describe the room.** Lens, colours and 
 |---|---|
 | [5. Elvio's house, day](05-elvio-house-day.md) | The kitchen behind the shutter that is closed by day |
 | [6. Elvio's house, night](06-elvio-house-night.md) | What the light behind the shutter hides |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `Elvio's kitchen, seen through the shutter.webp` |
+| Result | Finished |
+
+**Notes:**
+- The sides of the shutter are visible. They can be cut off on the page.
+- In the version with the man, make the light behind him a little stronger, to match image 6.

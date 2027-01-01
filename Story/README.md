@@ -12,7 +12,7 @@ No story secrets on this page.
 | `wiki/character-rules.md` | The 22 points every character must answer |
 | `wiki/events.md` | Approved events after chapter 1. Contains secrets |
 | `wiki/looks/` | One physical description for each character, for the images |
-| `wiki/places/` | The 32 places of chapter 1, one linked file each. Start with `00-master-map.md` |
+| `wiki/places/` | The 32 places of chapter 1, one linked file each. Start with `00-master-map.md`. `gps.md` has the GPS points, `gps.json` the same for the Workbench |
 | `wiki/hints.md` | The list of clues, to read. Contains secrets |
 | `wiki/hints.json` | The same clues, for the tools. Don't move it |
 | `chapters/` | `NN-blueprint.md` is the plan, `NN-draft.md` is the script. `old/` keeps earlier versions |

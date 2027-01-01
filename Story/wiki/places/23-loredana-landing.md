@@ -12,6 +12,9 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 18 |
 | Story time | Wednesday morning |
 | Place on the map | Step 200, right side, first floor |
+| GPS of the place | 44.4048999, 8.8986004. The landing, 34.4 m above the sea. Room ([what this means](gps.md)) |
+| GPS of the camera | 44.4048999, 8.8986218, 35.5 m above the sea |
+| Camera looks | 270° (west), +5° up or down |
 | Format | 2:3 portrait |
 | Use as reference | Image [9](09-top-corner.md) for the outside of the house |
 
@@ -59,3 +62,9 @@ Tiles, wall colours, stairs on the right. Lens, colours and light details are al
 | [5. Elvio's house, day](05-elvio-house-day.md) | Loredana's house is almost opposite |
 | [9. The top corner, Teo's bar from outside](09-top-corner.md) | The door to Loredana's stairs |
 | [24. Loredana's kitchen](24-loredana-kitchen.md) | The two sides of the green door |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `Loredana's landing.webp` |
+| Result | Finished |

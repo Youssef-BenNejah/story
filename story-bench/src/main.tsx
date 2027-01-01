@@ -1,3 +1,4 @@
+import "./online.ts";
 import "@fontsource-variable/big-shoulders/wght.css";
 import "@fontsource-variable/big-shoulders-stencil/wght.css";
 import "@fontsource-variable/atkinson-hyperlegible-next/wght.css";
@@ -22,8 +23,9 @@ import { Dossier } from "./people/Dossier.tsx";
 import { CreaturePage } from "./objects/CreaturePage.tsx";
 import { Creatures } from "./objects/Creatures.tsx";
 import { ToolWall } from "./objects/ToolWall.tsx";
+import { Gallery } from "./images/Gallery.tsx";
 import { WeaponPage } from "./objects/WeaponPage.tsx";
-import { Chart } from "./knowledge/Chart.tsx";
+import { Atlas } from "./map/Atlas.tsx";
 import { Clues, TwistPage } from "./knowledge/Clues.tsx";
 import { GroupPage, Groups } from "./knowledge/Groups.tsx";
 import { Decisions, Distant, LovePage, LoveStories, Notebook } from "./knowledge/Papers.tsx";
@@ -34,6 +36,6 @@ import { Arcs, OldChapters } from "./time/Arcs.tsx";
 import { EventPage } from "./time/EventPage.tsx";
 import { Timeline } from "./time/Timeline.tsx";
 
-const router = createBrowserRouter([{ errorElement: <Crash />, children: [{ path: "/", element: <Wall /> }, { path: "/desk", element: <Desk /> }, { path: "/changes", element: <Changes /> }, { path: "/share", element: <Share /> }, { path: "/people", element: <Cast /> }, { path: "/people/compare", element: <Compare /> }, { path: "/people/:id", element: <Dossier /> }, { path: "/time", element: <Timeline /> }, { path: "/events/:id", element: <EventPage /> }, { path: "/arcs", element: <Arcs /> }, { path: "/chapters", element: <OldChapters /> }, { path: "/drafts", element: <Drafts /> }, { path: "/drafts/:n", element: <Drafts /> }, { path: "/drafts/:n/:view", element: <Drafts /> }, { path: "/weapons", element: <ToolWall /> }, { path: "/weapons/:id", element: <WeaponPage /> }, { path: "/creatures", element: <Creatures /> }, { path: "/creatures/:id", element: <CreaturePage /> }, { path: "/map", element: <Chart /> }, { path: "/groups", element: <Groups /> }, { path: "/groups/:id", element: <GroupPage /> }, { path: "/rules", element: <Rules /> }, { path: "/clues", element: <Clues /> }, { path: "/twists/:id", element: <TwistPage /> }, { path: "/questions", element: <ReaderQuestions /> }, { path: "/undecided", element: <Undecided /> }, { path: "/decisions", element: <Decisions /> }, { path: "/love", element: <LoveStories /> }, { path: "/love/:id", element: <LovePage /> }, { path: "/distant", element: <Distant /> }, { path: "/notebook", element: <Notebook /> }, { path: "/list", element: <EntityList /> }, { path: "*", element: <NotFound /> }] }]);
+const router = createBrowserRouter([{ errorElement: <Crash />, children: [{ path: "/", element: <Wall /> }, { path: "/desk", element: <Desk /> }, { path: "/changes", element: <Changes /> }, { path: "/share", element: <Share /> }, { path: "/people", element: <Cast /> }, { path: "/people/compare", element: <Compare /> }, { path: "/people/:id", element: <Dossier /> }, { path: "/time", element: <Timeline /> }, { path: "/events/:id", element: <EventPage /> }, { path: "/arcs", element: <Arcs /> }, { path: "/chapters", element: <OldChapters /> }, { path: "/drafts", element: <Drafts /> }, { path: "/drafts/:n", element: <Drafts /> }, { path: "/drafts/:n/:view", element: <Drafts /> }, { path: "/weapons", element: <ToolWall /> }, { path: "/weapons/:id", element: <WeaponPage /> }, { path: "/creatures", element: <Creatures /> }, { path: "/creatures/:id", element: <CreaturePage /> }, { path: "/images", element: <Gallery /> }, { path: "/map", element: <Atlas /> }, { path: "/groups", element: <Groups /> }, { path: "/groups/:id", element: <GroupPage /> }, { path: "/rules", element: <Rules /> }, { path: "/clues", element: <Clues /> }, { path: "/twists/:id", element: <TwistPage /> }, { path: "/questions", element: <ReaderQuestions /> }, { path: "/undecided", element: <Undecided /> }, { path: "/decisions", element: <Decisions /> }, { path: "/love", element: <LoveStories /> }, { path: "/love/:id", element: <LovePage /> }, { path: "/distant", element: <Distant /> }, { path: "/notebook", element: <Notebook /> }, { path: "/list", element: <EntityList /> }, { path: "*", element: <NotFound /> }] }]);
 await openLanguage();
 createRoot(document.getElementById("root")!).render(<StrictMode><RouterProvider router={router} /></StrictMode>);

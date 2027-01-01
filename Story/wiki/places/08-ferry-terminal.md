@@ -11,7 +11,10 @@ Status: first version, 2026-12-31. Open to changes.
 |---|---|
 | Chapter 1 pages | 34-36 |
 | Story time | Thursday, a little after 13:00 |
-| Place on the map | The port, reached by the lane. Not on the street |
+| Place on the map | The port, reached by the road along the sea (the lane, 1.2 km). Ilaria goes to work by it. Not on the street |
+| GPS of the place | 44.4104799, 8.9088818. Middle of the hall, 1.2 m above the sea. Real ([what this means](gps.md)) |
+| GPS of the camera | 44.4104799, 8.9087437, 5.2 m above the sea |
+| Camera looks | 90° (east), -25° up or down |
 | Format | 16:9 landscape |
 | Use as reference | `The working port.webp` for the port's materials only |
 
@@ -27,7 +30,7 @@ Status: first version, 2026-12-31. Open to changes.
 
 ## 3. What we see, from near to far
 - **Near:** A grey loudspeaker with its cover off and loose wires, at the edge of the image.
-- **Middle:** A big concrete hall full of suitcases. On the left, a ticket desk with a glass front and a metal counter. A large plant beside it.
+- **Middle:** A big concrete hall full of suitcases. On the left, a ticket desk with a glass front and a metal counter. Beside it, a little further back, the staff room: a closed room with a ceiling and one glass wall (image 32). A large plant beside it.
 - **Far:** Tall windows. Behind them, a blue and white wall: the side of the ferry.
 
 ## 4. Fixed details, with their source
@@ -65,3 +68,12 @@ Position of the desk, sizes, neon. Lens, colours and light details are also new,
 | [13. The lane by the sea](13-lane-by-the-sea.md) | The lane leads from the street to the port |
 | [31. The ferry](31-ferry.md) | The ship behind the big windows |
 | [32. The staff room with the glass wall](32-staff-room.md) | The room behind the ticket desks |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `The ferry terminal.webp` |
+| Result | Finished. Main reference for the terminal and the ship |
+
+**Notes:**
+- The old version is `The ferry terminal (empty hall).webp`. Don't use it.

@@ -12,6 +12,9 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 51-54 |
 | Story time | Saturday, about 21:35 |
 | Place on the map | Steps 0 to 20 |
+| GPS of the place | 44.4040000, 8.8985000. Foot of the steps, 1.2 m above the sea. Exact ([what this means](gps.md)) |
+| GPS of the camera | 44.4039595, 8.8985000, 2.7 m above the sea |
+| Camera looks | 5° (north), +8° up or down |
 | Format | 2:3 portrait |
 | Use as reference | `old-dock.webp`, `The steps.webp` |
 
@@ -21,13 +24,13 @@ Status: first version, 2026-12-31. Open to changes.
 | Camera position | On the dock, at the foot of the steps, 1.5 m high |
 | Direction | North, up the steps |
 | Angle | Slightly low |
-| Lens feeling | Natural, about 40 mm |
-| Perspective | The steps rise straight in the centre and disappear in the dark after the light of one lamp. |
+| Lens feeling | Wide, about 28 mm, so that the small yellow lift door is inside the image |
+| Perspective | The steps rise straight in the centre and disappear in the dark after the light of a few lamps. |
 | Left and right in the image | Image LEFT = the houses by the water. Image RIGHT = the corner of the workshop, then the small gap with the lift's lower door. |
 
 ## 3. What we see, from near to far
 - **Near:** Wet stones of the dock. Drops and marks of red mud come in from the right edge, from the lane.
-- **Middle:** The mud climbs the first steps in the middle of the street. One street lamp on the right makes a circle of light.
+- **Middle:** The mud climbs the first steps in the middle of the street. One street lamp on the left wall makes a circle of light. Two more lamps are small and far up the street.
 - **Far:** The dark street, with a few lit windows very high up.
 
 ## 4. Fixed details, with their source
@@ -44,7 +47,7 @@ Status: first version, 2026-12-31. Open to changes.
 | Marks in the mud that fit the sound: one clear footprint, one long line | New choice |
 
 ## 5. Light, colours and size
-- **Light:** One lamp from the upper right. A little warm light on the dock stones at the right, from the workshop doors around the corner.
+- **Light:** One lamp from the upper left. A little warm light on the dock stones at the right, from the workshop doors around the corner.
 - **Colours:** Night blue, wet slate, one circle of amber. The mud is dark brick red `#7A3B2A`.
 - **Size:** From the camera to the lamp: about 8 m.
 
@@ -67,3 +70,16 @@ Position of the lamp, code of the mud. Lens, colours and light details are also 
 | [11. The dock, towards the sea](11-dock-towards-sea.md) | The same dock, at night and at dawn |
 | [13. The lane by the sea](13-lane-by-the-sea.md) | The mud comes from this lane |
 | [22. The workshop, looking in](22-workshop-looking-in.md) | The workshop is around the corner, on the right |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `The bottom steps at night.webp` |
+| Result | Finished |
+
+**Notes:**
+- The lamp is on the left wall, and two more lamps are far up the street.
+
+**To do by hand:**
+- The door at the right edge: paint it green, like the workshop doors.
+- Make the line of mud rougher and browner.

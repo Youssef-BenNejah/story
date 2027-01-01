@@ -800,7 +800,7 @@ Osvaldo received her in his waistcoat. The lift had once had an operator, a man 
 
 Gemma signed for herself, and then she signed for him.
 
-At a blue door, lower down on the other side, a man in a suit read the whole page. He read the back as well, where there was a drawing of Carlo with eyes. Then he returned it to her.
+At a blue door, higher up on the same side, a man in a suit read the whole page. He read the back as well, where there was a drawing of Carlo with eyes. Then he returned it to her.
 
 "They'll close it anyway, little one," he said, and he shut the door.
 

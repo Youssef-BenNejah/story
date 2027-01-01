@@ -12,8 +12,11 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 39, 48 |
 | Story time | Thursday, late afternoon |
 | Place on the map | Step 120, left side |
+| GPS of the place | 44.4045400, 8.8984686. Blue door, 19.2 m above the sea. Exact ([what this means](gps.md)) |
+| GPS of the camera | 44.4045400, 8.8985050, 20.5 m above the sea |
+| Camera looks | 270° (west), +3° up or down |
 | Format | 2:3 portrait |
-| Use as reference | Image [1](01-street-from-the-top.md) |
+| Use as reference | Image [3](03-street-at-night.md) for its place on the street |
 
 ## 2. Camera and perspective
 | | |
@@ -21,7 +24,7 @@ Status: first version, 2026-12-31. Open to changes.
 | Camera position | On the step in front of the door, 1.3 m high, the height of a child |
 | Direction | West, straight at the door |
 | Angle | Slightly low, so the door looks tall |
-| Lens feeling | Natural, about 40 mm |
+| Lens feeling | Wide, about 28 mm |
 | Perspective | A flat front view. The door fills the middle of the image. |
 | Left and right in the image | Image LEFT = downhill. Image RIGHT = uphill. |
 
@@ -41,14 +44,14 @@ Status: first version, 2026-12-31. Open to changes.
 ## 5. Light, colours and size
 - **Light:** Late afternoon. The front faces east, so it's in soft shade, with a little gold reflected from across the street.
 - **Colours:** Deep blue `#2C5A86`, coral plaster, grey stone. It's the only blue door on the street.
-- **Size:** Door 1 m by 2.3 m. Doorstep 20 cm high.
+- **Size:** Door 1 m by 2.3 m. Doorstep 20 cm high. House 8 m wide, 4 floors.
 
 ## 6. People and signs of life
 - **People:** Empty first. Later: Viola from behind with her notebook, a man in a suit in the doorway.
-- **Signs of life** (new choices, all optional): A plain doormat, a letter slot, one bell.
+- **Signs of life** (new choices, all optional): One brass bell without a name.
 
 ## 7. Never show
-A readable name, a luxury entrance, a second blue door in any other image.
+A readable name, a letter slot or a doormat (the paper goes under the door), a luxury entrance, a second blue door in any other image.
 
 ## 8. New choices in this file
 Shade of blue, clean step, sizes. Lens, colours and light details are also new, unless section 4 gives a source.
@@ -59,3 +62,13 @@ Shade of blue, clean step, sizes. Lens, colours and light details are also new, 
 | [1. The whole street from the top](01-street-from-the-top.md) | The blue door is on the right side of image 1, step 120 |
 | [2. The lift, upper door on the street](02-lift-upper-door.md) | The blue door is 30 steps above the lift, on the other side |
 | [21. Ilaria's window](21-ilaria-window.md) | His signature ends in Ilaria's letterbox, 45 steps higher |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `The blue door.webp` |
+| Result | Finished |
+
+**Notes:**
+- The house has a corner on the left. Keep it in the versions with people.
+- The book now says "higher up on the same side" (corrected 2026-12-31), so it fits the map.

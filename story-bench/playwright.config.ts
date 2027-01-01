@@ -16,7 +16,7 @@ export default defineConfig({
   projects: [
     { name: "reading", testIgnore: /files\.spec/, grepInvert: /speed/ },
     // Alone, so that other tests do not slow the measurement down.
-    { name: "alone", testMatch: /(wall|objects)\.spec/, grep: /speed/, dependencies: ["files"], fullyParallel: false },
+    { name: "alone", testMatch: /(wall|objects|map)\.spec/, grep: /speed/, dependencies: ["files"], fullyParallel: false },
     { name: "files", testMatch: /files\.spec/, dependencies: ["reading"], fullyParallel: false },
   ],
   // The app may be open during tests. A separate cache keeps the two servers apart, so the lock is not needed.

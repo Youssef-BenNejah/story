@@ -12,6 +12,9 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 33, 55-61 |
 | Story time | Saturday, after 22:00 |
 | Place on the map | Step 195, left side, ground floor |
+| GPS of the place | 44.4048594, 8.8984686. Elvio's brown door, 29.8 m above the sea. Exact ([what this means](gps.md)) |
+| GPS of the camera | 44.4048774, 8.8985289, 32.1 m above the sea |
+| Camera looks | 270° (west), +3° up or down |
 | Format | 16:9 landscape |
 | Use as reference | Image [5](05-elvio-house-day.md), always |
 
@@ -21,7 +24,7 @@ Status: first version, 2026-12-31. Open to changes.
 | Camera position | **Exactly the camera of image [5](05-elvio-house-day.md)** |
 | Direction | West, straight at the front of the house |
 | Angle | Straight |
-| Lens feeling | Natural, about 35 mm |
+| Lens feeling | Wide, about 18 mm, the same as image 5 |
 | Perspective | Identical to image 5. The two images must fit on top of each other. |
 | Left and right in the image | Image LEFT = downhill. Image RIGHT = uphill. |
 
@@ -67,3 +70,9 @@ Bowl in the same place, mud on the door. Lens, colours and light details are als
 | [20. The roof opposite Elvio's house](20-roof-opposite-elvio.md) | The gulls on the roof opposite, the same night |
 | [29. Elvio's kitchen, through the slats](29-elvio-kitchen.md) | What the light behind the shutter hides |
 | [30. Viola's window](30-viola-window.md) | Viola's view of the same doorstep |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `Elvio's house, night.webp` |
+| Result | Finished. Main reference |

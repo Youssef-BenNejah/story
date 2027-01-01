@@ -1,3 +1,4 @@
+import { online } from "../online.ts";
 import { useState } from "react";
 import type { Codex } from "../data/schema.ts";
 import { nameOf, type Person } from "../data/people.ts";
@@ -51,7 +52,7 @@ export function Circles({ person, codex }: { person: Person; codex: Codex }) {
           <div><p className="soft">No arc is planned for this person yet. A circle has 8 steps:</p><ol className="names">{STEPS.map((s) => <li key={s}>{s}</li>)}</ol></div>
         </div>
       )}
-      {chosen && (
+      {chosen && !online && (
         <div className="mt-3 flex flex-wrap items-end gap-2">
           <label className="ask">Arc<select value={chosen} onChange={(e) => setArc(e.target.value)}>{free.map((a) => <option key={a.id} value={a.id}>{nameOf(a)}</option>)}</select></label>
           <button type="button" className="quiet" onClick={() => void save(person.id, [add(["storyCircle"], { arcId: chosen, steps: STEPS.map(() => null) })]).then((r) => setTrouble(r.ok ? null : r.message))}>Start a circle</button>

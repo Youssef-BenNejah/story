@@ -1,0 +1,31 @@
+/* The Images screen. Large pictures, short words. */
+@layer components {
+  .gal-title { font: 800 2rem/1.1 var(--font-title); } main > section > .gal-title { margin: 2.75rem 0 1rem; }
+  .gal-intro { margin: -0.5rem 0 1rem; color: var(--color-steel); }
+  .gal-chapters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; } .gal-chapters [aria-pressed="true"] { background: var(--color-signal); color: var(--color-ink); }
+  .gal-faces { display: flex; gap: 0.5rem; margin: 1.25rem -1rem 0; padding: 0.25rem 1rem 0.5rem; overflow-x: auto; overscroll-behavior-x: contain; } .gal-faces li { flex: none; }
+  @media (width >= 64rem) { .gal-faces { flex-wrap: wrap; } }
+  .gal-face { display: grid; justify-items: center; gap: 0.35rem; width: 6.25rem; padding: 0.5rem 0.25rem 0.4rem; cursor: pointer; font: 700 1.15rem/1.1 var(--font-title); border-bottom: 4px solid transparent; }
+  .gal-face:hover { background: var(--color-hull-deep); } .gal-face[aria-pressed="true"] { background: var(--color-hull-deep); border-color: var(--color-signal); }
+  .gal-print { flex: none; display: flex; width: 4.25rem; height: 4.75rem; overflow: hidden; background: var(--color-sail); } .gal-print > * { flex: 1; min-width: 0; }
+  .gal-all { display: grid; place-items: center; width: 4.25rem; height: 4.75rem; border: 2px dashed var(--color-steel); font-size: 2rem; }
+  .gal-cast { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 27rem), 1fr)); gap: 1.25rem; }
+  .gal-person { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 1.1rem; padding: 1.1rem; overflow-wrap: anywhere; }
+  @media (width < 30rem) { .gal-person { grid-template-columns: 6rem minmax(0, 1fr); } }
+  .gal-name { font: 750 1.5rem/1.15 var(--font-title); }
+  .gal-figure { display: block; align-self: start; width: 100%; cursor: zoom-in; } .gal-figure img { width: 100%; max-height: 24rem; object-fit: contain; }
+  .gal-name + p { margin-top: 0.3rem; }
+  .gal-ties { margin-top: 0.9rem; display: grid; gap: 0.5rem; } .gal-ties li { display: grid; grid-template-columns: 5rem minmax(0, 1fr); gap: 0.5rem; padding-top: 0.5rem; border-top: 1px solid var(--color-steel); font-size: var(--text-label); } @media (width < 30rem) { .gal-ties li { grid-template-columns: none; gap: 0; } }
+  .gal-more { margin-top: 0.9rem; }
+  .gal-one { margin-top: 1.5rem; padding: 1.5rem; overflow-wrap: anywhere; } .gal-one .sub { margin: 1.5rem 0 0.75rem; }
+  .gal-head { display: grid; gap: 1.5rem; } @media (width >= 48rem) { .gal-head { grid-template-columns: 16rem minmax(0, 1fr); } } .gal-head .gal-figure { max-width: 16rem; }
+  .gal-relations { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: 1rem 1.5rem; } .gal-relations li { border-top: 2px solid var(--color-steel); padding-top: 0.5rem; } .gal-kind { color: var(--color-ink-soft); font-size: var(--text-label); }
+  .gal-looks { display: grid; gap: 1.25rem 1rem; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); font-size: var(--text-label); } .gal-looks button { display: block; width: 100%; cursor: zoom-in; border-bottom: 3px solid var(--color-ink); } .gal-looks img { width: 100%; height: 11rem; object-fit: contain; object-position: bottom; } .gal-looks.full-body img { height: 17rem; } .gal-looks .name { margin-top: 0.4rem; font-size: 1.15rem; }
+  .gal-places { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 25rem), 1fr)); gap: 1.25rem; } .gal-places.small { grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
+  .gal-scene { overflow-wrap: anywhere; scroll-margin-top: 6rem; }
+  .gal-photo { display: block; width: 100%; height: 25rem; cursor: zoom-in; background: var(--color-hull-deep); } .small .gal-photo { height: 13rem; } @media (width < 30rem) { .gal-photo, .small .gal-photo { height: auto; } } .gal-photo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  :is(.gal-photo, .gal-figure, .gal-looks button):focus-visible { outline: 4px solid var(--color-signal); outline-offset: -4px; }
+  .gal-words { display: grid; gap: 0.5rem; padding: 1rem 1.1rem 1.2rem; } .gal-pages { color: var(--color-ink-soft); font-size: var(--text-label); } .gal-note { font-size: 1.15rem; line-height: 1.4; }
+  .gal-who { display: grid; gap: 0.5rem; margin-top: 0.35rem; } .gal-who li { display: flex; align-items: center; gap: 0.75rem; } .gal-who li[data-on] { outline: 3px solid var(--color-signal); outline-offset: 2px; }
+  .gal-who .gal-print { width: 2.75rem; height: 3.1rem; box-shadow: inset 0 0 0 1px var(--color-steel); } .gal-who a { font-weight: 700; } .gal-who a:hover { text-decoration: underline; } .gal-who p > span { margin-inline-start: 0.4rem; }
+}

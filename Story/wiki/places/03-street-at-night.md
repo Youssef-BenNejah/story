@@ -12,8 +12,11 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 49-50 |
 | Story time | Saturday, 21:00 |
 | Place on the map | Seen from step 60, looking up |
+| GPS of the place | 44.4042700, 8.8985000. Middle of the steps at step 60, 10.2 m above the sea. Exact ([what this means](gps.md)) |
+| GPS of the camera | 44.4042700, 8.8985000, 11.8 m above the sea |
+| Camera looks | 0° (north), +15° up or down |
 | Format | 2:3 portrait |
-| Use as reference | Images [1](01-street-from-the-top.md) and [2](02-lift-upper-door.md), `The steps.webp` for the angle |
+| Use as reference | Images [2](02-lift-upper-door.md) and [16](16-church-outside.md), `The steps.webp` for the angle |
 
 ## 2. Camera and perspective
 | | |
@@ -22,7 +25,7 @@ Status: first version, 2026-12-31. Open to changes.
 | Direction | North, up the street |
 | Angle | Low, looking up about 15 degrees |
 | Lens feeling | Wide, about 24 mm |
-| Perspective | One vanishing point, high in the centre, at the top corner. The lit windows form two lines that meet there. |
+| Perspective | One vanishing point, high in the centre, at the top corner. The lit windows form two lines that meet there. On the right, from step 60 to the lift, there is only a low stone wall and no house, so the lift and the church can be seen. **Allowed cheat:** the lit house fronts on the right may turn a little towards us. |
 | Left and right in the image | Image LEFT = map left (Costas, blue door, Elvio, Teo). Image RIGHT = map right (lift, church, Ilaria, Loredana and Agnese). |
 
 ## 3. What we see, from near to far
@@ -70,3 +73,16 @@ Camera position, number of street lamps. Lens, colours and light details are als
 | [21. Ilaria's window](21-ilaria-window.md) | Ilaria's window, close |
 | [24. Loredana's kitchen](24-loredana-kitchen.md) | Loredana's window, on the first floor |
 | [25. The Costas' living room](25-costa-living-room.md) | The Costas' window, on the first floor |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `The street at night, nine o'clock.webp` |
+| Result | Finished. Main reference for the staircase and the order of the houses |
+
+**Notes:**
+- The old version is `The street at night.webp`. Don't use it.
+
+**To do by hand:**
+- The church clock must show nine.
+- Cut off the white border.

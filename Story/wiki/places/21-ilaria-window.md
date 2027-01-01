@@ -12,15 +12,18 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 49 |
 | Story time | Saturday, 21:00 |
 | Place on the map | Step 165, right side, second floor |
+| GPS of the place | 44.4047424, 8.8985314. Ilaria's window, 32.4 m above the sea. Exact ([what this means](gps.md)) |
+| GPS of the camera | 44.4047919, 8.8984724, 29.2 m above the sea |
+| Camera looks | 139° (south-east), +33° up or down |
 | Format | 2:3 portrait |
 | Use as reference | Image [3](03-street-at-night.md), `ilaria 3.webp` for the pose |
 
 ## 2. Camera and perspective
 | | |
 |---|---|
-| Camera position | On step 172, on the left side of the street, 1.6 m high |
+| Camera position | On step 176, on the left side of the street, 1.6 m high |
 | Direction | South-east and up, to the window |
-| Angle | Low, looking up about 35 degrees |
+| Angle | Low, looking up about 33 degrees |
 | Lens feeling | Natural, about 45 mm |
 | Perspective | The house wall is seen at an angle and gets narrower towards the sea. |
 | Left and right in the image | Image LEFT = uphill, close to us. Image RIGHT = downhill, with the sea far below. |
@@ -43,7 +46,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 5. Light, colours and size
 - **Light:** Warm light from inside, a circle of it on the wall. Moonlight on the roof.
 - **Colours:** Coral wall in blue shadow, amber window, green shutters.
-- **Size:** Window 1 m by 1.6 m. Its floor is 6.4 m above step 165.
+- **Size:** Window 1 m by 1.6 m. Its floor is 6.4 m above step 165. House 8 m wide, 4 floors.
 
 ## 6. People and signs of life
 - **People:** Empty first. Later: Ilaria leaning out, left hand on the rail, right hand beside her mouth, mustard cardigan.
@@ -62,3 +65,9 @@ Wall colour, sizes, basil pot. The boat is on the kitchen window; the open windo
 | [18. The blue door](18-blue-door.md) | His signature ends in Ilaria's letterbox, 45 steps higher |
 | [30. Viola's window](30-viola-window.md) | The same flat, from outside and from inside |
 | [32. The staff room with the glass wall](32-staff-room.md) | The same boat, drawn on two pieces of glass |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `Ilaria's window.webp` |
+| Result | Finished. Main reference |

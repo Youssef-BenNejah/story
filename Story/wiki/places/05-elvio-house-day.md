@@ -12,8 +12,11 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 23-26, 41-42 |
 | Story time | Wednesday, about 15:00 |
 | Place on the map | Step 195, left side, ground floor |
+| GPS of the place | 44.4048594, 8.8984686. Elvio's brown door, 29.8 m above the sea. Exact ([what this means](gps.md)) |
+| GPS of the camera | 44.4048774, 8.8985289, 32.1 m above the sea |
+| Camera looks | 270° (west), +3° up or down |
 | Format | 16:9 landscape |
-| Use as reference | Image [1](01-street-from-the-top.md) |
+| Use as reference | Image [9](09-top-corner.md) for the corner of the bar |
 
 ## 2. Camera and perspective
 | | |
@@ -21,7 +24,7 @@ Status: first version, 2026-12-31. Open to changes.
 | Camera position | In front of Loredana's house, across the street, at eye level (1.6 m) |
 | Direction | West, straight at the front of the house |
 | Angle | Straight |
-| Lens feeling | Natural, about 35 mm |
+| Lens feeling | Wide, about 18 mm, drawn flat (the street is only 5 m wide) |
 | Perspective | A flat front view. The steps cross the image and rise from left to right, so the bottom of the wall is a staircase line. |
 | Left and right in the image | Image LEFT = downhill. Image RIGHT = uphill, towards Teo's bar. |
 
@@ -70,3 +73,9 @@ Door on the left and window on the right, wall colour, sizes, chair with a price
 | [26. The Costas' bathroom](26-costa-bathroom.md) | The same ladder is on Elvio's wall, then in the bathroom |
 | [29. Elvio's kitchen, through the slats](29-elvio-kitchen.md) | The kitchen behind the shutter that is closed by day |
 | [30. Viola's window](30-viola-window.md) | Viola sees this door from her window |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `Elvio's house, day.webp` |
+| Result | Finished. Main reference |

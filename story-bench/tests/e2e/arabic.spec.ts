@@ -17,7 +17,7 @@ test("the button changes the language, stays after a reload, and changes back", 
 test("in Arabic nothing is wider than a phone", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.addInitScript(() => localStorage.setItem("workbench-language", "ar"));
-  for (const url of ["/", "/people", "/time", "/arcs", "/list", "/clues"]) {
+  for (const url of ["/", "/people", "/time", "/arcs", "/images", "/list", "/clues"]) {
     await page.goto(url); await expect(page.getByRole("heading", { name: "طاولة العمل" })).toBeVisible();
     expect(await page.evaluate(() => document.documentElement.scrollWidth), url).toBe(390);
   }

@@ -1,3 +1,4 @@
+import { online } from "../online.ts";
 import { useState, type ReactNode } from "react";
 import type { Person } from "../data/people.ts";
 import { Marks, OneFact, useWhoLooks } from "./Edit.tsx";
@@ -30,7 +31,7 @@ function Card({ shot: { image, at }, id }: { shot: Shot; id: string }) {
       <h5 className="name">{image.label}</h5>
       {image.note && <OneFact id={id} path={["images", at, "note"]} fact={image.note} name={`${image.label}, face and body`} />}
       {author && image.reveal !== "public" && <Marks status="confirmed" reveal={image.reveal} />}
-      {author && !open && <button type="button" className="tool add" aria-label={`Picture details: ${image.label}`} onClick={() => setOpen(true)}>Picture details</button>}
+      {author && !online && !open && <button type="button" className="tool add" aria-label={`Picture details: ${image.label}`} onClick={() => setOpen(true)}>Picture details</button>}
       {open && <Details image={image} id={id} onClose={() => setOpen(false)} />}
     </li>
   );

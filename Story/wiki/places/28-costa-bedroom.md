@@ -12,6 +12,9 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 32 |
 | Story time | Wednesday night, about 02:00 |
 | Place on the map | Step 95, left side, first floor |
+| GPS of the place | 44.4044257, 8.8983782. The bed, 18.6 m above the sea. Room ([what this means](gps.md)) |
+| GPS of the camera | 44.4044257, 8.8983782, 21.1 m above the sea |
+| Camera looks | Not decided, -45° up or down |
 | Format | 16:9 landscape |
 | Use as reference | Image [25](25-costa-living-room.md) |
 
@@ -60,3 +63,9 @@ Sides of the bed, blanket colour, night tables. Lens, colours and light details 
 |---|---|
 | [25. The Costas' living room](25-costa-living-room.md) | The same flat, that night |
 | [27. The Costas' stairs](27-costa-stairs.md) | The same evening and night: the stairs, then the bedroom |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `The Costas' bedroom.webp` |
+| Result | Finished |

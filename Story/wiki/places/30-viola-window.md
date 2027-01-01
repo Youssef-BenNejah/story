@@ -12,17 +12,20 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 60 |
 | Story time | Saturday, 22:00 |
 | Place on the map | Step 165, right side, second floor |
+| GPS of the place | 44.4047424, 8.8985439. Viola's room, at the window, 32.4 m above the sea. Room ([what this means](gps.md)) |
+| GPS of the camera | 44.4047424, 8.8985339, 33.6 m above the sea |
+| Camera looks | 342° (north), -10° up or down |
 | Format | 16:9 landscape |
 | Use as reference | Images [6](06-elvio-house-night.md) and [21](21-ilaria-window.md) |
 
 ## 2. Camera and perspective
 | | |
 |---|---|
-| Camera position | Inside her dark room, over the end of the bed, 1.2 m above the floor |
-| Direction | North-west, up the street to Elvio's door |
+| Camera position | Inside her dark room, with the eyes close to the glass, at the downhill side of the window, 1.2 m above the floor |
+| Direction | North-west, up the street to Elvio's door. **Allowed cheat:** in real measure this view is very sideways, so the street may turn a little towards us |
 | Angle | Slightly high, looking down about 10 degrees |
 | Lens feeling | Natural, about 35 mm |
-| Perspective | The window is a frame inside the image. Outside, the steps climb diagonally from the lower left to the upper right. |
+| Perspective | **One single window** is a frame inside the image. Outside, Elvio's house is seen almost from the front, as in image 6 (part of the allowed cheat): the door on the left, the lit shutter to its right at the same height. The steps climb from the lower left to the upper right. |
 | Left and right in the image | Image LEFT = straight across the street. Image RIGHT = uphill, to Elvio's house and the bar. |
 
 ## 3. What we see, from near to far
@@ -48,7 +51,7 @@ Status: first version, 2026-12-31. Open to changes.
 
 ## 6. People and signs of life
 - **People:** Nobody inside at first. Later: Viola from behind, in pyjamas, curls and one tiny ponytail.
-- **Signs of life** (new choices, all optional): Plasters with little fish, a shell, a drawing of the lift with eyes.
+- **Signs of life** (new choices, all optional): Plasters with little fish, a shell, a crayon drawing of her father, herself and her mother in the white boat (decided by the user, 2026-12-31).
 
 ## 7. Never show
 The birds as the main subject, a close view of Elvio, an injured or frightened child.
@@ -62,3 +65,12 @@ Everything in the room. **The texts give only the bed, the torch, the pencil and
 | [5. Elvio's house, day](05-elvio-house-day.md) | Viola sees this door from her window |
 | [6. Elvio's house, night](06-elvio-house-night.md) | Viola's view of the same doorstep |
 | [21. Ilaria's window](21-ilaria-window.md) | The same flat, from outside and from inside |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `Viola's window.webp` |
+| Result | Finished. Main reference for her room |
+
+**Notes:**
+- In the version with Dario and the dog, show them slightly from above.

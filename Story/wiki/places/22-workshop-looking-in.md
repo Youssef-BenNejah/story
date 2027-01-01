@@ -12,6 +12,9 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 14, 17, 20-22, 50 |
 | Story time | Wednesday morning |
 | Place on the map | Step 0, right side, ground floor |
+| GPS of the place | 44.4039856, 8.8985829. Middle of the workshop, 1.2 m above the sea. Exact ([what this means](gps.md)) |
+| GPS of the camera | 44.4039514, 8.8985803, 2.7 m above the sea |
+| Camera looks | 0° (north), +0° up or down |
 | Format | 16:9 landscape |
 | Use as reference | `Inside the workshop.webp` and `old-dock.webp`, always |
 
@@ -47,7 +50,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 5. Light, colours and size
 - **Light:** Morning sun comes from behind the camera, on the right, and falls across the floor. One lamp is on over the bench.
 - **Colours:** Warm browns, old steel, green doors. Accent: the red scooter.
-- **Size:** Room 7 m by 5 m. Doors 2.6 m wide in total.
+- **Size:** Room 7 m by 5 m. Doors 2.6 m wide in total. Walls 4.2 m high, top of the roof 6.8 m.
 
 ## 6. People and signs of life
 - **People:** Empty first. Later: Dario's legs under the scooter, Viola on her box.
@@ -67,3 +70,13 @@ The keys on the inner side of the door, the exact place of the hook and the scoo
 | [12. The dock before the storm](12-dock-before-storm.md) | The workshop, seen from its end wall |
 | [13. The lane by the sea](13-lane-by-the-sea.md) | The lane starts past the workshop |
 | [19. The roof opposite the workshop, nine gulls](19-roof-opposite-workshop.md) | Seen from the workshop doors |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `The workshop, looking in.webp` |
+| Result | Finished. Main reference for the room |
+
+**Notes:**
+- The wooden box is a tool carrier. Viola's box with painted letters is still missing.
+- The boat hook looks like a weapon. Make it simpler in the version with Viola.

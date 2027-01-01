@@ -12,6 +12,9 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 15-16, 43-48 |
 | Story time | Wednesday, dawn. Second version: Saturday evening |
 | Place on the map | Step 0, right side, above the workshop |
+| GPS of the place | 44.4039856, 8.8985703. Middle of the room, 4.4 m above the sea. Room ([what this means](gps.md)) |
+| GPS of the camera | 44.4039856, 8.8985992, 5.9 m above the sea |
+| Camera looks | 270° (west), +0° up or down |
 | Format | 16:9 landscape |
 | Use as reference | `nico boat.webp` (roof and end window), image [22](22-workshop-looking-in.md) for materials |
 
@@ -28,7 +31,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 3. What we see, from near to far
 - **Near:** A small square table with one chair. On it: one plate, one cup, a bowl of sugar.
 - **Middle:** Left: a narrow bed, made tightly, with jars visible under it. Right: a row of hooks full of repair papers, and a cupboard with its door half open on more jars.
-- **Far:** The window in the end wall. In the corner to its right, an old jukebox with a sheet half pulled off.
+- **Far:** The window in the end wall. Its green shutters are outside. In the corner to its right, an old jukebox with a sheet half pulled off.
 
 ## 4. Fixed details, with their source
 | Detail | Source |
@@ -64,3 +67,12 @@ Position of the furniture, size, whitewashed walls, blanket colour. Lens, colour
 | [10. The bottom steps at night](10-bottom-steps-night.md) | From his window he can see the bottom steps |
 | [22. The workshop, looking in](22-workshop-looking-in.md) | The room is above the workshop. Same building, same lamp style |
 | [27. The Costas' stairs](27-costa-stairs.md) | The two jars and the cheese go from the stairs to this room |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `Dario's room.webp` |
+| Result | Finished |
+
+**Notes:**
+- Small difference: the shutters should be outside the window.

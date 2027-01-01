@@ -729,11 +729,13 @@ One page per zombie type. The rule of the world is the headline: **the body beco
 
 ### 12.2 Places
 
-A drawn map with the direction of the story: green hills at the top, rows of tall houses, the stepped street, the dock and the sea at the bottom. It is a drawing, not the real city. Do not use a real map service.
+An illustrated map in 3D, drawn from code: the sea, the dock, the 212 steps with their houses, green hills with terraces and trees, the port, the lighthouse and the old town. Every house and every place stands on its exact point from `wiki/places/gps.json`, which the app only reads. No map service, no satellite pictures, no generated images. It works offline.
 
-Every place is a round or square pin with its real picture. A click opens the picture beside the map; a second click shows it as large as the screen. A home shows a house and the faces of the people who live there. "Who lives where" lists everybody, and says "House not decided yet" when the wiki does not say it. The map can be made larger and dragged.
+Every place is a round sign with its real picture, its name and the faces of the people who live there. A click flies to it and opens the panel: pictures, GPS point, step, height, people, facts, events, dangers, neighbours, and how exact the point is. The map can be dragged, turned, tilted and zoomed from one door to the whole city. The view stays in the address.
 
-The chapter slider moves groups along the chart. Hordes appear as a slow stain that follows them. A home shows how many days it has lasted. Click a place to see its events, people and dangers.
+Tools: the step ruler (the climb from the side), night, one year before, cameras (from where each picture is seen), ways, lift shaft, names, measure, "What can be seen from here?", search by person, place, step or GPS, and a flat map for a browser without 3D. "Who lives where" lists everybody, and says "House not decided yet" when the wiki does not say it. Places without a position wait in a list.
+
+The chapter slider moves groups and hordes; a horde is a slow stain. A home shows how many days it has lasted. In reader mode a hidden place leaves no sign, no name, no camera and no search result.
 
 ### 12.3 Groups
 

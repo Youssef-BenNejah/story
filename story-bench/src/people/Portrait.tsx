@@ -1,3 +1,4 @@
+import { online } from "../online.ts";
 import { useEffect, useRef, useState } from "react";
 import { figureOf, type Life } from "../board/graph.ts";
 import { nameOf, type Person } from "../data/people.ts";
@@ -56,7 +57,7 @@ export function Portrait({ person, life }: { person: Person; life: Life }) {
           {strip.map((i, n) => <li key={i.src}><button type="button" aria-pressed={i === image} onClick={() => { setPicked(i.src); setAsking(false); }}><img src={`/api/images/${i.src}`} alt={`${n === 0 ? "Main picture" : `Picture ${n + 1}`}: ${i.alt}`} /></button></li>)}
         </ul>
       )}
-      {author && !asking && (
+      {author && !online && !asking && (
         <div className="mt-3 flex flex-wrap gap-x-1">
           <button type="button" className="quiet" disabled={busy} onClick={() => file.current?.click()}>{busy ? "Saving the picture…" : "Add a picture"}</button>
           {image && image !== person.images[0] && <button type="button" className="quiet" onClick={() => void act([toFront(["images"], image)])}>Make it the main one</button>}

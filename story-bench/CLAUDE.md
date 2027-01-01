@@ -47,7 +47,7 @@
 
 ## Notes from phase 5
 - `/weapons` is the tool wall, `/weapons/:id` a weapon, `/creatures` the size line, `/creatures/:id` a type. Pages in `src/objects/`, pure rules in `src/data/objects.ts`, 3D in `src/three/`.
-- 3D is loaded only by these pages (`lazy`). Never import `three` from a normal screen.
+- 3D is loaded only by these pages (`lazy`). Never import `three` from a normal screen. The map is the one approved exception: `World.tsx` is loaded with `lazy`, and the list and the panel work without it.
 - `Stage.tsx` is the only canvas. It draws on demand: after a change outside React, call `invalidate()`. Names beside the model are plain HTML placed by `Pins`.
 - A weapon needs: `parts` in the data, `model` = a name in `SKETCHES` (flat drawing) and in `MODELS` (`src/three/weapons/`). Same part ids in all three.
 - `lostInEventId` was added to a weapon: from the chapters of that event, only its painted outline hangs on the wall.
@@ -60,8 +60,16 @@
 - Clues, twists, undecided and decisions are working papers: `canOpenPapers()` in `visibility.ts` sends a reader to the map.
 - `wiki/hints.json` is only read (`useClues`). Its form is `{ "hints": [...] }`, written by the hint skills.
 - Clues, twists, movements, decisions and distant stories are empty in the story. `tests/knowledge-sample.ts` holds invented ones for the tests only.
-- The map: `Chart.tsx` (screen), `Scenery.tsx` (the drawing), `PlacePictures.tsx` (pictures). Hills are always at the top and the sea at the bottom. `x` and `y` are percent. A place without them waits below the map.
+- The map is in `src/map/`: `Atlas.tsx` (screen), `World.tsx` (3D), `FlatMap.tsx` (the same map without 3D), `StepRuler.tsx`, `PlacePanel.tsx`, `map.css`. Pure rules: `src/data/atlas.ts` (positions, distances, what can be seen, search) and `src/map/land.ts` (the drawn land).
+- Every position comes from `wiki/places/gps.json`, read live and only read. Never place anything by eye. Metres from step 0: `e` east, `n` north, `h` above the dock. `x` and `y` of a place card are not used by the map.
+- `HOUSE_CARD` and `PICTURE` in `atlas.ts` join a house and a picture number of gps.json to the cards. A new house or picture needs a line there.
+- A place without a point waits in the list under the map. A house whose card is hidden from the reader looks like every other house.
+- The road to the port and the funicular are the lines `lane` and `funicular` of `gps.json`. `Ribbon` and `Funicular` in `World.tsx` draw them, wider from far away. The other lines are white dots.
+- Free mouse: drag moves, right or middle button turns and tilts without a side limit, the wheel zooms to the pointer. A drag may begin on a picture (`Hand` passes it to the map).
+- `tests/gps-sample.json` is a copy of `gps.json`. Copy it again after every change.
+- The colours of the drawing (`INKS` in `shapes.ts`) belong to the map only. Trees, lamps, chimneys, laundry, clouds and the coast are decoration, and the legend says so. Lit windows at night only where a place file says so.
 - `residents` on a place says who `lives` or `works` there. Copy it from the wiki only. A member of a group on the map without a house shows "House not decided yet".
+- The Images screen (`/images`, `src/data/gallery.ts`) is built from the pictures of the place cards: `chapters` (empty: no chapter yet, author only), `onPages` (manga pages), `note` (one short description) and `people` (who is in it, and what they do there). Copy these from the script and the place files. The characters of a chapter are the people of its pictures.
 - Place pictures are copies of `art/` without paper borders, in `codex/images/<place id>/`, with kind `scene`. The first one is the pin. They keep their background; only pictures of people must be transparent.
 - A rule can name the events that use it or may break it (`usedInIds`, `brokenByIds`). Only the author ticks them.
 - A picture can have a `label` and a `note`. Labelled pictures hang in the "Model sheet" (`src/people/Looks.tsx`), the others stay under the portrait. Pictures must have a transparent background.
@@ -135,3 +143,8 @@ Only when I type SYNC. The two "wait" steps are never skipped. Rules: BUILD.md 6
 
 - "Save as PDF" (or Ctrl P) on every screen of `/drafts/:n` opens the print window of the browser (`src/drafts/pdf.ts`). Nothing leaves the PC. The name of the file is title, chapter, version, in the language of the screen.
 - The book is laid out again for paper by `PaperBook` in `BookView.tsx`: 148 by 210 mm, one page on each sheet, as many pages as the manga. `SideOf` draws a page for the screen and for paper. The other versions print on A4, and a page of the script is never cut in two (end of `drafts.css`).
+
+## The online copy
+- `npm run online` builds a read-only copy in `dist`: the app and the story as plain files (`scripts/online.ts`, `src/online.ts`). It goes to Netlify only when I ask. It is not updated by itself.
+- `online` is true only in that copy. Every button that saves something must be hidden when it is true.
+- The copy holds the whole story, secrets too. The Author and Reader switch is a view, not a lock.

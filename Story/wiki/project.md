@@ -252,6 +252,8 @@ My answers so far. Provisional until I say "Approved" after the last round.
 ### Arcs
 - Arc 1, CONFIRMED. Little centre: stay alive. The city falls, and Dario saves Viola. It leads to the next
   arc because they can't stay in the city.
+- The way out (decided 2027-01-01): the funicular, from the top of the street to the city centre. The escape is in the next arc or in
+  later chapters, not decided which. See world.md, "Two ways out of the street".
 - All later arcs: not decided.
 
 ### Left open on purpose

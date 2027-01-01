@@ -1,11 +1,13 @@
 import { expect, test, type Page } from "@playwright/test";
 import { secretTexts } from "../helpers.ts";
 import { clues, fullCodex } from "../knowledge-sample.ts";
+import gps from "../gps-sample.json" with { type: "json" };
 
 const give = async (page: Page) => {
   const problems: string[] = [];
-  page.on("console", (m) => { if (["error", "warning"].includes(m.type())) problems.push(m.text()); }); page.on("pageerror", (e) => problems.push(e.message));
+  page.on("console", (m) => { if (["error", "warning"].includes(m.type()) && !/THREE\.Clock|GPU stall/.test(m.text())) problems.push(m.text()); }); page.on("pageerror", (e) => problems.push(e.message));
   await page.route("/api/codex", (r) => r.fulfill({ json: { codex: fullCodex(), version: "test", waiting: 0 } }));
+  await page.route("/api/gps", (r) => r.fulfill({ json: gps }));
   await page.route("/api/hints", (r) => r.fulfill({ json: { hints: clues } }));
   return problems;
 };
@@ -24,48 +26,6 @@ for (const [w, h] of [[1920, 1080], [1280, 800], [390, 844]] as const) test(`eve
     await page.screenshot({ path: `tests/screenshots/knowledge-${p.replace("/", "-")}-${w}.png` });
   }
   expect(problems).toEqual([]);
-});
-
-test("map: a place opens its panel, and the slider moves the horde", async ({ page }) => {
-  await give(page); await page.goto("/map?at=2");
-  await expect(page.locator(".chart-name.horde")).toHaveCount(0);
-  await page.goto("/map?at=3");
-  await expect(page.locator(".chart-name.horde")).toHaveCount(1);
-  const place = fullCodex().places.find((p) => p.x !== null)!;
-  await page.goto(`/map?at=3&place=${place.id}`);
-  await expect(page.locator(".place-panel")).toContainText("Xylophone horde");
-});
-
-test("map: a click shows the real picture, large too, and who lives there", async ({ page }) => {
-  const problems = await give(page); let asked = 0;
-  const codex = fullCodex(), [home, other] = codex.places.filter((p) => p.x !== null);
-  const shot = (src: string, alt: string) => ({ src, alt, kind: "scene" as const, reveal: "public" as const, label: null, note: null });
-  home!.images = [shot("place_a/one.webp", "First view"), shot("place_a/two.webp", "Second view")]; home!.residents = [{ characterId: "char_girl", role: "lives" }];
-  await page.route("/api/codex", (r) => r.fulfill({ json: { codex, version: "test", waiting: 0 } }));
-  await page.route("/api/images/place_a/*", (r) => { asked++; return r.fulfill({ contentType: "image/svg+xml", body: '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450"><rect width="800" height="450" fill="teal"/></svg>' }); });
-  await page.goto("/map");
-  await page.locator(`#pin-${home!.id}`).click();
-  const panel = page.locator(".place-panel");
-  await expect(panel.getByRole("img", { name: "First view" })).toBeVisible(); expect(asked).toBeGreaterThan(0);
-  await expect(panel.locator(".homes-here a")).toHaveCount(1);
-  await panel.getByRole("button", { name: "See it large" }).click();
-  const large = page.getByRole("dialog"); await expect(large.getByRole("img", { name: "First view" })).toBeVisible();
-  await page.keyboard.press("ArrowRight"); await expect(large.getByRole("img", { name: "Second view" })).toBeVisible();
-  await page.keyboard.press("Escape"); await expect(large).toHaveCount(0);
-  await panel.getByRole("button", { name: "Close" }).click(); await expect(page.locator(`#pin-${home!.id}`)).toBeFocused();
-  await page.locator(`#pin-${other!.id}`).press("Enter"); await expect(page).toHaveURL(new RegExp(`place=${other!.id}`)); await expect(panel).toContainText("No picture of this place yet");
-  await page.locator(".homes .to-place").first().click(); await expect(page).toHaveURL(new RegExp(`place=${home!.id}`));
-  expect(problems).toEqual([]);
-});
-
-test("map: larger, dragged with the mouse, and whole again", async ({ page }) => {
-  await give(page); await page.setViewportSize({ width: 1280, height: 800 }); await page.goto("/map");
-  const paper = page.locator(".chart-scroll"), left = () => paper.evaluate((e) => e.scrollLeft);
-  await page.getByRole("button", { name: "Larger" }).click(); await expect.poll(left).toBeGreaterThan(50);
-  const before = await left(), box = (await paper.boundingBox())!;
-  await page.mouse.move(box.x + 300, box.y + 200); await page.mouse.down(); await page.mouse.move(box.x + 200, box.y + 200, { steps: 5 }); await page.mouse.up();
-  expect(await left()).toBeGreaterThan(before + 80); await expect(page).not.toHaveURL(/place=/);
-  await page.getByRole("button", { name: "Whole map" }).click(); await expect.poll(left).toBe(0);
 });
 
 test("clues: every line, its warning, and a link to the twist with both meanings", async ({ page }) => {

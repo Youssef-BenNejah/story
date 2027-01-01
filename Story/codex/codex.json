@@ -11464,7 +11464,16 @@
           "kind": "scene",
           "reveal": "public",
           "label": null,
-          "note": null
+          "note": {
+            "text": "The opening view: the whole city, from the hills down to the sea.",
+            "status": "confirmed",
+            "reveal": "public"
+          },
+          "chapters": [
+            1
+          ],
+          "people": [],
+          "onPages": null
         }
       ],
       "sample": false,
@@ -11486,7 +11495,7 @@
           "reveal": "unset"
         },
         {
-          "text": "Public lifts and a funicular link the port to the hills. When the power dies, they stop.",
+          "text": "Public lifts link the port to the hills. A funicular links the top of Salita dell'Ancora, near the hills, to the city centre. When the power dies, they all stop.",
           "status": "confirmed",
           "reveal": "unset"
         },
@@ -11516,7 +11525,7 @@
       "name": "Salita dell'Ancora",
       "status": "confirmed",
       "reveal": "public",
-      "source": "world.md: Neighbourhood. world.md: Who lives where",
+      "source": "world.md: Neighbourhood. world.md: Who lives where. places/00-master-map.md",
       "images": [
         {
           "src": "place_steps/steps.webp",
@@ -11524,7 +11533,130 @@
           "kind": "scene",
           "reveal": "public",
           "label": null,
-          "note": null
+          "note": {
+            "text": "Model for the street: the brick strip, the long handrail, the tall houses.",
+            "status": "confirmed",
+            "reveal": "author"
+          },
+          "chapters": [],
+          "people": [],
+          "onPages": null
+        },
+        {
+          "src": "place_neighbourhood/from-the-top.webp",
+          "alt": "The whole street from the top, one year before the story",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "The whole street, one year before the story: 212 steps that fall between tall houses to the dock and the sea.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_father",
+              "how": {
+                "text": "His white boat is at the dock, very small.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "1"
+        },
+        {
+          "src": "place_neighbourhood/night.webp",
+          "alt": "The street at night, nine o'clock, lit window by window",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "Saturday, nine in the evening. The street is lit window by window.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_mother",
+              "how": {
+                "text": "She leans out of her window and calls Viola home.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "She sits on the steps with Barone, then runs home.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_dog",
+              "how": {
+                "text": "His head is on Viola's knees.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_bruna",
+              "how": {
+                "text": "Behind her window, she lays the table for one person.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_agnese",
+              "how": {
+                "text": "Above Loredana, she's wide awake, doing a crossword.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_spouse_hiding",
+              "how": {
+                "text": "Lower down, she argues with Osvaldo about a radio.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_spouse_infected",
+              "how": {
+                "text": "He shouts from his window that Viola is delayed.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_friend",
+              "how": {
+                "text": "His bar is still open.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_neighbour_hills",
+              "how": {
+                "text": "His windows are dark. He's still in the hills.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "49-50"
         }
       ],
       "sample": false,
@@ -11569,6 +11701,26 @@
           "text": "A narrow road reaches the top corner, behind Teo's bar.",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "Since the accident, almost everyone has chosen Dario to keep their spare key.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "South is the sea, north is the hills.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "The neighbours' houses are about 8 m wide, joined together, with 4 or 5 floors, in ochre, coral, pale yellow and ochre yellow. Green shutters, grey slate roofs with moss.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "The street is about 5 m wide between the houses. The top corner is 31.8 m above the dock.",
+          "status": "for-now",
+          "reveal": "unset"
         }
       ],
       "x": 51,
@@ -11581,7 +11733,7 @@
       "name": null,
       "status": "confirmed",
       "reveal": "public",
-      "source": "Round 2: WORLD",
+      "source": "Round 2: WORLD. places/08, 31, 32",
       "images": [
         {
           "src": "place_port/port.webp",
@@ -11589,7 +11741,124 @@
           "kind": "scene",
           "reveal": "public",
           "label": null,
-          "note": null
+          "note": {
+            "text": "Only for materials.",
+            "status": "confirmed",
+            "reveal": "author"
+          },
+          "chapters": [],
+          "people": [],
+          "onPages": null
+        },
+        {
+          "src": "place_port/terminal.webp",
+          "alt": "The ferry terminal, with the ship behind the big windows",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "Four hundred people wait for a ship that is three hours late.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_mother",
+              "how": {
+                "text": "She works here. Her voice puts everybody in one line.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He repairs a loudspeaker, at the top of a ladder.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "She comes here after school.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "34-36"
+        },
+        {
+          "src": "place_port/ferry.webp",
+          "alt": "The ferry seen from the quay",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "The blue and white ship, with its doors closed.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_mother",
+              "how": {
+                "text": "The recorded voice on board is hers.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "34-35"
+        },
+        {
+          "src": "place_port/staff-room.webp",
+          "alt": "The staff room, with a boat drawn in the breath on the glass",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "A small staff room with a glass wall. Somebody has drawn a boat on the glass.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_mother",
+              "how": {
+                "text": "She's on the phone here, on one side of the glass.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "She draws the boat, on the other side.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He folds his ladder outside, and walks away.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "37"
         }
       ],
       "sample": false,
@@ -11598,6 +11867,26 @@
         {
           "text": "Fuel and toxic products are stored here. This is where the chemical type comes from.",
           "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "The ferry terminal is a concrete hall with big windows, a ticket desk with glass, and loudspeakers.",
+          "status": "confirmed",
+          "reveal": 1
+        },
+        {
+          "text": "The ferry is a huge blue and white ship.",
+          "status": "confirmed",
+          "reveal": 1
+        },
+        {
+          "text": "Behind the ticket desks is a small staff room with a glass wall and a telephone.",
+          "status": "confirmed",
+          "reveal": 1
+        },
+        {
+          "text": "The ferry is about 180 m long and 30 m high above the water. Its name is not decided.",
+          "status": "for-now",
           "reveal": "unset"
         }
       ],
@@ -11611,7 +11900,7 @@
       "name": null,
       "status": "confirmed",
       "reveal": "public",
-      "source": "Round 2: WORLD",
+      "source": "Round 2: WORLD. places/14-open-sea.md",
       "images": [
         {
           "src": "place_sea/sea.webp",
@@ -11619,7 +11908,40 @@
           "kind": "scene",
           "reveal": "public",
           "label": null,
-          "note": null
+          "note": {
+            "text": "Only for the water.",
+            "status": "confirmed",
+            "reveal": "author"
+          },
+          "chapters": [],
+          "people": [],
+          "onPages": null
+        },
+        {
+          "src": "place_sea/open-sea.webp",
+          "alt": "Nico's white boat on the open sea, one year before",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "Ten past five, one year before. A wave higher than the boat hides the last of the light.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_father",
+              "how": {
+                "text": "He is alone on his boat.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "13"
         }
       ],
       "sample": false,
@@ -11649,7 +11971,14 @@
           "kind": "scene",
           "reveal": "unset",
           "label": null,
-          "note": null
+          "note": {
+            "text": "Only for materials and trees.",
+            "status": "confirmed",
+            "reveal": "author"
+          },
+          "chapters": [],
+          "people": [],
+          "onPages": null
         }
       ],
       "sample": false,
@@ -11712,15 +12041,274 @@
       "name": null,
       "status": "confirmed",
       "reveal": "unset",
-      "source": "world.md: Neighbourhood. world.md: Who lives where",
+      "source": "world.md: Neighbourhood. world.md: Who lives where. places/00-master-map.md, places/04, 11, 12, 13, 22",
       "images": [
+        {
+          "src": "place_dock/towards-the-sea.webp",
+          "alt": "The dock at dawn, with an empty space where the white boat was",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "Dawn, one year after the accident. The place of the white boat is empty. On the wall, a small marble plaque with fresh flowers.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_father",
+              "how": {
+                "text": "His boat was here. The plaque has his name.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He lives above this dock.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "15"
+        },
+        {
+          "src": "place_dock/workshop-looking-in.webp",
+          "alt": "The workshop seen from the dock, with the red scooter and the ring of keys",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "Dario's workshop, with the red scooter and the keys of the whole street behind the door.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He works here every day.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "She comes every day to check the engines. Her box is here.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_friend",
+              "how": {
+                "text": "He comes for the red scooter, and polishes its mirrors.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_agnese",
+              "how": {
+                "text": "The red scooter is hers.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "14, 17, 20-22, 50"
+        },
+        {
+          "src": "place_dock/dario-room.webp",
+          "alt": "Dario's room above the workshop",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "One bed, one chair, one plate, one cup, and jars everywhere.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He lives here, above his workshop.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_mother",
+              "how": {
+                "text": "On Saturday evening she eats here. She has the only chair.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "She sits on her box, and brings the table to Dario.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_spouse_hiding",
+              "how": {
+                "text": "She made the jars. She has decided that he's too thin.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "15-16, 43-48"
+        },
+        {
+          "src": "place_dock/before-the-storm.webp",
+          "alt": "The dock before the storm, one year before, with Nico's white boat",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "16:48, one year before. The neighbours' boats are safe on the stones. The white boat is still in the water.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_father",
+              "how": {
+                "text": "He leaves from here with his boat.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "She stands on the wall, in his orange jacket.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He comes down from the lift, exhausted, and lifts one arm.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "11-12"
+        },
+        {
+          "src": "place_dock/lane.webp",
+          "alt": "The lane by the sea, from the workshop to the port",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "The small lane along the sea, from the workshop to the port.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_friend",
+              "how": {
+                "text": "He pushes the red scooter home this way.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_neighbour_hills",
+              "how": {
+                "text": "On Saturday night, he came back this way.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "22, 52, 58"
+        },
+        {
+          "src": "place_dock/nico-boat.webp",
+          "alt": "Nico's white boat at the dock",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "Nico's old wooden boat, white with a blue stripe. Her name is painted on the side: VIOLA.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_father",
+              "how": {
+                "text": "It's his boat.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "The boat has her name.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He repairs the engine.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "2-4, 11-13"
+        },
         {
           "src": "place_dock/dock.webp",
           "alt": "The small dock with the open workshop",
           "kind": "scene",
           "reveal": "unset",
           "label": null,
-          "note": null
+          "note": {
+            "text": "Model for the workshop, the dock and the first houses.",
+            "status": "confirmed",
+            "reveal": "author"
+          },
+          "chapters": [],
+          "people": [],
+          "onPages": null
         },
         {
           "src": "place_dock/workshop.webp",
@@ -11728,7 +12316,14 @@
           "kind": "scene",
           "reveal": "unset",
           "label": null,
-          "note": null
+          "note": {
+            "text": "Model for the tools and the bench.",
+            "status": "confirmed",
+            "reveal": "author"
+          },
+          "chapters": [],
+          "people": [],
+          "onPages": null
         }
       ],
       "sample": false,
@@ -11750,7 +12345,37 @@
           "reveal": "unset"
         },
         {
-          "text": "Step 0. Dario's workshop is on the left side, on the ground floor, and he lives in one room above it. A small service lane goes along the sea to the port.",
+          "text": "Step 0. Dario's workshop is on the right side, on the ground floor, and he lives in one room above it. Past the workshop, the road to the port starts: a small service lane along the sea.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "The place of the white boat is empty. On the wall above it is a small marble plaque with fresh flowers. A plaster with little fish covers the second date.",
+          "status": "confirmed",
+          "reveal": 1
+        },
+        {
+          "text": "The workshop is a low yellow building with a slate roof and green double doors facing the sea. It has no door on the side of the steps.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Behind the workshop door hangs an iron ring with twenty-three keys. Each has a paper label.",
+          "status": "confirmed",
+          "reveal": 1
+        },
+        {
+          "text": "Dario's room has one bed, one chair, one plate and one cup, a row of hooks full of repair papers, jars everywhere, and a jukebox under a sheet.",
+          "status": "confirmed",
+          "reveal": 1
+        },
+        {
+          "text": "The stone platform is 13 m wide and 13 m long, open to the south. The boat's place is 5.5 m by 10 m, between the dock and a stone wall 13 m long. The water is 1.2 m below the dock.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "The workshop is 7 m along the sea and 5 m deep. A small yellow house, 6 m by 6 m, stands on the left side of the dock.",
           "status": "confirmed",
           "reveal": "unset"
         }
@@ -11770,12 +12395,84 @@
       ]
     },
     {
+      "id": "place_road",
+      "label": "The Road to the Port",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "unset",
+      "source": "world.md: Two ways out of the street. places/13-lane-by-the-sea.md",
+      "images": [
+        {
+          "src": "place_dock/lane.webp",
+          "alt": "The lane by the sea, from the workshop to the port",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "The small lane along the sea, from the workshop to the port.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_friend",
+              "how": {
+                "text": "He pushes the red scooter home this way.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_neighbour_hills",
+              "how": {
+                "text": "On Saturday night, he came back this way.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "22, 52, 58"
+        }
+      ],
+      "sample": false,
+      "kind": "sea",
+      "facts": [
+        {
+          "text": "It goes from Dario's workshop, at step 0, along the sea to the ferry terminal. It is 1.2 km long.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Ilaria goes to work by this road. So does Loredana.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Teo pushes the red scooter home this way, because a scooter can't go up the steps.",
+          "status": "confirmed",
+          "reveal": 1
+        },
+        {
+          "text": "A narrow paved lane, 2.5 m wide, with a stone wall on one side and the sea on the other. It has no rail.",
+          "status": "for-now",
+          "reveal": "unset"
+        }
+      ],
+      "x": null,
+      "y": null,
+      "daysLasted": null,
+      "residents": []
+    },
+    {
       "id": "place_steps",
       "label": "The Steps",
       "name": null,
       "status": "confirmed",
       "reveal": "unset",
-      "source": "world.md: Neighbourhood",
+      "source": "world.md: Neighbourhood. places/00-master-map.md, places/10-bottom-steps-night.md",
       "images": [
         {
           "src": "place_steps/steps.webp",
@@ -11783,7 +12480,48 @@
           "kind": "scene",
           "reveal": "unset",
           "label": null,
-          "note": null
+          "note": {
+            "text": "Model for the street: the brick strip, the long handrail, the tall houses.",
+            "status": "confirmed",
+            "reveal": "author"
+          },
+          "chapters": [],
+          "people": [],
+          "onPages": null
+        },
+        {
+          "src": "place_steps/bottom-night.webp",
+          "alt": "The bottom steps at night, with red mud on the stones",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "Saturday night. Red mud comes up from the lane by the sea and climbs the first steps.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_neighbour_hills",
+              "how": {
+                "text": "He stands in the middle of the steps, with his back to us.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He hears the steps outside, comes out and finds Elvio.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "51-54"
         }
       ],
       "sample": false,
@@ -11798,6 +12536,16 @@
           "text": "After: Zombies fall on them",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "Long, low steps of grey stone, worn in the middle. One strip of old red brick runs from step 0 to step 212, with one long rusty handrail beside it.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Each step is about 15 cm high and 50 cm deep.",
+          "status": "for-now",
+          "reveal": "unset"
         }
       ],
       "x": 51.5,
@@ -11810,7 +12558,7 @@
       "name": null,
       "status": "confirmed",
       "reveal": "unset",
-      "source": "world.md: Neighbourhood",
+      "source": "world.md: Neighbourhood. places/00-master-map.md, places/19, 20",
       "images": [
         {
           "src": "place_rooftops/rooftops.webp",
@@ -11818,7 +12566,106 @@
           "kind": "scene",
           "reveal": "unset",
           "label": null,
-          "note": null
+          "note": {
+            "text": "Model for slate, chimneys and antennas.",
+            "status": "confirmed",
+            "reveal": "author"
+          },
+          "chapters": [],
+          "people": [],
+          "onPages": null
+        },
+        {
+          "src": "place_rooftops/nine-gulls.webp",
+          "alt": "Nine gulls in a row on the roof opposite the workshop",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "Wednesday morning. Nine gulls stand with their backs to the wind and look up the hill.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "She asks why they're standing backwards.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He thinks somebody threw out a fish.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "21"
+        },
+        {
+          "src": "place_rooftops/opposite-elvio.webp",
+          "alt": "Gulls and crows at dusk on the roof opposite Elvio's house",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "Thirty gulls and some crows on the roof, close together. They all look at one window.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_neighbour_hills",
+              "how": {
+                "text": "It's his kitchen window. He threw them something once.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "She asks if the birds are his.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_bruna",
+              "how": {
+                "text": "She lives in this house, on the first floor.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_agnese",
+              "how": {
+                "text": "She lives in this house, on the second floor.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "On Saturday night, he claps his hands. They come straight back.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "41, 59"
         }
       ],
       "sample": false,
@@ -11833,6 +12680,21 @@
           "text": "After: The only safe road",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "Grey slate with moss, chimneys and antennas. Only the line of tiles along the top is orange.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "On Wednesday morning, nine gulls stand on the roof opposite the workshop, with their backs to the wind. They look up the hill.",
+          "status": "confirmed",
+          "reveal": 1
+        },
+        {
+          "text": "On Thursday at dusk, thirty gulls and some crows stand on Loredana's roof, opposite Elvio's house. They all look at his kitchen window.",
+          "status": "confirmed",
+          "reveal": 1
         }
       ],
       "x": 34,
@@ -11845,15 +12707,91 @@
       "name": null,
       "status": "confirmed",
       "reveal": "unset",
-      "source": "world.md: Neighbourhood. world.md: Who lives where",
+      "source": "world.md: Neighbourhood. world.md: Who lives where. world.md: The lift, from bottom to top. places/00-master-map.md",
       "images": [
         {
-          "src": "place_lift/lift.webp",
-          "alt": "The hall of the public lift",
+          "src": "place_lift/upper-door.webp",
+          "alt": "The upper door of the lift: a glass box on the street with a yellow door",
           "kind": "scene",
-          "reveal": "unset",
+          "reveal": 1,
           "label": null,
-          "note": null
+          "note": {
+            "text": "The glass box of the lift, on the street. The city wants to close it on Monday.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "She collects signatures to save it, and calls it Carlo.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He has the key. He doesn't sign for lifts.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_spouse_infected",
+              "how": {
+                "text": "He took the street up in this lift for thirty years.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "1, 8-10, 38"
+        },
+        {
+          "src": "place_lift/open-shaft.webp",
+          "alt": "The cabin stopped too high above the dark shaft, one year before",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "16:02, one year before. The cabin has stopped too high. Under it, four floors of black.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_spouse_infected",
+              "how": {
+                "text": "He lies on the floor of the cabin. His heart has stopped.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He climbs in and keeps him alive.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_spouse_hiding",
+              "how": {
+                "text": "She waits below, her forehead against the glass.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "8-10"
         }
       ],
       "sample": false,
@@ -11880,9 +12818,24 @@
           "reveal": "unset"
         },
         {
-          "text": "The lower door is at step 5, the upper door at step 90, on the right side.",
+          "text": "The lower door is at step 5, on the right side, between the workshop and the first house: a small yellow door in a stone wall, without glass.",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "The upper door is at step 90, on the right side, opposite the Costas' house: a glass box standing on the street, with one single yellow door.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Behind the lower door, a short, straight tunnel with old lamps goes into the hill. The shaft inside the hill has four dark floors, about 13 metres.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "In the present, a paper from the city is stuck on the glass.",
+          "status": "confirmed",
+          "reveal": 1
         }
       ],
       "x": 69,
@@ -11903,7 +12856,14 @@
           "kind": "scene",
           "reveal": "unset",
           "label": null,
-          "note": null
+          "note": {
+            "text": "Not in chapter 1.",
+            "status": "confirmed",
+            "reveal": "author"
+          },
+          "chapters": [],
+          "people": [],
+          "onPages": null
         }
       ],
       "sample": false,
@@ -11926,7 +12886,7 @@
       "name": null,
       "status": "confirmed",
       "reveal": "unset",
-      "source": "world.md: City",
+      "source": "world.md: City. world.md: Two ways out of the street. places/gps.md",
       "images": [
         {
           "src": "place_funicular/funicular.webp",
@@ -11934,14 +12894,26 @@
           "kind": "scene",
           "reveal": "unset",
           "label": null,
-          "note": null
+          "note": {
+            "text": "Not in chapter 1.",
+            "status": "confirmed",
+            "reveal": "author"
+          },
+          "chapters": [],
+          "people": [],
+          "onPages": null
         }
       ],
       "sample": false,
       "kind": "city",
       "facts": [
         {
-          "text": "Links the port to the hills, with the public lifts.",
+          "text": "It links the top of Salita dell'Ancora, near the hills, to the city centre.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "The upper station is 74 m past the top corner, towards the hills. The lower station is between the old town and Piazza De Ferrari. The track is about 3 km long.",
           "status": "confirmed",
           "reveal": "unset"
         },
@@ -11949,6 +12921,16 @@
           "text": "When the power dies, it stops.",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "It will be the group's way to escape the street, in the next arc or in later chapters.",
+          "status": "confirmed",
+          "reveal": "author"
+        },
+        {
+          "text": "Not decided yet: the chapter of the escape, who goes, and how they use the funicular when it has no power.",
+          "status": "open",
+          "reveal": "author"
         }
       ],
       "x": 88,
@@ -11962,8 +12944,109 @@
       "name": null,
       "status": "confirmed",
       "reveal": "public",
-      "source": "characters.md: VIOLA BRUZZONE. world.md: Who lives where",
-      "images": [],
+      "source": "characters.md: VIOLA BRUZZONE. world.md: Who lives where. places/00-master-map.md, places/21, 30",
+      "images": [
+        {
+          "src": "place_flat/ilaria-window.webp",
+          "alt": "Ilaria's window, open and lit, at nine in the evening",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "Every night at nine, this window opens.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_mother",
+              "how": {
+                "text": "She leans out and calls Viola in her port voice.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "She hears her name and runs home.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He puts down his tools and listens.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "49"
+        },
+        {
+          "src": "place_flat/viola-window.webp",
+          "alt": "Viola's window at night, with Elvio's door across the street",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "Viola's bed under the window, with a notebook, a pencil and a torch. Outside, Elvio's door.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "It's her room. She writes to her father here.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_neighbour_hills",
+              "how": {
+                "text": "She sees him come home.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "She sees him sitting on Elvio's step.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_dog",
+              "how": {
+                "text": "She sees him beside Dario.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_father",
+              "how": {
+                "text": "Her letter is for him.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "60"
+        }
+      ],
       "sample": false,
       "kind": "home",
       "facts": [
@@ -11991,6 +13074,26 @@
           "text": "Step 165, right side, second floor. From the window, Viola sees Elvio's door and the dock.",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "The house is 8 m wide, from step 153 to step 169, with 4 floors.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Coral walls, dark green door.",
+          "status": "for-now",
+          "reveal": "unset"
+        },
+        {
+          "text": "The window has a rail and looks onto the street.",
+          "status": "confirmed",
+          "reveal": 1
+        },
+        {
+          "text": "Viola writes on her bed under the window, with a torch, a yellow pencil and a blue notebook.",
+          "status": "confirmed",
+          "reveal": 1
         }
       ],
       "x": 69,
@@ -12013,8 +13116,135 @@
       "name": null,
       "status": "confirmed",
       "reveal": "public",
-      "source": "project.md: End of chapter 1, world.md: SECRET: the birds in chapter 1. world.md: Who lives where",
-      "images": [],
+      "source": "project.md: End of chapter 1, world.md: SECRET: the birds in chapter 1. world.md: Who lives where. places/00-master-map.md, places/05, 06, 29",
+      "images": [
+        {
+          "src": "place_neighbour_home/day.webp",
+          "alt": "Elvio's house by day, with the kitchen shutter closed",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "Three in the afternoon, and the kitchen shutter is closed. A ladder leans on the wall, with a price on it.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_neighbour_hills",
+              "how": {
+                "text": "He lives here, and sells what he can.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_dog",
+              "how": {
+                "text": "He sleeps on the step. He won't go in.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "The ladder is his. Elvio borrowed it in the spring.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "She brings Elvio an invoice for feeding Barone.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "23-26, 41-42"
+        },
+        {
+          "src": "place_neighbour_home/night.webp",
+          "alt": "Elvio's house at night, with light between the slats",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "The same house at night. Only the kitchen is still lit. On the step, a phone.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_neighbour_hills",
+              "how": {
+                "text": "He's inside, behind the shutter.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He sits on the step, his back against the door.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_dog",
+              "how": {
+                "text": "He stays awake and watches the door.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_bruna",
+              "how": {
+                "text": "She stops here on her way to work.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "33, 55-61"
+        },
+        {
+          "src": "place_neighbour_home/kitchen-through-shutter.webp",
+          "alt": "Elvio's kitchen, seen through the shutter",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "What we see between the slats: a kitchen with the light on.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_neighbour_hills",
+              "how": {
+                "text": "He stands in the middle of his kitchen and doesn't move.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "61"
+        }
+      ],
       "sample": false,
       "kind": "home",
       "facts": [
@@ -12037,6 +13267,31 @@
           "text": "Step 195, left side, ground floor.",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "The house is 6 m wide, with 4 floors.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Faded brick-red walls. The brown door is on the left, the kitchen window on its right.",
+          "status": "for-now",
+          "reveal": "unset"
+        },
+        {
+          "text": "A stone step outside the door, where Barone sleeps.",
+          "status": "confirmed",
+          "reveal": 1
+        },
+        {
+          "text": "On Wednesday at three in the afternoon, the kitchen shutter is closed. On Thursday there is a new padlock on the door.",
+          "status": "confirmed",
+          "reveal": 1
+        },
+        {
+          "text": "On Saturday night, the shutter has peck marks and a gap in the wood, and there is red mud on the step and the door.",
+          "status": "confirmed",
+          "reveal": 1
         }
       ],
       "x": 34,
@@ -12059,8 +13314,169 @@
       "name": null,
       "status": "confirmed",
       "reveal": "public",
-      "source": "01-draft.md: pages 28 to 34. characters.md: GEMMA COSTA and OSVALDO COSTA. world.md: Who lives where",
-      "images": [],
+      "source": "01-draft.md: pages 28 to 34. characters.md: GEMMA COSTA and OSVALDO COSTA. world.md: Who lives where. places/00-master-map.md, places/25 to 28",
+      "images": [
+        {
+          "src": "place_costa_home/living-room.webp",
+          "alt": "The Costas' living room, with the armchair by the window",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "A small warm room, with an armchair, jars, and a window on the lift.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_spouse_infected",
+              "how": {
+                "text": "He reads the newspaper here, with a magnifying glass.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_spouse_hiding",
+              "how": {
+                "text": "It's her home too. She says he reads her the bad news.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "28"
+        },
+        {
+          "src": "place_costa_home/bathroom.webp",
+          "alt": "The Costas' bathroom, with the white water heater high on the wall",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "The old water heater hangs high on the wall. It holds eighty litres.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He repairs the heater, and gets very wet.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "She hands him the screwdriver and carries a bucket.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_spouse_hiding",
+              "how": {
+                "text": "She saves the water in a vase.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_spouse_infected",
+              "how": {
+                "text": "He carries a soup pot.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "28-30"
+        },
+        {
+          "src": "place_costa_home/stairs.webp",
+          "alt": "The Costas' stairs in half light",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "The inside stairs, in half light. Behind the door, they're already arguing.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He sits down on the step and stays there for some time.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_spouse_hiding",
+              "how": {
+                "text": "She has just thanked him for Osvaldo's life.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_spouse_infected",
+              "how": {
+                "text": "He told him a secret at the door.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "31"
+        },
+        {
+          "src": "place_costa_home/bedroom.webp",
+          "alt": "The Costas' bedroom, one blanket and two pillows",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "One blanket, two pillows, and a very quiet night.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_spouse_hiding",
+              "how": {
+                "text": "She puts her hand on his chest, to feel him breathe.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_spouse_infected",
+              "how": {
+                "text": "He's awake, and pretends to snore.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "32"
+        }
+      ],
       "sample": false,
       "kind": "home",
       "facts": [
@@ -12083,6 +13499,26 @@
           "text": "Step 95, left side, first floor, opposite the upper door of the lift.",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "The house is 8 m wide, with 4 floors. The flat has a window on the street, and stairs inside.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Ochre yellow walls, dark wood door.",
+          "status": "for-now",
+          "reveal": "unset"
+        },
+        {
+          "text": "Osvaldo's armchair is by the window. The kitchen has a basil plant and a lemon tree.",
+          "status": "confirmed",
+          "reveal": 1
+        },
+        {
+          "text": "The water heater is thirty years old and hangs above the bath.",
+          "status": "confirmed",
+          "reveal": 1
         }
       ],
       "x": 33,
@@ -12105,8 +13541,117 @@
       "name": null,
       "status": "confirmed",
       "reveal": "public",
-      "source": "world.md: Who lives where",
-      "images": [],
+      "source": "world.md: Who lives where. places/00-master-map.md, places/07, 09",
+      "images": [
+        {
+          "src": "place_bar/inside.webp",
+          "alt": "Inside Teo's bar at sunset",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "Sunset. A letter from the bank stops the coffee machine from shaking.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_friend",
+              "how": {
+                "text": "It's his bar. He gives the coins back: \"Tomorrow.\"",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "She asks him what he drinks.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_agnese",
+              "how": {
+                "text": "She walks past the window in sunglasses.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "40"
+        },
+        {
+          "src": "place_bar/outside.webp",
+          "alt": "The top corner, with Teo's bar on the left and Loredana's house on the right",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "The top corner. The hill path starts here.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_friend",
+              "how": {
+                "text": "His bar is on the left. He lives above it.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_neighbour_hills",
+              "how": {
+                "text": "He goes up to the hills and turns at this corner.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_dog",
+              "how": {
+                "text": "He watches the corner, long after it's empty.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "She sits down next to Barone and gives him her scarf.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_bruna",
+              "how": {
+                "text": "She lives in the pale yellow house on the right.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_agnese",
+              "how": {
+                "text": "She lives above Loredana.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "40-42"
+        }
+      ],
       "sample": false,
       "kind": "home",
       "facts": [
@@ -12119,6 +13664,26 @@
           "text": "Step 208, left side. Teo lives above it.",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "The house is 7 m wide, with 3 floors: the bar, and two floors with green shutters above it.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Ochre walls, dark green wooden door.",
+          "status": "for-now",
+          "reveal": "unset"
+        },
+        {
+          "text": "A long zinc counter with six stools, and a window where people walk past.",
+          "status": "confirmed",
+          "reveal": 1
+        },
+        {
+          "text": "A letter from the bank, folded in four, stops the old coffee machine from shaking. One line can be read: \"before 30 November\".",
+          "status": "confirmed",
+          "reveal": 1
         }
       ],
       "x": 42,
@@ -12141,8 +13706,77 @@
       "name": null,
       "status": "confirmed",
       "reveal": "public",
-      "source": "world.md: Who lives where",
-      "images": [],
+      "source": "world.md: Who lives where. places/00-master-map.md, places/23, 24",
+      "images": [
+        {
+          "src": "place_green_door/landing.webp",
+          "alt": "Loredana's landing, with smoke coming from under the green door",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "A closed green door, and a thin line of smoke under it.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_bruna",
+              "how": {
+                "text": "She's locked out of her own kitchen.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He has her key. He knocks three times first.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "18"
+        },
+        {
+          "src": "place_green_door/kitchen.webp",
+          "alt": "Loredana's kitchen, full of smoke",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "A kitchen full of smoke, and a phone that rings.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_bruna",
+              "how": {
+                "text": "She answers an emergency call, very calmly.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He turns off the gas and scrubs the pan.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "19"
+        }
+      ],
       "sample": false,
       "kind": "home",
       "facts": [
@@ -12160,6 +13794,21 @@
           "text": "Samuele, Loredana's son, sleeps here when his ship is in Genoa.",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "The house is 8 m wide, with 3 floors. The street door is brown. The green door is Loredana's own, on the first-floor landing, and it closes by itself.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Pale yellow walls.",
+          "status": "for-now",
+          "reveal": "unset"
+        },
+        {
+          "text": "Loredana's kitchen has a gas stove, a table, a window and a clock on the wall.",
+          "status": "confirmed",
+          "reveal": 1
         }
       ],
       "x": 69,
@@ -12175,6 +13824,181 @@
           "role": "lives"
         }
       ]
+    },
+    {
+      "id": "place_church",
+      "label": "The Church",
+      "name": null,
+      "status": "confirmed",
+      "reveal": 1,
+      "source": "world.md: Who lives where. places/00-master-map.md, places/16, 17",
+      "images": [
+        {
+          "src": "place_church/outside.webp",
+          "alt": "The church on its small square",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "The church on its small square, on the day of the service for Nico.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "She waits alone on the steps, in case her father is late.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "15"
+        },
+        {
+          "src": "place_church/inside.webp",
+          "alt": "Inside the church, one year before, with a photograph of Nico where a coffin should be",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "A photograph stands where a coffin should be.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_father",
+              "how": {
+                "text": "The photograph is his. He's laughing.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_mother",
+              "how": {
+                "text": "She sits in the front row, next to an empty chair.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "She's outside, at the door.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "15"
+        }
+      ],
+      "sample": false,
+      "kind": "home",
+      "facts": [
+        {
+          "text": "Step 100, right side, on a small square.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "One year before, a photograph of Nico stood here where a coffin should be. Viola waited alone on the steps.",
+          "status": "confirmed",
+          "reveal": 1
+        },
+        {
+          "text": "The front has a round clock, a small cross and a dark wooden door. A square bell tower with a small dome.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Pale cream walls.",
+          "status": "for-now",
+          "reveal": "unset"
+        },
+        {
+          "text": "8 m wide, 12 m deep and 11 m high, 7 m back from the street. The tower is 14 m high, plus its dome.",
+          "status": "confirmed",
+          "reveal": "unset"
+        }
+      ],
+      "x": 69,
+      "y": 46,
+      "daysLasted": null,
+      "residents": []
+    },
+    {
+      "id": "place_blue_door",
+      "label": "The Blue Door",
+      "name": null,
+      "status": "confirmed",
+      "reveal": 1,
+      "source": "world.md: Who lives where. places/00-master-map.md, places/18-blue-door.md",
+      "images": [
+        {
+          "src": "place_blue_door/door.webp",
+          "alt": "The blue door in a coral wall",
+          "kind": "scene",
+          "reveal": 1,
+          "label": null,
+          "note": {
+            "text": "The only door that closes in Viola's face. The man in the suit lives here.",
+            "status": "confirmed",
+            "reveal": 1
+          },
+          "chapters": [
+            1
+          ],
+          "people": [
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "She asks for a signature, then pushes a note under the door.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            }
+          ],
+          "onPages": "39, 48"
+        }
+      ],
+      "sample": false,
+      "kind": "home",
+      "facts": [
+        {
+          "text": "Step 120, left side. The man in the suit lives here.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "There is a gap under the door, wide enough to push a scrap of paper through.",
+          "status": "confirmed",
+          "reveal": 1
+        },
+        {
+          "text": "The house is 8 m wide, with 4 floors.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Coral walls. The doorstep is very clean, and there are no flower pots.",
+          "status": "for-now",
+          "reveal": "unset"
+        }
+      ],
+      "x": 42,
+      "y": 44,
+      "daysLasted": null,
+      "residents": []
     }
   ],
   "creatures": [
@@ -14842,6 +16666,27 @@
         "EVENTS"
       ],
       "answer": null
+    },
+    {
+      "id": "question_037",
+      "label": "How do they escape by the funicular when the power fails on Day 3?",
+      "name": null,
+      "status": "open",
+      "reveal": "author",
+      "source": "world.md: Two ways out of the street",
+      "images": [],
+      "sample": false,
+      "kind": "author",
+      "question": {
+        "text": "How do they escape by the funicular when the power fails on Day 3?",
+        "status": "open",
+        "reveal": "author"
+      },
+      "options": [],
+      "blocks": [
+        "EVENTS"
+      ],
+      "answer": null
     }
   ],
   "loveStories": [
@@ -15065,6 +16910,29 @@
       },
       "date": "2026-12-31",
       "replaces": []
+    },
+    {
+      "id": "decision_006",
+      "label": "The funicular is the way out of the street",
+      "name": null,
+      "images": [],
+      "sample": false,
+      "status": "confirmed",
+      "reveal": "author",
+      "source": "project.md: Arcs. world.md: Two ways out of the street",
+      "decision": {
+        "text": "The funicular goes from the top of the street to the city centre. It will be the group's way to escape the street, in the next arc or in later chapters.",
+        "status": "confirmed",
+        "reveal": "author"
+      },
+      "date": "2027-01-01",
+      "replaces": [
+        {
+          "text": "The funicular links the port to the hills, on the real Zecca-Righi line.",
+          "status": "confirmed",
+          "reveal": "author"
+        }
+      ]
     }
   ],
   "contradictions": []

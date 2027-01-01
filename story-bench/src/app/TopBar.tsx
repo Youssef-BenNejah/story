@@ -27,8 +27,8 @@ export function TopBar({ viewer, onChange, children }: { viewer: Viewer; onChang
   useEffect(() => { if (author && card) opened(card); }, [author, card]);
   return (
     <>
-    <header className="z-10 flex flex-wrap items-center gap-x-4 gap-y-3 max-md:gap-y-1 max-md:py-2 min-[116rem]:gap-x-8 bg-hull-deep px-4 py-3 lg:sticky lg:top-0 lg:px-8">
-      <h1 className="max-lg:-order-1 font-sign text-3xl leading-none min-[88rem]:text-4xl font-extrabold">Workbench</h1>
+    <header className="z-10 flex flex-wrap items-center gap-x-4 gap-y-3 max-md:gap-y-1 max-md:py-2 min-[121rem]:gap-x-8 bg-hull-deep px-4 py-3 lg:sticky lg:top-0 lg:px-8">
+      <h1 className="max-lg:-order-1 font-sign text-3xl leading-none min-[97rem]:text-4xl font-extrabold">Workbench</h1>
       <nav ref={links} aria-label="Screens" className="screens flex">
         <NavLink to={`/${who}`} end className="screen">Wall</NavLink>
         {author && <NavLink to={`/desk${who}`} className="screen">Desk</NavLink>}
@@ -36,6 +36,7 @@ export function TopBar({ viewer, onChange, children }: { viewer: Viewer; onChang
         <NavLink to={`/time${who}`} className="screen">Time</NavLink>
         <NavLink to={`/arcs${who}`} className="screen">Arcs</NavLink>
         {author && <NavLink to={`/drafts${who}`} className="screen">Drafts</NavLink>}
+        <NavLink to={`/images${who}`} className="screen">Images</NavLink>
         <NavLink to={`/weapons${who}`} className="screen">Weapons</NavLink>
         <NavLink to={`/creatures${who}`} className="screen">Creatures</NavLink>
         <Link to={`/map${who}`} className={KNOWLEDGE.test(pathname) ? "screen active" : "screen"} aria-current={KNOWLEDGE.test(pathname) ? "true" : undefined}>Knowledge</Link>

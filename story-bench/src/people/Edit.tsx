@@ -1,4 +1,5 @@
 // Changing one fact at a time. Only the author gets these buttons.
+import { online } from "../online.ts";
 import { arabic, say } from "../i18n/say.ts";
 import { createContext, useContext, useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from "react";
 import type { Fact, Status } from "../data/selectors.ts";
@@ -98,7 +99,7 @@ export function Editable({ button, name, className = "tool", children, form }: {
   const author = useWhoLooks().mode === "author";
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLButtonElement>(null);
-  if (!author) return <>{children}</>;
+  if (!author || online) return <>{children}</>;
   if (open) return <>{form(() => { setOpen(false); requestAnimationFrame(() => ref.current?.focus({ preventScroll: true })); })}</>;
   return <div className="fact"><div className="what">{children}</div><button ref={ref} type="button" className={className} aria-label={`${button}: ${name}`} onClick={() => setOpen(true)}>{button}</button></div>;
 }

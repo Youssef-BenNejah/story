@@ -13,7 +13,10 @@ const Ids = z.array(Id);
 const Chapter = z.number().int().positive().nullable();
 const Image = z.object({ src: z.string(), alt: z.string(), kind: z.enum(["portrait", "full-body", "expression", "item", "scene", "sketch"]),
   reveal: Reveal.default("unset"),          // added in phase 3: a picture can give a secret away, so it starts hidden
-  label: z.string().nullable().default(null), note: F.default(null) }); // added in phase 6: "Afraid", and what the face and body do
+  label: z.string().nullable().default(null), note: F.default(null), // added in phase 6: "Afraid", and what the face and body do
+  // Added for the Images screen: where the picture is used, and what it has to do with each person. Copied from the script and the place files.
+  chapters: z.array(z.number().int().positive()).default([]), onPages: z.string().nullable().default(null),
+  people: z.array(z.object({ characterId: Id, how: Fact })).default([]) });
 
 const Base = z.object({
   id: Id,

@@ -12,6 +12,9 @@ Status: first version, 2026-12-31. Open to changes.
 | Chapter 1 pages | 19 |
 | Story time | Wednesday morning, one minute after image 23 |
 | Place on the map | Step 200, right side, first floor |
+| GPS of the place | 44.4048819, 8.8985565. Middle of the kitchen, 34.4 m above the sea. Room ([what this means](gps.md)) |
+| GPS of the camera | 44.4048819, 8.8985791, 36.0 m above the sea |
+| Camera looks | 270° (west), +0° up or down |
 | Format | 16:9 landscape |
 | Use as reference | Image [23](23-loredana-landing.md), `loredana 3.webp` for the pan |
 
@@ -64,3 +67,9 @@ Position of the furniture, tiles, tablecloth pattern. Lens, colours and light de
 | [3. The street at night, nine o'clock](03-street-at-night.md) | Loredana's window, on the first floor |
 | [20. The roof opposite Elvio's house](20-roof-opposite-elvio.md) | This kitchen is under the gulls' roof |
 | [23. Loredana's landing](23-loredana-landing.md) | The two sides of the green door |
+
+## 10. Image check, 2026-12-31 (final images)
+| | |
+|---|---|
+| Saved image | `Loredana's kitchen.webp` |
+| Result | Finished |
