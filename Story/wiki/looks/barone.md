@@ -54,7 +54,7 @@ He is a real, natural dog: four legs on the ground, no human expressions, no clo
 - Old brown leather collar, 3 cm wide, with a steel buckle.
 - One small round brass bell, hanging just below the beard so that it's always visible, dull, filled with dark wax so that it makes no sound.
 
-**With Viola's scarf** (chapter 1, from page 42)
+**With Viola's scarf** (chapter 1, from page 46)
 - The same collar, hidden by the hair and by a short striped scarf, cream and teal, tied once around his neck, knot on **his left** side.
 
 **Nothing else:** no harness, no lead, no coat, no name tag.

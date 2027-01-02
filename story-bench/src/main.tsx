@@ -5,37 +5,87 @@ import "@fontsource-variable/atkinson-hyperlegible-next/wght.css";
 import "@fontsource/kalam/latin-400.css";
 import "@fontsource/patrick-hand/latin-400.css";
 import "./main.css";
+// The looks of all screens come at once and always in this order, so that no screen can change another.
+import "./people/people.css";
+import "./knowledge/knowledge.css";
+import "@xyflow/react/base.css";
+import "./board/wall.css";
+import "./images/images.css";
+import "./map/map.css";
+import "./drafts/book.css";
+import "./drafts/drafts.css";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { createBrowserRouter } from "react-router";
 import { RouterProvider } from "react-router/dom";
-import { EntityList } from "./app/EntityList.tsx";
-import { Changes } from "./desk/Changes.tsx";
-import { Desk } from "./desk/Desk.tsx";
-import { Share } from "./desk/Share.tsx";
 import { Crash } from "./app/Crash.tsx";
 import { NotFound } from "./app/NotFound.tsx";
-import { Wall } from "./board/Wall.tsx";
 import { openLanguage } from "./i18n/say.ts";
-import { Cast } from "./people/Cast.tsx";
-import { Compare } from "./people/Compare.tsx";
-import { Dossier } from "./people/Dossier.tsx";
-import { CreaturePage } from "./objects/CreaturePage.tsx";
-import { Creatures } from "./objects/Creatures.tsx";
-import { ToolWall } from "./objects/ToolWall.tsx";
-import { Gallery } from "./images/Gallery.tsx";
-import { WeaponPage } from "./objects/WeaponPage.tsx";
-import { Atlas } from "./map/Atlas.tsx";
-import { Clues, TwistPage } from "./knowledge/Clues.tsx";
-import { GroupPage, Groups } from "./knowledge/Groups.tsx";
-import { Decisions, Distant, LovePage, LoveStories, Notebook } from "./knowledge/Papers.tsx";
-import { ReaderQuestions, Undecided } from "./knowledge/Questions.tsx";
-import { Rules } from "./knowledge/Rules.tsx";
-import { Drafts } from "./drafts/Drafts.tsx";
-import { Arcs, OldChapters } from "./time/Arcs.tsx";
-import { EventPage } from "./time/EventPage.tsx";
-import { Timeline } from "./time/Timeline.tsx";
 
-const router = createBrowserRouter([{ errorElement: <Crash />, children: [{ path: "/", element: <Wall /> }, { path: "/desk", element: <Desk /> }, { path: "/changes", element: <Changes /> }, { path: "/share", element: <Share /> }, { path: "/people", element: <Cast /> }, { path: "/people/compare", element: <Compare /> }, { path: "/people/:id", element: <Dossier /> }, { path: "/time", element: <Timeline /> }, { path: "/events/:id", element: <EventPage /> }, { path: "/arcs", element: <Arcs /> }, { path: "/chapters", element: <OldChapters /> }, { path: "/drafts", element: <Drafts /> }, { path: "/drafts/:n", element: <Drafts /> }, { path: "/drafts/:n/:view", element: <Drafts /> }, { path: "/weapons", element: <ToolWall /> }, { path: "/weapons/:id", element: <WeaponPage /> }, { path: "/creatures", element: <Creatures /> }, { path: "/creatures/:id", element: <CreaturePage /> }, { path: "/images", element: <Gallery /> }, { path: "/map", element: <Atlas /> }, { path: "/groups", element: <Groups /> }, { path: "/groups/:id", element: <GroupPage /> }, { path: "/rules", element: <Rules /> }, { path: "/clues", element: <Clues /> }, { path: "/twists/:id", element: <TwistPage /> }, { path: "/questions", element: <ReaderQuestions /> }, { path: "/undecided", element: <Undecided /> }, { path: "/decisions", element: <Decisions /> }, { path: "/love", element: <LoveStories /> }, { path: "/love/:id", element: <LovePage /> }, { path: "/distant", element: <Distant /> }, { path: "/notebook", element: <Notebook /> }, { path: "/list", element: <EntityList /> }, { path: "*", element: <NotFound /> }] }]);
+/** Every screen is its own file. A phone loads only the one that I open, and the others quietly afterwards. */
+const load = {
+  Wall: () => import("./board/Wall.tsx"),
+  Desk: () => import("./desk/Desk.tsx"),
+  Changes: () => import("./desk/Changes.tsx"),
+  Share: () => import("./desk/Share.tsx"),
+  Cast: () => import("./people/Cast.tsx"),
+  Compare: () => import("./people/Compare.tsx"),
+  Dossier: () => import("./people/Dossier.tsx"),
+  Timeline: () => import("./time/Timeline.tsx"),
+  EventPage: () => import("./time/EventPage.tsx"),
+  Arcs: () => import("./time/Arcs.tsx"),
+  Drafts: () => import("./drafts/Drafts.tsx"),
+  ToolWall: () => import("./objects/ToolWall.tsx"),
+  WeaponPage: () => import("./objects/WeaponPage.tsx"),
+  Creatures: () => import("./objects/Creatures.tsx"),
+  CreaturePage: () => import("./objects/CreaturePage.tsx"),
+  Gallery: () => import("./images/Gallery.tsx"),
+  Atlas: () => import("./map/Atlas.tsx"),
+  Groups: () => import("./knowledge/Groups.tsx"),
+  Rules: () => import("./knowledge/Rules.tsx"),
+  Clues: () => import("./knowledge/Clues.tsx"),
+  Questions: () => import("./knowledge/Questions.tsx"),
+  Papers: () => import("./knowledge/Papers.tsx"),
+  EntityList: () => import("./app/EntityList.tsx"),
+};
+const router = createBrowserRouter([{ errorElement: <Crash />, hydrateFallbackElement: <p role="status" className="p-8">Opening the story data…</p>, children: [
+  { path: "/", lazy: async () => ({ Component: (await load.Wall()).Wall }) },
+  { path: "/desk", lazy: async () => ({ Component: (await load.Desk()).Desk }) },
+  { path: "/changes", lazy: async () => ({ Component: (await load.Changes()).Changes }) },
+  { path: "/share", lazy: async () => ({ Component: (await load.Share()).Share }) },
+  { path: "/people", lazy: async () => ({ Component: (await load.Cast()).Cast }) },
+  { path: "/people/compare", lazy: async () => ({ Component: (await load.Compare()).Compare }) },
+  { path: "/people/:id", lazy: async () => ({ Component: (await load.Dossier()).Dossier }) },
+  { path: "/time", lazy: async () => ({ Component: (await load.Timeline()).Timeline }) },
+  { path: "/events/:id", lazy: async () => ({ Component: (await load.EventPage()).EventPage }) },
+  { path: "/arcs", lazy: async () => ({ Component: (await load.Arcs()).Arcs }) },
+  { path: "/chapters", lazy: async () => ({ Component: (await load.Arcs()).OldChapters }) },
+  { path: "/drafts", lazy: async () => ({ Component: (await load.Drafts()).Drafts }) },
+  { path: "/drafts/:n", lazy: async () => ({ Component: (await load.Drafts()).Drafts }) },
+  { path: "/drafts/:n/:view", lazy: async () => ({ Component: (await load.Drafts()).Drafts }) },
+  { path: "/weapons", lazy: async () => ({ Component: (await load.ToolWall()).ToolWall }) },
+  { path: "/weapons/:id", lazy: async () => ({ Component: (await load.WeaponPage()).WeaponPage }) },
+  { path: "/creatures", lazy: async () => ({ Component: (await load.Creatures()).Creatures }) },
+  { path: "/creatures/:id", lazy: async () => ({ Component: (await load.CreaturePage()).CreaturePage }) },
+  { path: "/images", lazy: async () => ({ Component: (await load.Gallery()).Gallery }) },
+  { path: "/map", lazy: async () => ({ Component: (await load.Atlas()).Atlas }) },
+  { path: "/groups", lazy: async () => ({ Component: (await load.Groups()).Groups }) },
+  { path: "/groups/:id", lazy: async () => ({ Component: (await load.Groups()).GroupPage }) },
+  { path: "/rules", lazy: async () => ({ Component: (await load.Rules()).Rules }) },
+  { path: "/clues", lazy: async () => ({ Component: (await load.Clues()).Clues }) },
+  { path: "/twists/:id", lazy: async () => ({ Component: (await load.Clues()).TwistPage }) },
+  { path: "/questions", lazy: async () => ({ Component: (await load.Questions()).ReaderQuestions }) },
+  { path: "/undecided", lazy: async () => ({ Component: (await load.Questions()).Undecided }) },
+  { path: "/decisions", lazy: async () => ({ Component: (await load.Papers()).Decisions }) },
+  { path: "/love", lazy: async () => ({ Component: (await load.Papers()).LoveStories }) },
+  { path: "/love/:id", lazy: async () => ({ Component: (await load.Papers()).LovePage }) },
+  { path: "/distant", lazy: async () => ({ Component: (await load.Papers()).Distant }) },
+  { path: "/notebook", lazy: async () => ({ Component: (await load.Papers()).Notebook }) },
+  { path: "/list", lazy: async () => ({ Component: (await load.EntityList()).EntityList }) },
+  { path: "*", element: <NotFound /> },
+] }]);
 await openLanguage();
 createRoot(document.getElementById("root")!).render(<StrictMode><RouterProvider router={router} /></StrictMode>);
+// When the first screen stands, the others follow one by one. Not on a connection that should save data.
+const saves = (navigator as { connection?: { saveData?: boolean } }).connection?.saveData;
+if (!saves) addEventListener("load", () => { const rest = Object.values(load), next = () => { const one = rest.shift(); if (one) void one().catch(() => undefined).then(() => setTimeout(next, 150)); }; setTimeout(next, 2500); });

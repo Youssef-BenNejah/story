@@ -42,7 +42,7 @@
     },
     {
       "id": "hint_003",
-      "surface": "Viola waits outside the church, in case he was late",
+      "surface": "Viola waits outside the church: \"He won't know where to look\"",
       "truth": "She is right: her father is alive",
       "type": "character-behavior",
       "importance": "main",
@@ -69,7 +69,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.45, Dario's room",
+        "scene": "p.52, Dario's room",
         "note": "Hidden behind another paper"
       },
       "resolved": {
@@ -89,7 +89,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.18, Loredana's landing",
+        "scene": "p.19, Loredana's landing",
         "note": "A funny, too polite habit"
       },
       "resolved": {
@@ -109,7 +109,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.29, The Costas' bathroom",
+        "scene": "p.30, The Costas' bathroom",
         "note": "A comic flood"
       },
       "resolved": {
@@ -129,7 +129,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.16, Dario's cupboards",
+        "scene": "p.17, Dario's cupboards",
         "note": "A joke about Gemma feeding him"
       },
       "resolved": {
@@ -169,7 +169,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.26, Elvio's door",
+        "scene": "p.26, Elvio's door, and p.20, Loredana smells bleach",
         "note": "Seems to be another small cheat"
       },
       "resolved": {
@@ -209,7 +209,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.21, Viola's inspection",
+        "scene": "p.22, Viola's inspection",
         "note": "A funny question"
       },
       "resolved": {
@@ -229,7 +229,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.35, The ferry",
+        "scene": "p.37, The ferry",
         "note": "An embarrassing joke"
       },
       "resolved": {
@@ -249,7 +249,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.36, Ticket desk",
+        "scene": "p.38, Ticket desk",
         "note": "Oranges roll across the floor"
       },
       "resolved": {
@@ -269,7 +269,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.37, Staff room",
+        "scene": "p.40, Staff room",
         "note": "Seems to be about a new life"
       },
       "resolved": {
@@ -289,7 +289,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.49, Ilaria's window",
+        "scene": "p.57, Ilaria's window",
         "note": "A joyful game"
       },
       "resolved": {
@@ -309,7 +309,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.53, The steps",
+        "scene": "p.62, The steps",
         "note": "Fever, fear and shame"
       },
       "resolved": {
@@ -329,7 +329,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.54, Under the street lamp",
+        "scene": "p.63, In front of the church",
         "note": "Sounds confused"
       },
       "resolved": {
@@ -349,7 +349,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.60, Viola's notebook",
+        "scene": "p.69, Viola's notebook",
         "note": "A happy child"
       },
       "resolved": {
@@ -429,7 +429,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.52, The steps",
+        "scene": "p.61, The steps",
         "note": "One missing object among many signs"
       },
       "resolved": {
@@ -469,7 +469,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.42, The goodbye, and p.56",
+        "scene": "p.46, The goodbye, and p.65",
         "note": "Sounds like tenderness"
       },
       "resolved": {
@@ -489,7 +489,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.28, The water heater",
+        "scene": "p.29, The water heater",
         "note": "Sounds like an ordinary joke"
       },
       "resolved": {
@@ -509,7 +509,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.18, The burned rabbit",
+        "scene": "p.19, The burned rabbit",
         "note": "Hidden in a joke"
       },
       "resolved": {
@@ -529,7 +529,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.40, The bar",
+        "scene": "p.44, The bar",
         "note": "Sounds like simple kindness, beside a joke"
       },
       "resolved": {
@@ -549,7 +549,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.61, Elvio's kitchen shutter",
+        "scene": "p.70, Elvio's kitchen shutter",
         "note": "Last page of the chapter"
       },
       "resolved": {
@@ -609,7 +609,7 @@
       "status": "planted",
       "planted": {
         "chapter": 1,
-        "scene": "p.58, Elvio's step",
+        "scene": "p.67, Elvio's step",
         "note": "Explains why nobody answers the phone"
       },
       "resolved": {
@@ -619,6 +619,166 @@
       },
       "abandoned_reason": null,
       "created_at": "2026-12-30T23:58:00"
+    },
+    {
+      "id": "hint_032",
+      "surface": "A sheet of paper: Nico. Sunday. 5 minutes. Empty all week, then three lines. The last one stops at \"I said\"",
+      "truth": "Dario can't say anything true about Nico without telling about the clamp. He was writing the truth when Elvio came",
+      "type": "object",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.16, The dock, and p.17, 51, 54-56, 59, 70",
+        "note": "A shy man who is bad with words"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2027-01-01T12:00:00"
+    },
+    {
+      "id": "hint_033",
+      "surface": "Gemma changes 43 chairs into 44",
+      "truth": "The right number: Nico is alive",
+      "type": "object",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.43, The Costas' kitchen, and p.69",
+        "note": "An old woman is kind to a child"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2027-01-01T12:00:00"
+    },
+    {
+      "id": "hint_034",
+      "surface": "The newspaper: \"The mechanic reported no fault in the engine. The skipper was careless\"",
+      "truth": "Viola's answer and Dario's silence on the phone became the official truth, and Nico carries the blame",
+      "type": "dialogue",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.29, Osvaldo's newspaper",
+        "note": "Old people arguing with a newspaper"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2027-01-01T12:00:00"
+    },
+    {
+      "id": "hint_035",
+      "surface": "Viola shouts to the coastguard: \"It's a GOOD engine! Dario finished it!\"",
+      "truth": "She gave the false answer herself, without knowing. She'll understand it when she learns the truth",
+      "type": "dialogue",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.14, The telephone",
+        "note": "A child helps a silent man"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2027-01-02T12:00:00"
+    },
+    {
+      "id": "hint_036",
+      "surface": "The church door can't close, because the table is half a metre too long",
+      "truth": "The church can't be locked when people need a safe place",
+      "type": "object",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.48, The church, and p.63, 70",
+        "note": "A joke between Gemma and the priest"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2027-01-02T12:00:00"
+    },
+    {
+      "id": "hint_037",
+      "surface": "\"Bad news can wait until morning.\" \"But it is your morning.\"",
+      "truth": "Her false belief. On Sunday she waits for the sun before she calls, and it costs lives",
+      "type": "dialogue",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.53, Agnese's kitchen",
+        "note": "A funny answer from a child"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2027-01-02T12:00:00"
+    },
+    {
+      "id": "hint_038",
+      "surface": "Dario to Ilaria: \"Tomorrow. Before the church. I'll tell you everything\"",
+      "truth": "She is bitten that morning, so he can never tell her",
+      "type": "dialogue",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.56, One chair",
+        "note": "It sounds like a promise that will be kept"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2027-01-02T18:00:00"
+    },
+    {
+      "id": "hint_039",
+      "surface": "Dario asks Elvio to knock. \"Tok.\" He believes that it was Elvio",
+      "truth": "It was the crow. Elvio can't answer any more",
+      "type": "object",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.68, On the step",
+        "note": "The same sound as the knock on p.67"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2027-01-02T18:00:00"
     }
   ]
 }

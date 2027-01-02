@@ -60,7 +60,7 @@ for (const width of [1920, 1280, 390]) for (const [name, query] of [["author", "
     await expect(page.locator("#characters")).toBeVisible();
     await page.evaluate(() => document.fonts.ready);
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
-    const small = await page.evaluate(() => [...document.querySelectorAll("button, nav a, .choice, input[type=number]")].filter((e) => e.getBoundingClientRect().height < 43.5).map((e) => e.textContent));
+    const small = await page.evaluate(() => [...document.querySelectorAll("button, nav a, .choice, input[type=number]")].filter((e) => e.getClientRects().length > 0 && e.getBoundingClientRect().height < 43.5).map((e) => e.textContent));
     expect(small).toEqual([]);
     await page.screenshot({ path: `tests/screenshots/list-${name}-${width}.png` });
     await page.screenshot({ path: `tests/screenshots/list-${name}-${width}-full.png`, fullPage: true });

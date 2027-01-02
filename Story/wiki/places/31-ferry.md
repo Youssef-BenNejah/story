@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 34-35 |
+| Chapter 1 pages | 36-37 |
 | Story time | Thursday, a little after 13:00 |
 | Place on the map | The port, outside the terminal |
 | GPS of the place | 44.4105078, 8.9103076. Middle of the ship, 0.0 m above the sea. New choice ([what this means](gps.md)) |
@@ -36,11 +36,11 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| A huge blue and white ship | Chapter, p.34 |
-| It waits outside with its doors closed | Chapter, p.34 |
-| It's three hours late | Chapter, p.34 |
-| The sea was rough in the morning | Chapter, p.34 |
-| Loudspeakers on board | Chapter, p.35 |
+| A huge blue and white ship | Chapter, p.36 |
+| It waits outside with its doors closed | Chapter, p.36 |
+| It's three hours late | Chapter, p.36 |
+| The sea was rough in the morning | Chapter, p.36 |
+| Loudspeakers on board | Chapter, p.37 |
 | As tall as a block of flats | Book version |
 | White ferries | Existing image |
 

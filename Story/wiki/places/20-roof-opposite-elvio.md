@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 41, 59 |
+| Chapter 1 pages | 45, 68 |
 | Story time | Thursday at dusk. Second version: Saturday, about 22:00 |
 | Place on the map | Step 200, right side: Loredana and Agnese's house |
 | GPS of the place | 44.4048999, 8.8985314. Edge of the roof, street side, 41.2 m above the sea. Exact ([what this means](gps.md)) |
@@ -36,10 +36,10 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| Thirty gulls and some crows on the opposite roof | Chapter, p.41 |
-| They all look at his kitchen window | Chapter, p.41 |
-| Saturday: gulls on the edge of the roof, close together, all facing the same way | Chapter, p.59 |
-| Saturday: they should be asleep | Chapter, p.59 |
+| Thirty gulls and some crows on the opposite roof | Chapter, p.45 |
+| They all look at his kitchen window | Chapter, p.45 |
+| Saturday: gulls on the edge of the roof, close together, all facing the same way | Chapter, p.68 |
+| Saturday: they should be asleep | Chapter, p.68 |
 | It's Loredana's roof | Map |
 | Loredana is on the first floor, Agnese on the second | Map |
 | The birds don't fight | Book version |

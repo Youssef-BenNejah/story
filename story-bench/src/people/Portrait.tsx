@@ -1,3 +1,4 @@
+import { small } from "../data/picture.ts";
 import { online } from "../online.ts";
 import { useEffect, useRef, useState } from "react";
 import { figureOf, type Life } from "../board/graph.ts";
@@ -48,13 +49,13 @@ export function Portrait({ person, life }: { person: Person; life: Life }) {
       <div className="frame" data-over={over} data-life={life} style={{ viewTransitionName: "person" }}
         onDragOver={(e) => { if (author) { e.preventDefault(); setOver(true); } }} onDragLeave={() => setOver(false)} onDrop={(e) => { e.preventDefault(); setOver(false); if (author) void receive(e.dataTransfer.files); }}>
         <span className="pin" aria-hidden="true" />
-        <Print life={life} figure={figureOf(person)} image={image} lost={image === null} />
+        <Print life={life} figure={figureOf(person)} image={image} lost={image === null} size={600} />
         {over && <p className="drop">Drop it here</p>}
       </div>
       {author && image && <Marks status="confirmed" reveal={image.reveal} />}
       {strip.length > 1 && (
         <ul className="versions" aria-label="All pictures">
-          {strip.map((i, n) => <li key={i.src}><button type="button" aria-pressed={i === image} onClick={() => { setPicked(i.src); setAsking(false); }}><img src={`/api/images/${i.src}`} alt={`${n === 0 ? "Main picture" : `Picture ${n + 1}`}: ${i.alt}`} /></button></li>)}
+          {strip.map((i, n) => <li key={i.src}><button type="button" aria-pressed={i === image} onClick={() => { setPicked(i.src); setAsking(false); }}><img src={small(i.src, 120)} alt={`${n === 0 ? "Main picture" : `Picture ${n + 1}`}: ${i.alt}`} /></button></li>)}
         </ul>
       )}
       {author && !online && !asking && (

@@ -96,10 +96,10 @@ Away from the street: the port ([8](08-ferry-terminal.md), [31](31-ferry.md), [3
 | House | Wall | Door |
 |---|---|---|
 | Teo's bar, 208 | Ochre | Dark green wood |
-| Loredana and Agnese, 200 | Pale yellow. Brown street door | Loredana's own door is green (p.18) |
-| Elvio, 195 | Faded brick red | Brown (p.55) |
+| Loredana and Agnese, 200 | Pale yellow. Brown street door | Loredana's own door is green (p.19) |
+| Elvio, 195 | Faded brick red | Brown (p.64) |
 | Ilaria and Viola, 165 | Coral | Dark green |
-| The blue door, 120 | Coral | Blue (p.39) |
+| The blue door, 120 | Coral | Blue |
 | The church, 100 | Pale cream | Dark brown |
 | The Costas, 95 | Ochre yellow | Dark wood |
 
@@ -107,37 +107,37 @@ Away from the street: the port ([8](08-ferry-terminal.md), [31](31-ferry.md), [3
 | Image | Page | Story time | Camera looks | Angle |
 |---|---|---|---|---|
 | [1. The whole street from the top](01-street-from-the-top.md) | 1 | Thursday, about 15:00, one year before the story | South, down the street to the sea | High, looking down about 20 degrees |
-| [2. The lift, upper door on the street](02-lift-upper-door.md) | 1, 8-10, 38 | Thursday, late afternoon, in the present | East, straight at the yellow door | Straight, very slightly from below |
-| [3. The street at night, nine o'clock](03-street-at-night.md) | 49-50 | Saturday, 21:00 | North, up the street | Low, looking up about 15 degrees |
-| [4. Dario's room](04-dario-room.md) | 15-16, 43-48 | Wednesday, dawn. Second version: Saturday evening | West, across the room to the window | Straight |
-| [5. Elvio's house, day](05-elvio-house-day.md) | 23-26, 41-42 | Wednesday, about 15:00 | West, straight at the front of the house | Straight |
-| [6. Elvio's house, night](06-elvio-house-night.md) | 33, 55-61 | Saturday, after 22:00 | West, straight at the front of the house | Straight |
-| [7. Teo's bar, inside](07-teo-bar-inside.md) | 40 | Thursday, sunset | East, along the counter to the window | Straight, slightly above the counter |
-| [8. The ferry terminal](08-ferry-terminal.md) | 34-36 | Thursday, a little after 13:00 | Across the hall, to the big windows and the ship | High, looking down about 25 degrees |
-| [9. The top corner, Teo's bar from outside](09-top-corner.md) | 40-42 | Thursday, sunset | North, up to the corner | Low, looking up about 14 degrees |
-| [10. The bottom steps at night](10-bottom-steps-night.md) | 51-54 | Saturday, about 21:35 | North, up the steps | Slightly low |
-| [11. The dock, towards the sea](11-dock-towards-sea.md) | 15 | Wednesday, dawn | South, to the open sea | High, looking down about 8 degrees |
+| [2. The lift, upper door on the street](02-lift-upper-door.md) | 1, 8-10, 18, 42 | Thursday, late afternoon, in the present | East, straight at the yellow door | Straight, very slightly from below |
+| [3. The street at night, nine o'clock](03-street-at-night.md) | 57-58 | Saturday, 21:00 | North, up the street | Low, looking up about 15 degrees |
+| [4. Dario's room](04-dario-room.md) | 15, 17, 32, 50-52, 54-56 | Wednesday, dawn. Second version: Saturday evening | West, across the room to the window | Straight |
+| [5. Elvio's house, day](05-elvio-house-day.md) | 24-26, 45-46, 47 | Wednesday, about 15:00 | West, straight at the front of the house | Straight |
+| [6. Elvio's house, night](06-elvio-house-night.md) | 34, 64-70 | Saturday, after 22:00 | West, straight at the front of the house | Straight |
+| [7. Teo's bar, inside](07-teo-bar-inside.md) | 44 | Thursday, sunset | East, along the counter to the window | Straight, slightly above the counter |
+| [8. The ferry terminal](08-ferry-terminal.md) | 36-38 | Thursday, a little after 13:00 | Across the hall, to the big windows and the ship | High, looking down about 25 degrees |
+| [9. The top corner, Teo's bar from outside](09-top-corner.md) | 44-46 | Thursday, sunset | North, up to the corner | Low, looking up about 14 degrees |
+| [10. The bottom steps at night](10-bottom-steps-night.md) | 60-62 | Saturday, about 21:35 | North, up the steps | Slightly low |
+| [11. The dock, towards the sea](11-dock-towards-sea.md) | 16 | Wednesday, dawn | South, to the open sea | High, looking down about 8 degrees |
 | [12. The dock before the storm](12-dock-before-storm.md) | 11-12 | Thursday, 16:48, one year before | South, over the dock to the sea | High, looking down about 12 degrees |
-| [13. The lane by the sea](13-lane-by-the-sea.md) | 22, 52, 58 | Wednesday morning | East, along the lane towards the port | Straight |
+| [13. The lane by the sea](13-lane-by-the-sea.md) | 23, 35, 41, 61, 67 | Wednesday morning | East, along the lane towards the port | Straight |
 | [14. The open sea](14-open-sea.md) | 13 | Thursday, 17:10, one year before | West, along the waves | Low, looking up at the wave |
 | [15. Inside the lift, the open shaft](15-inside-the-lift.md) | 8-10 | Thursday, 16:02, one year before | East, into the shaft | Low, so that we see both the cabin above and the dark below |
-| [16. The church, outside](16-church-outside.md) | 15 | A November day, one year before | East, across the street to the church door | Low, looking up about 14 degrees |
-| [17. The church, inside](17-church-inside.md) | 15 | The same day as image 16, one year before | East, to the altar | Straight |
-| [18. The blue door](18-blue-door.md) | 39, 48 | Thursday, late afternoon | West, straight at the door | Slightly low, so the door looks tall |
-| [19. The roof opposite the workshop, nine gulls](19-roof-opposite-workshop.md) | 21 | Wednesday morning | West and up, to the roof across the dock | Low, looking up about 20 degrees |
-| [20. The roof opposite Elvio's house](20-roof-opposite-elvio.md) | 41, 59 | Thursday at dusk. Second version: Saturday, about 22:00 | East and up, across the street to the roof | Very low, looking up about 50 degrees |
-| [21. Ilaria's window](21-ilaria-window.md) | 49 | Saturday, 21:00 | South-east and up, to the window | Low, looking up about 33 degrees |
-| [22. The workshop, looking in](22-workshop-looking-in.md) | 14, 17, 20-22, 50 | Wednesday morning | North, into the room | Straight |
-| [23. Loredana's landing](23-loredana-landing.md) | 18 | Wednesday morning | At the green door | Slightly low |
-| [24. Loredana's kitchen](24-loredana-kitchen.md) | 19 | Wednesday morning, one minute after image 23 | West, to the window on the street | Straight |
-| [25. The Costas' living room](25-costa-living-room.md) | 28 | Wednesday, about 16:00 | East, to the window on the street | Straight |
-| [26. The Costas' bathroom](26-costa-bathroom.md) | 28-30 | Wednesday, late afternoon | West, to the back wall | Low, looking up about 20 degrees |
+| [16. The church, outside](16-church-outside.md) | 15, 48, 63, 70 | A November day, one year before | East, across the street to the church door | Low, looking up about 14 degrees |
+| [17. The church, inside](17-church-inside.md) | 15, 48-49 | The same day as image 16, one year before | East, to the altar | Straight |
+| [18. The blue door](18-blue-door.md) | None | Not needed for chapter 1 | West, straight at the door | Slightly low, so the door looks tall |
+| [19. The roof opposite the workshop, nine gulls](19-roof-opposite-workshop.md) | 22 | Wednesday morning | West and up, to the roof across the dock | Low, looking up about 20 degrees |
+| [20. The roof opposite Elvio's house](20-roof-opposite-elvio.md) | 45, 68 | Thursday at dusk. Second version: Saturday, about 22:00 | East and up, across the street to the roof | Very low, looking up about 50 degrees |
+| [21. Ilaria's window](21-ilaria-window.md) | 57 | Saturday, 21:00 | South-east and up, to the window | Low, looking up about 33 degrees |
+| [22. The workshop, looking in](22-workshop-looking-in.md) | 14, 17, 22-23, 35, 58-59 | Wednesday morning | North, into the room | Straight |
+| [23. Loredana's landing](23-loredana-landing.md) | 19, 21 | Wednesday morning | At the green door | Slightly low |
+| [24. Loredana's kitchen](24-loredana-kitchen.md) | 20 | Wednesday morning, one minute after image 23 | West, to the window on the street | Straight |
+| [25. The Costas' living room](25-costa-living-room.md) | 28-29, 43 | Wednesday, about 16:00 | East, to the window on the street | Straight |
+| [26. The Costas' bathroom](26-costa-bathroom.md) | 29-30 | Wednesday, late afternoon | West, to the back wall | Low, looking up about 20 degrees |
 | [27. The Costas' stairs](27-costa-stairs.md) | 31 | Wednesday, evening | Up the stairs, to the closed door | Low, looking up about 25 degrees |
-| [28. The Costas' bedroom](28-costa-bedroom.md) | 32 | Wednesday night, about 02:00 | Down at the two pillows | High, looking down about 45 degrees |
-| [29. Elvio's kitchen, through the slats](29-elvio-kitchen.md) | 61 | Saturday, late | West, between the slats | Straight |
-| [30. Viola's window](30-viola-window.md) | 60 | Saturday, 22:00 | North-west, up the street to Elvio's door | Slightly high, looking down about 10 degrees |
-| [31. The ferry](31-ferry.md) | 34-35 | Thursday, a little after 13:00 | Up, along the side of the ship | Very low, looking up about 35 degrees |
-| [32. The staff room with the glass wall](32-staff-room.md) | 37 | Thursday, about 14:30 | To the glass wall and the hall behind it | Straight |
+| [28. The Costas' bedroom](28-costa-bedroom.md) | 33 | Wednesday night, about 02:00 | Down at the two pillows | High, looking down about 45 degrees |
+| [29. Elvio's kitchen, through the slats](29-elvio-kitchen.md) | 70 | Saturday, late | West, between the slats | Straight |
+| [30. Viola's window](30-viola-window.md) | 69 | Saturday, 22:00 | North-west, up the street to Elvio's door | Slightly high, looking down about 10 degrees |
+| [31. The ferry](31-ferry.md) | 36-37 | Thursday, a little after 13:00 | Up, along the side of the ship | Very low, looking up about 35 degrees |
+| [32. The staff room with the glass wall](32-staff-room.md) | 39-40 | Thursday, about 14:30 | To the glass wall and the hall behind it | Straight |
 
 **All 32 empty places are made.** For a version with people, use the finished image of the same place as the first reference. Section 11 says which images are main references.
 
@@ -172,7 +172,7 @@ Away from the street: the port ([8](08-ferry-terminal.md), [31](31-ferry.md), [3
 | `Inside the workshop` | Model for the tools and the bench |
 | `Rooftops` | Model for slate, chimneys and antennas |
 | `The whole city from the hills` | Opening view of the city. Already good for chapter 1 |
-| `The forest and hill paths`, `The working port`, `The sea and the storm coast` | Only for materials, trees and water. The mud in the forest is brown, but Elvio's mud is red (p.52) |
+| `The forest and hill paths`, `The working port`, `The sea and the storm coast` | Only for materials, trees and water. The mud in the forest is brown, but Elvio's mud is red (p.61) |
 | `The funicular`, `The narrow old-town alley` | Not in chapter 1. The funicular car is green and cream here, but red in `The whole city from the hills`. Choose one colour before it is used |
 | `Public lift` | **Don't use it.** It's the wrong lift |
 

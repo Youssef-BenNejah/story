@@ -145,12 +145,13 @@ test("pictures: add, keep versions, choose the main one, hidden from readers unt
     await page.getByLabel("Choose a picture").setInputFiles({ name: "one.png", mimeType: "image/png", buffer: Buffer.from(one, "base64") });
     await expect.poll(() => images().length).toBe(1);
     await expect(page.locator(".frame img")).toBeVisible();
+    await expect(page.getByRole("button", { name: "Add a picture" })).toBeEnabled();
     // The second one is dropped on the frame.
     const data = await page.evaluateHandle((b64) => { const d = new DataTransfer(); d.items.add(new File([Uint8Array.from(atob(b64), (c) => c.charCodeAt(0))], "two.png", { type: "image/png" })); return d; }, two);
     await page.locator(".frame").dispatchEvent("drop", { dataTransfer: data });
     await expect.poll(() => images().length).toBe(2);
     const [newest, oldest] = images().map((i) => i.src);
-    await expect(page.locator(".frame img")).toHaveAttribute("src", `/api/images/${newest}`);
+    await expect(page.locator(".frame img")).toHaveAttribute("src", `/api/small/600/${newest}.webp`);
     expect(await page.locator(".frame img").evaluate((i: HTMLImageElement) => i.naturalWidth)).toBe(40);
     await page.getByRole("button", { name: /^Picture 2/ }).click();
     await page.screenshot({ path: "tests/screenshots/people-pictures.png" });

@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 19 |
+| Chapter 1 pages | 20 |
 | Story time | Wednesday morning, one minute after image 23 |
 | Place on the map | Step 200, right side, first floor |
 | GPS of the place | 44.4048819, 8.8985565. Middle of the kitchen, 34.4 m above the sea. Room ([what this means](gps.md)) |
@@ -36,13 +36,13 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| A kitchen full of smoke | Chapter, p.19 |
-| A gas stove and a pan with a burnt rabbit. The rabbit is only a black shape | Chapter, p.19 |
-| A table where she puts one hand flat | Chapter, p.19 |
-| A window with a handle | Chapter, p.19 |
-| A clock on the wall | Chapter, p.19 |
-| A chair with a new tablecloth, the price still on it | Chapter, p.19 |
-| A tap or sink, where Dario scrubs the pan | Chapter, p.19 |
+| A kitchen full of smoke | Chapter, p.20 |
+| A gas stove and a pan with a burnt rabbit. The rabbit is only a black shape | Chapter, p.20 |
+| A table where she puts one hand flat | Chapter, p.20 |
+| A window with a handle | Chapter, p.20 |
+| A clock on the wall | Chapter, p.20 |
+| A chair with a new tablecloth, the price still on it | Chapter, p.20 |
+| A tap or sink, where Dario scrubs the pan | Chapter, p.20 |
 | The clock has a fat red second hand | Book version |
 | Smoke at the height of her shoulders | Book version |
 

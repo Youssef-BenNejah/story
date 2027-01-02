@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 49 |
+| Chapter 1 pages | 57 |
 | Story time | Saturday, 21:00 |
 | Place on the map | Step 165, right side, second floor |
 | GPS of the place | 44.4047424, 8.8985314. Ilaria's window, 32.4 m above the sea. Exact ([what this means](gps.md)) |
@@ -36,12 +36,12 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| The window opens at nine every night | Chapter, p.49 |
-| A rail in front of it | Chapter, p.49 |
-| It looks onto the street | Chapter, p.49 |
+| The window opens at nine every night | Chapter, p.57 |
+| A rail in front of it | Chapter, p.57 |
+| It looks onto the street | Chapter, p.57 |
 | Second floor, step 165, right side | Map |
 | Her voice reaches the dock | Map |
-| A kitchen window with a boat drawn on the glass | Chapter, p.60 |
+| A kitchen window with a boat drawn on the glass | Chapter, p.69 |
 
 ## 5. Light, colours and size
 - **Light:** Warm light from inside, a circle of it on the wall. Moonlight on the roof.
@@ -62,7 +62,6 @@ Wall colour, sizes, basil pot. The boat is on the kitchen window; the open windo
 | Image | How it's linked |
 |---|---|
 | [3. The street at night, nine o'clock](03-street-at-night.md) | Ilaria's window, close |
-| [18. The blue door](18-blue-door.md) | His signature ends in Ilaria's letterbox, 45 steps higher |
 | [30. Viola's window](30-viola-window.md) | The same flat, from outside and from inside |
 | [32. The staff room with the glass wall](32-staff-room.md) | The same boat, drawn on two pieces of glass |
 

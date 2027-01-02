@@ -1,0 +1,21 @@
+# Graphify reads only the living story files.
+# Old versions: they would contradict the current story
+archive/
+chapters/old/
+# Belongs to the Workbench (copies, translations, images)
+codex/
+# Retellings of the chapter script, so every fact would appear twice
+reading/
+final/
+# Images and image style
+art/
+# Blind reader tests: guesses, not story facts
+tests/
+graphify-out/
+# Not story facts: coordinates, working rules, folder guide
+gps.json
+gps.md
+/CLAUDE.md
+/README.md
+# Same clues as wiki/hints.md
+hints.json

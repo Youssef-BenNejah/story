@@ -30,12 +30,12 @@ Contains story secrets. Every character answers the 22 points of `character-rule
 ## 3. The wound (SECRET: nobody knows step 7)
 1. One year before the story, he was repairing the engine of the *Viola*, Nico's boat. One clamp was missing: ten seconds of work.
 2. Gemma called for help. Osvaldo's heart had stopped inside the stuck public lift, and only Dario had the key. He put the
-   clamp in his pocket, ran, and kept Osvaldo alive for about twenty minutes.
+   clamp in his pocket, ran, and kept Osvaldo alive for about twenty minutes (his heart stopped after the first seven).
 3. He came back exhausted, sure that the repair was done. Nico asked, "Is she finished?" He shouted, "Finished! Go!"
 4. Nico took the boat out to save it from the storm. He has never used the word "finished" since.
 5. Dario found the clamp in his pocket and remembered.
 6. He tried the phone and radio, too late: the boat was in the storm, with no signal.
-7. He raised the alarm. The coastguard asked if the engine was in good order. He didn't answer, and has never told anyone
+7. He raised the alarm, but not the reason. Later the coastguard asked if the engine was in good order. Viola, in the doorway, called out that Dario had finished it. He didn't correct her (p.14), and has never told anyone
    that the repair wasn't finished.
 
 Helping someone was not his fault. His silence was.
@@ -105,6 +105,8 @@ Rule: one strong line for an important moment, never in every sentence.
 - His brother or sister: lives in another city, no contact. The cause is open.
 - Teo: the only bar where he pays every time. He never asks him a question.
 - Still to create: the woman he will love.
+- Sunday (version 11): Ilaria asked him to speak for five minutes about Nico. She asks him at the dock on Wednesday at dawn (p.16). He can't say anything true without the clamp, so on Saturday he tries to tell her first. Later that night he writes three lines, and the pencil stops after *I said*, because he hears Elvio (p.59-60). The newspaper calls Nico careless, because "the mechanic reported no fault in the engine". Dario answers aloud, "Nico wasn't careless" (p.29).
+- Version 14, decided by the user: he is the hero, so he must never look bad by accident. He never lies. He asks Elvio if the beef is boar and gives him until Saturday (p.35). He promises Ilaria the whole truth on Sunday morning, before the church (p.56). He offers Elvio the lift, though he has avoided it for a year (p.62). He hides only how Elvio was hurt, and only until the next day (p.65, 67). He warns all eleven families about the meat (p.68). He ties himself to Elvio's door with the scarf (p.68).
 
 ## 10. Story circle in arc 1
 | Step | What happens |
@@ -171,7 +173,7 @@ with him.
 - In one line: Dario never promises anything. Viola promises everything, even for him.
 
 ## 2. Her life before the virus
-- Her big project: giving the public lift an official name, Carlo. She needs thirty signatures before Monday, or the city closes it. She gets thirty-one.
+- Her big project: giving the public lift an official name, Carlo. She needs thirty signatures before Monday, or the city closes it. She gets exactly thirty.
   Only Dario refuses: "I don't sign for lifts."
 - After school she visits his workshop "to check the engines". He says he's busy. She sits down anyway.
 - She tells neighbours, "Dario will repair it for free!" He finds out later.
@@ -241,6 +243,7 @@ for the reader.
 - Hand signs: she and Dario invent them to stay silent. She creates too many, including one for "your cooking is bad".
 - Main conflict with Dario: she tells someone, "We'll come back for you." He would never have said it. Now he must
   decide if her promise is also his.
+- Sunday (version 11): she is angry about the lunch for her father. "You remember people who are gone. He's only late." She shouts at Gemma, then makes her write 44 chairs (p.43). She tells everybody that Dario repaired the engine, and means it as praise (p.29).
 
 ## 10. Story circle in arc 1
 | Step | What happens |
@@ -334,10 +337,11 @@ Quick and ironic. When she's nervous, she uses her port voice.
   Viola doesn't.
 - Nico, her husband: she loved him and remembers him with love.
 - Dario: she notices that he charges too little. The street thinks he's in love with her.
-- Day 0: she tells him, "You look at me like you owe me money." He almost tells her the truth. She asks,
-  "Then is it for me, or for you?" and he closes his hand. He will never have another chance.
+- On Saturday night (version 14) he comes very close to telling her the truth. She asks him without a sound: "Tell me."
+  Then Viola makes her laugh, and he closes his hand. He promises to tell her on Sunday, before the church. He never can.
 - Her unfair moment: Viola draws her father into the boat on the glass, and Ilaria wipes the whole boat away. "The glass was dirty." Two
   days later she draws it again, with three people. She never says sorry aloud.
+- Sunday (version 11): she asks Dario to speak about Nico, on Wednesday at the dock (p.16), and asks again on Thursday, quickly, like a small thing (p.39). On Saturday she learns that he knows about Bologna. She wants to tell Viola on Monday (p.54). She asks Dario if Nico was careless. "No. Never." He promises to tell her everything on Sunday, before the church (p.55-56). She never hears it. On Saturday she finds the sheet empty (p.54). He says only that Nico asked if Osvaldo was alive. "There's your five minutes. Say that." (p.56)
 
 ## 6. What she knows
 - Knows: her fever is rising. She thinks it's flu, or an infected wound.
@@ -447,6 +451,7 @@ Loud, quick and playful.
 - Dario: his best friend. The accident was a Thursday, so Viola brought Dario her father's plate that night. Dario has never
   gone back to that table.
 - The street: he owes everyone a drink, and everyone owes him a favour.
+- Ilaria (version 14): he spent their holiday money on the engine and told her by singing it. She didn't speak to him on his last morning. She was going to do it at dinner (p.16).
 
 ## 6. What he knows
 - Knows: the clamp was missing, and Osvaldo survived.
@@ -549,6 +554,8 @@ Fast in the street, where everything is a negotiation. Slow and quiet about anim
 - Osvaldo: he avoids the kindest man on the street, because he owes him.
 - Viola: his best rival. She sends him invoices.
 - Dario: he likes him because he never asks questions. That silence helps to kill him.
+- Dario (version 12): on Thursday he comes to the workshop for a padlock. Dario sees the dog's hairs on his jacket, and gives him the padlock for nothing (p.35). That padlock later closes the kitchen with the meat.
+- Dario (version 13): Elvio asks him not to mention the leg: "If they see the leg, they'll know." Dario gives his word (p.65). That's why he tells Loredana only about a fever.
 
 ## 8. What he knows
 - Knows: the bite, the sick boar, and that the meat is bad.
@@ -800,10 +807,12 @@ Osvaldo: loud, like a newspaper.
 - Ilaria: two professional voices who judge each other's work. Opposites: Ilaria controls a crowd and hides the truth at home; Loredana
   helps one person at a time and can't hide anything.
 - Gemma: saves her dinners.
-- Samuele: on Wednesday he writes that he can't come on Sunday. "Good! I hadn't cooked anything anyway." She lays the new tablecloth for one.
+- Samuele: he was coming on Sunday, for Nico's lunch. On Wednesday he writes that he can't. "Good! I hadn't cooked anything anyway." She lays the new tablecloth for one.
 - Dario, Saturday night: she asks him her three questions. He hides the leg, so she says that Elvio can wait. She doesn't know that she was wrong.
 - Viola: her best source of news.
-- Fabio: a new operator. On her day off he calls her at home when a child won't talk to him. In chapter 1, she helps Luca, whose mother fell from a ladder (p.19). "When it's coming, I'll tell you, and it'll be true." Afterwards she tells Dario that it was "nobody".
+- Luca, a boy of the city, and his mother Elena, who is her friend. Loredana's number is on their fridge. In chapter 1 his mother falls from a ladder, and he calls that number (p.20). Dario calls the ambulance on his own phone. "When it's coming, I'll tell you, and it'll be true." Afterwards she tells Dario that it was "nobody".
+- Dario (version 12): she asks him to sit next to her on Sunday, in Samuele's place (p.21). Teo brought Agnese's scooter to Dario at night with a note, "She coughs". Loredana guesses who wrote it.
+- Elvio (version 13): she smells bleach from his house and thinks he's cleaning for Nico (p.20). On Saturday he answers her with one knock. She tells Dario: "If he stops, you break that door!" (p.67)
 
 ## 4. Story circle in arc 1
 | Step | What happens |
@@ -867,12 +876,14 @@ Decided 2026-12-30: for now, he is a loyal friend and won't betray the group. He
 - "Nobody ever asks her anything": he says it about the nurse, and also means himself.
 - Six customers don't pay. It looks like a joke. It's why the bar is closing.
 - A letter from the bank, folded, stops the coffee machine from shaking. One line can be read: *before 30 November*.
-- An old man wants to pay for eleven coffees with everything in his pocket. Teo looks at the letter, and pushes the coins back: "Tomorrow." (p.40)
+- An old man wants to pay for eleven coffees with everything in his pocket. Teo looks at the letter, and pushes the coins back: "He pulled out four. You don't get to keep that one for yourself." The old man wants to owe nobody on Sunday: on the day of the storm, Nico pulled his boat out first (p.44)
 
 ## 3. Relationships
 - Dario: the only one who pays every time. He repairs the coffee machine and never asks a question. Teo likes him and is a little hurt by him.
 - Viola: on Thursday she asks, "And you? What do you drink?" Nobody had ever asked. "Water. I hate coffee." She keeps it secret.
 - Agnese, the night nurse: he brings her scooter to be repaired and cleans the mirrors. She doesn't know who did it.
+- Agnese (version 14): on Thursday he opens the door, says "Ag—", and hides behind the coffee machine (p.44).
+- Viola (version 14): he carries Nico's big chair to the church with her, and wipes its arms (p.48).
 - Barone: Teo has always known where the ham goes.
 - Elvio: he "tests" the coffee, every day, for free.
 
@@ -961,10 +972,10 @@ never makes them > she stays on the night shift, alone, and never gives in the f
 - Hiding something: "Let them sleep. I'll call when it's light."
 
 ## 3. In chapter 1
-- On Thursday evening she walks past Teo's bar in sunglasses, with her helmet. He watches her go (p.40).
-- She sleeps all day, so nobody ever asks her anything (p.40). When Viola asks, on Saturday at seven, she says good morning and cries (p.48).
-- Somebody cleaned her mirrors (p.48). She suspects Osvaldo, because he polishes everything.
-- Saturday is her free night. At nine she's wide awake, doing a crossword (p.49, 50). Then she's called in, and runs up to her scooter with one arm in her coat (p.58).
+- On Thursday evening she walks past Teo's bar in sunglasses, with her helmet. He watches her go (p.44).
+- She sleeps all day, so nobody ever asks her anything (p.44). When Viola asks, on Saturday at seven, she examines Viola first: "You don't sleep." Then Viola asks her the same question, and she answers "No" and cries (p.53). Under her cup lies the unsigned request for day work.
+- Somebody had her scooter repaired and cleaned her mirrors (p.53). Viola knows that it was Teo, and doesn't tell. She suspects Osvaldo, because he polishes everything.
+- Saturday is her free night. At nine she's wide awake, doing a crossword (p.57, 58). Then she's called in, and runs up to her scooter with one arm in her coat (p.67).
 
 ## 4. Relationships
 - **Teo:** he's sure that she doesn't see him. She walks slowly from his corner to her door, all eight steps.

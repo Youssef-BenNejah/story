@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 15-16, 43-48 |
+| Chapter 1 pages | 15, 17, 32, 50-52, 54-56 |
 | Story time | Wednesday, dawn. Second version: Saturday evening |
 | Place on the map | Step 0, right side, above the workshop |
 | GPS of the place | 44.4039856, 8.8985703. Middle of the room, 4.4 m above the sea. Room ([what this means](gps.md)) |
@@ -36,12 +36,13 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| One bed, one chair, one plate, one cup | Chapter, p.15 |
-| A row of hooks on the wall, full of repair papers | Chapter, p.15 |
-| A jukebox in the corner, under a sheet, older than he is | Chapter, p.16 |
-| Jars everywhere: tomatoes, apricots, anchovies, in cupboards and under the bed | Chapter, p.16 |
-| The room is above the workshop | Chapter, p.15 |
-| On Saturday: a pot, a wooden box, a bucket used as a seat | Chapter, p.43 |
+| One bed, one chair, one plate, one cup | Chapter, p.17 |
+| A row of hooks on the wall, full of repair papers | Chapter, p.17 |
+| A jukebox in the corner, under a sheet, older than he is | Chapter, p.17 |
+| Jars everywhere: tomatoes, apricots, anchovies, in cupboards and under the bed | Chapter, p.17 |
+| On the table: a sheet of white paper, almost empty, and a new pencil (version 11). Add the words later, by hand | Chapter, p.17 |
+| The room is above the workshop | Chapter, p.17 |
+| On Saturday: a pot, a wooden box, a bucket used as a seat | Chapter, p.50 |
 | On Saturday: a candle | Book version |
 | The roof is low and made of slate, so this is an attic | Existing image |
 | A window with green shutters in the end wall, facing the steps | Existing image |

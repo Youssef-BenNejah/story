@@ -1,3 +1,4 @@
+import { small, type Size } from "../data/picture.ts";
 import { useState } from "react";
 import type { Figure, Life } from "../board/graph.ts";
 
@@ -10,11 +11,11 @@ export const FIGURE: Record<Figure, string> = {
 export const LIFE: Record<Life, string> = { alive: "Alive", missing: "Missing", bitten: "Bitten", turned: "Turned", dead: "Dead", unknown: "Fate unknown", "came-back": "Came back" };
 
 /** The picture on a photo: my own image, or the paper figure. `lost` leaves the frame of a missing person empty. */
-export function Print({ life, figure, image, lost = true, sign = true }: { life: Life; figure: Figure; image: { src: string; alt: string } | null; lost?: boolean; sign?: boolean }) {
+export function Print({ life, figure, image, lost = true, sign = true, size = 300 }: { life: Life; figure: Figure; image: { src: string; alt: string } | null; lost?: boolean; sign?: boolean; size?: Size }) {
   const [failed, setFailed] = useState<string | null>(null); // a picture file that is gone: the paper figure stands in
   return (
     <div className="print" data-lost={lost && life === "missing" && (!image || image.src === failed)}>
-      {image && image.src !== failed ? <img src={`/api/images/${image.src}`} alt={image.alt} draggable={false} onError={() => setFailed(image.src)} /> : (
+      {image && image.src !== failed ? <img src={small(image.src, size)} alt={image.alt} draggable={false} decoding="async" onError={() => setFailed(image.src)} /> : (
         <svg viewBox="0 0 200 160" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d={FIGURE[figure]} /></svg>
       )}
       {sign && life !== "alive" && <span className="life">{LIFE[life]}</span>}

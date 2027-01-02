@@ -21,7 +21,7 @@ for (const [w, h] of [[1920, 1080], [1280, 800], [390, 844]] as const) test(`eve
   for (const p of PAGES) {
     await page.goto(`/${p}`);
     await expect(page.locator("main").first()).toBeVisible();
-    await expect(page.getByRole("link", { name: "Knowledge", exact: true })).toHaveAttribute("aria-current", "true");
+    await expect(page.locator("#screens a", { hasText: "Knowledge" })).toHaveAttribute("aria-current", "true");
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), p).toBeLessThanOrEqual(0);
     await page.screenshot({ path: `tests/screenshots/knowledge-${p.replace("/", "-")}-${w}.png` });
   }

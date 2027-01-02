@@ -117,11 +117,31 @@
   @media (width >= 64rem) and (width < 97rem) { header:has(> .screens) { column-gap: 0.5rem; } }
   @media (width >= 64rem) and (width < 86rem) { header:has(> .screens) { column-gap: 0.35rem; padding-inline: 1rem; } .screen { padding: 0 0.1rem; font-size: 1.08rem; } }
   .screens > a { flex: none; }
-  /* On a phone the links slide sideways, so that every page keeps its room. */
-  @media (width < 64rem) { .screens { width: 100%; overflow-x: auto; overscroll-behavior-x: contain; } }
+  /* Phone and tablet: one low bar, and a whole page of large buttons behind "Menu". */
+  .menu-button { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.75rem; padding: 0 0.8rem; background: var(--color-sail); color: var(--color-ink); font: 750 1.25rem/1 var(--font-title); cursor: pointer; } .menu-button svg { width: 1.2rem; fill: none; stroke: currentColor; stroke-width: 2.6; }
+  .who-now { order: -1; flex-basis: 100%; font-size: var(--text-label); color: var(--color-steel); }
   @media (width >= 64rem) { .screens { flex-wrap: wrap; } }
   /* Between a laptop and a wide screen, "3 edits" is enough: the pointer and a screen reader get the rest. */
   @media (width >= 64rem) and (width < 142rem) { .long { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
   .screen:hover { background: var(--color-hull); }
   .screen:is([aria-current="page"], [aria-current="true"]) { border-color: var(--color-sail); }
+}
+
+/* These win against the small classes inside the page. */
+@layer utilities {
+  @media (width < 64rem) {
+    .top-bar { gap: 0 0.25rem; padding-block: 0.3rem; } .top-bar h1 { font-size: clamp(1.3rem, 6.4vw, 1.9rem); } .top-bar > button { order: -1; } .top-bar .screen { padding-inline: 0.45rem; font-size: 1.2rem; } .top-bar .menu-button { padding-inline: 0.65rem; font-size: 1.2rem; }
+    .top-bar[data-menu="false"] > :is(.screens, .who-looks, .waiting), .top-bar[data-menu="true"] > .filters { display: none; }
+    .top-bar[data-menu="true"] { position: fixed; inset: 0; z-index: 40; align-content: flex-start; gap: 0.75rem 0.35rem; overflow-y: auto; overscroll-behavior: contain; padding-bottom: 2rem; }
+    .screens { width: 100%; display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: 2px; } .top-bar .screens .screen { min-height: 3.5rem; padding-inline: 1rem; font-size: 1.5rem; background: var(--color-hull); border-bottom-width: 4px; }
+    .top-bar .who-looks { width: 100%; } .top-bar > .waiting { min-height: 2.75rem; }
+    .filters, .kind-row ul, .controls > * { scrollbar-width: none; } .filters { min-width: 0; width: calc(100% + 2rem); margin-inline: -1rem; padding-inline: 0.5rem; overflow-x: auto; } .top-bar .filters .choice { flex: none; white-space: nowrap; } .kind-row a { white-space: nowrap; }
+    .menu-open { overflow: hidden; }
+    @media (width < 22.5rem) { .top-bar { padding-inline: 0.75rem; gap: 0 0.1rem; } .top-bar > .screen { padding-inline: 0.3rem; font-size: 1.08rem; } .top-bar .menu-button { padding-inline: 0.5rem; font-size: 1.08rem; } }
+  }
+  @media (width >= 48rem) and (height < 30rem) { .controls { flex-wrap: nowrap; overflow-x: auto; padding: 0 0.5rem; gap: 1rem; } .controls > * { flex: none; } .controls > * > * { flex-wrap: nowrap; } }
+  /* Two choices side by side, as wide as the screen allows. */
+  @media (width < 48rem) { .asks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem 0.75rem; align-items: end; } .asks > :not(.ask) { grid-column: 1 / -1; } .asks .ask, .asks .ask > select { width: 100%; min-width: 0; } }
+  /* On a person's card, a tap anywhere opens the person. */
+  @media (pointer: coarse) { .cast .title a::after { content: ""; position: absolute; inset: 0; } .cast .line a { position: relative; z-index: 1; } }
 }

@@ -42,6 +42,7 @@
     "dev": "vite",
     "build": "vite build",
     "online": "node scripts/online.ts",
+    "small": "node scripts/small.ts",
     "types": "tsc",
     "test": "vitest run",
     "test:browser": "playwright test",

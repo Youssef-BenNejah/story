@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 14, 17, 20-22, 50 |
+| Chapter 1 pages | 14, 17, 22-23, 35, 58-59 |
 | Story time | Wednesday morning |
 | Place on the map | Step 0, right side, ground floor |
 | GPS of the place | 44.4039856, 8.8985829. Middle of the workshop, 1.2 m above the sea. Exact ([what this means](gps.md)) |
@@ -38,14 +38,14 @@ Status: first version, 2026-12-31. Open to changes.
 |---|---|
 | An iron ring with twenty-three keys behind the door | Chapter, p.17 |
 | Each key has a paper label. Leave the labels empty and add names later | Chapter, p.17 |
-| A small red scooter | Chapter, p.20 |
-| A wooden box with painted letters | Chapter, p.20 |
-| A plaster with little fish on the scooter | Chapter, p.20 |
-| A long boat hook on the wall | Chapter, p.22 |
+| A small red scooter | Chapter, p.22 |
+| A wooden box with painted letters | Chapter, p.22 |
+| A plaster with little fish on the scooter | Chapter, p.22 |
+| A long boat hook on the wall | Chapter, p.23 |
 | A radio and a telephone | Chapter, p.14 |
 | Workbench, tool board, radio shelf, rope, lamp | Existing image |
 | Green double doors | Existing image |
-| Page 50: the lamp is off, the room dark | Chapter, p.50 |
+| Page 58: the lamp is off, the room dark | Chapter, p.58 |
 
 ## 5. Light, colours and size
 - **Light:** Morning sun comes from behind the camera, on the right, and falls across the floor. One lamp is on over the bench.

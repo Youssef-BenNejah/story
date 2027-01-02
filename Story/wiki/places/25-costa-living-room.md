@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 28 |
+| Chapter 1 pages | 28-29, 43 |
 | Story time | Wednesday, about 16:00 |
 | Place on the map | Step 95, left side, first floor |
 | GPS of the place | 44.4044095, 8.8984410. Middle of the living room, 18.6 m above the sea. Room ([what this means](gps.md)) |
@@ -41,9 +41,9 @@ Status: first version, 2026-12-31. Open to changes.
 | An armchair by the window | Book version |
 | It smells of basil and floor wax, so the floor shines | Book version |
 | First floor, opposite the upper lift door | Map |
-| A window on the street | Chapter, p.49 |
-| A kitchen with a basil plant and a lemon tree | Chapter, p.29 |
-| Jars, sixty a year | Chapter, p.16 |
+| A window on the street | Chapter, p.57 |
+| A kitchen with a basil plant and a lemon tree | Chapter, p.30 |
+| Jars, sixty a year | Chapter, p.17 |
 
 ## 5. Light, colours and size
 - **Light:** Warm light reflected from the sunny houses across the street. One small lamp near the armchair.

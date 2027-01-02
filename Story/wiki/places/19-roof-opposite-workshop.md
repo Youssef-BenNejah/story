@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 21 |
+| Chapter 1 pages | 22 |
 | Story time | Wednesday morning |
 | Place on the map | Step 0, left side: the small yellow house by the water |
 | GPS of the place | 44.4040135, 8.8983431. Top of the roof, 9.1 m above the sea. Exact ([what this means](gps.md)) |
@@ -36,10 +36,10 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| A roof opposite the workshop | Chapter, p.21 |
-| Nine gulls | Chapter, p.21 |
-| The wind comes from the sea and pushes their feathers up from behind | Chapter, p.21 |
-| They have their backs to the wind and look up the hill | Chapter, p.21 |
+| A roof opposite the workshop | Chapter, p.22 |
+| Nine gulls | Chapter, p.22 |
+| The wind comes from the sea and pushes their feathers up from behind | Chapter, p.22 |
+| They have their backs to the wind and look up the hill | Chapter, p.22 |
 | Small yellow house with a slate roof at the left of the steps | Existing image |
 
 ## 5. Light, colours and size

@@ -1,3 +1,4 @@
+import { small } from "../data/picture.ts";
 import { createContext, Fragment, use, type ReactNode } from "react";
 import { Link } from "react-router";
 import type { Block, Papers, Phase, PlanPart } from "../data/drafts.ts";
@@ -22,7 +23,7 @@ export const People = createContext<Person[]>([]);
 export function Face({ who, dog = /^(?:the )?dog$/i.test(who.trim()) }: { who: string; dog?: boolean }) {
   const people = use(People), first = who.replace(/[*,]/g, "").trim().split(/\s+/)[0]!.toLowerCase();
   const image = people.find((p) => !p.sample && p.name?.split(/\s+/)[0]?.toLowerCase() === first)?.images.find((i) => i.kind === "portrait");
-  return <span className="dr-face" aria-hidden="true">{image ? <img src={`/api/images/${image.src}`} alt="" loading="lazy" /> : <svg viewBox="0 0 200 160" preserveAspectRatio="xMidYMax slice"><path d={FIGURE[dog ? "dog" : "adult"]} /></svg>}</span>;
+  return <span className="dr-face" aria-hidden="true">{image ? <img src={small(image.src, 120)} alt="" loading="lazy" /> : <svg viewBox="0 0 200 160" preserveAspectRatio="xMidYMax slice"><path d={FIGURE[dog ? "dog" : "adult"]} /></svg>}</span>;
 }
 
 /** Any part of a paper that has no picture of its own. */

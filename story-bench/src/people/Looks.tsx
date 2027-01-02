@@ -1,3 +1,4 @@
+import { small } from "../data/picture.ts";
 import { online } from "../online.ts";
 import { useState, type ReactNode } from "react";
 import type { Person } from "../data/people.ts";
@@ -27,7 +28,7 @@ function Card({ shot: { image, at }, id }: { shot: Shot; id: string }) {
   const [open, setOpen] = useState(false);
   return (
     <li>
-      <div className="shot"><img src={`/api/images/${image.src}`} alt={image.alt} loading="lazy" draggable={false} /></div>
+      <div className="shot"><img src={small(image.src, 300)} alt={image.alt} loading="lazy" draggable={false} /></div>
       <h5 className="name">{image.label}</h5>
       {image.note && <OneFact id={id} path={["images", at, "note"]} fact={image.note} name={`${image.label}, face and body`} />}
       {author && image.reveal !== "public" && <Marks status="confirmed" reveal={image.reveal} />}

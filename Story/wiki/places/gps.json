@@ -935,20 +935,6 @@
    "codexIds": []
   },
   {
-   "who": "The man in the suit",
-   "step": "120, left",
-   "point": "Blue door",
-   "place": {
-    "lat": 44.40454,
-    "lng": 8.8984686,
-    "heightAboveSea": 19.2,
-    "east": -2.5,
-    "north": 60.0,
-    "heightAboveDock": 18.0
-   },
-   "codexIds": []
-  },
-  {
    "who": "Ilaria and Viola",
    "step": "165, right",
    "point": "Their window, second floor",

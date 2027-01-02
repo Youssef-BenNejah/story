@@ -1,4 +1,5 @@
 // The draft, page by page. The frames only keep lines together that belong together.
+import { small } from "../data/picture.ts";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useLocation } from "react-router";
 import { cluesOf, framesOf, openingOf, pictureFor, planOf, type DraftPage, type Frame, type Papers, type PlanClue } from "../data/drafts.ts";
@@ -35,7 +36,7 @@ export function Script({ papers, codex, clues: showClues }: { papers: Papers; co
         return (
           <section key={part.number} aria-labelledby={`part-${part.number}`} className="dr-part" data-phase={scene?.phase ?? undefined}>
             <header className="dr-part-head" data-picture={picture !== null}>
-              {picture && <img src={`/api/images/${picture.src}`} alt={picture.alt} loading="lazy" />}
+              {picture && <img src={small(picture.src, 600)} alt={picture.alt} loading="lazy" />}
               <div><p>Part {part.number}{scene?.phase && `, ${PHASE[scene.phase].toLowerCase()}`}</p><h3 id={`part-${part.number}`} className="sign">{part.title}</h3>{when && <p>{when}</p>}</div>
             </header>
             <div className="dr-pages">{part.pages.map((p) => <Page key={p.number} page={p} clues={clues.filter((c) => c.pages.includes(p.number))} />)}</div>

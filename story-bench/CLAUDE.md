@@ -65,7 +65,8 @@
 - `HOUSE_CARD` and `PICTURE` in `atlas.ts` join a house and a picture number of gps.json to the cards. A new house or picture needs a line there.
 - A place without a point waits in the list under the map. A house whose card is hidden from the reader looks like every other house.
 - The road to the port and the funicular are the lines `lane` and `funicular` of `gps.json`. `Ribbon` and `Funicular` in `World.tsx` draw them, wider from far away. The other lines are white dots.
-- Free mouse: drag moves, right or middle button turns and tilts without a side limit, the wheel zooms to the pointer. A drag may begin on a picture (`Hand` passes it to the map).
+- Moving the map is my own code: `src/map/move.ts` (`listen` counts the mouse and every finger and forgets a lost one; `pan`, `zoom`, `spin`, `lean` only calculate). `goal` in `Hand` is where the map should be, and the camera follows. No drei controls: they kept lost fingers, and then the map stood still. Mouse: drag moves, right button, middle button, Ctrl or Shift turns and tilts, the wheel zooms to the pointer. Fingers: one moves, two zoom, turn and tilt, two quick taps go closer. A drag may begin on a picture.
+- `LIGHT` in `src/map/land.ts` is a phone or a tablet: fewer triangles and trees, a smaller shadow, and the sea rests.
 - `tests/gps-sample.json` is a copy of `gps.json`. Copy it again after every change.
 - The colours of the drawing (`INKS` in `shapes.ts`) belong to the map only. Trees, lamps, chimneys, laundry, clouds and the coast are decoration, and the legend says so. Lit windows at night only where a place file says so.
 - `residents` on a place says who `lives` or `works` there. Copy it from the wiki only. A member of a group on the map without a house shows "House not decided yet".
@@ -145,6 +146,9 @@ Only when I type SYNC. The two "wait" steps are never skipped. Rules: BUILD.md 6
 - The book is laid out again for paper by `PaperBook` in `BookView.tsx`: 148 by 210 mm, one page on each sheet, as many pages as the manga. `SideOf` draws a page for the screen and for paper. The other versions print on A4, and a page of the script is never cut in two (end of `drafts.css`).
 
 ## The online copy
+- Phone and tablet (under 64rem): one low bar and everything else behind "Menu" (`TopBar.tsx`, end of `wall.css`). Rows that are too long slide sideways, never the page. `tests/e2e/phone.spec.ts` checks 320, 390, 768 and a phone held sideways.
+- A new screen goes into `load` in `src/main.tsx`, so that it is its own file. Its CSS is imported there too, always in the same order.
+- Pictures on a screen use `small(src, 120 | 300 | 600)` from `src/data/picture.ts`. Only the large view uses `full`. `npm run small` makes the copies in `node_modules/.small`, and `npm run online` does it by itself. Without a copy the server gives the picture itself.
 - `npm run online` builds a read-only copy in `dist`: the app and the story as plain files (`scripts/online.ts`, `src/online.ts`). It goes to Netlify only when I ask. It is not updated by itself.
 - `online` is true only in that copy. Every button that saves something must be hidden when it is true.
 - The copy holds the whole story, secrets too. The Author and Reader switch is a view, not a lock.

@@ -1,4 +1,5 @@
 // What the map says about one place: its picture, its people, and how exact its point is.
+import { small } from "../data/picture.ts";
 import { useMemo, useState, type ReactNode } from "react";
 import { Link } from "react-router";
 import { figureOf } from "../board/graph.ts";
@@ -15,7 +16,7 @@ const KIND: Record<Place["kind"], string> = { home: "Home", city: "City", nature
 const EXACT: Record<Accuracy, string> = { exact: "Exact: measured on the street.", room: "The right house. Where the room is inside it was chosen for the drawing.", real: "A real place in Genoa.", choice: "Chosen for the drawing: no file gives this position.", undecided: "Not decided yet" };
 export function Face({ home: { person } }: { home: Home }) {
   const [gone, setGone] = useState(false), image = person.images.find((i) => i.kind === "portrait");
-  return <span className="face-here">{image && !gone ? <img src={`/api/images/${image.src}`} alt="" draggable={false} decoding="async" onError={() => setGone(true)} /> : <svg viewBox="20 20 160 160" aria-hidden="true"><path d={FIGURE[figureOf(person)]} /></svg>}</span>;
+  return <span className="face-here">{image && !gone ? <img src={small(image.src, 120)} alt="" draggable={false} decoding="async" onError={() => setGone(true)} /> : <svg viewBox="20 20 160 160" aria-hidden="true"><path d={FIGURE[figureOf(person)]} /></svg>}</span>;
 }
 const Block = ({ title, show, empty = false, children }: { title: string; show: boolean; empty?: string | false; children: ReactNode }) => show ? <section className="mt-5"><h4 className="sub">{title}</h4>{empty ? <p className="soft">{empty}</p> : children}</section> : null;
 
@@ -38,7 +39,7 @@ export function PlacePanel({ stop, place: p, atlas, eyes, open, sight, onSight, 
   return (
     <aside className="sheet place-panel" aria-label={name}>
       {p && <PlacePictures place={p} author={author} />}
-      <div className="flex items-start justify-between gap-3"><div><p className="soft">{p ? `${KIND[p.kind]}${p.name && p.name !== p.label ? `, ${p.label}` : ""}` : "Real landmark"}</p><h3 className="place-name">{name}</h3></div><button type="button" className="act" onClick={onClose}>Close</button></div>
+      <div className="place-head flex items-start justify-between gap-3"><div><p className="soft">{p ? `${KIND[p.kind]}${p.name && p.name !== p.label ? `, ${p.label}` : ""}` : "Real landmark"}</p><h3 className="place-name">{name}</h3></div><button type="button" className="act" onClick={onClose}>Close</button></div>
       {p && <Marks status={p.status} reveal={p.reveal} />}
       {stop ? <section className="mt-3" aria-label="Position"><Exact at={stop.at} what={stop.what} accuracy={stop.accuracy} />{stop.more.map((m) => <Exact key={m.what} {...m} />)}</section> : <p className="mt-3 soft">Position not decided yet</p>}
       {stop && <div className="panel-acts">
@@ -49,7 +50,7 @@ export function PlacePanel({ stop, place: p, atlas, eyes, open, sight, onSight, 
       {p?.kind === "home" && (p.daysLasted !== null || author) && <p className="mt-3">{p.daysLasted === null ? <span className="soft">How many days it lasts is not decided yet</span> : <>This home has lasted <strong>{p.daysLasted} {p.daysLasted === 1 ? "day" : "days"}</strong>.</>}</p>}
       {p && about && <>
         <Block title={about.homes.some((h) => h.lives?.id === p.id) ? "Who lives here" : "Who works here"} show={about.homes.length > 0}><ul className="homes-here">{about.homes.map((h) => <li key={h.person.id}><Face home={h} /><Link className="tie-link" to={personLink(h.person.id, who)}>{nameOf(h.person)}</Link></li>)}</ul></Block>
-        <Block title="Pictures from here" show={eyes.length > 0}><ul className="eyes-here">{eyes.map((e) => <li key={e.id}><button type="button" onClick={() => onEye(e)}><img src={`/api/images/${e.src}`} alt="" loading="lazy" decoding="async" /><span>{e.picture.alt}</span></button></li>)}</ul></Block>
+        <Block title="Pictures from here" show={eyes.length > 0}><ul className="eyes-here">{eyes.map((e) => <li key={e.id}><button type="button" onClick={() => onEye(e)}><img src={small(e.src, 300)} alt="" loading="lazy" decoding="async" /><span>{e.picture.alt}</span></button></li>)}</ul></Block>
         <Block title="In the chapters" show={pages.length > 0}><ul>{pages.map((x) => <li key={x.c}><Link className="tie-link" to={`/drafts/${x.c}${who}`}>{`Chapter ${x.c}`}</Link> <span>{/^\d+$/.test(x.pages) ? `Page ${x.pages}` : `Pages ${x.pages}`}</span></li>)}</ul></Block>
         <Block title="About it" show={author || p.facts.length > 0}><ManyFacts id={p.id} path={["facts"]} facts={p.facts} name={`About ${nameOf(p)}`} /></Block>
         <Block title="What happens here" show={author || about.events.length > 0} empty={about.events.length === 0 && "No event is set here yet."}><ul>{about.events.map((e) => <li key={e.id}><Link className="tie-link" to={eventLink(e.id, who)}>{nameOf(e)}</Link></li>)}</ul></Block>

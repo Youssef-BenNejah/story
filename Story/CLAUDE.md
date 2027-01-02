@@ -58,6 +58,14 @@ Read the files a job needs before starting. Save new work only after I approve i
 Never put story secrets in CLAUDE.md. Never rely on chat memory for story facts.
 If a change affects other files, tell me which ones before changing them.
 
+## STORY MAP (Graphify)
+
+`graphify-out/` holds a map of the story: characters, secrets, clues, pages, places, causes.
+- Use it to find and connect things: `graphify query "..."`, `graphify explain "..."`, `graphify path "A" "B"`.
+- It only points to files. Read the real files before writing or deciding. If they disagree, the files win.
+- It contains every secret. Never show it, or anything from it, to the blind reader.
+- It doesn't update itself. After approved changes are saved, tell me it is out of date and suggest `/graphify . --update`.
+
 ## PRECISION
 
 Never write "something happens" or "he discovers a secret". Say who, what, where, when, why, and result.

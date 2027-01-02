@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 15 |
+| Chapter 1 pages | 15, 48-49 |
 | Story time | The same day as image 16, one year before |
 | Place on the map | Step 100, right side |
 | GPS of the place | 44.4044500, 8.8987322. The photograph, in front of the altar, 16.2 m above the sea. Room ([what this means](gps.md)) |

@@ -66,8 +66,8 @@ How she looks, moves, dresses and shows emotion. Her personality and past are in
 ## 6. Other versions
 | Version | What changes |
 |---|---|
-| **The burned rabbit** (chapter 1, pages 18 and 19) | The main outfit. A paper bag with a loaf of bread under **her left** arm. Her black work headset hangs around her neck, forgotten after the night shift |
-| **Called to work at night** (chapter 1, page 58) | A coat over the pink dressing gown, slippers, the headset going on. One slipper stays on the steps |
+| **The burned rabbit** (chapter 1, pages 19 and 20) | The main outfit. A paper bag with a loaf of bread under **her left** arm. Her black work headset hangs around her neck, forgotten after the night shift |
+| **Called to work at night** (chapter 1, page 67) | A coat over the pink dressing gown, slippers, the headset going on. One slipper stays on the steps |
 | **At work** | Navy polo shirt without a logo, dark trousers, white trainers. Black headset with a microphone on **her left** side. The same bun and hoops. Straight back, still hands |
 | **Night of Day 3** (later chapters) | The main outfit, no lipstick, smudged mascara, hair half fallen from the bun |
 

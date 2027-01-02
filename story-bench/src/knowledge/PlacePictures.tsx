@@ -1,3 +1,4 @@
+import { small } from "../data/picture.ts";
 import { useState } from "react";
 import type { Place } from "../data/knowledge.ts";
 import { nameOf } from "../data/people.ts";
@@ -11,10 +12,10 @@ export function PlacePictures({ place, author }: { place: Place; author: boolean
   return (
     <div className="place-pictures">
       <button type="button" className="place-photo" onClick={() => setLarge(true)}>
-        <img src={`/api/images/${shot.src}`} alt={shot.alt} draggable={false} onError={() => setGone((g) => [...g, shot.src])} />
+        <img src={small(shot.src, 600)} alt={shot.alt} draggable={false} onError={() => setGone((g) => [...g, shot.src])} />
         <span className="see-large">See it large</span>
       </button>
-      {shots.length > 1 && <ul className="place-strip">{shots.map((s, i) => <li key={s.src}><button type="button" aria-label={s.alt} aria-pressed={s === shot} onClick={() => setAt(i)}><img src={`/api/images/${s.src}`} alt="" draggable={false} /></button></li>)}</ul>}
+      {shots.length > 1 && <ul className="place-strip">{shots.map((s, i) => <li key={s.src}><button type="button" aria-label={s.alt} aria-pressed={s === shot} onClick={() => setAt(i)}><img src={small(s.src, 120)} alt="" draggable={false} /></button></li>)}</ul>}
       {large && <Large title={nameOf(place)} shots={shots} shot={shot} turn={(by) => setAt((shots.indexOf(shot) + by + shots.length) % shots.length)} onClose={() => setLarge(false)} />}
     </div>
   );

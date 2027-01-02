@@ -38,7 +38,7 @@ export function Timeline() {
       {seen && filters && (
         <main className="px-4 pt-6 pb-24 lg:px-8">
           <h2 className="sr-only">Time</h2>
-          <div className="flex flex-wrap items-end gap-x-6 gap-y-3">
+          <div className="asks flex flex-wrap items-end gap-x-6 gap-y-3">
             {filters.map((f) => f.options.length > 0 && <label key={f.key} className="ask">{f.label}<select value={chosen[f.key]} onChange={(e) => choose(f.key, e.target.value)}><option value="">All</option>{f.options.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select></label>)}
             <fieldset className="zooms"><legend>Distance shows</legend>{(Object.keys(ZOOMS) as Zoom[]).map((z) => <label key={z} className="choice"><input type="radio" name="zoom" className="sr-only" checked={zoom === z} onChange={() => choose("zoom", z === "weeks" ? "" : z)} />{z[0]!.toUpperCase() + z.slice(1)}</label>)}</fieldset>
           </div>

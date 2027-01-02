@@ -140,7 +140,15 @@ My answers so far. Provisional until I say "Approved" after the last round.
 - Only the end goes wrong: Elvio comes home half turned, Barone won't let him in, and the birds gather.
 - Elvio turns, and he is the first one on the street (decided 2026-12-30).
 - A narrator explains things to the reader. Rules in CLAUDE.md.
-- Approved version (2026-12-29): `chapters/01-blueprint.md` and `chapters/01-draft.md`, version 2, 60 pages.
+- Approved version (2026-12-29): `chapters/01-blueprint.md` and `chapters/01-draft.md`, version 2, 60 pages. **Chapter 1 is closed: version 14, 70 pages, approved by the user on 2027-01-02.**
+- Version 11 (asked for by the user 2027-01-01): the whole week leads to Sunday, when the street will remember Nico. Ilaria asks Dario to speak,
+  and he can't. Viola is angry about the lunch. The service never happens, because chapter 2 starts that morning.
+- Version 12 (2027-01-01), 65 pages. Decided by the user: the middle is there so that readers get attached to the characters, so no character scene is cut.
+  When Dario goes from one person to the next, there must be a real transition, never a sudden jump. The service that never happens and Elvio's ending stay.
+- Version 13 (2027-01-02), 70 pages. Decided by the user: Agnese gets her own page, the lunch for Nico is in the church, Ilaria asks Dario on the page
+  to speak for his best friend, and we see his regret. No gaps. Don't count a slow middle as a weakness.
+- Version 14 (2027-01-02), 70 pages. Decided by the user: Dario is the hero and must never look bad. He doesn't lie, and he doesn't know about any virus.
+  The man in the suit is removed from the whole story. Chapter 2 starts with the call to Dr Ferri.
 - The birds stay, but believable: about thirty, some pecking at the shutter because they smell the meat.
 
 ### Zombie types and turned animals

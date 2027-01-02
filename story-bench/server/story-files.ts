@@ -4,7 +4,9 @@ import { promises as fs } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
 import { compareCodex, editsOf, lostEdits, sayPath, type Difference, type LoggedEdit } from "../src/data/changes.ts";
+import type { Size } from "../src/data/picture.ts";
 import { Codex } from "../src/data/schema.ts";
+import { SMALL } from "./env.ts";
 
 export class ApiError extends Error {
   status: number;
@@ -29,7 +31,9 @@ const inside = (root: string, target: string) => {
 export class StoryFiles {
   readonly root: string;
   private queue: Promise<unknown> = Promise.resolve();
-  constructor(root: string) { this.root = path.resolve(root); }
+  /** Only my own story has small copies. The tests use another folder. */
+  private small: boolean;
+  constructor(root: string, small = false) { this.root = path.resolve(root); this.small = small; }
 
   /** Turns a relative path into a real one, and refuses anything outside `area`, links included. */
   async resolve(area: string, relative: string): Promise<string> {
@@ -247,6 +251,12 @@ export class StoryFiles {
     return name;
   }
 
+  /** The small copy, when `npm run small` made one that is not older than the picture. Otherwise the picture itself. */
+  async readSmall(name: string, size: Size): Promise<{ data: Buffer; mime: string }> {
+    const mine = await this.resolve("codex/images", name), copy = path.join(SMALL, String(size), `${name}.webp`);
+    const [a, b] = await Promise.all([mine, copy].map((f) => fs.stat(f).catch(() => null)));
+    return a && b && b.mtimeMs >= a.mtimeMs && this.small ? { data: await fs.readFile(copy), mime: "image/webp" } : this.readImage(name);
+  }
   async readImage(name: string): Promise<{ data: Buffer; mime: string }> {
     try {
       const data = await fs.readFile(await this.resolve("codex/images", name));

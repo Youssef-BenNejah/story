@@ -1,6 +1,9 @@
 import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
+/** The small copies of my pictures (see scripts/small.ts). Never inside the story folder. */
+export const SMALL = fileURLToPath(new URL("../node_modules/.small", import.meta.url));
+
 /** STORY_DIR from the environment (tests use this), or from .env.local. */
 export function storyDir(): string {
   const file = fileURLToPath(new URL("../.env.local", import.meta.url));

@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 32 |
+| Chapter 1 pages | 33 |
 | Story time | Wednesday night, about 02:00 |
 | Place on the map | Step 95, left side, first floor |
 | GPS of the place | 44.4044257, 8.8983782. The bed, 18.6 m above the sea. Room ([what this means](gps.md)) |
@@ -36,10 +36,10 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| Night | Chapter, p.32 |
-| One blanket, two shapes | Chapter, p.32 |
-| A pillow, used as a weapon | Chapter, p.32 |
-| It's very quiet | Chapter, p.32 |
+| Night | Chapter, p.33 |
+| One blanket, two shapes | Chapter, p.33 |
+| A pillow, used as a weapon | Chapter, p.33 |
+| It's very quiet | Chapter, p.33 |
 | Two in the morning | Book version |
 | On his night table: glasses and a hearing aid | New choice |
 

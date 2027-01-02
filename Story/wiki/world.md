@@ -51,7 +51,6 @@ This position never changes.
 | 200 | | **Loredana**, first floor, green door. **Agnese**, the night nurse, second floor |
 | 195 | **Elvio and Barone**, ground floor, brown door | |
 | 165 | | **Ilaria and Viola**, second floor |
-| 120 | **The man in the suit**, blue door | |
 | 100 | | **The church**, on a small square |
 | 95 | **Gemma and Osvaldo**, first floor | |
 | 90 | | **The lift**, upper end: a glass box on the street, with a yellow door |
@@ -71,7 +70,6 @@ Zero point: the foot of the steps. All the other points: `places/gps.md`.
 | The lift, upper door | 90, right | Yellow door of the glass box | 44.4044050, 8.8985414 |
 | Gemma and Osvaldo | 95, left | Street door. Flat on the first floor | 44.4044437, 8.8984686 |
 | The church | 100, right | Church door | 44.4044500, 8.8986193 |
-| The man in the suit | 120, left | Blue door | 44.4045400, 8.8984686 |
 | Ilaria and Viola | 165, right | Their window, second floor | 44.4047424, 8.8985314 |
 | Elvio and Barone | 195, left | Brown door, ground floor | 44.4048594, 8.8984686 |
 | Loredana | 200, right | Her window, first floor | 44.4048819, 8.8985314 |
@@ -95,17 +93,23 @@ Zero point: the foot of the steps. All the other points: `places/gps.md`.
 
 | Who | From the story | Decided on 2026-12-31 | Why it's logical |
 |---|---|---|---|
-| **Dario** | Workshop at the bottom, one room above it (p.16) | Right side of the steps, as in both dock images (changed 2026-12-31) | He sees the boats every day and never steps onto one |
-| **Ilaria and Viola** | A flat with a window on the street (p.49), a kitchen with a glass door, a letterbox (p.48) | Step 165, right side, second floor | Viola sees Elvio's door from her window (p.60). From the same window she could watch the sea on the night of the accident. Ilaria's voice reaches the dock |
-| **Elvio and Barone** | Brown door at the top (p.41, 55). Kitchen window on the street. Barone sleeps on the step outside | Step 195, left side. A small home on the ground floor | Dario can hear his steps through the door. The crow and the gulls can reach the kitchen shutter. The hills are close |
-| **Gemma and Osvaldo** | A flat with inside stairs (p.31), a window on the street (p.49) | Step 95, left side, first floor, opposite the upper lift door | Osvaldo's knees are bad, so he needs the lift. Gemma could run down to Dario in about a minute (p.7) |
-| **Loredana** | Green door on a landing (p.18), a kitchen window | Step 200, right side, first floor, almost opposite Elvio | On Saturday night she comes down past Elvio's step on her way to work (p.58) |
+| **Dario** | Workshop at the bottom, one room above it (p.17) | Right side of the steps, as in both dock images (changed 2026-12-31) | He sees the boats every day and never steps onto one |
+| **Ilaria and Viola** | A flat with a window on the street (p.57), a kitchen with a glass door, a letterbox (p.56) | Step 165, right side, second floor | Viola sees Elvio's door from her window (p.69). From the same window she could watch the sea on the night of the accident. Ilaria's voice reaches the dock |
+| **Elvio and Barone** | Brown door at the top (p.45, 64). Kitchen window on the street. Barone sleeps on the step outside | Step 195, left side. A small home on the ground floor | Dario can hear his steps through the door. The crow and the gulls can reach the kitchen shutter. The hills are close |
+| **Gemma and Osvaldo** | A flat with inside stairs (p.31), a window on the street (p.57) | Step 95, left side, first floor, opposite the upper lift door | Osvaldo's knees are bad, so he needs the lift. Gemma could run down to Dario in about a minute (p.7) |
+| **Loredana** | Green door on a landing (p.19), a kitchen window | Step 200, right side, first floor, almost opposite Elvio | On Saturday night she comes down past Elvio's step on her way to work (p.67) |
 | **Samuele, her son** | He works on the Barcelona ferry | He sleeps at her home when his ship is in Genoa | She lays the table for him on Sundays |
-| **Teo** | A bar "on the corner", "at the other end of the street" from the workshop (p.22) | Step 208, left side. He lives above it | Viola is at Elvio's door with ham from Teo still in her bag (p.41) |
-| **Agnese, the night nurse** | She lives on the street (p.50) | Step 200, above Loredana | On Saturday she runs up past Loredana to the corner, where she parks her scooter (p.58). So she never sees Dario on Elvio's step. She passes Teo's bar when she comes home |
-| **The man in the suit** | Blue door (p.39) | Step 120, left side. No name yet | He puts his signature in Viola's letterbox, 45 steps up |
+| **Teo** | A bar "on the corner", "at the other end of the street" from the workshop (p.23) | Step 208, left side. He lives above it | Viola is at Elvio's door with ham from Teo still in her bag (p.45) |
+| **Agnese, the night nurse** | She lives on the street (p.58) | Step 200, above Loredana | On Saturday she runs up past Loredana to the corner, where she parks her scooter (p.67). So she never sees Dario on Elvio's step. She passes Teo's bar when she comes home |
 
 **Nico** lived with Ilaria and Viola until last November. Nobody has taken his place at home.
+
+### Sunday: the service and the lunch (versions 11 and 13)
+
+- The street remembers Nico on Sunday, one year after. Church at 11:00, then lunch **in the church**, because it's November. Everybody brings a chair. One long table of nine small ones goes from the altar to the door, and the last half metre sticks out (p.48).
+- The notice hangs under the plaque at the dock (p.16). Gemma wrote it. Her list has 43 chairs, the whole street. Viola makes her write 44 (p.43).
+- Elvio sold the meat for it to eleven families (p.25). Ilaria asked Dario to speak for five minutes (p.16, 39).
+- **It never happens.** Chapter 2 starts that same Sunday at 7:00.
 
 ### Checked against chapter 1
 
@@ -113,15 +117,17 @@ Zero point: the foot of the steps. All the other points: `places/gps.md`.
 |---|---|---|
 | 7-9 | The lift is stuck at its upper door, with four empty floors under it. Gemma runs down, Dario runs up | Yes. About 90 steps each way |
 | 17 | "Somewhere above, a woman shouts" | Yes. Loredana is 200 steps away, and Dario still hears her. That's the joke |
-| 21 | From the workshop, the gulls look up the hill | Yes. They're looking towards Elvio's kitchen, at the top |
-| 22 | Teo brings the red scooter to the dock | Yes, with the service lane. A scooter can't go down 212 steps |
-| 41 | The gulls on the opposite roof look at Elvio's window | Yes. They're on Loredana's roof |
-| 42 | Elvio leaves for the hills, and Barone watches the corner | Yes |
-| 49 | Viola sits with Barone. Ilaria calls, and she runs home | Yes. About 30 steps down |
-| 51-52 | Elvio lives at the top, but Dario hears him at the bottom | Yes, for a reason: he came back by the service lane, and red mud on the stones shows it. At the top corner, Teo's bar was still open, and people would see his leg |
-| 53-55 | They climb to the brown door | Yes. 195 slow steps, with one stop under the lamp |
-| 58 | Loredana runs down the steps | Yes. She takes the service lane to work |
-| 60 | Viola sees Dario on Elvio's step | Yes. Opposite side, a little higher |
+| 22 | From the workshop, the gulls look up the hill | Yes. They're looking towards Elvio's kitchen, at the top |
+| 23 | Teo brings the red scooter to the dock | Yes, with the service lane. A scooter can't go down 212 steps |
+| 45 | The gulls on the opposite roof look at Elvio's window | Yes. They're on Loredana's roof |
+| 46 | Elvio leaves for the hills, and Barone watches the corner | Yes |
+| 57 | Viola sits with Barone. Ilaria calls, and she runs home | Yes. About 30 steps down |
+| 60-61 | Elvio lives at the top, but Dario hears him at the bottom | Yes, for a reason: he came back by the service lane, and red mud on the stones shows it. At the top corner, Teo's bar was still open, and people would see his leg |
+| 62-64 | They climb to the brown door | Yes. 195 slow steps, with one stop under the lamp |
+| 67 | Loredana runs down the steps | Yes. She takes the service lane to work |
+| 69 | Viola sees Dario on Elvio's step | Yes. Opposite side, a little higher |
+| 48-49, 63 | The table in the church, step 100, and its door half open at night | Yes. Dario and Elvio pass the square on their way up |
+| 62 | The lower door of the lift, step 5, lit and empty | Yes. Dario refuses it, and they climb |
 
 ### Why it matters after chapter 1
 
@@ -131,7 +137,6 @@ Zero point: the foot of the steps. All the other points: `places/gps.md`.
 - **Water:** the top floors lose it first, on Day 4. So Agnese, Teo and Ilaria's flat lose it before Gemma and Dario.
 
 ### Still open
-- A name for the man in the suit.
 - Who lives in the other houses, and which eleven families paid Elvio for the meat.
 
 ## Two ways out of the street (decided by the user, 2027-01-01)

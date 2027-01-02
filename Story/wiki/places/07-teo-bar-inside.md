@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 40 |
+| Chapter 1 pages | 44 |
 | Story time | Thursday, sunset |
 | Place on the map | Step 208, left side, ground floor |
 | GPS of the place | 44.4049359, 8.8984184. Middle of the bar room, 32.4 m above the sea. Room ([what this means](gps.md)) |
@@ -36,13 +36,13 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| Six people at the counter, and nobody has paid | Chapter, p.40 |
-| A letter from the bank, folded in four, stops the coffee machine from shaking | Chapter, p.40 |
-| One line can be read: "before 30 November". Add these words later, by hand | Chapter, p.40 |
-| A window, where people walk past | Chapter, p.40 |
-| Coins on the counter, one by one | Chapter, p.40 |
-| Biscuits | Chapter, p.40 |
-| Sunset | Chapter, p.40 |
+| Six people at the counter, and nobody has paid | Chapter, p.44 |
+| A letter from the bank, folded in four, stops the coffee machine from shaking | Chapter, p.44 |
+| One line can be read: "before 30 November". Add these words later, by hand | Chapter, p.44 |
+| A window, where people walk past | Chapter, p.44 |
+| Coins on the counter, one by one | Chapter, p.44 |
+| Biscuits | Chapter, p.44 |
+| Sunset | Chapter, p.44 |
 | Six stools and a long zinc counter | Book version |
 | The machine is very old | Book version |
 | Teo's towel is white with two red stripes | New choice |

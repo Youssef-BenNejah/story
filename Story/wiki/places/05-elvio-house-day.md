@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 23-26, 41-42 |
+| Chapter 1 pages | 24-26, 45-46, 47 |
 | Story time | Wednesday, about 15:00 |
 | Place on the map | Step 195, left side, ground floor |
 | GPS of the place | 44.4048594, 8.8984686. Elvio's brown door, 29.8 m above the sea. Exact ([what this means](gps.md)) |
@@ -36,13 +36,13 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| A brown door | Chapter, p.55 |
-| A stone step outside the door, where the dog sleeps | Chapter, p.33 |
+| A brown door | Chapter, p.64 |
+| A stone step outside the door, where the dog sleeps | Chapter, p.34 |
 | A kitchen window with a shutter, closed at three in the afternoon | Chapter, p.26 |
 | A wooden ladder with a price, on Wednesday | Chapter, p.25 |
-| A cardboard sign for photos with the dog | Chapter, p.23 |
-| The sun is on the street | Chapter, p.23 |
-| On Thursday: a new padlock on the door | Chapter, p.41 |
+| A cardboard sign for photos with the dog | Chapter, p.24 |
+| The sun is on the street | Chapter, p.24 |
+| On Thursday: a new padlock on the door | Chapter, p.45 |
 | A dent at the bottom of the door, where a dog used to ask to come in | Book version |
 | Ground floor, step 195 | Map |
 

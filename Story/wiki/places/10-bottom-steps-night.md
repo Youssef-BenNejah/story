@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 51-54 |
+| Chapter 1 pages | 60-62 |
 | Story time | Saturday, about 21:35 |
 | Place on the map | Steps 0 to 20 |
 | GPS of the place | 44.4040000, 8.8985000. Foot of the steps, 1.2 m above the sea. Exact ([what this means](gps.md)) |
@@ -36,14 +36,14 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| He stands in the middle of the steps, his back to us | Chapter, p.52 |
-| Red mud on the stones. It comes up from the lane by the sea, not down from the hills | Chapter, p.52 |
-| A street lamp | Chapter, p.54 |
-| Night, cold | Chapter, p.53 |
-| Windows are closed, one by one | Chapter, p.50 |
+| He stands in the middle of the steps, his back to us | Chapter, p.61 |
+| Red mud on the stones. It comes up from the lane by the sea, not down from the hills | Chapter, p.61 |
+| A street lamp | Book version |
+| Night, cold | Chapter, p.62 |
+| Windows are closed, one by one | Chapter, p.58 |
 | The lane starts past the workshop, on the right | Map |
 | A small yellow door in the stone wall, step 5, on the right, almost hidden | Map |
-| A sound of one step, then one drag. We only hear it | Chapter, p.51 |
+| A sound of one step, then one drag. We only hear it | Chapter, p.60 |
 | Marks in the mud that fit the sound: one clear footprint, one long line | New choice |
 
 ## 5. Light, colours and size

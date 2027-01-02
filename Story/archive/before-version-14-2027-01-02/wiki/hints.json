@@ -1,0 +1,744 @@
+{
+  "hints": [
+    {
+      "id": "hint_001",
+      "surface": "Closing a clamp takes ten seconds.",
+      "truth": "A measure that returns whenever Dario must choose",
+      "type": "symbol",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.5, Dock, the unfinished repair",
+        "note": "Said as a simple fact"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T12:00:00"
+    },
+    {
+      "id": "hint_002",
+      "surface": "The boot found by the coastguard has no lace",
+      "truth": "Proof only that he lost a boot. Nico is alive and knows about the clamp",
+      "type": "object",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.15, The search",
+        "note": "Seems to prove that he drowned"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T12:00:00"
+    },
+    {
+      "id": "hint_003",
+      "surface": "Viola waits outside the church: \"He won't know where to look\"",
+      "truth": "She is right: her father is alive",
+      "type": "character-behavior",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.15, The church service",
+        "note": "Looks like a child who can't accept a death"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T12:00:00"
+    },
+    {
+      "id": "hint_004",
+      "surface": "One repair paper, starting with V, is hidden behind another and has no signature",
+      "truth": "Proof that the repair of the Viola was never finished",
+      "type": "object",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.52, Dario's room",
+        "note": "Hidden behind another paper"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T12:00:00"
+    },
+    {
+      "id": "hint_005",
+      "surface": "Knock three times, say your name, wait, then use the key",
+      "truth": "How Dario will open Ilaria's door on Day 1",
+      "type": "world-rule",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.19, Loredana's landing",
+        "note": "A funny, too polite habit"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T12:00:00"
+    },
+    {
+      "id": "hint_006",
+      "surface": "Dario empties the heater into buckets: eighty litres",
+      "truth": "Drinking water when the taps are dry",
+      "type": "object",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.30, The Costas' bathroom",
+        "note": "A comic flood"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T12:00:00"
+    },
+    {
+      "id": "hint_007",
+      "surface": "Far too many jars, with lemon from a bottle",
+      "truth": "Safe food reserve after the fall",
+      "type": "object",
+      "importance": "subplot",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.17, Dario's cupboards",
+        "note": "A joke about Gemma feeding him"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T12:00:00"
+    },
+    {
+      "id": "hint_008",
+      "surface": "The dog has slept outside since Sunday",
+      "truth": "He smells the infected meat in the kitchen",
+      "type": "character-behavior",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.24, Viola's invoice",
+        "note": "Seems old and stubborn"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T12:00:00"
+    },
+    {
+      "id": "hint_009",
+      "surface": "Elvio wants his spare key back. Rosemary and bleach",
+      "truth": "He is hiding illegal, infected boar meat",
+      "type": "character-behavior",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.26, Elvio's door, and p.20, Loredana smells bleach",
+        "note": "Seems to be another small cheat"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T12:00:00"
+    },
+    {
+      "id": "hint_010",
+      "surface": "There are no cows in those hills",
+      "truth": "The meat is boar",
+      "type": "dialogue",
+      "importance": "subplot",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.31, The Costas' door",
+        "note": "A joke about Elvio cheating"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T12:00:00"
+    },
+    {
+      "id": "hint_011",
+      "surface": "Gulls stand with their backs to the wind, watching one window. \"I threw them something once\"",
+      "truth": "Elvio threw infected boar scraps out of that window, and they wait for more",
+      "type": "symbol",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.22, Viola's inspection",
+        "note": "A funny question"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T12:00:00"
+    },
+    {
+      "id": "hint_012",
+      "surface": "Ilaria's recording gets stuck: Dear passengers, welcome aboard",
+      "truth": "It will play on Day 7 and draw the hordes",
+      "type": "object",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.37, The ferry",
+        "note": "An embarrassing joke"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T12:00:00"
+    },
+    {
+      "id": "hint_013",
+      "surface": "They locked the hospital from the outside",
+      "truth": "The infection is already spreading abroad",
+      "type": "dialogue",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.38, Ticket desk",
+        "note": "Oranges roll across the floor"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T12:00:00"
+    },
+    {
+      "id": "hint_014",
+      "surface": "Two train tickets, Genova to Bologna",
+      "truth": "Dario will find them after Ilaria's death",
+      "type": "object",
+      "importance": "subplot",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.40, Staff room",
+        "note": "Seems to be about a new life"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T12:00:00"
+    },
+    {
+      "id": "hint_015",
+      "surface": "The nine o'clock call",
+      "truth": "Its silence sends Dario to save Viola",
+      "type": "character-behavior",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.57, Ilaria's window",
+        "note": "A joyful game"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T12:00:00"
+    },
+    {
+      "id": "hint_016",
+      "surface": "Elvio is hot, refuses water, repeats himself and stands still",
+      "truth": "The signs before turning. Elvio is the first on the street to turn, that same night",
+      "type": "world-rule",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.62, The steps",
+        "note": "Fever, fear and shame"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T12:00:00"
+    },
+    {
+      "id": "hint_017",
+      "surface": "Don't let them eat the meat",
+      "truth": "The meat is infected",
+      "type": "dialogue",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.63, In front of the church",
+        "note": "Sounds confused"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T12:00:00"
+    },
+    {
+      "id": "hint_018",
+      "surface": "I counted us twice",
+      "truth": "The last evening when the number is right",
+      "type": "dialogue",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.69, Viola's notebook",
+        "note": "A happy child"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T12:00:00"
+    },
+    {
+      "id": "hint_019",
+      "surface": "Then we eat the oars!",
+      "truth": "The boat wasn't insured, so he had to save it that day",
+      "type": "dialogue",
+      "importance": "subplot",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.4, Dock",
+        "note": "A loud joke"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T18:00:00"
+    },
+    {
+      "id": "hint_020",
+      "surface": "Nico's left little finger is shorter than it should be",
+      "truth": "A way to recognise him when he returns",
+      "type": "object",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.12, The boat leaves",
+        "note": "Part of a happy goodbye"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T18:00:00"
+    },
+    {
+      "id": "hint_021",
+      "surface": "Happy beef: it was running",
+      "truth": "A lie. The boar was sick and stood still, and Elvio knew",
+      "type": "dialogue",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.25, Elvio sells meat",
+        "note": "Hidden in a joke"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T21:00:00"
+    },
+    {
+      "id": "hint_022",
+      "surface": "Elvio comes home without the long thing in the blanket",
+      "truth": "A loaded gun lies in the hills",
+      "type": "object",
+      "importance": "subplot",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.61, The steps",
+        "note": "One missing object among many signs"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T21:00:00"
+    },
+    {
+      "id": "hint_023",
+      "surface": "Barone once jumped between Elvio and a boar",
+      "truth": "He now stands between infected Elvio and the door",
+      "type": "character-behavior",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.31, Osvaldo's door",
+        "note": "Sounds like a touching old story"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T21:00:00"
+    },
+    {
+      "id": "hint_024",
+      "surface": "Elvio calls the dog by his old name, Lampo",
+      "truth": "The name means love and hunting. Whoever uses it later learned it from Elvio or Viola",
+      "type": "dialogue",
+      "importance": "easter-egg",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.46, The goodbye, and p.65",
+        "note": "Sounds like tenderness"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-29T23:00:00"
+    },
+    {
+      "id": "hint_025",
+      "surface": "Gemma: \"You're eighty. Do I change you?\"",
+      "truth": "She knows he lent the heater money to Elvio, and protects him",
+      "type": "dialogue",
+      "importance": "subplot",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.29, The water heater",
+        "note": "Sounds like an ordinary joke"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-30T10:00:00"
+    },
+    {
+      "id": "hint_026",
+      "surface": "Loredana: \"I AM the fire brigade! I answer the phone!\"",
+      "truth": "She answers emergency calls: she took Gemma's call a year ago, and makes the warning calls on Day 3",
+      "type": "dialogue",
+      "importance": "subplot",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.19, The burned rabbit",
+        "note": "Hidden in a joke"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-30T14:00:00"
+    },
+    {
+      "id": "hint_027",
+      "surface": "Teo about Agnese, the night nurse: \"nobody ever asks her anything\". Six customers don't pay. He refuses an old man's coins, beside a letter that says before 30 November",
+      "truth": "He's also talking about himself. The bar is closing. He told only Osvaldo, who didn't hear",
+      "type": "dialogue",
+      "importance": "subplot",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.44, The bar",
+        "note": "Sounds like simple kindness, beside a joke"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-30T23:00:00"
+    },
+    {
+      "id": "hint_028",
+      "surface": "Behind the shutter, Elvio ignores the crow but turns his head towards the voice on Dario's phone. Then a step, without the drag",
+      "truth": "He is about 90% turned: he follows voices, and his leg doesn't hurt him any more",
+      "type": "character-behavior",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.70, Elvio's kitchen shutter",
+        "note": "Last page of the chapter"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-30T23:30:00"
+    },
+    {
+      "id": "hint_029",
+      "surface": "Ilaria's port voice makes Elvio stop and turn to her",
+      "truth": "Zombies follow sounds. On Day 7, the same voice draws the hordes",
+      "type": "character-behavior",
+      "importance": "main",
+      "status": "planned",
+      "planted": {
+        "chapter": 2,
+        "scene": "Elvio's door, Day 1",
+        "note": "Not written yet"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-30T23:55:00"
+    },
+    {
+      "id": "hint_030",
+      "surface": "Barone won't go near Ilaria's arm, and her sleeve stays down",
+      "truth": "He smells the bite",
+      "type": "character-behavior",
+      "importance": "main",
+      "status": "planned",
+      "planted": {
+        "chapter": 2,
+        "scene": "Elvio's door, Day 1",
+        "note": "Not written yet"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-30T23:55:00"
+    },
+    {
+      "id": "hint_031",
+      "surface": "Loredana and Agnese, the night nurse, are called to work on a Saturday night, and everybody asks which hospital is still open",
+      "truth": "The infection is already in Genoa",
+      "type": "dialogue",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.67, Elvio's step",
+        "note": "Explains why nobody answers the phone"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2026-12-30T23:58:00"
+    },
+    {
+      "id": "hint_032",
+      "surface": "A sheet of paper: Nico. Sunday. 5 minutes. Empty all week, then three lines. The last one stops at \"I said\"",
+      "truth": "Dario can't say anything true about Nico without telling about the clamp",
+      "type": "object",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.16, The dock, and p.17, 51, 54-56, 59, 70",
+        "note": "A shy man who is bad with words"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2027-01-01T12:00:00"
+    },
+    {
+      "id": "hint_033",
+      "surface": "Gemma changes 43 chairs into 44",
+      "truth": "The right number: Nico is alive",
+      "type": "object",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.43, The Costas' kitchen, and p.69",
+        "note": "An old woman is kind to a child"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2027-01-01T12:00:00"
+    },
+    {
+      "id": "hint_034",
+      "surface": "The newspaper: \"The mechanic confirmed that the engine was in good order. The skipper was careless\"",
+      "truth": "Viola's answer and Dario's silence on the phone became the official truth, and Nico carries the blame",
+      "type": "dialogue",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.29, Osvaldo's newspaper",
+        "note": "Old people arguing with a newspaper"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2027-01-01T12:00:00"
+    },
+    {
+      "id": "hint_035",
+      "surface": "Viola shouts to the coastguard: \"It's a GOOD engine! Dario finished it!\"",
+      "truth": "She gave the false answer herself, without knowing. She'll understand it when she learns the truth",
+      "type": "dialogue",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.14, The telephone",
+        "note": "A child helps a silent man"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2027-01-02T12:00:00"
+    },
+    {
+      "id": "hint_036",
+      "surface": "The church door can't close, because the table is half a metre too long",
+      "truth": "The church can't be locked when people need a safe place",
+      "type": "object",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.48, The church, and p.63, 70",
+        "note": "A joke between Gemma and the priest"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2027-01-02T12:00:00"
+    },
+    {
+      "id": "hint_037",
+      "surface": "\"Bad news can wait until morning.\" \"But it is your morning.\"",
+      "truth": "Her false belief. On Sunday she waits for the sun before she calls, and it costs lives",
+      "type": "dialogue",
+      "importance": "main",
+      "status": "planted",
+      "planted": {
+        "chapter": 1,
+        "scene": "p.53, Agnese's kitchen",
+        "note": "A funny answer from a child"
+      },
+      "resolved": {
+        "chapter": null,
+        "scene": null,
+        "note": null
+      },
+      "abandoned_reason": null,
+      "created_at": "2027-01-02T12:00:00"
+    }
+  ]
+}

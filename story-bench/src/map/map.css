@@ -37,7 +37,8 @@
   .pin-flag { width: 0; height: 0; } .pin-flag .pin-name { left: 0; top: 0; translate: -50% -50%; background: var(--color-hull); color: var(--color-sail); } .pin-flag.horde .pin-name { background: var(--color-rust-ink); color: var(--color-sail); } .pin-flag:hover .pin-name { text-decoration: underline; } .pin-flag.horde:hover .pin-name { text-decoration: none; }
 
   .map-panel { position: absolute; z-index: 4; inset-block: 0; inset-inline-end: 0; width: min(25rem, 100%); overflow-y: auto; overscroll-behavior: contain; box-shadow: 0 0 24px rgb(0 0 0 / 0.4); } .map-panel .place-panel { min-height: 100%; }
-  .map-hint { position: absolute; z-index: 1; left: 0.75rem; bottom: 0.75rem; max-width: calc(100% - 1.5rem); padding: 0.25rem 0.6rem; background: var(--color-sail); color: var(--color-ink); font-size: 0.95rem; pointer-events: none; } .map-view:has(.map-says, .map-many) .map-hint { display: none; } @media (pointer: coarse) { .map-hint { display: none; } }
+  .map-hint { position: absolute; z-index: 1; left: 0.75rem; bottom: 0.75rem; max-width: calc(100% - 1.5rem); padding: 0.25rem 0.6rem; background: var(--color-sail); color: var(--color-ink); font-size: 0.95rem; pointer-events: none; } .map-view:has(.map-says, .map-many) .map-hint { display: none; } .map-thumb { display: none; }
+  .map-tools > .map-rows { display: contents; } .map-rows > div { display: flex; flex-wrap: wrap; gap: 2px; }
   .map-says, .map-many { position: absolute; z-index: 2; left: 0.75rem; bottom: 0.75rem; max-width: 22rem; padding: 0.75rem 1rem; } .map-many { display: grid; gap: 0.25rem; justify-items: start; } [dir="rtl"] :is(.map-says, .map-many) { direction: rtl; } .map-says.rooms { display: grid; justify-items: start; }
   .exact { padding: 0.5rem 0 0.5rem 0.75rem; padding-inline: 0.75rem 0; border-inline-start: 4px solid var(--color-signal); margin-bottom: 0.6rem; } .exact[data-sure="false"] { border-inline-start-style: dashed; } .exact bdi { font-variant-numeric: tabular-nums; }
   .exact-copy { min-height: 1.75rem; padding: 0 0.5rem; text-decoration: underline; cursor: pointer; }
@@ -65,10 +66,15 @@
   @media (width < 64rem) { .flat { grid-template-columns: minmax(0, 1fr); } }
 
   @media (width < 48rem) {
-    .map-stage { height: max(34rem, calc(100dvh - 9rem)); }
-    .map-tools { flex-direction: column; gap: 0.4rem; } .map-tools > div { flex-wrap: nowrap; max-width: 100%; overflow-x: auto; scrollbar-width: none; } .map-tools .act { flex: none; min-height: 2.75rem; } .map-find { width: 100%; }
-    .map-panel { inset-block: auto 0; inset-inline: 0; width: auto; max-height: 56%; } .map-pin { --r: 19px; } .pin-name { font-size: 1rem; }
+    /* A strip of the page stays free under the map, so that a thumb can always go on reading. */
+    .map-stage { height: max(17rem, calc(100dvh - 15rem)); }
+    .map-thumb { position: absolute; z-index: 2; right: 0.6rem; bottom: 0.9rem; display: grid; gap: 2px; } .map-thumb button { width: 2.9rem; height: 2.9rem; background: var(--color-sail); color: var(--color-ink); font: 700 1.4rem/1 var(--font-read); box-shadow: 0 2px 6px rgb(0 0 0 / 0.35); cursor: pointer; } .map-hint { max-width: calc(100% - 5rem); } .map-tools [data-far] { display: none; }
+    .map-tools { flex-direction: column; flex-wrap: nowrap; gap: 0.4rem; padding-block: 0.4rem; } .map-tools > .map-rows { display: flex; flex-wrap: nowrap; gap: 0.6rem; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; margin-inline: -0.75rem; padding-inline: 0.75rem; } .map-rows > div { flex: none; flex-wrap: nowrap; } .map-tools .act { flex: none; min-height: 2.75rem; } .map-find { width: 100%; }
+    .map-panel { inset-block: auto 0; inset-inline: 0; width: auto; max-height: 58%; }
+    .map-panel .place-panel { display: flex; flex-direction: column; } .map-panel .place-panel > * { flex: none; } .map-panel .place-head { order: -2; position: sticky; top: 0; z-index: 2; margin: -1.25rem -1.25rem 0; padding: 0.6rem 1.25rem; background: var(--color-sail); } .map-panel .place-pictures { order: -1; margin: 0 -1.25rem 1rem; } .map-panel .place-photo img { max-height: 9.5rem; } .map-pin { --r: 19px; } .pin-name { font-size: 1rem; }
     .step-ruler { grid-template-columns: minmax(0, 1fr); } .step-says { min-height: 0; display: grid; grid-template-columns: auto 1fr; gap: 0 1rem; } .step-says > :nth-child(n + 4) { grid-column: 1 / -1; } .step-side { min-height: 6.5rem; }
   }
+  /* A phone held sideways: the map takes the whole height, one swipe above the page. */
+  @media (height < 30rem) { .map-stage { height: max(15rem, calc(100dvh - 5.25rem)); } .map-panel { inset-block: 0; max-height: none; } .map-tools { padding-block: 0.3rem; } }
   @media (prefers-reduced-motion: reduce) { .pin-photo { transition: none; } }
 }

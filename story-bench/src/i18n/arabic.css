@@ -28,3 +28,4 @@
 @media (width >= 64rem) and (width < 97rem) { [dir="rtl"] header:has(> .screens) { column-gap: 0.4rem; & h1 { font-size: 1.4rem; } & .screen { padding-inline: 0.12rem; font-size: 1rem; } } }
 @media (width >= 64rem) and (width < 86rem) { [dir="rtl"] header:has(> .screens) { column-gap: 0.25rem; padding-inline: 1rem; & h1 { font-size: 1.3rem; } & .screen { padding-inline: 0.08rem; font-size: 0.95rem; } } }
 @media (width >= 125rem) { [dir="rtl"] header:has(> .screens) { column-gap: 1rem; & h1 { font-size: 2rem; } & .screen { padding-inline: 0.5rem; font-size: 1.25rem; } } }
+@media (width < 64rem) { [dir="rtl"] .top-bar { & h1 { font-size: clamp(1rem, 4.9vw, 1.6rem); } & > .screen { font-size: 1rem; } & .menu-button { font-size: 1rem; } & .screens .screen { font-size: 1.35rem; } } }

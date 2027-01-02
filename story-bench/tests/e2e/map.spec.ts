@@ -17,7 +17,7 @@ const give = async (page: Page, codex = story(), file: unknown = gps) => {
   page.on("console", (m) => { if (["error", "warning"].includes(m.type()) && !/THREE\.Clock|GPU stall/.test(m.text())) problems.push(m.text()); }); page.on("pageerror", (e) => problems.push(e.message));
   await page.route("/api/codex", (r) => r.fulfill({ json: { codex, version: "test", waiting: 0 } }));
   await page.route("/api/gps", (r) => r.fulfill({ json: file }));
-  await page.route("/api/images/**", (r) => r.fulfill({ contentType: "image/svg+xml", body: '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450"><rect width="800" height="450" fill="teal"/></svg>' }));
+  await page.route(/\/api\/(images|small)\//, (r) => r.fulfill({ contentType: "image/svg+xml", body: '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450"><rect width="800" height="450" fill="teal"/></svg>' }));
   return problems;
 };
 const drawn = (page: Page) => expect(page.locator('.map-pin:not([data-show="no"])').first()).toBeVisible({ timeout: 20_000 });
@@ -144,4 +144,36 @@ test("speed: the map stays smooth while I drag it", async ({ browser }) => {
   const counting = page.evaluate(() => new Promise<{ fps: number; calls: number }>((ok) => { let n = 0; const t0 = performance.now(), f = (t: number) => { n++; if (t - t0 > 2000) ok({ fps: (n * 1000) / (t - t0), calls: n }); else requestAnimationFrame(f); }; requestAnimationFrame(f); }));
   for (let i = 0; i < 110; i++) { await page.mouse.move(x + 120 * Math.sin(i / 14), y + 50 * Math.cos(i / 12)); await page.waitForTimeout(14); }
   await page.mouse.up(); const { fps } = await counting; console.log(`map: ${fps.toFixed(0)} frames a second`); expect(fps).toBeGreaterThan(20); await page.close();
+});
+
+const seenView = (page: Page) => page.evaluate(() => (new URLSearchParams(location.search).get("view") ?? "").split(",").map(Number));
+test.describe("on a phone", () => {
+test.use({ hasTouch: true, isMobile: true });
+test("fingers move, zoom, turn and lean the map, also after a lost finger and from a picture", async ({ page }) => {
+  await give(page);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/map?view=0,44,330,0.1,0.98");
+  await expect(page.locator('.map-pin[data-show="full"]').first()).toBeVisible({ timeout: 20_000 });
+  const d = await page.context().newCDPSession(page), box = (await page.locator(".map-view").boundingBox())!, x = box.x + box.width / 2, y = box.y + box.height / 2;
+  type At = [number, number];
+  const touch = (type: "touchStart" | "touchMove" | "touchEnd" | "touchCancel", at: At[] = []) => d.send("Input.dispatchTouchEvent", { type, touchPoints: at.map(([px, py], id) => ({ x: px, y: py, id })) });
+  /** Gives back the view before and after. The address follows when the map rests. */
+  const slide = async (from: At[], to: At[]) => {
+    const before = await seenView(page); await touch("touchStart", from);
+    for (let i = 1; i <= 8; i++) { await touch("touchMove", from.map(([a, b], k) => [a + ((to[k]![0] - a) * i) / 8, b + ((to[k]![1] - b) * i) / 8])); await page.waitForTimeout(16); }
+    await touch("touchEnd"); await expect.poll(() => seenView(page)).not.toEqual(before); await page.waitForTimeout(900); return [before, await seenView(page)] as const;
+  };
+  for (let i = 0; i < 4; i++) { const k = i % 2 ? 1 : -1, [a, b] = await slide([[x, y]], [[x + 70 * k, y + 50 * k]]); expect(Math.hypot(a[0]! - b[0]!, a[1]! - b[1]!)).toBeGreaterThan(5); }
+  let [a, b] = await slide([[x - 40, y], [x + 40, y]], [[x - 120, y], [x + 120, y]]); expect(b[2]!).toBeLessThan(a[2]! * 0.6);
+  [a, b] = await slide([[x - 120, y], [x + 120, y]], [[x - 40, y], [x + 40, y]]); expect(b[2]!).toBeGreaterThan(a[2]! * 1.6);
+  [a, b] = await slide([[x - 80, y], [x + 80, y]], [[x - 40, y - 70], [x + 40, y + 70]]); expect(Math.abs(b[3]! - a[3]!)).toBeGreaterThan(0.4);
+  [a, b] = await slide([[x - 80, y], [x + 80, y]], [[x - 80, y + 90], [x + 80, y + 90]]); expect(Math.abs(b[4]! - a[4]!)).toBeGreaterThan(0.1);
+  await touch("touchStart", [[x, y]]); await touch("touchCancel");
+  await slide([[x, y]], [[x - 80, y + 20]]);
+  // A drag that begins on a picture moves the map. It does not open the place.
+  await page.goto("/map?view=0,44,330,0.1,0.98");
+  const pin = page.locator("#pin-place_dock"); await expect(pin).toBeVisible({ timeout: 20_000 }); await page.waitForTimeout(800);
+  const p = (await pin.boundingBox())!, at: At = [p.x + p.width / 2, p.y + p.height / 2];
+  await slide([at], [[at[0] - 60, at[1] - 90]]); await expect(page).not.toHaveURL(/place=/);
+});
 });

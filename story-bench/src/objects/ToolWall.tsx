@@ -38,7 +38,7 @@ export function ToolWall() {
         {seen && filters && (
           <main className="px-4 pt-6 pb-24 lg:px-8">
             <h2 className="sr-only">Weapons</h2>
-            <div className="flex flex-wrap items-end gap-x-6 gap-y-3">
+            <div className="asks flex flex-wrap items-end gap-x-6 gap-y-3">
               {filters.map((f) => f.options.length > 0 && <label key={f.key} className="ask">{f.label}<select value={chosen[f.key]} onChange={(e) => choose(f.key, e.target.value)}><option value="">All</option>{f.options.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select></label>)}
               {demos.length > 0 && <label className="choice border border-steel"><input type="checkbox" className="sr-only" checked={chosen.demo === "on"} onChange={(e) => choose("demo", e.target.checked ? "on" : "")} />Demo</label>}
             </div>

@@ -19,17 +19,24 @@ export function TopBar({ viewer, onChange, children }: { viewer: Viewer; onChang
     addEventListener("keydown", onKey);
     return () => removeEventListener("keydown", onKey);
   }, []);
-  const links = useRef<HTMLElement>(null);
-  useEffect(() => { const row = links.current, on = row?.querySelector<HTMLElement>('[aria-current]'); if (row && on) row.scrollLeft = on.offsetLeft - row.offsetLeft - 40; }, [pathname]);
+  // On a phone and a tablet the screens wait behind one button, so that every page keeps its room.
+  const [menu, setMenu] = useState(false), opener = useRef<HTMLButtonElement>(null);
+  useEffect(() => setMenu(false), [pathname]);
+  useEffect(() => {
+    if (!menu) return;
+    const shut = (e: KeyboardEvent) => { if (e.key === "Escape") { setMenu(false); opener.current?.focus(); } }, wide = matchMedia("(width >= 64rem)"), grow = () => setMenu(false);
+    document.documentElement.classList.add("menu-open"); addEventListener("keydown", shut); wide.addEventListener("change", grow);
+    return () => { document.documentElement.classList.remove("menu-open"); removeEventListener("keydown", shut); wide.removeEventListener("change", grow); };
+  }, [menu]);
   // A card that I open loses its yellow pin, also when it changes while I look at it.
   const card = CARD.exec(pathname)?.[1], focus = pathname === "/" ? params.get("focus") : null;
   useEffect(() => { if (author && codex && (card ?? focus)) lookedAt(codex, (card ?? focus)!); }, [author, codex, card, focus]);
   useEffect(() => { if (author && card) opened(card); }, [author, card]);
   return (
     <>
-    <header className="z-10 flex flex-wrap items-center gap-x-4 gap-y-3 max-md:gap-y-1 max-md:py-2 min-[121rem]:gap-x-8 bg-hull-deep px-4 py-3 lg:sticky lg:top-0 lg:px-8">
+    <header className="top-bar sticky top-0 z-10 flex flex-wrap items-center gap-x-4 gap-y-3 min-[121rem]:gap-x-8 bg-hull-deep px-4 py-3 lg:px-8" data-menu={menu}>
       <h1 className="max-lg:-order-1 font-sign text-3xl leading-none min-[97rem]:text-4xl font-extrabold">Workbench</h1>
-      <nav ref={links} aria-label="Screens" className="screens flex">
+      <nav id="screens" aria-label="Screens" className="screens flex" onClick={(e) => { if ((e.target as Element).closest("a")) setMenu(false); }}>
         <NavLink to={`/${who}`} end className="screen">Wall</NavLink>
         {author && <NavLink to={`/desk${who}`} className="screen">Desk</NavLink>}
         <NavLink to={`/people${who}`} className="screen">People</NavLink>
@@ -42,11 +49,15 @@ export function TopBar({ viewer, onChange, children }: { viewer: Viewer; onChang
         <Link to={`/map${who}`} className={KNOWLEDGE.test(pathname) ? "screen active" : "screen"} aria-current={KNOWLEDGE.test(pathname) ? "true" : undefined}>Knowledge</Link>
         <NavLink to={`/list${who}`} className="screen">List</NavLink>
       </nav>
-      <button type="button" className="screen cursor-pointer max-lg:-order-1 max-lg:ms-auto" aria-keyshortcuts="Control+K" onClick={(e) => { before.current = e.currentTarget; setSearching(true); }}>Search</button>
+      <button type="button" className="screen cursor-pointer max-lg:-order-1 max-lg:ms-auto" aria-keyshortcuts="Control+K" onClick={(e) => { before.current = e.currentTarget; setMenu(false); setSearching(true); }}>Search</button>
       <button type="button" className="screen cursor-pointer max-lg:-order-1" translate="no" lang={arabic ? "en" : "ar"} aria-label={arabic ? "Read in English" : "اقرأ بالعربية"} onClick={() => speak(arabic ? "en" : "ar")}>{arabic ? "English" : "العربية"}</button>
+      <button ref={opener} type="button" className="menu-button max-lg:-order-1 lg:hidden" aria-expanded={menu} aria-controls="screens" onClick={() => setMenu(!menu)}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={menu ? "M5 5l14 14M19 5L5 19" : "M3 6h18M3 12h18M3 18h18"} /></svg>{menu ? "Close" : "Menu"}
+      </button>
+      {!menu && (viewer.mode === "reader" || viewer.chapter !== undefined) && <p className="who-now lg:hidden">{viewer.mode === "reader" ? `Reader, chapter ${viewer.chapter}` : `Chapter ${viewer.chapter}`}</p>}
       <ViewerSwitch viewer={viewer} onChange={onChange} />
       {children}
-      {viewer.mode === "author" && waiting > 0 && <Link to={`/changes${who}`} className="tie-link text-steel lg:ms-auto" title="Not in the wiki yet">{waiting === 1 ? "1 edit" : `${waiting} edits`}<span className="long"> not in the wiki yet</span></Link>}
+      {viewer.mode === "author" && waiting > 0 && <Link to={`/changes${who}`} className="tie-link waiting text-steel lg:ms-auto" title="Not in the wiki yet">{waiting === 1 ? "1 edit" : `${waiting} edits`}<span className="long"> not in the wiki yet</span></Link>}
     </header>
     {searching && <Suspense fallback={null}><Search onClose={() => { setSearching(false); requestAnimationFrame(() => before.current?.isConnected && before.current.focus({ preventScroll: true })); }} /></Suspense>}
     {author && <SavedNote />}

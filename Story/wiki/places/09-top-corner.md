@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 40-42 |
+| Chapter 1 pages | 44-46 |
 | Story time | Thursday, sunset |
 | Place on the map | Steps 195 to 212, looking up |
 | GPS of the place | 44.4049539, 8.8985000. The top corner, 33.0 m above the sea. Exact ([what this means](gps.md)) |
@@ -36,10 +36,10 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| The bar is at the other end of the street from the workshop | Chapter, p.22 |
-| A window on the steps | Chapter, p.40 |
-| Elvio goes up towards the hills, and turns at the corner | Chapter, p.42 |
-| The sun is going down | Chapter, p.40 |
+| The bar is at the other end of the street from the workshop | Chapter, p.23 |
+| A window on the steps | Chapter, p.44 |
+| Elvio goes up towards the hills, and turns at the corner | Chapter, p.46 |
+| The sun is going down | Chapter, p.44 |
 | The hill path starts at the corner | Map |
 | A narrow road arrives behind the bar | Map |
 | Red scooter parked at the corner | Map |

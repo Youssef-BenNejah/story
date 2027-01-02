@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 61 |
+| Chapter 1 pages | 70 |
 | Story time | Saturday, late |
 | Place on the map | Step 195, left side, ground floor |
 | GPS of the place | 44.4048864, 8.8984686. Elvio's kitchen shutter, 31.8 m above the sea. Exact ([what this means](gps.md)) |
@@ -37,11 +37,11 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| A closed shutter with slats we can see through | Chapter, p.61 |
-| He stands in the middle of the kitchen | Chapter, p.61 |
-| The light is on | Chapter, p.61 |
-| Peck marks from the crow | Chapter, p.59 |
-| A gap in the wood | Chapter, p.59 |
+| A closed shutter with slats we can see through | Chapter, p.70 |
+| He stands in the middle of the kitchen | Chapter, p.70 |
+| The light is on | Chapter, p.70 |
+| Peck marks from the crow | Chapter, p.68 |
+| A gap in the wood | Chapter, p.68 |
 | The kitchen was cleaned with bleach, so it's too clean | Chapter, p.26 |
 | Rosemary | Chapter, p.26 |
 

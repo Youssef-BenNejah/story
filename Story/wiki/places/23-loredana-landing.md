@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 18 |
+| Chapter 1 pages | 19, 21 |
 | Story time | Wednesday morning |
 | Place on the map | Step 200, right side, first floor |
 | GPS of the place | 44.4048999, 8.8986004. The landing, 34.4 m above the sea. Room ([what this means](gps.md)) |
@@ -36,9 +36,9 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| A landing in front of a closed green door | Chapter, p.18 |
-| A thin line of smoke under the door | Chapter, p.18 |
-| The door has a keyhole and closes by itself | Chapter, p.18 |
+| A landing in front of a closed green door | Chapter, p.19 |
+| A thin line of smoke under the door | Chapter, p.19 |
+| The door has a keyhole and closes by itself | Chapter, p.19 |
 | First floor. Agnese lives above | Map |
 
 ## 5. Light, colours and size

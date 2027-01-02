@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 22, 52, 58 |
+| Chapter 1 pages | 23, 35, 41, 61, 67 |
 | Story time | Wednesday morning |
 | Place on the map | Step 0, right side, past the workshop |
 | GPS of the place | 44.4039748, 8.8986331. Start of the lane, past the workshop, 1.2 m above the sea. Exact ([what this means](gps.md)) |
@@ -36,9 +36,9 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| A lane by the sea | Chapter, p.22 |
-| Teo pushes a red scooter along it, on the outside | Chapter, p.22 |
-| Red mud came up from here, on Saturday | Chapter, p.52 |
+| A lane by the sea | Chapter, p.23 |
+| Teo pushes a red scooter along it, on the outside | Chapter, p.23 |
+| Red mud came up from here, on Saturday | Chapter, p.61 |
 | It goes along the sea to the port. It is the road to the port | Map |
 | It starts past the workshop | Map |
 | Loredana takes it to work | Map |

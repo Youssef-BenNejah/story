@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 1, 8-10, 38 |
+| Chapter 1 pages | 1, 8-10, 18, 42 |
 | Story time | Thursday, late afternoon, in the present |
 | Place on the map | Step 90, right side, opposite the Costas' house |
 | GPS of the place | 44.4044050, 8.8985414. Yellow upper door, 14.7 m above the sea. Exact ([what this means](gps.md)) |
@@ -38,7 +38,7 @@ Status: first version, 2026-12-31. Open to changes.
 |---|---|
 | A yellow door | Chapter, p.1 |
 | The walls are glass, and people can see inside | Chapter, p.8 |
-| A paper from the city stuck on the glass, with a stamp and a number that can't be read | Chapter, p.38 |
+| A paper from the city stuck on the glass, with a stamp and a number that can't be read | Chapter, p.42 |
 | The outer door opens with a key | Chapter, p.8 |
 | An alarm bell | Chapter, p.5 |
 | A glass box on the street, against the hill | Map |
@@ -51,7 +51,7 @@ Status: first version, 2026-12-31. Open to changes.
 - **Size:** Glass box 2.2 m wide, 2.2 m deep, 3.8 m high. Door 0.9 m by 2.1 m. Landing 3 m deep. The single yellow door is approved (2026-12-31).
 
 ## 6. People and signs of life
-- **People:** Empty first. Later: Viola with her notebook, in front of Dario (page 38).
+- **People:** Empty first. Later: Viola with her notebook, in front of Dario (page 42).
 - **Signs of life** (new choices, all optional): A folded umbrella against the wall, a plant pot, a small sticker half removed.
 
 ## 7. Never show

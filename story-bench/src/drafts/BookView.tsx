@@ -1,4 +1,5 @@
 // A chapter as a real book. A hidden copy of the text is set in columns as large as a page; what lands in a column is a page.
+import { small } from "../data/picture.ts";
 import { useCallback, useEffect, useEffectEvent, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent, type ReactNode, type RefObject } from "react";
 import { createPortal } from "react-dom";
 import { lastOpen, openAt, pageOf, sidesOf, whereIs, type Book, type Item, type Side, type Slice, type Word } from "../data/book.ts";
@@ -82,7 +83,7 @@ function Runs({ words }: { words: Word[] }): ReactNode {
 }
 function Piece({ item, from, to, picture }: { item: Item; from: number; to: number; picture?: Picture }) {
   if (item.kind === "break") return <div className="bk-break" role="separator"><svg viewBox="0 0 48 18" aria-hidden="true"><path d="M2 16h11v-5h11V6h11V1h11" /></svg></div>;
-  if (item.kind === "head") return <header className="bk-head" data-picture={picture !== undefined}>{picture && <img src={`/api/images/${picture.src}`} alt={picture.alt} draggable={false} />}<p>{item.number}</p><h3>{item.title}</h3></header>;
+  if (item.kind === "head") return <header className="bk-head" data-picture={picture !== undefined}>{picture && <img src={small(picture.src, 600)} alt={picture.alt} draggable={false} />}<p>{item.number}</p><h3>{item.title}</h3></header>;
   return <p className={`bk-${item.kind}`} data-opens={from === 0 && item.opens ? item.opens : undefined} data-more={from > 0 || undefined} data-cut={to < item.words.length || undefined}><Runs words={item.words.slice(from, to)} /></p>;
 }
 
@@ -90,7 +91,7 @@ const firstPage = (set: Made, part: number) => set.pages.findIndex((s) => s.some
 const partAt = (book: Book, set: Made, page: number) => book.parts.findLast((p) => { const first = firstPage(set, p.number); return first >= 0 && first <= page; });
 /** What is printed on one side. On the screen `go` turns to a part; on paper the contents are links inside the file. */
 function SideOf({ side: s, set, props: { book, number, cover, pictures }, go }: { side: Side; set: Made; props: Omit<Props, "goal">; go?: (page: number) => void }) {
-  if (s.kind === "cover") return <div className="bk-cover">{cover && <img src={`/api/images/${cover.src}`} alt={cover.alt} draggable={false} />}<div><p>Chapter {number}</p><h3>{book.title}</h3></div></div>;
+  if (s.kind === "cover") return <div className="bk-cover">{cover && <img src={small(cover.src, 600)} alt={cover.alt} draggable={false} />}<div><p>Chapter {number}</p><h3>{book.title}</h3></div></div>;
   if (s.kind === "back") return <div className="bk-cover bk-behind" />;
   if (s.kind === "lining") return <div className="bk-lining" />;
   if (s.kind === "blank") return <div className="bk-paper" />;

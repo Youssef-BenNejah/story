@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 15 |
+| Chapter 1 pages | 16 |
 | Story time | Wednesday, dawn |
 | Place on the map | Step 0, left end of the dock |
 | GPS of the place | 44.4039370, 8.8984611. Empty place of the boat, 1.2 m above the sea. Exact ([what this means](gps.md)) |
@@ -36,11 +36,12 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| The place of the white boat is empty | Chapter, p.15 |
-| On the wall above it, a small marble plaque with fresh flowers | Chapter, p.15 |
-| A name and two dates on the plaque. Add the name later, by hand | Chapter, p.15 |
-| A plaster with little fish covers the second date | Chapter, p.15 |
-| Dawn | Chapter, p.15 |
+| The place of the white boat is empty | Chapter, p.16 |
+| On the wall above it, a small marble plaque with fresh flowers | Chapter, p.16 |
+| A name and two dates on the plaque. Add the name later, by hand | Chapter, p.16 |
+| A plaster with little fish covers the second date | Chapter, p.16 |
+| Under the plaque, a sheet of paper in a plastic cover: the notice for Sunday (version 11). Add the words later, by hand | Chapter, p.16 |
+| Dawn | Chapter, p.16 |
 | The other boats are tied somewhere else | Book version |
 | A rusty ring, big stones, an old rope | Existing image |
 | A thick stone wall at the left foot of the steps | Existing image |

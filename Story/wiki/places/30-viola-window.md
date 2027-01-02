@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 60 |
+| Chapter 1 pages | 69 |
 | Story time | Saturday, 22:00 |
 | Place on the map | Step 165, right side, second floor |
 | GPS of the place | 44.4047424, 8.8985439. Viola's room, at the window, 32.4 m above the sea. Room ([what this means](gps.md)) |
@@ -36,10 +36,10 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| She saw Elvio and Barone from her window | Chapter, p.60 |
-| She sees Dario on Elvio's step with the dog | Chapter, p.60 |
-| A school notebook and a pencil | Chapter, p.60 |
-| It's ten o'clock, and she should be asleep | Chapter, p.60 |
+| She saw Elvio and Barone from her window | Chapter, p.69 |
+| She sees Dario on Elvio's step with the dog | Chapter, p.69 |
+| A school notebook and a pencil | Chapter, p.69 |
+| It's ten o'clock, and she should be asleep | Chapter, p.69 |
 | Second floor, step 165, right side | Map |
 | Elvio's house is on the other side, step 195 | Map |
 | She sits on her bed with a torch, a yellow pencil and a blue notebook | Book version |

@@ -49,7 +49,9 @@ export function ground(e: number, n: number, d = inland(e, n)): number {
 }
 
 /** Small cells at the street, wide ones far away. */
-export const SPREAD = { cells: 250, size: 26, far: 9500, middle: 50 };
+/** A phone or a tablet draws the same land with fewer triangles and fewer trees. */
+export const LIGHT = typeof matchMedia === "function" && matchMedia("(pointer: coarse)").matches;
+export const SPREAD = { cells: LIGHT ? 150 : 250, size: 26, far: 9500, middle: 50 };
 export const spread = (i: number) => { const u = (i / SPREAD.cells) * 2 - 1, b = Math.asinh(SPREAD.far / SPREAD.size); return SPREAD.size * Math.sinh(b * u); };
 const unspread = (x: number) => ((Math.asinh(x / SPREAD.size) / Math.asinh(SPREAD.far / SPREAD.size) + 1) / 2) * SPREAD.cells;
 /** The height of the land as it is drawn: flat triangles between the points of the net. A road lies on this, not on the exact ground. */

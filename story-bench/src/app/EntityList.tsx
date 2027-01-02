@@ -39,7 +39,7 @@ export function EntityList() {
     <>
       <a href="#list" className="absolute -top-20 start-2 z-20 bg-sail p-3 text-ink focus:top-2">Skip to the list</a>
       <TopBar viewer={viewer} onChange={setViewer}>
-        <fieldset className="flex flex-wrap">
+        <fieldset className="filters flex lg:flex-wrap">
           <legend className="sr-only">Show by status</legend>
           {FILTERS.map((f) => (
             <label key={f.value} className="choice">
@@ -54,8 +54,8 @@ export function EntityList() {
 
       {codex && (
         <div className="lg:grid lg:grid-cols-[13rem_1fr]">
-          <nav aria-label="Types" className="bg-hull-deep px-2 pb-2 lg:sticky lg:top-[4.25rem] lg:h-[calc(100dvh-4.25rem)] lg:overflow-y-auto lg:px-4 lg:pt-4">
-            <ul className="flex flex-wrap lg:block">
+          <nav aria-label="Types" className="kind-row bg-hull-deep px-2 lg:sticky lg:top-[4.25rem] lg:h-[calc(100dvh-4.25rem)] lg:overflow-y-auto lg:px-4 lg:pt-4">
+            <ul className="flex max-lg:overflow-x-auto max-lg:*:flex-none lg:block">
               {full.map((s) => (
                 <li key={s.kind}><a href={`#${s.kind}`} className="flex min-h-11 items-center gap-2 px-3 hover:bg-hull lg:justify-between">{s.title}<span className="text-steel">{s.rows.length}</span></a></li>
               ))}
@@ -67,7 +67,7 @@ export function EntityList() {
             </p>
             {full.map((s) => (
               <section key={s.kind} id={s.kind} aria-labelledby={`${s.kind}-title`} className="mt-10">
-                <h2 id={`${s.kind}-title`} className="mb-6 font-sign text-5xl leading-none font-extrabold">{s.title}</h2>
+                <h2 id={`${s.kind}-title`} className="mb-6 font-sign text-4xl leading-none md:text-5xl font-extrabold">{s.title}</h2>
                 {s.layout === "sheet" ? <Sheet rows={s.rows} viewer={viewer} /> : (
                   <ul className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,19rem),1fr))] items-start gap-x-7 gap-y-9">
                     {s.rows.map((r) => <Card key={r.id} row={r} viewer={viewer} fresh={isNews(r.id, news, mode === "author")} />)}

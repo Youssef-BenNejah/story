@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 34-36 |
+| Chapter 1 pages | 36-38 |
 | Story time | Thursday, a little after 13:00 |
 | Place on the map | The port, reached by the road along the sea (the lane, 1.2 km). Ilaria goes to work by it. Not on the street |
 | GPS of the place | 44.4104799, 8.9088818. Middle of the hall, 1.2 m above the sea. Real ([what this means](gps.md)) |
@@ -36,15 +36,15 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| Four hundred people, suitcases, crying babies, a parrot in a cage | Chapter, p.34 |
-| A ticket desk with glass and a metal counter | Chapter, p.34 |
-| A photograph taped beside a keyboard | Chapter, p.34 |
-| Loudspeakers in the hall | Chapter, p.35 |
-| A ladder | Chapter, p.35 |
-| A plant that hides a young colleague | Chapter, p.34 |
-| Seats for grandmothers and babies | Chapter, p.34 |
-| Oranges on the floor, on page 36 | Chapter, p.36 |
-| The ship waits outside with its doors closed | Chapter, p.34 |
+| Four hundred people, suitcases, crying babies, a parrot in a cage | Chapter, p.36 |
+| A ticket desk with glass and a metal counter | Chapter, p.36 |
+| A photograph taped beside a keyboard | Chapter, p.36 |
+| Loudspeakers in the hall | Chapter, p.37 |
+| A ladder | Chapter, p.37 |
+| A plant that hides a young colleague | Chapter, p.36 |
+| Seats for grandmothers and babies | Chapter, p.36 |
+| Oranges on the floor, on page 38 | Chapter, p.38 |
+| The ship waits outside with its doors closed | Chapter, p.36 |
 | A concrete hall with big windows | Book version |
 
 ## 5. Light, colours and size

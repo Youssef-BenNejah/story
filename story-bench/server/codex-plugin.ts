@@ -4,6 +4,7 @@ import type { IncomingMessage, ServerResponse } from "node:http";
 import path from "node:path";
 import type { Plugin } from "vite";
 import { z } from "zod";
+import { SIZES } from "../src/data/picture.ts";
 import { ApiError, StoryFiles } from "./story-files.ts";
 
 const IMAGE_LIMIT = 15 * 1024 * 1024;
@@ -38,7 +39,7 @@ function refuseStrangers(req: IncomingMessage): void {
 }
 
 export function createApi(root: string) {
-  const files = new StoryFiles(root);
+  const files = new StoryFiles(root, !process.env.VITE_CACHE);
   const listeners = new Set<ServerResponse>();
 
   const announce = (file: string) => { for (const res of listeners) res.write(`data: ${JSON.stringify({ file })}\n\n`); };
@@ -69,6 +70,13 @@ export function createApi(root: string) {
     if (route === "POST images" && tail) return { src: await files.addImage(tail, await readBody(req, IMAGE_LIMIT)) };
     if (route === "GET images" && tail) {
       const { data, mime } = await files.readImage(tail);
+      res.writeHead(200, { "content-type": mime, "x-content-type-options": "nosniff" }).end(data);
+      return undefined;
+    }
+    if (route === "GET small" && tail) {
+      const size = SIZES.find((s) => tail.startsWith(`${s}/`)), src = tail.slice(String(size).length + 1).replace(/\.webp$/, "");
+      if (!size) throw new ApiError(404, "This image does not exist.");
+      const { data, mime } = await files.readSmall(src, size);
       res.writeHead(200, { "content-type": mime, "x-content-type-options": "nosniff" }).end(data);
       return undefined;
     }

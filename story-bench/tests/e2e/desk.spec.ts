@@ -130,7 +130,7 @@ for (const [w, h] of [[1920, 1080], [1280, 800], [390, 844]] as const) test(`new
     await expect(page.locator("main h2").first()).toBeVisible();
     await page.evaluate(() => document.fonts.ready);
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
-    const small = await page.locator("main button:visible, main select:visible, main .act:visible").evaluateAll((l) => l.filter((e) => e.getBoundingClientRect().height < 43.5).map((e) => e.textContent));
+    const small = await page.locator("main button:visible, main select:visible, main .act:visible").evaluateAll((l) => l.filter((e) => e.getClientRects().length > 0 && e.getBoundingClientRect().height < 43.5).map((e) => e.textContent));
     expect(small).toEqual([]);
     await page.screenshot({ path: `tests/screenshots/${to}-${w}.png` });
   }

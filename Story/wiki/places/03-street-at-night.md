@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 49-50 |
+| Chapter 1 pages | 57-58 |
 | Story time | Saturday, 21:00 |
 | Place on the map | Seen from step 60, looking up |
 | GPS of the place | 44.4042700, 8.8985000. Middle of the steps at step 60, 10.2 m above the sea. Exact ([what this means](gps.md)) |
@@ -36,14 +36,14 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| The street is lit window by window | Chapter, p.49 |
-| Loredana's window, a table laid for one person | Chapter, p.49 |
-| Above her, Agnese's window | Chapter, p.49 |
-| Lower down, the Costas' window | Chapter, p.49 |
-| The bar, still open | Chapter, p.49 |
-| Ilaria's window is open, with a rail | Chapter, p.49 |
-| Viola sits on the steps with the dog | Chapter, p.49 |
-| Elvio isn't at home, so his windows are dark | Chapter, p.50 |
+| The street is lit window by window | Chapter, p.57 |
+| Loredana's window, a table laid for one person | Chapter, p.57 |
+| Above her, Agnese's window | Chapter, p.57 |
+| Lower down, the Costas' window | Chapter, p.57 |
+| The bar, still open | Chapter, p.57 |
+| Ilaria's window is open, with a rail | Chapter, p.57 |
+| Viola sits on the steps with the dog | Chapter, p.57 |
+| Elvio isn't at home yet, so his windows are dark | Chapter, p.58 |
 | Ilaria is on the second floor, step 165 | Map |
 | Cold and clear night | Book version |
 

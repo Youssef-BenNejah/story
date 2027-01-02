@@ -1,0 +1,2825 @@
+{
+ "version": 1,
+ "updated": "2027-01-01",
+ "note": "The street is invented. Real landmarks are from OpenStreetMap (ODbL). heightAboveSea is null when it isn't known.",
+ "origin": {
+  "what": "Foot of the steps, step 0, middle of the street",
+  "lat": 44.404,
+  "lng": 8.8985,
+  "heightAboveSea": 1.2
+ },
+ "formula": {
+  "text": "east and north are metres from the origin",
+  "latitude": "44.404 + north / 111120.1",
+  "longitude": "8.8985 + east / 79660.0",
+  "stepN": "north = N * 0.5, heightAboveDock = N * 0.15"
+ },
+ "accuracy": {
+  "exact": "From the measured 3D street",
+  "room": "Inside the right house. The place of the room in the house is a new choice",
+  "real": "Real place in Genoa, or inside it",
+  "choice": "New choice: no file gives the position",
+  "undecided": "No point yet"
+ },
+ "places": [
+  {
+   "image": 1,
+   "title": "The whole street from the top",
+   "file": "01-street-from-the-top.md",
+   "picture": "art/Arc 1/places/The whole street from the top.webp",
+   "point": "Top of the street",
+   "place": {
+    "lat": 44.4049539,
+    "lng": 8.8985,
+    "heightAboveSea": 33.0,
+    "east": 0,
+    "north": 106.0,
+    "heightAboveDock": 31.8
+   },
+   "camera": {
+    "lat": 44.4049539,
+    "lng": 8.8985,
+    "heightAboveSea": 36.0,
+    "east": 0,
+    "north": 106.0,
+    "heightAboveDock": 34.8,
+    "bearing": 180,
+    "pitch": -20
+   },
+   "accuracy": "exact"
+  },
+  {
+   "image": 2,
+   "title": "The lift, upper door on the street",
+   "file": "02-lift-upper-door.md",
+   "picture": "art/Arc 1/places/The lift, upper door on the street.webp",
+   "point": "Yellow upper door",
+   "place": {
+    "lat": 44.404405,
+    "lng": 8.8985414,
+    "heightAboveSea": 14.7,
+    "east": 3.3,
+    "north": 45.0,
+    "heightAboveDock": 13.5
+   },
+   "camera": {
+    "lat": 44.4044005,
+    "lng": 8.8984724,
+    "heightAboveSea": 16.1,
+    "east": -2.2,
+    "north": 44.5,
+    "heightAboveDock": 14.9,
+    "bearing": 87,
+    "pitch": 2
+   },
+   "accuracy": "exact"
+  },
+  {
+   "image": 3,
+   "title": "The street at night, nine o'clock",
+   "file": "03-street-at-night.md",
+   "picture": "art/Arc 1/places/The street at night, nine o'clock.webp",
+   "point": "Middle of the steps at step 60",
+   "place": {
+    "lat": 44.40427,
+    "lng": 8.8985,
+    "heightAboveSea": 10.2,
+    "east": 0,
+    "north": 30.0,
+    "heightAboveDock": 9.0
+   },
+   "camera": {
+    "lat": 44.40427,
+    "lng": 8.8985,
+    "heightAboveSea": 11.8,
+    "east": 0,
+    "north": 30.0,
+    "heightAboveDock": 10.6,
+    "bearing": 0,
+    "pitch": 15
+   },
+   "accuracy": "exact"
+  },
+  {
+   "image": 4,
+   "title": "Dario's room",
+   "file": "04-dario-room.md",
+   "picture": "art/Arc 1/places/Dario's room.webp",
+   "point": "Middle of the room",
+   "place": {
+    "lat": 44.4039856,
+    "lng": 8.8985703,
+    "heightAboveSea": 4.4,
+    "east": 5.6,
+    "north": -1.6,
+    "heightAboveDock": 3.2
+   },
+   "camera": {
+    "lat": 44.4039856,
+    "lng": 8.8985992,
+    "heightAboveSea": 5.9,
+    "east": 7.9,
+    "north": -1.6,
+    "heightAboveDock": 4.7,
+    "bearing": 270,
+    "pitch": 0
+   },
+   "accuracy": "room"
+  },
+  {
+   "image": 5,
+   "title": "Elvio's house, day",
+   "file": "05-elvio-house-day.md",
+   "picture": "art/Arc 1/places/Elvio's house, day.webp",
+   "point": "Elvio's brown door",
+   "place": {
+    "lat": 44.4048594,
+    "lng": 8.8984686,
+    "heightAboveSea": 29.8,
+    "east": -2.5,
+    "north": 95.5,
+    "heightAboveDock": 28.6
+   },
+   "camera": {
+    "lat": 44.4048774,
+    "lng": 8.8985289,
+    "heightAboveSea": 32.1,
+    "east": 2.3,
+    "north": 97.5,
+    "heightAboveDock": 30.9,
+    "bearing": 270,
+    "pitch": 3
+   },
+   "accuracy": "exact"
+  },
+  {
+   "image": 6,
+   "title": "Elvio's house, night",
+   "file": "06-elvio-house-night.md",
+   "picture": "art/Arc 1/places/Elvio's house, night.webp",
+   "point": "Elvio's brown door",
+   "place": {
+    "lat": 44.4048594,
+    "lng": 8.8984686,
+    "heightAboveSea": 29.8,
+    "east": -2.5,
+    "north": 95.5,
+    "heightAboveDock": 28.6
+   },
+   "camera": {
+    "lat": 44.4048774,
+    "lng": 8.8985289,
+    "heightAboveSea": 32.1,
+    "east": 2.3,
+    "north": 97.5,
+    "heightAboveDock": 30.9,
+    "bearing": 270,
+    "pitch": 3
+   },
+   "accuracy": "exact"
+  },
+  {
+   "image": 7,
+   "title": "Teo's bar, inside",
+   "file": "07-teo-bar-inside.md",
+   "picture": "art/Arc 1/places/Teo's bar, inside.webp",
+   "point": "Middle of the bar room",
+   "place": {
+    "lat": 44.4049359,
+    "lng": 8.8984184,
+    "heightAboveSea": 32.4,
+    "east": -6.5,
+    "north": 104.0,
+    "heightAboveDock": 31.2
+   },
+   "camera": {
+    "lat": 44.4049359,
+    "lng": 8.8983807,
+    "heightAboveSea": 33.9,
+    "east": -9.5,
+    "north": 104.0,
+    "heightAboveDock": 32.7,
+    "bearing": 90,
+    "pitch": -5
+   },
+   "accuracy": "room"
+  },
+  {
+   "image": 8,
+   "title": "The ferry terminal",
+   "file": "08-ferry-terminal.md",
+   "picture": "art/Arc 1/places/The ferry terminal.webp",
+   "point": "Middle of the hall",
+   "place": {
+    "lat": 44.4104799,
+    "lng": 8.9088818,
+    "heightAboveSea": 1.2,
+    "east": 827.0,
+    "north": 720.0,
+    "heightAboveDock": 0
+   },
+   "camera": {
+    "lat": 44.4104799,
+    "lng": 8.9087437,
+    "heightAboveSea": 5.2,
+    "east": 816.0,
+    "north": 720.0,
+    "heightAboveDock": 4,
+    "bearing": 90,
+    "pitch": -25
+   },
+   "accuracy": "real"
+  },
+  {
+   "image": 9,
+   "title": "The top corner, Teo's bar from outside",
+   "file": "09-top-corner.md",
+   "picture": "art/Arc 1/places/The top corner, Teo's bar from outside.webp",
+   "point": "The top corner",
+   "place": {
+    "lat": 44.4049539,
+    "lng": 8.8985,
+    "heightAboveSea": 33.0,
+    "east": 0,
+    "north": 106.0,
+    "heightAboveDock": 31.8
+   },
+   "camera": {
+    "lat": 44.4048459,
+    "lng": 8.8985038,
+    "heightAboveSea": 30.6,
+    "east": 0.3,
+    "north": 94.0,
+    "heightAboveDock": 29.4,
+    "bearing": 0,
+    "pitch": 14
+   },
+   "accuracy": "exact"
+  },
+  {
+   "image": 10,
+   "title": "The bottom steps at night",
+   "file": "10-bottom-steps-night.md",
+   "picture": "art/Arc 1/places/The bottom steps at night.webp",
+   "point": "Foot of the steps",
+   "place": {
+    "lat": 44.404,
+    "lng": 8.8985,
+    "heightAboveSea": 1.2,
+    "east": 0,
+    "north": -0.0,
+    "heightAboveDock": 0.0
+   },
+   "camera": {
+    "lat": 44.4039595,
+    "lng": 8.8985,
+    "heightAboveSea": 2.7,
+    "east": 0,
+    "north": -4.5,
+    "heightAboveDock": 1.5,
+    "bearing": 5,
+    "pitch": 8
+   },
+   "accuracy": "exact"
+  },
+  {
+   "image": 11,
+   "title": "The dock, towards the sea",
+   "file": "11-dock-towards-sea.md",
+   "picture": "art/Arc 1/places/The dock, towards the sea.webp",
+   "point": "Empty place of the boat",
+   "place": {
+    "lat": 44.403937,
+    "lng": 8.8984611,
+    "heightAboveSea": 1.2,
+    "east": -3.1,
+    "north": -7,
+    "heightAboveDock": 0
+   },
+   "camera": {
+    "lat": 44.404027,
+    "lng": 8.8985075,
+    "heightAboveSea": 3.7,
+    "east": 0.6,
+    "north": 3.0,
+    "heightAboveDock": 2.5,
+    "bearing": 192,
+    "pitch": -8
+   },
+   "accuracy": "exact"
+  },
+  {
+   "image": 12,
+   "title": "The dock before the storm",
+   "file": "12-dock-before-storm.md",
+   "picture": "art/Arc 1/places/The dock before the storm.webp",
+   "point": "Middle of the dock",
+   "place": {
+    "lat": 44.403937,
+    "lng": 8.8985377,
+    "heightAboveSea": 1.2,
+    "east": 3,
+    "north": -7,
+    "heightAboveDock": 0
+   },
+   "camera": {
+    "lat": 44.404036,
+    "lng": 8.8985,
+    "heightAboveSea": 4.0,
+    "east": 0,
+    "north": 4.0,
+    "heightAboveDock": 2.8,
+    "bearing": 183,
+    "pitch": -12
+   },
+   "accuracy": "exact"
+  },
+  {
+   "image": 13,
+   "title": "The lane by the sea",
+   "file": "13-lane-by-the-sea.md",
+   "picture": "art/Arc 1/places/The lane by the sea.webp",
+   "point": "Start of the lane, past the workshop",
+   "place": {
+    "lat": 44.4039748,
+    "lng": 8.8986331,
+    "heightAboveSea": 1.2,
+    "east": 10.6,
+    "north": -2.8,
+    "heightAboveDock": 0
+   },
+   "camera": {
+    "lat": 44.4039586,
+    "lng": 8.8985992,
+    "heightAboveSea": 2.8,
+    "east": 7.9,
+    "north": -4.6,
+    "heightAboveDock": 1.6,
+    "bearing": 87,
+    "pitch": 0
+   },
+   "accuracy": "exact"
+  },
+  {
+   "image": 14,
+   "title": "The open sea",
+   "file": "14-open-sea.md",
+   "picture": "art/Arc 1/places/The open sea.webp",
+   "point": "The boat, about 3 km out",
+   "place": {
+    "lat": 44.3770022,
+    "lng": 8.8985,
+    "heightAboveSea": 0.0,
+    "east": 0,
+    "north": -3000,
+    "heightAboveDock": -1.2
+   },
+   "camera": {
+    "lat": 44.3770022,
+    "lng": 8.8988138,
+    "heightAboveSea": 1.0,
+    "east": 25,
+    "north": -3000,
+    "heightAboveDock": -0.2,
+    "bearing": 270,
+    "pitch": 10
+   },
+   "accuracy": "choice"
+  },
+  {
+   "image": 15,
+   "title": "Inside the lift, the open shaft",
+   "file": "15-inside-the-lift.md",
+   "picture": "art/Arc 1/places/Inside the lift, the open shaft.webp",
+   "point": "Middle of the shaft",
+   "place": {
+    "lat": 44.404405,
+    "lng": 8.8985565,
+    "heightAboveSea": 14.7,
+    "east": 4.5,
+    "north": 45.0,
+    "heightAboveDock": 13.5
+   },
+   "camera": {
+    "lat": 44.404405,
+    "lng": 8.8985427,
+    "heightAboveSea": 15.6,
+    "east": 3.4,
+    "north": 45.0,
+    "heightAboveDock": 14.4,
+    "bearing": 90,
+    "pitch": 10
+   },
+   "accuracy": "exact"
+  },
+  {
+   "image": 16,
+   "title": "The church, outside",
+   "file": "16-church-outside.md",
+   "picture": "art/Arc 1/places/The church, outside.webp",
+   "point": "Church door",
+   "place": {
+    "lat": 44.40445,
+    "lng": 8.8986193,
+    "heightAboveSea": 16.2,
+    "east": 9.5,
+    "north": 50,
+    "heightAboveDock": 15
+   },
+   "camera": {
+    "lat": 44.40445,
+    "lng": 8.8984724,
+    "heightAboveSea": 17.8,
+    "east": -2.2,
+    "north": 50.0,
+    "heightAboveDock": 16.6,
+    "bearing": 90,
+    "pitch": 14
+   },
+   "accuracy": "exact"
+  },
+  {
+   "image": 17,
+   "title": "The church, inside",
+   "file": "17-church-inside.md",
+   "picture": "art/Arc 1/places/The church, inside.webp",
+   "point": "The photograph, in front of the altar",
+   "place": {
+    "lat": 44.40445,
+    "lng": 8.8987322,
+    "heightAboveSea": 16.2,
+    "east": 18.5,
+    "north": 50,
+    "heightAboveDock": 15
+   },
+   "camera": {
+    "lat": 44.40445,
+    "lng": 8.8986318,
+    "heightAboveSea": 17.8,
+    "east": 10.5,
+    "north": 50,
+    "heightAboveDock": 16.6,
+    "bearing": 90,
+    "pitch": 0
+   },
+   "accuracy": "room"
+  },
+  {
+   "image": 18,
+   "title": "The blue door",
+   "file": "18-blue-door.md",
+   "picture": "art/Arc 1/places/The blue door.webp",
+   "point": "Blue door",
+   "place": {
+    "lat": 44.40454,
+    "lng": 8.8984686,
+    "heightAboveSea": 19.2,
+    "east": -2.5,
+    "north": 60.0,
+    "heightAboveDock": 18.0
+   },
+   "camera": {
+    "lat": 44.40454,
+    "lng": 8.898505,
+    "heightAboveSea": 20.5,
+    "east": 0.4,
+    "north": 60.0,
+    "heightAboveDock": 19.3,
+    "bearing": 270,
+    "pitch": 3
+   },
+   "accuracy": "exact"
+  },
+  {
+   "image": 19,
+   "title": "The roof opposite the workshop, nine gulls",
+   "file": "19-roof-opposite-workshop.md",
+   "picture": "art/Arc 1/places/The roof opposite the workshop, nine gulls.webp",
+   "point": "Top of the roof",
+   "place": {
+    "lat": 44.4040135,
+    "lng": 8.8983431,
+    "heightAboveSea": 9.1,
+    "east": -12.5,
+    "north": 1.5,
+    "heightAboveDock": 7.9
+   },
+   "camera": {
+    "lat": 44.4039361,
+    "lng": 8.8985565,
+    "heightAboveSea": 2.7,
+    "east": 4.5,
+    "north": -7.1,
+    "heightAboveDock": 1.5,
+    "bearing": 297,
+    "pitch": 20
+   },
+   "accuracy": "exact"
+  },
+  {
+   "image": 20,
+   "title": "The roof opposite Elvio's house",
+   "file": "20-roof-opposite-elvio.md",
+   "picture": "art/Arc 1/places/The roof opposite Elvio's house.webp",
+   "point": "Edge of the roof, street side",
+   "place": {
+    "lat": 44.4048999,
+    "lng": 8.8985314,
+    "heightAboveSea": 41.2,
+    "east": 2.5,
+    "north": 100,
+    "heightAboveDock": 40
+   },
+   "camera": {
+    "lat": 44.4048819,
+    "lng": 8.8984724,
+    "heightAboveSea": 32.0,
+    "east": -2.2,
+    "north": 98.0,
+    "heightAboveDock": 30.8,
+    "bearing": 84,
+    "pitch": 50
+   },
+   "accuracy": "exact"
+  },
+  {
+   "image": 21,
+   "title": "Ilaria's window",
+   "file": "21-ilaria-window.md",
+   "picture": "art/Arc 1/places/Ilaria's window.webp",
+   "point": "Ilaria's window",
+   "place": {
+    "lat": 44.4047424,
+    "lng": 8.8985314,
+    "heightAboveSea": 32.4,
+    "east": 2.5,
+    "north": 82.5,
+    "heightAboveDock": 31.1
+   },
+   "camera": {
+    "lat": 44.4047919,
+    "lng": 8.8984724,
+    "heightAboveSea": 29.2,
+    "east": -2.2,
+    "north": 88.0,
+    "heightAboveDock": 28.0,
+    "bearing": 139,
+    "pitch": 33
+   },
+   "accuracy": "exact"
+  },
+  {
+   "image": 22,
+   "title": "The workshop, looking in",
+   "file": "22-workshop-looking-in.md",
+   "picture": "art/Arc 1/places/The workshop, looking in.webp",
+   "point": "Middle of the workshop",
+   "place": {
+    "lat": 44.4039856,
+    "lng": 8.8985829,
+    "heightAboveSea": 1.2,
+    "east": 6.6,
+    "north": -1.6,
+    "heightAboveDock": 0
+   },
+   "camera": {
+    "lat": 44.4039514,
+    "lng": 8.8985803,
+    "heightAboveSea": 2.7,
+    "east": 6.4,
+    "north": -5.4,
+    "heightAboveDock": 1.5,
+    "bearing": 0,
+    "pitch": 0
+   },
+   "accuracy": "exact"
+  },
+  {
+   "image": 23,
+   "title": "Loredana's landing",
+   "file": "23-loredana-landing.md",
+   "picture": "art/Arc 1/places/Loredana's landing.webp",
+   "point": "The landing",
+   "place": {
+    "lat": 44.4048999,
+    "lng": 8.8986004,
+    "heightAboveSea": 34.4,
+    "east": 8,
+    "north": 100,
+    "heightAboveDock": 33.2
+   },
+   "camera": {
+    "lat": 44.4048999,
+    "lng": 8.8986218,
+    "heightAboveSea": 35.5,
+    "east": 9.7,
+    "north": 100,
+    "heightAboveDock": 34.3,
+    "bearing": 270,
+    "pitch": 5
+   },
+   "accuracy": "room"
+  },
+  {
+   "image": 24,
+   "title": "Loredana's kitchen",
+   "file": "24-loredana-kitchen.md",
+   "picture": "art/Arc 1/places/Loredana's kitchen.webp",
+   "point": "Middle of the kitchen",
+   "place": {
+    "lat": 44.4048819,
+    "lng": 8.8985565,
+    "heightAboveSea": 34.4,
+    "east": 4.5,
+    "north": 98,
+    "heightAboveDock": 33.2
+   },
+   "camera": {
+    "lat": 44.4048819,
+    "lng": 8.8985791,
+    "heightAboveSea": 36.0,
+    "east": 6.3,
+    "north": 98,
+    "heightAboveDock": 34.8,
+    "bearing": 270,
+    "pitch": 0
+   },
+   "accuracy": "room"
+  },
+  {
+   "image": 25,
+   "title": "The Costas' living room",
+   "file": "25-costa-living-room.md",
+   "picture": "art/Arc 1/places/The Costas' living room.webp",
+   "point": "Middle of the living room",
+   "place": {
+    "lat": 44.4044095,
+    "lng": 8.898441,
+    "heightAboveSea": 18.6,
+    "east": -4.7,
+    "north": 45.5,
+    "heightAboveDock": 17.4
+   },
+   "camera": {
+    "lat": 44.4044095,
+    "lng": 8.8984146,
+    "heightAboveSea": 20.1,
+    "east": -6.8,
+    "north": 45.5,
+    "heightAboveDock": 18.9,
+    "bearing": 90,
+    "pitch": -4
+   },
+   "accuracy": "room"
+  },
+  {
+   "image": 26,
+   "title": "The Costas' bathroom",
+   "file": "26-costa-bathroom.md",
+   "picture": "art/Arc 1/places/The Costas' bathroom.webp",
+   "point": "Middle of the bathroom",
+   "place": {
+    "lat": 44.4044032,
+    "lng": 8.8983757,
+    "heightAboveSea": 18.6,
+    "east": -9.9,
+    "north": 44.8,
+    "heightAboveDock": 17.4
+   },
+   "camera": {
+    "lat": 44.4044032,
+    "lng": 8.8983908,
+    "heightAboveSea": 19.6,
+    "east": -8.7,
+    "north": 44.8,
+    "heightAboveDock": 18.4,
+    "bearing": 270,
+    "pitch": 20
+   },
+   "accuracy": "room"
+  },
+  {
+   "image": 27,
+   "title": "The Costas' stairs",
+   "file": "27-costa-stairs.md",
+   "picture": "art/Arc 1/places/The Costas' stairs.webp",
+   "point": "Top of the inside stairs",
+   "place": {
+    "lat": 44.4044437,
+    "lng": 8.8984008,
+    "heightAboveSea": 18.6,
+    "east": -7.9,
+    "north": 49.3,
+    "heightAboveDock": 17.4
+   },
+   "camera": {
+    "lat": 44.4044437,
+    "lng": 8.8984611,
+    "heightAboveSea": 16.6,
+    "east": -3.1,
+    "north": 49.3,
+    "heightAboveDock": 15.4,
+    "bearing": 270,
+    "pitch": 25
+   },
+   "accuracy": "room"
+  },
+  {
+   "image": 28,
+   "title": "The Costas' bedroom",
+   "file": "28-costa-bedroom.md",
+   "picture": "art/Arc 1/places/The Costas' bedroom.webp",
+   "point": "The bed",
+   "place": {
+    "lat": 44.4044257,
+    "lng": 8.8983782,
+    "heightAboveSea": 18.6,
+    "east": -9.7,
+    "north": 47.3,
+    "heightAboveDock": 17.4
+   },
+   "camera": {
+    "lat": 44.4044257,
+    "lng": 8.8983782,
+    "heightAboveSea": 21.1,
+    "east": -9.7,
+    "north": 47.3,
+    "heightAboveDock": 19.9,
+    "bearing": null,
+    "pitch": -45
+   },
+   "accuracy": "room"
+  },
+  {
+   "image": 29,
+   "title": "Elvio's kitchen, through the slats",
+   "file": "29-elvio-kitchen.md",
+   "picture": "art/Arc 1/places/Elvio's kitchen, seen through the shutter.webp",
+   "point": "Elvio's kitchen shutter",
+   "place": {
+    "lat": 44.4048864,
+    "lng": 8.8984686,
+    "heightAboveSea": 31.8,
+    "east": -2.5,
+    "north": 98.5,
+    "heightAboveDock": 30.6
+   },
+   "camera": {
+    "lat": 44.4048864,
+    "lng": 8.8984724,
+    "heightAboveSea": 31.9,
+    "east": -2.2,
+    "north": 98.5,
+    "heightAboveDock": 30.8,
+    "bearing": 270,
+    "pitch": 0
+   },
+   "accuracy": "exact"
+  },
+  {
+   "image": 30,
+   "title": "Viola's window",
+   "file": "30-viola-window.md",
+   "picture": "art/Arc 1/places/Viola's window.webp",
+   "point": "Viola's room, at the window",
+   "place": {
+    "lat": 44.4047424,
+    "lng": 8.8985439,
+    "heightAboveSea": 32.4,
+    "east": 3.5,
+    "north": 82.5,
+    "heightAboveDock": 31.1
+   },
+   "camera": {
+    "lat": 44.4047424,
+    "lng": 8.8985339,
+    "heightAboveSea": 33.6,
+    "east": 2.7,
+    "north": 82.5,
+    "heightAboveDock": 32.4,
+    "bearing": 342,
+    "pitch": -10
+   },
+   "accuracy": "room"
+  },
+  {
+   "image": 31,
+   "title": "The ferry",
+   "file": "31-ferry.md",
+   "picture": "art/Arc 1/places/The ferry.webp",
+   "point": "Middle of the ship",
+   "place": {
+    "lat": 44.4105078,
+    "lng": 8.9103076,
+    "heightAboveSea": 0.0,
+    "east": 940.6,
+    "north": 723.1,
+    "heightAboveDock": -1.2
+   },
+   "camera": {
+    "lat": 44.4109578,
+    "lng": 8.9099938,
+    "heightAboveSea": 1.2,
+    "east": 915.6,
+    "north": 773.1,
+    "heightAboveDock": 0,
+    "bearing": 120,
+    "pitch": 35
+   },
+   "accuracy": "choice"
+  },
+  {
+   "image": 32,
+   "title": "The staff room with the glass wall",
+   "file": "32-staff-room.md",
+   "picture": "art/Arc 1/places/The staff room with the glass wall.webp",
+   "point": "Middle of the staff room",
+   "place": {
+    "lat": 44.4106059,
+    "lng": 8.9087563,
+    "heightAboveSea": 1.2,
+    "east": 817.0,
+    "north": 734.0,
+    "heightAboveDock": 0
+   },
+   "camera": {
+    "lat": 44.4106059,
+    "lng": 8.9087337,
+    "heightAboveSea": 2.6,
+    "east": 815.2,
+    "north": 734.0,
+    "heightAboveDock": 1.4,
+    "bearing": 90,
+    "pitch": 0
+   },
+   "accuracy": "choice"
+  }
+ ],
+ "homes": [
+  {
+   "who": "Dario",
+   "step": "0, right",
+   "point": "Workshop door. His room is above",
+   "place": {
+    "lat": 44.4039631,
+    "lng": 8.8985803,
+    "heightAboveSea": 1.2,
+    "east": 6.4,
+    "north": -4.1,
+    "heightAboveDock": 0
+   },
+   "codexIds": [
+    "place_dock"
+   ]
+  },
+  {
+   "who": "The lift, lower door",
+   "step": "5, right",
+   "point": "Small yellow door",
+   "place": {
+    "lat": 44.4040225,
+    "lng": 8.8985314,
+    "heightAboveSea": 1.9,
+    "east": 2.5,
+    "north": 2.5,
+    "heightAboveDock": 0.8
+   },
+   "codexIds": [
+    "place_lift"
+   ]
+  },
+  {
+   "who": "The lift, upper door",
+   "step": "90, right",
+   "point": "Yellow door of the glass box",
+   "place": {
+    "lat": 44.404405,
+    "lng": 8.8985414,
+    "heightAboveSea": 14.7,
+    "east": 3.3,
+    "north": 45.0,
+    "heightAboveDock": 13.5
+   },
+   "codexIds": [
+    "place_lift"
+   ]
+  },
+  {
+   "who": "Gemma and Osvaldo",
+   "step": "95, left",
+   "point": "Street door. Flat on the first floor",
+   "place": {
+    "lat": 44.4044437,
+    "lng": 8.8984686,
+    "heightAboveSea": 16.0,
+    "east": -2.5,
+    "north": 49.3,
+    "heightAboveDock": 14.8
+   },
+   "codexIds": [
+    "place_costa_home"
+   ]
+  },
+  {
+   "who": "The church",
+   "step": "100, right",
+   "point": "Church door",
+   "place": {
+    "lat": 44.40445,
+    "lng": 8.8986193,
+    "heightAboveSea": 16.2,
+    "east": 9.5,
+    "north": 50,
+    "heightAboveDock": 15
+   },
+   "codexIds": []
+  },
+  {
+   "who": "The man in the suit",
+   "step": "120, left",
+   "point": "Blue door",
+   "place": {
+    "lat": 44.40454,
+    "lng": 8.8984686,
+    "heightAboveSea": 19.2,
+    "east": -2.5,
+    "north": 60.0,
+    "heightAboveDock": 18.0
+   },
+   "codexIds": []
+  },
+  {
+   "who": "Ilaria and Viola",
+   "step": "165, right",
+   "point": "Their window, second floor",
+   "place": {
+    "lat": 44.4047424,
+    "lng": 8.8985314,
+    "heightAboveSea": 32.4,
+    "east": 2.5,
+    "north": 82.5,
+    "heightAboveDock": 31.1
+   },
+   "codexIds": [
+    "place_flat"
+   ]
+  },
+  {
+   "who": "Elvio and Barone",
+   "step": "195, left",
+   "point": "Brown door, ground floor",
+   "place": {
+    "lat": 44.4048594,
+    "lng": 8.8984686,
+    "heightAboveSea": 29.8,
+    "east": -2.5,
+    "north": 95.5,
+    "heightAboveDock": 28.6
+   },
+   "codexIds": [
+    "place_neighbour_home"
+   ]
+  },
+  {
+   "who": "Loredana",
+   "step": "200, right",
+   "point": "Her window, first floor",
+   "place": {
+    "lat": 44.4048819,
+    "lng": 8.8985314,
+    "heightAboveSea": 34.4,
+    "east": 2.5,
+    "north": 98,
+    "heightAboveDock": 33.2
+   },
+   "codexIds": [
+    "place_green_door"
+   ]
+  },
+  {
+   "who": "Agnese",
+   "step": "200, right",
+   "point": "Her window, second floor",
+   "place": {
+    "lat": 44.4048819,
+    "lng": 8.8985314,
+    "heightAboveSea": 37.6,
+    "east": 2.5,
+    "north": 98,
+    "heightAboveDock": 36.4
+   },
+   "codexIds": [
+    "place_green_door"
+   ]
+  },
+  {
+   "who": "Teo",
+   "step": "208, left",
+   "point": "Door of the bar. He lives above it",
+   "place": {
+    "lat": 44.4049458,
+    "lng": 8.8984686,
+    "heightAboveSea": 32.7,
+    "east": -2.5,
+    "north": 105.1,
+    "heightAboveDock": 31.5
+   },
+   "codexIds": [
+    "place_bar"
+   ]
+  }
+ ],
+ "city": [
+  {
+   "name": "Genoa, city centre",
+   "codexId": "place_city",
+   "point": "Piazza De Ferrari",
+   "place": {
+    "lat": 44.4073688,
+    "lng": 8.9339354,
+    "heightAboveSea": null,
+    "east": 2822.8,
+    "north": 374.3,
+    "heightAboveDock": null
+   },
+   "accuracy": "real"
+  },
+  {
+   "name": "The old town",
+   "codexId": "place_oldtown",
+   "point": "Piazza Banchi",
+   "place": {
+    "lat": 44.4092608,
+    "lng": 8.9298769,
+    "heightAboveSea": null,
+    "east": 2499.5,
+    "north": 584.6,
+    "heightAboveDock": null
+   },
+   "accuracy": "real"
+  },
+  {
+   "name": "The funicular, upper station",
+   "codexId": "place_funicular",
+   "point": "Upper station, 74 m past the top corner",
+   "place": {
+    "lat": 44.4056199,
+    "lng": 8.8987762,
+    "heightAboveSea": null,
+    "east": 22.0,
+    "north": 180.0,
+    "heightAboveDock": null
+   },
+   "accuracy": "choice"
+  },
+  {
+   "name": "The funicular, lower station",
+   "codexId": "place_funicular",
+   "point": "Lower station in the city centre, 270 m from Piazza De Ferrari",
+   "place": {
+    "lat": 44.4093996,
+    "lng": 8.9322685,
+    "heightAboveSea": null,
+    "east": 2690.0,
+    "north": 600.0,
+    "heightAboveDock": null
+   },
+   "accuracy": "choice"
+  },
+  {
+   "name": "The road to the port",
+   "codexId": "place_road",
+   "point": "The road by the sea, 120 m after the workshop",
+   "place": {
+    "lat": 44.4039928,
+    "lng": 8.9000064,
+    "heightAboveSea": null,
+    "east": 120.0,
+    "north": -0.8,
+    "heightAboveDock": null
+   },
+   "accuracy": "choice"
+  },
+  {
+   "name": "The port",
+   "codexId": "place_port",
+   "point": "Ferry terminal",
+   "place": {
+    "lat": 44.4104799,
+    "lng": 8.9088818,
+    "heightAboveSea": null,
+    "east": 827.0,
+    "north": 720.0,
+    "heightAboveDock": null
+   },
+   "accuracy": "real"
+  },
+  {
+   "name": "The Lanterna lighthouse",
+   "codexId": null,
+   "point": "Real lighthouse, 77 m tall. Only to find the way",
+   "place": {
+    "lat": 44.4045519,
+    "lng": 8.9046428,
+    "heightAboveSea": null,
+    "east": 489.3,
+    "north": 61.3,
+    "heightAboveDock": null
+   },
+   "accuracy": "real"
+  },
+  {
+   "name": "The hills and the forest path",
+   "codexId": "place_mountains",
+   "point": "Below the real fort Forte Tenaglia",
+   "place": {
+    "lat": 44.4225,
+    "lng": 8.899,
+    "heightAboveSea": null,
+    "east": 39.8,
+    "north": 2055.7,
+    "heightAboveDock": null
+   },
+   "accuracy": "choice"
+  },
+  {
+   "name": "The sea",
+   "codexId": "place_sea",
+   "point": "A point in front of the dock",
+   "place": {
+    "lat": 44.3995004,
+    "lng": 8.8985,
+    "heightAboveSea": 0.0,
+    "east": 0,
+    "north": -500,
+    "heightAboveDock": -1.2
+   },
+   "accuracy": "choice"
+  },
+  {
+   "name": "The steps",
+   "codexId": "place_steps",
+   "point": "Step 106, the middle of the street",
+   "place": {
+    "lat": 44.404477,
+    "lng": 8.8985,
+    "heightAboveSea": 17.1,
+    "east": 0,
+    "north": 53.0,
+    "heightAboveDock": 15.9
+   },
+   "accuracy": "exact"
+  },
+  {
+   "name": "The neighbourhood",
+   "codexId": "place_neighbourhood",
+   "point": "Step 106, the middle of the street",
+   "place": {
+    "lat": 44.404477,
+    "lng": 8.8985,
+    "heightAboveSea": 17.1,
+    "east": 0,
+    "north": 53.0,
+    "heightAboveDock": 15.9
+   },
+   "accuracy": "exact"
+  },
+  {
+   "name": "The rooftops",
+   "codexId": "place_rooftops",
+   "point": "A roof in the middle of the street",
+   "place": {
+    "lat": 44.4046299,
+    "lng": 8.8984121,
+    "heightAboveSea": 36.2,
+    "east": -7,
+    "north": 70,
+    "heightAboveDock": 35
+   },
+   "accuracy": "choice"
+  },
+  {
+   "name": "The dry land",
+   "codexId": "place_dry",
+   "point": "Not decided yet: no file says where it is",
+   "place": null,
+   "accuracy": "undecided"
+  }
+ ],
+ "buildings": [
+  {
+   "id": "teo",
+   "name": "Teo's bar",
+   "named": true,
+   "floors": 3,
+   "wall": "ochre",
+   "roof": "slate gable",
+   "baseAboveDock": 31.05,
+   "wallHeight": 10.000000000000002,
+   "cornersLocal": [
+    [
+     -11.5,
+     107.0
+    ],
+    [
+     -2.5,
+     107.0
+    ],
+    [
+     -2.5,
+     100.0
+    ],
+    [
+     -11.5,
+     100.0
+    ]
+   ],
+   "corners": [
+    [
+     44.4049629,
+     8.8983556
+    ],
+    [
+     44.4049629,
+     8.8984686
+    ],
+    [
+     44.4048999,
+     8.8984686
+    ],
+    [
+     44.4048999,
+     8.8983556
+    ]
+   ]
+  },
+  {
+   "id": "elvio",
+   "name": "Elvio's house",
+   "named": true,
+   "floors": 4,
+   "wall": "faded brick red",
+   "roof": "slate gable",
+   "baseAboveDock": 29.1,
+   "wallHeight": 13.200000000000001,
+   "cornersLocal": [
+    [
+     -11.5,
+     100.0
+    ],
+    [
+     -2.5,
+     100.0
+    ],
+    [
+     -2.5,
+     94.0
+    ],
+    [
+     -11.5,
+     94.0
+    ]
+   ],
+   "corners": [
+    [
+     44.4048999,
+     8.8983556
+    ],
+    [
+     44.4048999,
+     8.8984686
+    ],
+    [
+     44.4048459,
+     8.8984686
+    ],
+    [
+     44.4048459,
+     8.8983556
+    ]
+   ]
+  },
+  {
+   "id": "loredana-agnese",
+   "name": "Loredana and Agnese's house",
+   "named": true,
+   "floors": 3,
+   "wall": "pale yellow",
+   "roof": "slate gable",
+   "baseAboveDock": 30.0,
+   "wallHeight": 10.000000000000002,
+   "cornersLocal": [
+    [
+     2.5,
+     104.0
+    ],
+    [
+     11.5,
+     104.0
+    ],
+    [
+     11.5,
+     96.0
+    ],
+    [
+     2.5,
+     96.0
+    ]
+   ],
+   "corners": [
+    [
+     44.4049359,
+     8.8985314
+    ],
+    [
+     44.4049359,
+     8.8986444
+    ],
+    [
+     44.4048639,
+     8.8986444
+    ],
+    [
+     44.4048639,
+     8.8985314
+    ]
+   ]
+  },
+  {
+   "id": "ilaria-viola",
+   "name": "Ilaria and Viola's house",
+   "named": true,
+   "floors": 4,
+   "wall": "coral",
+   "roof": "slate gable",
+   "baseAboveDock": 24.15,
+   "wallHeight": 13.200000000000001,
+   "cornersLocal": [
+    [
+     2.5,
+     84.5
+    ],
+    [
+     11.5,
+     84.5
+    ],
+    [
+     11.5,
+     76.5
+    ],
+    [
+     2.5,
+     76.5
+    ]
+   ],
+   "corners": [
+    [
+     44.4047604,
+     8.8985314
+    ],
+    [
+     44.4047604,
+     8.8986444
+    ],
+    [
+     44.4046884,
+     8.8986444
+    ],
+    [
+     44.4046884,
+     8.8985314
+    ]
+   ]
+  },
+  {
+   "id": "blue-door",
+   "name": "House with the blue door",
+   "named": true,
+   "floors": 4,
+   "wall": "coral",
+   "roof": "slate gable",
+   "baseAboveDock": 18.0,
+   "wallHeight": 13.200000000000001,
+   "cornersLocal": [
+    [
+     -11.5,
+     64.0
+    ],
+    [
+     -2.5,
+     64.0
+    ],
+    [
+     -2.5,
+     56.0
+    ],
+    [
+     -11.5,
+     56.0
+    ]
+   ],
+   "corners": [
+    [
+     44.404576,
+     8.8983556
+    ],
+    [
+     44.404576,
+     8.8984686
+    ],
+    [
+     44.404504,
+     8.8984686
+    ],
+    [
+     44.404504,
+     8.8983556
+    ]
+   ]
+  },
+  {
+   "id": "costa",
+   "name": "Gemma and Osvaldo's house",
+   "named": true,
+   "floors": 4,
+   "wall": "ochre yellow",
+   "roof": "slate gable",
+   "baseAboveDock": 14.25,
+   "wallHeight": 13.200000000000001,
+   "cornersLocal": [
+    [
+     -11.5,
+     51.5
+    ],
+    [
+     -2.5,
+     51.5
+    ],
+    [
+     -2.5,
+     43.5
+    ],
+    [
+     -11.5,
+     43.5
+    ]
+   ],
+   "corners": [
+    [
+     44.4044635,
+     8.8983556
+    ],
+    [
+     44.4044635,
+     8.8984686
+    ],
+    [
+     44.4043915,
+     8.8984686
+    ],
+    [
+     44.4043915,
+     8.8983556
+    ]
+   ]
+  },
+  {
+   "id": "neighbour-01",
+   "name": "Neighbours' house",
+   "named": false,
+   "floors": 5,
+   "wall": "ochre",
+   "roof": "slate gable",
+   "baseAboveDock": 3.19,
+   "wallHeight": 16.4,
+   "cornersLocal": [
+    [
+     -11.5,
+     14.3
+    ],
+    [
+     -2.5,
+     14.3
+    ],
+    [
+     -2.5,
+     7.0
+    ],
+    [
+     -11.5,
+     7.0
+    ]
+   ],
+   "corners": [
+    [
+     44.4041287,
+     8.8983556
+    ],
+    [
+     44.4041287,
+     8.8984686
+    ],
+    [
+     44.404063,
+     8.8984686
+    ],
+    [
+     44.404063,
+     8.8983556
+    ]
+   ]
+  },
+  {
+   "id": "neighbour-02",
+   "name": "Neighbours' house",
+   "named": false,
+   "floors": 4,
+   "wall": "coral",
+   "roof": "slate gable",
+   "baseAboveDock": 5.38,
+   "wallHeight": 13.200000000000001,
+   "cornersLocal": [
+    [
+     -11.5,
+     21.6
+    ],
+    [
+     -2.5,
+     21.6
+    ],
+    [
+     -2.5,
+     14.3
+    ],
+    [
+     -11.5,
+     14.3
+    ]
+   ],
+   "corners": [
+    [
+     44.4041944,
+     8.8983556
+    ],
+    [
+     44.4041944,
+     8.8984686
+    ],
+    [
+     44.4041287,
+     8.8984686
+    ],
+    [
+     44.4041287,
+     8.8983556
+    ]
+   ]
+  },
+  {
+   "id": "neighbour-03",
+   "name": "Neighbours' house",
+   "named": false,
+   "floors": 4,
+   "wall": "pale yellow",
+   "roof": "slate gable",
+   "baseAboveDock": 7.57,
+   "wallHeight": 13.200000000000001,
+   "cornersLocal": [
+    [
+     -11.5,
+     28.9
+    ],
+    [
+     -2.5,
+     28.9
+    ],
+    [
+     -2.5,
+     21.6
+    ],
+    [
+     -11.5,
+     21.6
+    ]
+   ],
+   "corners": [
+    [
+     44.4042601,
+     8.8983556
+    ],
+    [
+     44.4042601,
+     8.8984686
+    ],
+    [
+     44.4041944,
+     8.8984686
+    ],
+    [
+     44.4041944,
+     8.8983556
+    ]
+   ]
+  },
+  {
+   "id": "neighbour-04",
+   "name": "Neighbours' house",
+   "named": false,
+   "floors": 5,
+   "wall": "ochre yellow",
+   "roof": "slate gable",
+   "baseAboveDock": 9.76,
+   "wallHeight": 16.4,
+   "cornersLocal": [
+    [
+     -11.5,
+     36.2
+    ],
+    [
+     -2.5,
+     36.2
+    ],
+    [
+     -2.5,
+     28.9
+    ],
+    [
+     -11.5,
+     28.9
+    ]
+   ],
+   "corners": [
+    [
+     44.4043258,
+     8.8983556
+    ],
+    [
+     44.4043258,
+     8.8984686
+    ],
+    [
+     44.4042601,
+     8.8984686
+    ],
+    [
+     44.4042601,
+     8.8983556
+    ]
+   ]
+  },
+  {
+   "id": "neighbour-05",
+   "name": "Neighbours' house",
+   "named": false,
+   "floors": 4,
+   "wall": "coral",
+   "roof": "slate gable",
+   "baseAboveDock": 11.96,
+   "wallHeight": 13.200000000000001,
+   "cornersLocal": [
+    [
+     -11.5,
+     43.5
+    ],
+    [
+     -2.5,
+     43.5
+    ],
+    [
+     -2.5,
+     36.2
+    ],
+    [
+     -11.5,
+     36.2
+    ]
+   ],
+   "corners": [
+    [
+     44.4043915,
+     8.8983556
+    ],
+    [
+     44.4043915,
+     8.8984686
+    ],
+    [
+     44.4043258,
+     8.8984686
+    ],
+    [
+     44.4043258,
+     8.8983556
+    ]
+   ]
+  },
+  {
+   "id": "neighbour-06",
+   "name": "Neighbours' house",
+   "named": false,
+   "floors": 4,
+   "wall": "ochre",
+   "roof": "slate gable",
+   "baseAboveDock": 16.12,
+   "wallHeight": 13.200000000000001,
+   "cornersLocal": [
+    [
+     -11.5,
+     56.0
+    ],
+    [
+     -2.5,
+     56.0
+    ],
+    [
+     -2.5,
+     51.5
+    ],
+    [
+     -11.5,
+     51.5
+    ]
+   ],
+   "corners": [
+    [
+     44.404504,
+     8.8983556
+    ],
+    [
+     44.404504,
+     8.8984686
+    ],
+    [
+     44.4044635,
+     8.8984686
+    ],
+    [
+     44.4044635,
+     8.8983556
+    ]
+   ]
+  },
+  {
+   "id": "neighbour-07",
+   "name": "Neighbours' house",
+   "named": false,
+   "floors": 5,
+   "wall": "coral",
+   "roof": "slate gable",
+   "baseAboveDock": 20.32,
+   "wallHeight": 16.4,
+   "cornersLocal": [
+    [
+     -11.5,
+     71.5
+    ],
+    [
+     -2.5,
+     71.5
+    ],
+    [
+     -2.5,
+     64.0
+    ],
+    [
+     -11.5,
+     64.0
+    ]
+   ],
+   "corners": [
+    [
+     44.4046434,
+     8.8983556
+    ],
+    [
+     44.4046434,
+     8.8984686
+    ],
+    [
+     44.404576,
+     8.8984686
+    ],
+    [
+     44.404576,
+     8.8983556
+    ]
+   ]
+  },
+  {
+   "id": "neighbour-08",
+   "name": "Neighbours' house",
+   "named": false,
+   "floors": 4,
+   "wall": "pale yellow",
+   "roof": "slate gable",
+   "baseAboveDock": 22.57,
+   "wallHeight": 13.200000000000001,
+   "cornersLocal": [
+    [
+     -11.5,
+     79.0
+    ],
+    [
+     -2.5,
+     79.0
+    ],
+    [
+     -2.5,
+     71.5
+    ],
+    [
+     -11.5,
+     71.5
+    ]
+   ],
+   "corners": [
+    [
+     44.4047109,
+     8.8983556
+    ],
+    [
+     44.4047109,
+     8.8984686
+    ],
+    [
+     44.4046434,
+     8.8984686
+    ],
+    [
+     44.4046434,
+     8.8983556
+    ]
+   ]
+  },
+  {
+   "id": "neighbour-09",
+   "name": "Neighbours' house",
+   "named": false,
+   "floors": 4,
+   "wall": "ochre yellow",
+   "roof": "slate gable",
+   "baseAboveDock": 24.82,
+   "wallHeight": 13.200000000000001,
+   "cornersLocal": [
+    [
+     -11.5,
+     86.5
+    ],
+    [
+     -2.5,
+     86.5
+    ],
+    [
+     -2.5,
+     79.0
+    ],
+    [
+     -11.5,
+     79.0
+    ]
+   ],
+   "corners": [
+    [
+     44.4047784,
+     8.8983556
+    ],
+    [
+     44.4047784,
+     8.8984686
+    ],
+    [
+     44.4047109,
+     8.8984686
+    ],
+    [
+     44.4047109,
+     8.8983556
+    ]
+   ]
+  },
+  {
+   "id": "neighbour-10",
+   "name": "Neighbours' house",
+   "named": false,
+   "floors": 5,
+   "wall": "coral",
+   "roof": "slate gable",
+   "baseAboveDock": 27.07,
+   "wallHeight": 16.4,
+   "cornersLocal": [
+    [
+     -11.5,
+     94.0
+    ],
+    [
+     -2.5,
+     94.0
+    ],
+    [
+     -2.5,
+     86.5
+    ],
+    [
+     -11.5,
+     86.5
+    ]
+   ],
+   "corners": [
+    [
+     44.4048459,
+     8.8983556
+    ],
+    [
+     44.4048459,
+     8.8984686
+    ],
+    [
+     44.4047784,
+     8.8984686
+    ],
+    [
+     44.4047784,
+     8.8983556
+    ]
+   ]
+  },
+  {
+   "id": "neighbour-11",
+   "name": "Neighbours' house",
+   "named": false,
+   "floors": 4,
+   "wall": "ochre",
+   "roof": "slate gable",
+   "baseAboveDock": 2.45,
+   "wallHeight": 13.200000000000001,
+   "cornersLocal": [
+    [
+     2.5,
+     12.33
+    ],
+    [
+     11.5,
+     12.33
+    ],
+    [
+     11.5,
+     4.0
+    ],
+    [
+     2.5,
+     4.0
+    ]
+   ],
+   "corners": [
+    [
+     44.404111,
+     8.8985314
+    ],
+    [
+     44.404111,
+     8.8986444
+    ],
+    [
+     44.404036,
+     8.8986444
+    ],
+    [
+     44.404036,
+     8.8985314
+    ]
+   ]
+  },
+  {
+   "id": "neighbour-12",
+   "name": "Neighbours' house",
+   "named": false,
+   "floors": 4,
+   "wall": "coral",
+   "roof": "slate gable",
+   "baseAboveDock": 4.95,
+   "wallHeight": 13.200000000000001,
+   "cornersLocal": [
+    [
+     2.5,
+     20.67
+    ],
+    [
+     11.5,
+     20.67
+    ],
+    [
+     11.5,
+     12.33
+    ],
+    [
+     2.5,
+     12.33
+    ]
+   ],
+   "corners": [
+    [
+     44.404186,
+     8.8985314
+    ],
+    [
+     44.404186,
+     8.8986444
+    ],
+    [
+     44.404111,
+     8.8986444
+    ],
+    [
+     44.404111,
+     8.8985314
+    ]
+   ]
+  },
+  {
+   "id": "neighbour-13",
+   "name": "Neighbours' house",
+   "named": false,
+   "floors": 5,
+   "wall": "pale yellow",
+   "roof": "slate gable",
+   "baseAboveDock": 7.45,
+   "wallHeight": 16.4,
+   "cornersLocal": [
+    [
+     2.5,
+     29.0
+    ],
+    [
+     11.5,
+     29.0
+    ],
+    [
+     11.5,
+     20.67
+    ],
+    [
+     2.5,
+     20.67
+    ]
+   ],
+   "corners": [
+    [
+     44.404261,
+     8.8985314
+    ],
+    [
+     44.404261,
+     8.8986444
+    ],
+    [
+     44.404186,
+     8.8986444
+    ],
+    [
+     44.404186,
+     8.8985314
+    ]
+   ]
+  },
+  {
+   "id": "neighbour-14",
+   "name": "Neighbours' house",
+   "named": false,
+   "floors": 4,
+   "wall": "ochre yellow",
+   "roof": "slate gable",
+   "baseAboveDock": 17.45,
+   "wallHeight": 13.200000000000001,
+   "cornersLocal": [
+    [
+     2.5,
+     61.83
+    ],
+    [
+     11.5,
+     61.83
+    ],
+    [
+     11.5,
+     54.5
+    ],
+    [
+     2.5,
+     54.5
+    ]
+   ],
+   "corners": [
+    [
+     44.4045565,
+     8.8985314
+    ],
+    [
+     44.4045565,
+     8.8986444
+    ],
+    [
+     44.4044905,
+     8.8986444
+    ],
+    [
+     44.4044905,
+     8.8985314
+    ]
+   ]
+  },
+  {
+   "id": "neighbour-15",
+   "name": "Neighbours' house",
+   "named": false,
+   "floors": 4,
+   "wall": "coral",
+   "roof": "slate gable",
+   "baseAboveDock": 19.65,
+   "wallHeight": 13.200000000000001,
+   "cornersLocal": [
+    [
+     2.5,
+     69.17
+    ],
+    [
+     11.5,
+     69.17
+    ],
+    [
+     11.5,
+     61.83
+    ],
+    [
+     2.5,
+     61.83
+    ]
+   ],
+   "corners": [
+    [
+     44.4046224,
+     8.8985314
+    ],
+    [
+     44.4046224,
+     8.8986444
+    ],
+    [
+     44.4045565,
+     8.8986444
+    ],
+    [
+     44.4045565,
+     8.8985314
+    ]
+   ]
+  },
+  {
+   "id": "neighbour-16",
+   "name": "Neighbours' house",
+   "named": false,
+   "floors": 5,
+   "wall": "ochre",
+   "roof": "slate gable",
+   "baseAboveDock": 21.85,
+   "wallHeight": 16.4,
+   "cornersLocal": [
+    [
+     2.5,
+     76.5
+    ],
+    [
+     11.5,
+     76.5
+    ],
+    [
+     11.5,
+     69.17
+    ],
+    [
+     2.5,
+     69.17
+    ]
+   ],
+   "corners": [
+    [
+     44.4046884,
+     8.8985314
+    ],
+    [
+     44.4046884,
+     8.8986444
+    ],
+    [
+     44.4046224,
+     8.8986444
+    ],
+    [
+     44.4046224,
+     8.8985314
+    ]
+   ]
+  },
+  {
+   "id": "neighbour-17",
+   "name": "Neighbours' house",
+   "named": false,
+   "floors": 4,
+   "wall": "coral",
+   "roof": "slate gable",
+   "baseAboveDock": 27.07,
+   "wallHeight": 13.200000000000001,
+   "cornersLocal": [
+    [
+     2.5,
+     96.0
+    ],
+    [
+     11.5,
+     96.0
+    ],
+    [
+     11.5,
+     84.5
+    ],
+    [
+     2.5,
+     84.5
+    ]
+   ],
+   "corners": [
+    [
+     44.4048639,
+     8.8985314
+    ],
+    [
+     44.4048639,
+     8.8986444
+    ],
+    [
+     44.4047604,
+     8.8986444
+    ],
+    [
+     44.4047604,
+     8.8985314
+    ]
+   ]
+  },
+  {
+   "id": "church",
+   "name": "The church",
+   "named": true,
+   "floors": null,
+   "wall": "pale cream",
+   "roof": "slate gable",
+   "baseAboveDock": 15,
+   "wallHeight": 8.5,
+   "cornersLocal": [
+    [
+     9.5,
+     54
+    ],
+    [
+     21.5,
+     54
+    ],
+    [
+     21.5,
+     46
+    ],
+    [
+     9.5,
+     46
+    ]
+   ],
+   "corners": [
+    [
+     44.404486,
+     8.8986193
+    ],
+    [
+     44.404486,
+     8.8987699
+    ],
+    [
+     44.404414,
+     8.8987699
+    ],
+    [
+     44.404414,
+     8.8986193
+    ]
+   ]
+  },
+  {
+   "id": "church-tower",
+   "name": "Church tower",
+   "named": true,
+   "floors": null,
+   "wall": "pale cream",
+   "roof": "small dome",
+   "baseAboveDock": 15,
+   "wallHeight": 14,
+   "cornersLocal": [
+    [
+     11.2,
+     48.7
+    ],
+    [
+     13.8,
+     48.7
+    ],
+    [
+     13.8,
+     46.1
+    ],
+    [
+     11.2,
+     46.1
+    ]
+   ],
+   "corners": [
+    [
+     44.4044383,
+     8.8986406
+    ],
+    [
+     44.4044383,
+     8.8986732
+    ],
+    [
+     44.4044149,
+     8.8986732
+    ],
+    [
+     44.4044149,
+     8.8986406
+    ]
+   ]
+  },
+  {
+   "id": "workshop",
+   "name": "Dario's workshop, his room above",
+   "named": true,
+   "floors": null,
+   "wall": "ochre yellow",
+   "roof": "slate gable",
+   "baseAboveDock": 0,
+   "wallHeight": 4.2,
+   "cornersLocal": [
+    [
+     3.1,
+     0.9
+    ],
+    [
+     10.1,
+     0.9
+    ],
+    [
+     10.1,
+     -4.1
+    ],
+    [
+     3.1,
+     -4.1
+    ]
+   ],
+   "corners": [
+    [
+     44.4040081,
+     8.8985389
+    ],
+    [
+     44.4040081,
+     8.8986268
+    ],
+    [
+     44.4039631,
+     8.8986268
+    ],
+    [
+     44.4039631,
+     8.8985389
+    ]
+   ]
+  },
+  {
+   "id": "yellow-house",
+   "name": "Small yellow house",
+   "named": true,
+   "floors": null,
+   "wall": "yellow",
+   "roof": "slate gable",
+   "baseAboveDock": 0,
+   "wallHeight": 5.3,
+   "cornersLocal": [
+    [
+     -15.5,
+     4.5
+    ],
+    [
+     -9.5,
+     4.5
+    ],
+    [
+     -9.5,
+     -1.5
+    ],
+    [
+     -15.5,
+     -1.5
+    ]
+   ],
+   "corners": [
+    [
+     44.4040405,
+     8.8983054
+    ],
+    [
+     44.4040405,
+     8.8983807
+    ],
+    [
+     44.4039865,
+     8.8983807
+    ],
+    [
+     44.4039865,
+     8.8983054
+    ]
+   ]
+  },
+  {
+   "id": "lift-upper",
+   "name": "The lift, glass box",
+   "named": true,
+   "floors": null,
+   "wall": "glass and grey steel",
+   "roof": "flat",
+   "baseAboveDock": 13.5,
+   "wallHeight": 3.8,
+   "cornersLocal": [
+    [
+     3.4,
+     46.1
+    ],
+    [
+     5.6,
+     46.1
+    ],
+    [
+     5.6,
+     43.9
+    ],
+    [
+     3.4,
+     43.9
+    ]
+   ],
+   "corners": [
+    [
+     44.4044149,
+     8.8985427
+    ],
+    [
+     44.4044149,
+     8.8985703
+    ],
+    [
+     44.4043951,
+     8.8985703
+    ],
+    [
+     44.4043951,
+     8.8985427
+    ]
+   ]
+  }
+ ],
+ "areas": [
+  {
+   "id": "steps",
+   "name": "The steps, 212, each 50 cm deep and 15 cm high",
+   "heightAboveDock": "0 to 31.8",
+   "corners": [
+    [
+     44.4049539,
+     8.8984686
+    ],
+    [
+     44.4049539,
+     8.8985314
+    ],
+    [
+     44.404,
+     8.8985314
+    ],
+    [
+     44.404,
+     8.8984686
+    ]
+   ]
+  },
+  {
+   "id": "church-square",
+   "name": "Church square",
+   "heightAboveDock": 15,
+   "corners": [
+    [
+     44.404486,
+     8.8985314
+    ],
+    [
+     44.404486,
+     8.8986193
+    ],
+    [
+     44.404414,
+     8.8986193
+    ],
+    [
+     44.404414,
+     8.8985314
+    ]
+   ]
+  },
+  {
+   "id": "dock",
+   "name": "Stone dock",
+   "heightAboveDock": 0,
+   "corners": [
+    [
+     44.404,
+     8.8984874
+    ],
+    [
+     44.404,
+     8.8986506
+    ],
+    [
+     44.403883,
+     8.8986506
+    ],
+    [
+     44.403883,
+     8.8984874
+    ]
+   ]
+  },
+  {
+   "id": "boat-place",
+   "name": "Boat's place, water",
+   "heightAboveDock": -1.2,
+   "corners": [
+    [
+     44.403973,
+     8.8984184
+    ],
+    [
+     44.403973,
+     8.8984874
+    ],
+    [
+     44.403883,
+     8.8984874
+    ],
+    [
+     44.403883,
+     8.8984184
+    ]
+   ]
+  },
+  {
+   "id": "dock-wall",
+   "name": "Stone wall with the plaque",
+   "heightAboveDock": 2.2,
+   "corners": [
+    [
+     44.4040045,
+     8.8984052
+    ],
+    [
+     44.4040045,
+     8.898419
+    ],
+    [
+     44.4038875,
+     8.898419
+    ],
+    [
+     44.4038875,
+     8.8984052
+    ]
+   ]
+  },
+  {
+   "id": "low-wall",
+   "name": "Low stone wall, no houses, step 58 to 88",
+   "heightAboveDock": "1.1 above the steps",
+   "corners": [
+    [
+     44.404396,
+     8.8985314
+    ],
+    [
+     44.404396,
+     8.8985439
+    ],
+    [
+     44.404261,
+     8.8985439
+    ],
+    [
+     44.404261,
+     8.8985314
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "street",
+   "name": "The street, from the dock to the top corner",
+   "accuracy": "exact",
+   "points": [
+    [
+     44.404,
+     8.8985
+    ],
+    [
+     44.4049539,
+     8.8985
+    ]
+   ],
+   "lengthMetres": 106
+  },
+  {
+   "id": "brick-strip",
+   "name": "Red brick strip, 80 cm wide, with the handrail",
+   "accuracy": "exact",
+   "points": [
+    [
+     44.404,
+     8.8985
+    ],
+    [
+     44.4049539,
+     8.8985
+    ]
+   ],
+   "lengthMetres": 106
+  },
+  {
+   "id": "lift-tunnel",
+   "name": "Lift tunnel, inside the hill",
+   "accuracy": "choice",
+   "points": [
+    [
+     44.4040225,
+     8.8985314
+    ],
+    [
+     44.404045,
+     8.8985565
+    ],
+    [
+     44.404405,
+     8.8985565
+    ]
+   ],
+   "lengthMetres": 43
+  },
+  {
+   "id": "lane",
+   "name": "The road to the port, along the sea",
+   "accuracy": "choice",
+   "points": [
+    [
+     44.4039748,
+     8.8986268
+    ],
+    [
+     44.4039748,
+     8.8995043
+    ],
+    [
+     44.404072,
+     8.902266
+    ],
+    [
+     44.404315,
+     8.9044001
+    ],
+    [
+     44.4057099,
+     8.906032
+    ],
+    [
+     44.4082297,
+     8.9077895
+    ],
+    [
+     44.4102999,
+     8.9088818
+    ]
+   ],
+   "lengthMetres": 1224
+  },
+  {
+   "id": "hill-path",
+   "name": "Path to the hills",
+   "accuracy": "choice",
+   "points": [
+    [
+     44.4049539,
+     8.8985
+    ],
+    [
+     44.4062498,
+     8.8986506
+    ],
+    [
+     44.4095795,
+     8.8981234
+    ],
+    [
+     44.4143492,
+     8.8977468
+    ],
+    [
+     44.4188488,
+     8.8982489
+    ],
+    [
+     44.4225,
+     8.899
+    ]
+   ],
+   "lengthMetres": 1959
+  },
+  {
+   "id": "narrow-road",
+   "name": "Narrow road behind Teo's bar",
+   "accuracy": "choice",
+   "points": [
+    [
+     44.4049539,
+     8.8983243
+    ],
+    [
+     44.4050619,
+     8.8977468
+    ],
+    [
+     44.4053499,
+     8.8963659
+    ]
+   ],
+   "lengthMetres": 162
+  },
+  {
+   "id": "funicular",
+   "name": "The funicular, from the top of the village to the city centre",
+   "accuracy": "choice",
+   "points": [
+    [
+     44.4056199,
+     8.8987762
+    ],
+    [
+     44.4069698,
+     8.9002575
+    ],
+    [
+     44.4097595,
+     8.9037724
+    ],
+    [
+     44.4129993,
+     8.9080405
+    ],
+    [
+     44.4138992,
+     8.9123087
+    ],
+    [
+     44.4135392,
+     8.91733
+    ],
+    [
+     44.4135392,
+     8.922979
+    ],
+    [
+     44.4120993,
+     8.928377
+    ],
+    [
+     44.4093996,
+     8.9322685
+    ]
+   ],
+   "lengthMetres": 3200
+  }
+ ]
+}

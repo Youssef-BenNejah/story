@@ -83,15 +83,15 @@ He still dresses as a hunter every day, although hunting is forbidden.
 
 ## 6. Other versions
 
-**Leaving for the hills** (chapter 1, pages 41 and 42)
+**Leaving for the hills** (chapter 1, pages 45 and 46)
 - The main outfit with the jacket closed. The tooth is hidden.
 - Large dark green canvas rucksack on both shoulders.
 - A long object, completely wrapped in a grey blanket, under **his right** arm. The gun is never visible.
 
-**At night, in the cold** (page 33)
+**At night, in the cold** (page 34)
 - The main outfit without the jacket. It covers the dog.
 
-**When he comes home** (pages 52 to 59)
+**When he comes home** (pages 61 to 68)
 - The main outfit, without hat, rucksack or blanket. Mud from the boots to the waist.
 - The jacket hangs open and is torn at **his left** sleeve. The tooth is visible.
 - A checked brown and cream scarf, tied very tightly around **his left** leg, just under the knee, over the boot top.

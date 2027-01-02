@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 33, 55-61 |
+| Chapter 1 pages | 34, 64-70 |
 | Story time | Saturday, after 22:00 |
 | Place on the map | Step 195, left side, ground floor |
 | GPS of the place | 44.4048594, 8.8984686. Elvio's brown door, 29.8 m above the sea. Exact ([what this means](gps.md)) |
@@ -36,15 +36,15 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| Only Elvio's kitchen is still lit | Chapter, p.61 |
-| The shutter is closed, and we can see between the slats | Chapter, p.61 |
-| A crow lands on the shutter | Chapter, p.59 |
-| The phone on the step, a small light on the stone | Chapter, p.61 |
-| All the other windows are dark | Chapter, p.61 |
-| Red mud on the step and the door | Chapter, p.52 |
-| Peck marks and a gap in the wood of the shutter | Chapter, p.59 |
+| Only Elvio's kitchen is still lit | Chapter, p.70 |
+| The shutter is closed, and we can see between the slats | Chapter, p.70 |
+| A crow lands on the shutter | Chapter, p.68 |
+| The phone on the step, a small light on the stone | Chapter, p.70 |
+| All the other windows are dark | Chapter, p.70 |
+| Red mud on the step and the door | Chapter, p.61 |
+| Peck marks and a gap in the wood of the shutter | Chapter, p.68 |
 | Thin yellow lines of light across the steps | Book version |
-| Page 33, another night: the door is open, with warm light in it, and the dog stays outside | Chapter, p.33 |
+| Page 34, another night: the door is open, with warm light in it, and the dog stays outside | Chapter, p.34 |
 
 ## 5. Light, colours and size
 - **Light:** One light only: the kitchen, from inside. A weak blue moon on the edge of the roof.

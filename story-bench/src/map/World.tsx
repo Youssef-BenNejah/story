@@ -1,20 +1,19 @@
 // The drawn land with the exact street. Loaded only by the map. It draws when something moves, and rests when nobody looks.
-import { MapControls } from "@react-three/drei";
+import { inside, listen, pan, type View } from "./move.ts";
 import { Canvas, useFrame, useThree, type ThreeEvent } from "@react-three/fiber";
 import { Component, memo, useEffect, useImperativeHandle, useLayoutEffect, useMemo, useRef, type ReactNode, type Ref, type RefObject } from "react";
 import * as THREE from "three";
 import { boxOf, HOUSE_CARD, roofOf, type Atlas, type Building, type Eye, type Point } from "../data/atlas.ts";
 import { calm, hover, useHover } from "./hover.ts";
-import { chance, drape, ground, inland, spread, SPREAD, beside, drawnGround } from "./land.ts";
+import { chance, drape, ground, inland, spread, SPREAD, beside, drawnGround, LIGHT } from "./land.ts";
 import { boat, house, INKS, landmark, LAMPS, laundry, stones, tree, type Made } from "./shapes.ts";
 
-export type View = { e: number; n: number; far: number; turn: number; tilt: number };
+export type { View };
 export type Pin = { id: string; at: Point; /** Small numbers get their room first. */ rank: number; far: boolean; kind: "stop" | "eye" | "flag"; /** Where it stands when the whole city is in the picture. */ wide?: Point; /** For a camera: a point in front of it. */ to?: Point };
 export type Api = { fly: (to: Partial<View>, ms?: number) => void; view: () => View; look: (eye: Eye, done: () => void) => void; back: () => void };
 type Props = { api: Ref<Api>; atlas: Atlas; pins: Pin[]; layer: RefObject<HTMLDivElement | null>; start: View; night: boolean; before: boolean; shaft: boolean; ways: boolean; chosen: string | null; mark: { at: Point; sure: boolean } | null; open: boolean; /** How much of the picture a sheet covers, in points: from the right, and from below. */ cover: [number, number]; lines: { a: Point; b: Point; free: boolean }[]; stains: { id: string; at: Point }[]; clickable: (building: string) => boolean; onHouse: (building: string) => void; onGround: () => void; onMove: (v: View, settled: boolean) => void; onFail: () => void };
 
 const V = (p: Point, up = 0) => new THREE.Vector3(p.e, p.h + up, -p.n);
-export const LIMIT = { near: 9, far: 9500, flat: 0.02, low: 1.52 };
 const time = { value: 0 }, dark = { value: 0 }, away = { value: 200 };
 const NOISE = `float hh(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}float nn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hh(i),hh(i+vec2(1,0)),f.x),mix(hh(i+vec2(0,1)),hh(i+vec2(1,1)),f.x),f.y);}float fb(vec2 p){return nn(p)*.5+nn(p*2.13+7.)*.3+nn(p*4.37+3.)*.2;}`;
 /** Adds the place in the world to a simple material, and lets `body` change its colour. */
@@ -80,7 +79,7 @@ export default function World(p: Props) {
   return (
     <div ref={box} className="map-world">
       <Guard onFail={p.onFail}>
-        <Canvas shadows="percentage" frameloop="demand" flat dpr={[1, 1.75]} camera={{ fov: 32, near: 1, far: 30000 }} onPointerMissed={p.onGround} onCreated={({ gl }) => { gl.domElement.addEventListener("webglcontextlost", p.onFail, { once: true }); gl.domElement.setAttribute("aria-hidden", "true"); }}>
+        <Canvas shadows="percentage" frameloop="demand" flat dpr={LIGHT ? [1, 1.4] : [1, 1.75]} gl={{ antialias: true, powerPreference: "high-performance" }} camera={{ fov: 32, near: 1, far: 30000 }} onPointerMissed={p.onGround} onCreated={({ gl }) => { gl.domElement.addEventListener("webglcontextlost", p.onFail, { once: true }); gl.domElement.setAttribute("aria-hidden", "true"); }}>
           <Sky night={p.night} redraw={`${p.before}${p.night}`} />
           <Land paints={paints} />
           <Street paints={paints} before={p.before} night={p.night} />
@@ -108,7 +107,7 @@ export default function World(p: Props) {
 function Ticker({ box }: { box: RefObject<HTMLDivElement | null> }) {
   const invalidate = useThree((s) => s.invalidate);
   useEffect(() => {
-    if (calm()) return;
+    if (calm() || LIGHT) return; // on a phone the sea rests until I touch the map
     let seen = true; const eye = new IntersectionObserver(([e]) => { seen = e!.isIntersecting; }); if (box.current) eye.observe(box.current);
     const t = setInterval(() => { if (seen && !document.hidden) invalidate(); }, 33);
     return () => { clearInterval(t); eye.disconnect(); };
@@ -124,7 +123,7 @@ function Sky({ night, redraw }: { night: boolean; redraw: string }) {
   useEffect(() => { const l = sun.current!; l.target.position.set(0, 8, -50); l.target.updateMatrixWorld(); gl.shadowMap.autoUpdate = false; gl.shadowMap.needsUpdate = true; invalidate(); }, [gl, redraw, invalidate]);
   return <>
     <hemisphereLight args={night ? ["#7FA2DC", "#22304A", 1.5] : ["#DDF0FF", "#8A7A52", 1.55]} />
-    <directionalLight ref={sun} castShadow position={[-62, 96, 16]} color={night ? "#8FB0E8" : "#FFE9BF"} intensity={night ? 0.9 : 2.35} shadow-mapSize={[2048, 2048]} shadow-bias={-0.0006} shadow-normalBias={0.12}>
+    <directionalLight ref={sun} castShadow position={[-62, 96, 16]} color={night ? "#8FB0E8" : "#FFE9BF"} intensity={night ? 0.9 : 2.35} shadow-mapSize={LIGHT ? [1024, 1024] : [2048, 2048]} shadow-bias={-0.0006} shadow-normalBias={0.12}>
       <orthographicCamera attach="shadow-camera" args={[-85, 85, 75, -75, 10, 260]} />
     </directionalLight>
   </>;
@@ -254,13 +253,13 @@ const Trees = memo(function Trees({ paints, road, track }: { paints: Paints; roa
     const out: Record<"round" | "pine", { m: THREE.Matrix4; c: THREE.Color }[]> = { round: [], pine: [] }, o = new THREE.Object3D(), ways = [[0, 106, 13, 226.6], [13, 226.6, -33, 596.6], [-33, 596.6, -66, 1126.6]] as const;
     const put = (i: number, e: number, n: number, size: number, kind: "round" | "pine", tint: string) => { o.position.set(e, ground(e, n) - 0.15 * size, -n); o.rotation.y = chance(i, 7) * 6.3; o.scale.set(size, size * (0.85 + chance(i, 8) * 0.4), size); o.updateMatrix(); out[kind].push({ m: o.matrix.clone(), c: new THREE.Color(tint).multiplyScalar(0.8 + chance(i, 9) * 0.45) }); };
     const greens = ["#3F6B2E", "#567F35", "#2F5A33", "#7A8B3A", "#4C7440"], autumn = ["#C77A2B", "#B65A28", "#D39A3A"];
-    for (let i = 0; i < 3000; i++) { // around the street, never on it
+    for (let i = 0; i < (LIGHT ? 1500 : 3000); i++) { // around the street, never on it
       const e = (chance(i, 1) - 0.5) * 400, n = -12 + chance(i, 2) * 330, near = Math.abs(e); if (road && beside(road, e, n) < 5) continue; if (track && (beside(track, e, n) < 6 || Math.hypot(e - track[0]!.e, n - track[0]!.n) < 17)) continue; // in groves, with open grass between them
       if (Math.sin(e * 0.085 + Math.sin(n * 0.05) * 2) + Math.sin(n * 0.11 + e * 0.03) < chance(i, 15) * 1.7 - 1.45) continue;
       if ((near < 15 && n < 112) || inland(e, n) < 5 || (e > 0 && e < 320 && n < 7) || (e > 2 && e < 24 && n > 42 && n < 56) || (e < 0 && e > -180 && Math.abs(n - 107 - (-e - 14) * 0.25) < 5) || ways.some(([a, b, c, d]) => Math.abs(e - (a + ((c - a) * (n - b)) / (d - b))) < 4 && n > b && n < d)) continue;
       const bush = chance(i, 3) < 0.6; put(i, e, n, bush ? 0.6 + chance(i, 4) * 0.9 : 1.7 + chance(i, 4) * 1.7, !bush && chance(i, 5) > 0.72 ? "pine" : "round", n > 104 && Math.hypot(e, n - 120) < 46 && chance(i, 6) > 0.35 ? autumn[i % 3]! : greens[i % 5]!);
     }
-    for (let i = 0; i < 2600; i++) { // the woods of the hills, as large crowns
+    for (let i = 0; i < (LIGHT ? 1100 : 2600); i++) { // the woods of the hills, as large crowns
       const e = -3300 + chance(i, 11) * 8600, n = 130 + Math.pow(chance(i, 12), 0.8) * 4200, far = Math.hypot(e, n - 60); if (far < 330 || inland(e, n) < 50 || (e > 620 && n < 1000) || (road && beside(road, e, n) < 40) || (track && beside(track, e, n) < 46) || ways.some(([a, b, c, d]) => Math.abs(e - (a + ((c - a) * (n - b)) / (d - b))) < 26 && n > b && n < d)) continue;
       put(i, e, n, 9 + chance(i, 14) * 15 + Math.min(14, far / 260), "round", greens[i % 5]!);
     }
@@ -319,63 +318,63 @@ function Stain({ at }: { at: Point }) {
   return <mesh ref={ref} rotation-x={-Math.PI / 2} position={to} renderOrder={4}><circleGeometry args={[1, 24]} /><meshBasicMaterial color={INKS.rust} transparent opacity={0.45} depthTest={false} /></mesh>;
 }
 
-type Controls = { target: THREE.Vector3; update: () => void; enabled: boolean };
-const BUTTONS = { LEFT: THREE.MOUSE.PAN, MIDDLE: THREE.MOUSE.ROTATE, RIGHT: THREE.MOUSE.ROTATE };
-/** Moves the camera: my hand, the buttons, and the flights. */
+const SLOPE = Math.tan((32 / 2) * (Math.PI / 180));
+/** Moves the camera: my hand, the buttons, and the flights. `goal` is where the map should be, `seen` is what I see: it follows within a blink. */
 function Hand({ api, start, onMove, paints, cover, layer }: { layer: Props["layer"]; cover: Props["cover"]; api: Ref<Api>; start: View; onMove: Props["onMove"]; paints: Paints }) {
-  const { camera, invalidate, size, gl, setDpr } = useThree(), controls = useRef<Controls>(null), moving = useRef<{ t: number; ms: number; a: View; b: View } | null>(null);
-  const shot = useRef<{ t: number; from: THREE.Vector3; turn: THREE.Quaternion; to: THREE.Vector3; aim: THREE.Quaternion; done: (() => void) | null; before: View } | null>(null), last = useRef(""), slow = useRef({ n: 0, ms: 0, dpr: 0 }), rest = useRef(0);
-  const now = (): View => { const c = controls.current!, d = camera.position.clone().sub(c.target), far = d.length(); return { e: c.target.x, n: -c.target.z, far, turn: Math.atan2(d.x, d.z), tilt: Math.acos(THREE.MathUtils.clamp(d.y / far, -1, 1)) }; };
-  const put = (v: View) => {
-    const c = controls.current!; c.target.set(v.e, Math.max(0, ground(v.e, v.n)), -v.n);
-    camera.position.set(Math.sin(v.turn) * Math.sin(v.tilt), Math.cos(v.tilt), Math.cos(v.turn) * Math.sin(v.tilt)).multiplyScalar(v.far).add(c.target); camera.up.set(0, 1, 0); camera.lookAt(c.target); c.update(); invalidate();
+  const { camera, invalidate, size, gl, setDpr } = useThree(), goal = useRef<View>(start), seen = useRef<View>({ ...start }), high = useRef(Math.max(0, ground(start.e, start.n))), moving = useRef<{ t: number; ms: number; a: View; b: View } | null>(null), room = useRef({ size, cover });
+  const shot = useRef<{ t: number; from: THREE.Vector3; turn: THREE.Quaternion; to: THREE.Vector3; aim: THREE.Quaternion; done: (() => void) | null } | null>(null), last = useRef(""), slow = useRef({ n: 0, ms: 0, dpr: 0 }), rest = useRef(0);
+  room.current = { size, cover };
+  const aim = () => {
+    const v = seen.current, c = camera as THREE.PerspectiveCamera, at = new THREE.Vector3(v.e, high.current, -v.n);
+    c.position.set(Math.sin(v.turn) * Math.sin(v.tilt), Math.cos(v.tilt), Math.cos(v.turn) * Math.sin(v.tilt)).multiplyScalar(v.far).add(at); c.position.y = Math.max(c.position.y, ground(c.position.x, -c.position.z) + 2, 0.8); c.up.set(0, 1, 0); c.lookAt(at);
+    away.value = v.far; c.near = Math.max(0.5, v.far * 0.03); c.far = Math.max(16000, v.far * 9 + 400); c.updateProjectionMatrix();
   };
-  useLayoutEffect(() => { put(start); }, []); // eslint-disable-line
+  useLayoutEffect(aim, []); // eslint-disable-line
   useImperativeHandle(api, () => ({
-    view: now,
-    fly: (to, ms = 900) => { const a = now(), b = { ...a, ...to }; b.turn = a.turn + Math.atan2(Math.sin(b.turn - a.turn), Math.cos(b.turn - a.turn)); if (shot.current) return; if (calm() || ms === 0) { moving.current = null; put(b); } else { moving.current = { t: 0, ms, a, b }; invalidate(); } },
+    view: () => moving.current?.b ?? goal.current,
+    fly: (to, ms = 900) => { if (shot.current) return; const b = inside({ ...(moving.current?.b ?? goal.current), ...to }), a = { ...seen.current }; b.turn = a.turn + Math.atan2(Math.sin(b.turn - a.turn), Math.cos(b.turn - a.turn)); goal.current = b; if (calm() || ms === 0) { moving.current = null; seen.current = { ...b }; high.current = Math.max(0, ground(b.e, b.n)); } else moving.current = { t: 0, ms, a, b }; invalidate(); },
     look: (eye, done) => {
-      const c = camera as THREE.PerspectiveCamera, before = now(), to = V(eye.at), dir = eye.bearing === null ? V(eye.to).sub(to) : new THREE.Vector3(Math.sin((eye.bearing * Math.PI) / 180) * Math.cos((eye.pitch * Math.PI) / 180), Math.sin((eye.pitch * Math.PI) / 180), -Math.cos((eye.bearing * Math.PI) / 180) * Math.cos((eye.pitch * Math.PI) / 180)), m = new THREE.Matrix4().lookAt(to, to.clone().add(dir), Math.abs(dir.normalize().y) > 0.99 ? new THREE.Vector3(0, 0, -1) : new THREE.Vector3(0, 1, 0));
-      controls.current!.enabled = false; moving.current = null; shot.current = { t: calm() ? 1 : 0, from: c.position.clone(), turn: c.quaternion.clone(), to, aim: new THREE.Quaternion().setFromRotationMatrix(m), done, before }; invalidate();
+      const c = camera as THREE.PerspectiveCamera, to = V(eye.at), dir = eye.bearing === null ? V(eye.to).sub(to) : new THREE.Vector3(Math.sin((eye.bearing * Math.PI) / 180) * Math.cos((eye.pitch * Math.PI) / 180), Math.sin((eye.pitch * Math.PI) / 180), -Math.cos((eye.bearing * Math.PI) / 180) * Math.cos((eye.pitch * Math.PI) / 180)), m = new THREE.Matrix4().lookAt(to, to.clone().add(dir), Math.abs(dir.normalize().y) > 0.99 ? new THREE.Vector3(0, 0, -1) : new THREE.Vector3(0, 1, 0));
+      moving.current = null; shot.current = { t: calm() ? 1 : 0, from: c.position.clone(), turn: c.quaternion.clone(), to, aim: new THREE.Quaternion().setFromRotationMatrix(m), done }; invalidate();
     },
-    back: () => { const s = shot.current; if (!s) return; shot.current = null; controls.current!.enabled = true; (camera as THREE.PerspectiveCamera).fov = 32; camera.updateProjectionMatrix(); put(s.before); },
+    back: () => { if (!shot.current) return; shot.current = null; (camera as THREE.PerspectiveCamera).fov = 32; aim(); invalidate(); },
   }));
-  // The arrow keys and the buttons work on the same view as the mouse.
+  useEffect(() => {
+    const box = layer.current?.parentElement; if (!box) return;
+    return listen(box, {
+      view: () => goal.current, lens: () => ({ slope: SLOPE, height: room.current.size.height }), on: () => !shot.current,
+      go: (v) => { goal.current = v; invalidate(); },
+      begin: () => { if (moving.current) { moving.current = null; goal.current = { ...seen.current }; } }, // my hand always wins against a flight
+      glide: (x, y) => { if (!calm()) { goal.current = pan(goal.current, x * 170, y * 170, { slope: SLOPE, height: room.current.size.height }); invalidate(); } },
+      middle: () => { const r = box.getBoundingClientRect(), { cover: c } = room.current; return { x: r.left + (r.width - c[0]) / 2, y: r.top + (r.height - c[1]) / 2 }; },
+    });
+  }, [layer, camera, invalidate]);
   useFrame((_, d) => {
-    const c = controls.current; if (!c) return; const cam = camera as THREE.PerspectiveCamera;
+    const cam = camera as THREE.PerspectiveCamera, step = Math.min(d, 0.05);
     if (shot.current) {
-      const s = shot.current; s.t = Math.min(1, s.t + Math.min(d, 0.05) / 1.5); const k = THREE.MathUtils.smootherstep(s.t, 0, 1); cam.position.lerpVectors(s.from, s.to, k); cam.quaternion.slerpQuaternions(s.turn, s.aim, THREE.MathUtils.smootherstep(s.t, 0.15, 1)); cam.fov = 32 + 28 * k; cam.near = 0.15; cam.far = 20000; cam.updateProjectionMatrix(); away.value = Math.max(12, cam.position.distanceTo(s.to));
+      const s = shot.current; s.t = Math.min(1, s.t + step / 1.5); const k = THREE.MathUtils.smootherstep(s.t, 0, 1); cam.position.lerpVectors(s.from, s.to, k); cam.quaternion.slerpQuaternions(s.turn, s.aim, THREE.MathUtils.smootherstep(s.t, 0.15, 1)); cam.fov = 32 + 28 * k; cam.near = 0.15; cam.far = 20000; cam.updateProjectionMatrix(); away.value = Math.max(12, cam.position.distanceTo(s.to));
       if (s.t < 1) invalidate(); else if (s.done) { const f = s.done; s.done = null; setTimeout(f, calm() ? 0 : 250); } return;
     }
-    if (moving.current) {
-      const m = moving.current; m.t = Math.min(1, m.t + (Math.min(d, 0.05) * 1000) / m.ms); const k = THREE.MathUtils.smootherstep(m.t, 0, 1), a = m.a, b = m.b, mix = THREE.MathUtils.lerp; put({ e: mix(a.e, b.e, k), n: mix(a.n, b.n, k), far: Math.exp(mix(Math.log(a.far), Math.log(b.far), k)), turn: mix(a.turn, b.turn, k), tilt: mix(a.tilt, b.tilt, k) }); if (m.t >= 1) moving.current = null; else invalidate();
-    } else {
-      // The middle of the view stays on the ground, and inside the drawn land.
-      const e = THREE.MathUtils.clamp(c.target.x, -6000, 7500), z = THREE.MathUtils.clamp(c.target.z, -6500, 5000), y = Math.max(0, ground(e, -z)), dy = (y - c.target.y) * Math.min(1, d * 7);
-      if (Math.abs(dy) > 0.01 || e !== c.target.x || z !== c.target.z) { const by = new THREE.Vector3(e - c.target.x, dy, z - c.target.z); c.target.add(by); camera.position.add(by); invalidate(); }
+    const v = seen.current, to = goal.current, mix = THREE.MathUtils.lerp, both = (a: View, b: View, k: number): View => ({ e: mix(a.e, b.e, k), n: mix(a.n, b.n, k), far: Math.exp(mix(Math.log(a.far), Math.log(b.far), k)), turn: mix(a.turn, b.turn, k), tilt: mix(a.tilt, b.tilt, k) });
+    if (moving.current) { const m = moving.current; m.t = Math.min(1, m.t + (step * 1000) / m.ms); seen.current = both(m.a, m.b, THREE.MathUtils.smootherstep(m.t, 0, 1)); if (m.t >= 1) moving.current = null; invalidate(); }
+    else {
+      const left = Math.max(Math.hypot(to.e - v.e, to.n - v.n) / v.far, Math.abs(Math.log(to.far / v.far)), Math.abs(to.turn - v.turn), Math.abs(to.tilt - v.tilt));
+      if (left > 0.0012 && !calm()) { seen.current = both(v, to, 1 - Math.exp(-step * 20)); invalidate(); } else if (left > 0) seen.current = { ...to };
     }
-    const v = now(), floor = Math.max(-1.2, ground(camera.position.x, -camera.position.z)) + 2; if (camera.position.y < floor) camera.position.y = floor;
-    away.value = v.far; cam.near = Math.max(0.5, v.far * 0.03); cam.far = Math.max(16000, v.far * 9 + 400); cam.updateProjectionMatrix();
-    paints.ink.opacity = THREE.MathUtils.clamp(1.05 - Math.log10(v.far / 40) * 0.62, v.far > 1000 ? 0.16 : 0.2, 0.9);
-    const key = [v.e, v.n, v.far, v.turn * 90, v.tilt * 90].map((x) => x.toFixed(1)).join();
+    // The middle of the view stays on the ground.
+    const now = seen.current, y = Math.max(0, ground(now.e, now.n)), gap = y - high.current; high.current = calm() || Math.abs(gap) < 0.02 ? y : high.current + gap * (1 - Math.exp(-step * 9)); if (high.current !== y) invalidate();
+    aim(); paints.ink.opacity = THREE.MathUtils.clamp(1.05 - Math.log10(now.far / 40) * 0.62, now.far > 1000 ? 0.16 : 0.2, 0.9);
+    const key = [now.e, now.n, now.far, now.turn * 90, now.tilt * 90].map((x) => x.toFixed(1)).join();
     if (key !== last.current) {
-      last.current = key; onMove(v, false); clearTimeout(rest.current); rest.current = window.setTimeout(() => onMove(now(), true), 260);
+      last.current = key; onMove(now, false); clearTimeout(rest.current); rest.current = window.setTimeout(() => onMove(goal.current, true), 200);
       // A slow computer gets fewer points, not fewer pictures.
-      const s = slow.current; if (d < 0.2) { s.n++; s.ms += d * 1000; } if (s.n >= 30) { const old = s.dpr || gl.getPixelRatio(); if (s.ms / s.n > 24 && old > 0.8) { s.dpr = Math.max(0.8, old * 0.8); setDpr(s.dpr); } s.n = 0; s.ms = 0; }
+      const s = slow.current; if (d < 0.2) { s.n++; s.ms += d * 1000; } if (s.n >= 24) { const old = s.dpr || gl.getPixelRatio(); if (s.ms / s.n > 24 && old > 0.8) { s.dpr = Math.max(0.8, old * 0.78); setDpr(s.dpr); } s.n = 0; s.ms = 0; }
     }
   });
   useEffect(() => () => clearTimeout(rest.current), []);
-  // A picture on the map never stops my hand: a drag or the wheel that begins on it moves the map. A plain click still opens the place.
-  useEffect(() => {
-    const box = layer.current, to = gl.domElement; if (!box) return; let down: PointerEvent | null = null;
-    const wheel = (e: WheelEvent) => { e.preventDefault(); to.dispatchEvent(new WheelEvent("wheel", e)); }, press = (e: PointerEvent) => { down = e; }, lift = () => { down = null; }, menu = (e: Event) => e.preventDefault();
-    const drag = (e: PointerEvent) => { if (!down || e.pointerId !== down.pointerId || Math.hypot(e.clientX - down.clientX, e.clientY - down.clientY) < 6) return; const first = down; down = null; to.dispatchEvent(new PointerEvent("pointerdown", first)); };
-    const all = [["wheel", wheel], ["pointerdown", press], ["pointermove", drag], ["pointerup", lift], ["pointercancel", lift], ["contextmenu", menu]] as [string, EventListener][];
-    for (const [name, f] of all) box.addEventListener(name, f, { passive: false }); return () => { for (const [name, f] of all) box.removeEventListener(name, f); };
-  }, [layer, gl]);
   // The middle of the map is the middle of the part that I can see.
   useEffect(() => { const c = camera as THREE.PerspectiveCamera; if (cover[0] || cover[1]) c.setViewOffset(size.width, size.height, cover[0] / 2, cover[1] / 2, size.width, size.height); else c.clearViewOffset(); invalidate(); }, [size, cover, camera, invalidate]);
-  return <MapControls ref={controls as never} makeDefault enableDamping={!calm()} dampingFactor={0.12} zoomToCursor minDistance={LIMIT.near} maxDistance={LIMIT.far} minPolarAngle={LIMIT.flat} maxPolarAngle={LIMIT.low} mouseButtons={BUTTONS} zoomSpeed={1.5} rotateSpeed={0.9} onStart={() => { moving.current = null; }} />;
+  return null;
 }
 
 /** Puts every name beside its point, and finds room for it. Two names never cover each other. */

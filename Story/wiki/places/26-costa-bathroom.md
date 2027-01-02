@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 28-30 |
+| Chapter 1 pages | 29-30 |
 | Story time | Wednesday, late afternoon |
 | Place on the map | Step 95, left side, first floor |
 | GPS of the place | 44.4044032, 8.8983757. Middle of the bathroom, 18.6 m above the sea. Room ([what this means](gps.md)) |
@@ -36,10 +36,10 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| A white water heater, high on the bathroom wall, like a fat bomb | Chapter, p.28 |
-| It's thirty years old and holds eighty litres | Chapter, p.28 |
+| A white water heater, high on the bathroom wall, like a fat bomb | Chapter, p.29 |
+| It's thirty years old and holds eighty litres | Chapter, p.29 |
 | A ladder with the word RAVECCA burned into it, on the side we can't read | Chapter, p.25 |
-| A bucket, a soup pot, a vase | Chapter, p.29 |
+| A bucket, a soup pot, a vase | Chapter, p.30 |
 | The edge of the bath, where Dario sits | Chapter, p.30 |
 | A doorway, where Viola stands | Chapter, p.30 |
 | Later: a new shiny tap under the tank | Chapter, p.30 |
@@ -71,7 +71,7 @@ Position of bath and sink, tiles, sizes. Lens, colours and light details are als
 | | |
 |---|---|
 | Saved image | `The Costas' bathroom.webp` |
-| Result | Finished. Main reference for pages 28-30 |
+| Result | Finished. Main reference for pages 29-30 |
 
 **Notes:**
 - The heater lies on its side in the corner. The small window is on the right wall.

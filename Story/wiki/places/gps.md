@@ -13,7 +13,7 @@ Status: first version, 2027-01-01. Open to changes. No story secrets on this pag
 | Port | The real ferry terminal is 1.1 km away in a straight line, 1.2 km by the road along the sea |
 | Funicular | Its upper station is 74 m north of the top corner. It goes down to the city centre, 2.7 km to the east |
 
-**Why here:** in the story, the lane goes **east** along the sea to the port (p.22, 52). So the street must be just west of the real ferry terminal, with the hills to the north.
+**Why here:** in the story, the lane goes **east** along the sea to the port (p.23, 61). So the street must be just west of the real ferry terminal, with the hills to the north.
 **What is invented:** the street, the dock, the road to the port and the funicular line. In the real city, this place is part of the commercial port, and a long sea wall stands in front of it. The story doesn't have them (p.3), so the map must not show them.
 
 ## 2. How exact each point is
@@ -109,7 +109,6 @@ Direction: 0° is north, 90° east, 180° south, 270° west. Up and down: plus i
 | The lift, upper door | 90, right | Yellow door of the glass box | 44.4044050, 8.8985414 | 14.7 m |
 | Gemma and Osvaldo | 95, left | Street door. Flat on the first floor | 44.4044437, 8.8984686 | 16.0 m |
 | The church | 100, right | Church door | 44.4044500, 8.8986193 | 16.2 m |
-| The man in the suit | 120, left | Blue door | 44.4045400, 8.8984686 | 19.2 m |
 | Ilaria and Viola | 165, right | Their window, second floor | 44.4047424, 8.8985314 | 32.4 m |
 | Elvio and Barone | 195, left | Brown door, ground floor | 44.4048594, 8.8984686 | 29.8 m |
 | Loredana | 200, right | Her window, first floor | 44.4048819, 8.8985314 | 34.4 m |

@@ -2,7 +2,7 @@
 
 **Contains secrets.** Small character, short answers. In one line: he climbs every staircase in Genoa, and can't sit still in his own home.
 
-**Rule (decided 2026-12-31): he never appears in chapter 1.** Not shown, not heard. People only say his name (pages 53 and 58).
+**Rule (decided 2026-12-31): he never appears in chapter 1.** Not shown, not heard. People only say his name (pages 62 and 67).
 First seen in chapter 2, where Elvio bites his neck.
 **Decided 2026-12-30:** it's fine that readers meet him only minutes before the bite. His death doesn't need to hurt much.
 

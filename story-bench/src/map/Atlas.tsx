@@ -1,4 +1,5 @@
 // The map: the land in 3D, the names over it, the tools, and everything about a chosen place.
+import { small } from "../data/picture.ts";
 import { lazy, memo, Suspense, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { atlasOf, atStep, eyeGroups, findOn, HOUSE_CARD, measure, seenFrom, stepOf, DEEP, STEPS, type Eye, type Point, type Stop } from "../data/atlas.ts";
@@ -11,7 +12,7 @@ import { say } from "../i18n/say.ts";
 import { Large } from "../ui/Large.tsx";
 import { FlatMap } from "./FlatMap.tsx";
 import { calm, hover, useHover } from "./hover.ts";
-import { ground } from "./land.ts";
+import { ground, LIGHT } from "./land.ts";
 import { Face, PlacePanel } from "./PlacePanel.tsx";
 import { StepRuler, useStep } from "./StepRuler.tsx";
 import type { Api, Pin, View } from "./World.tsx";
@@ -31,7 +32,7 @@ export const Atlas = () => <Shelf title="Map">{(seen) => own(seen.codex.places).
 /** The address keeps the view, so that a link opens the same map. Anything wrong in it is ignored. */
 function useAddress() {
   const [params, setParams] = useSearchParams();
-  const set = useCallback((values: Record<string, string>) => setParams((old) => { const next = new URLSearchParams(old); for (const [k, v] of Object.entries(values)) if (v) next.set(k, v); else next.delete(k); return next; }, { replace: true }), [setParams]);
+  const set = useCallback((values: Record<string, string>) => setParams((old) => { const next = new URLSearchParams(location.search || old); for (const [k, v] of Object.entries(values)) if (v) next.set(k, v); else next.delete(k); return next; }, { replace: true }), [setParams]);
   return [params, set] as const;
 }
 const readView = (text: string | null): View | null => { const v = (text ?? "").split(",").map(Number); return v.length === 5 && v.every(Number.isFinite) && v[2]! >= 9 && v[2]! <= 9500 && Math.abs(v[0]!) < 7500 && Math.abs(v[1]!) < 6500 ? { e: v[0]!, n: v[1]!, far: v[2]!, turn: v[3]!, tilt: Math.max(0.02, Math.min(1.52, v[4]!)) } : null; };
@@ -68,8 +69,7 @@ function Sheet({ codex, author, chapter, who }: Seen) {
   const close = () => { const id = at; put({ place: "", inside: "" }); setWatch(null); setHouse(null); document.getElementById(`pin-${id}`)?.focus({ preventScroll: true }); };
   const clickable = useCallback((b: string) => { const card = HOUSE_CARD[b]; return card ? atlas.stops.some((s) => s.id === card) : author; }, [atlas, author]);
   const onHouse = useCallback((b: string) => { const card = HOUSE_CARD[b]; if (card) openStop(card); else if (!measuring) { put({ place: "", inside: "" }); setHouse(b); } }, [openStop, put, measuring]);
-  const settle = useRef(put); settle.current = put;
-  const onMove = useCallback((v: View, settled: boolean) => { const s = Math.round(Math.min(STEPS, Math.max(0, v.n / DEEP))); if (!document.activeElement?.matches(".step-side input") && useStep.getState().step !== s) useStep.setState({ step: s }); if (settled) settle.current({ view: [v.e.toFixed(1), v.n.toFixed(1), v.far.toFixed(0), v.turn.toFixed(2), v.tilt.toFixed(2)].join(",") }); }, []);
+  const onMove = useCallback((v: View, settled: boolean) => { const s = Math.round(Math.min(STEPS, Math.max(0, v.n / DEEP))); if (!document.activeElement?.matches(".step-side input") && useStep.getState().step !== s) useStep.setState({ step: s }); if (settled) { const next = new URLSearchParams(location.search); next.set("view", [v.e.toFixed(1), v.n.toFixed(1), v.far.toFixed(0), v.turn.toFixed(2), v.tilt.toFixed(2)].join(",")); history.replaceState(history.state, "", `?${next}`); } }, []);
   const [flying, setFlying] = useState(false), [hint, setHint] = useState(true);
   const look = (list: Eye[]) => { setShown(0); setMany(null); if (!flat) setFlying(true); if (flat || !api.current) setLarge(list); else api.current.look(list[0]!, () => setLarge(list)); };
   const fail = useCallback(() => setBroken(true), []), ground0 = useCallback(() => { setMany(null); }, []);
@@ -101,14 +101,15 @@ function Sheet({ codex, author, chapter, who }: Seen) {
       {positions?.error !== null && positions && <p role="alert" className="note map-note">{author ? `The positions in wiki/places/gps.json cannot be read. ${positions.error} Ask the writer session to repair the file. The map then opens by itself.` : "The map cannot be opened now."}</p>}
       <div ref={top} className="map-tools">
           <Finder atlas={atlas} codex={codex} onPick={(f) => { if (f.stop) openStop(f.stop); else if (f.at) { setFound(f.at); put({ place: "", inside: "" }); api.current?.fly({ e: f.at.e, n: f.at.n, far: Math.min(api.current.view().far, 90) }); } }} />
+          <div className="map-rows">
           {!flat && <div role="group" aria-label="View">
             <button type="button" className="act" onClick={() => api.current?.fly({ ...STREET, far: innerWidth < 700 ? 330 : STREET.far })}>Whole street</button>
             <button type="button" className="act" onClick={() => api.current?.fly({ ...CITY, far: innerWidth < 700 ? 9400 : CITY.far }, 1700)}>City</button>
             <button type="button" className="act" onClick={() => api.current?.fly({ turn: 0 }, 500)}>North up</button>
             <button type="button" className="act" aria-label="Turn left" onClick={() => api.current?.fly({ turn: api.current.view().turn - 0.5 }, 400)}>↶</button>
             <button type="button" className="act" aria-label="Turn right" onClick={() => api.current?.fly({ turn: api.current.view().turn + 0.5 }, 400)}>↷</button>
-            <button type="button" className="act" aria-label="Smaller" onClick={() => api.current && zoomSafe(api.current, { far: api.current.view().far * 1.5 })}>−</button>
-            <button type="button" className="act" aria-label="Larger" onClick={() => api.current && zoomSafe(api.current, { far: api.current.view().far / 1.5 })}>+</button>
+            <button type="button" className="act" aria-label="Smaller" data-far onClick={() => api.current && zoomSafe(api.current, { far: api.current.view().far * 1.5 })}>−</button>
+            <button type="button" className="act" aria-label="Larger" data-far onClick={() => api.current && zoomSafe(api.current, { far: api.current.view().far / 1.5 })}>+</button>
           </div>}
           <div role="group" aria-label="Show on the map">
             <button type="button" className="act" aria-pressed={night} onClick={toggle("light", night, "night")}>Night</button>
@@ -119,6 +120,7 @@ function Sheet({ codex, author, chapter, who }: Seen) {
             <button type="button" className="act" aria-pressed={names} onClick={toggle("names", !names, "off")}>Names</button></>}
             <button type="button" className="act" aria-pressed={measuring} onClick={() => { setMeasuring(!measuring); setEnds([]); }}>Measure</button>
             {works && <button type="button" className="act" aria-pressed={flat} onClick={toggle("map", flat, "flat")}>Flat map</button>}
+          </div>
           </div>
       </div>
       <div className="map-stage" data-night={night} data-panel={covered}>
@@ -131,7 +133,12 @@ function Sheet({ codex, author, chapter, who }: Seen) {
             {cameras && groups.map((g) => <button key={g[0]!.id} type="button" className="pin-eye" data-pin={g[0]!.id} data-show="no" data-round={g[0]!.bearing === null} aria-label={`Camera: ${g[0]!.picture.alt}`} title={say(g[0]!.picture.alt)} onClick={() => (g.length > 1 ? setMany(g) : look(g))}>{g.length > 1 && <span>{g.length}</span>}</button>)}
             {stays.map((s) => atlas.stops.some((x) => x.id === s.placeId) && (s.kind === "group" ? <Link key={s.key} to={`/groups/${s.groupId}${who}`} className="pin-flag" data-pin={s.key} data-show="no"><span className="pin-name">{sayStay(codex, s)}</span></Link> : <span key={s.key} className="pin-flag horde" data-pin={s.key} data-show="no"><span className="pin-name">{sayStay(codex, s)}</span></span>))}
           </div>}
-          {!flat && hint && <p className="map-hint">Drag to move. Hold the right button to turn and tilt. Use the wheel to zoom.</p>}
+          {!flat && !flying && <div className="map-thumb" role="group" aria-label="Zoom and turn">
+            <button type="button" aria-label="Larger" onClick={() => api.current && zoomSafe(api.current, { far: api.current.view().far / 1.6 })}>+</button>
+            <button type="button" aria-label="Smaller" onClick={() => api.current && zoomSafe(api.current, { far: api.current.view().far * 1.6 })}>−</button>
+            <button type="button" aria-label="Turn right" onClick={() => api.current?.fly({ turn: api.current.view().turn + 0.5 }, 400)}>↷</button>
+          </div>}
+          {!flat && hint && <p className="map-hint">{LIGHT ? "One finger moves the map. Two fingers zoom, turn and tilt it." : "Drag to move. Hold the right button to turn and tilt. Use the wheel to zoom."}</p>}
           {many && <div className="map-many sheet" role="group" aria-label="Pictures from this camera"><p className="sub">Pictures from this camera</p>{many.map((e) => <button key={e.id} type="button" className="to-place" onClick={() => look([e])}>{e.picture.alt}</button>)}<button type="button" className="act" onClick={() => setMany(null)}>Close</button></div>}
           {(measuring || watch) && <div className="map-says sheet" role="status">{measuring ? result ? <><strong>{ends[0]!.name}</strong> <span aria-hidden="true">–</span> <strong>{ends[1]!.name}</strong><p>{`${result.metres < 1000 ? result.metres.toFixed(1) : Math.round(result.metres)} metres in a straight line`}</p>{result.steps !== null && <p>{result.steps === 1 ? "1 step" : `${result.steps} steps`}</p>}{result.steps !== null && <p>{`${Math.abs(result.up).toFixed(1)} metres ${result.up >= 0 ? "higher" : "lower"}`}</p>}</> : <p>{ends.length === 1 ? "Now click the second place." : "Click two places."}</p> : <p>Yellow lines are free. Dark lines meet a wall.</p>}</div>}
           {rooms.length > 0 && <div className="map-says sheet rooms"><p className="sub">Rooms with a picture</p>{rooms.map((e) => <button key={e.id} type="button" className="to-place" onClick={() => look([e])}>{e.picture.alt}</button>)}</div>}
@@ -169,7 +176,7 @@ const StopPin = memo(function StopPin({ stop: s, style, homes, on, onOpen }: { s
   return (
     <button type="button" id={`pin-${s.id}`} className="map-pin" data-pin={s.id} data-show={style ? "full" : "no"} data-hot={hot} data-sure={s.accuracy === "exact" || s.accuracy === "real"} style={style} aria-pressed={on} aria-label={s.name} onClick={() => onOpen(s.id)} onPointerEnter={() => hover(s.id)} onPointerLeave={() => hover(null)} onFocus={() => hover(s.id)} onBlur={() => hover(null)}>
       <i className="pin-stem" />
-      <span className="pin-photo">{image && !gone ? <img src={`/api/images/${image.src}`} alt="" draggable={false} decoding="async" onError={() => setGone(true)} /> : <svg viewBox="-24 -24 48 48" aria-hidden="true"><path d={SYMBOL[s.place?.kind ?? "unknown"]} /></svg>}</span>
+      <span className="pin-photo">{image && !gone ? <img src={small(image.src, 120)} alt="" draggable={false} decoding="async" onError={() => setGone(true)} /> : <svg viewBox="-24 -24 48 48" aria-hidden="true"><path d={SYMBOL[s.place?.kind ?? "unknown"]} /></svg>}</span>
       {here.length > 0 && <span className="pin-faces">{here.map((h) => <Face key={h.person.id} home={h} />)}</span>}
       <span className="pin-name">{s.name}</span>
     </button>

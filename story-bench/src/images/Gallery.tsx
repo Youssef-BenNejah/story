@@ -1,3 +1,4 @@
+import { small as copy } from "../data/picture.ts";
 import { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { PageFrame, useSeen } from "../app/PageFrame.tsx";
@@ -74,7 +75,7 @@ function Brief({ person, here, codex, who, open, choose }: { person: Person; her
   const name = nameOf(person), line = person.job ?? person.background, ties = firstTies(codex, person, here), image = person.images.find((i) => i.kind === "full-body") ?? person.images[0]!;
   return (
     <li className="sheet gal-person">
-      <button type="button" className="gal-figure" aria-label={`See it large: ${image.alt}`} onClick={() => open(name, person.images, person.images.indexOf(image))}><img src={`/api/images/${image.src}`} alt="" loading="lazy" draggable={false} /></button>
+      <button type="button" className="gal-figure" aria-label={`See it large: ${image.alt}`} onClick={() => open(name, person.images, person.images.indexOf(image))}><img src={copy(image.src, 300)} alt="" loading="lazy" draggable={false} /></button>
       <div className="min-w-0">
         <h4 className="name gal-name"><Link to={personLink(person.id, who)}>{name}</Link></h4>
         {line && <p>{line.text}</p>}
@@ -91,7 +92,7 @@ function One({ person, codex, who, open }: { person: Person; codex: Codex; who: 
   return (
     <section className="sheet gal-one" aria-labelledby="gal-one">
       <div className="gal-head">
-        <button type="button" className="gal-figure" aria-label={`See it large: ${main.alt}`} onClick={() => open(name, person.images, person.images.indexOf(main))}><img src={`/api/images/${main.src}`} alt="" draggable={false} /></button>
+        <button type="button" className="gal-figure" aria-label={`See it large: ${main.alt}`} onClick={() => open(name, person.images, person.images.indexOf(main))}><img src={copy(main.src, 600)} alt="" draggable={false} /></button>
         <div className="min-w-0">
           <h3 id="gal-one" className="gal-title"><Link to={personLink(person.id, who)}>{name}</Link></h3>
           {line && <p className="text-xl">{line.text}</p>}
@@ -100,7 +101,7 @@ function One({ person, codex, who, open }: { person: Person; codex: Codex; who: 
       </div>
       {KINDS.map(([title, kind]) => { const list = person.images.filter((i) => i.kind === kind); return list.length > 0 && (
         <div key={kind}><h4 className="sub">{title}</h4><ul className={`gal-looks ${kind}`}>{list.map((i) => (
-          <li key={i.src}><button type="button" aria-label={`See it large: ${i.alt}`} onClick={() => open(name, person.images, person.images.indexOf(i))}><img src={`/api/images/${i.src}`} alt="" loading="lazy" draggable={false} /></button>{i.label && <p className="name">{i.label}</p>}{i.note && <p>{i.note.text}</p>}</li>))}</ul></div>); })}
+          <li key={i.src}><button type="button" aria-label={`See it large: ${i.alt}`} onClick={() => open(name, person.images, person.images.indexOf(i))}><img src={copy(i.src, 300)} alt="" loading="lazy" draggable={false} /></button>{i.label && <p className="name">{i.label}</p>}{i.note && <p>{i.note.text}</p>}</li>))}</ul></div>); })}
     </section>
   );
 }
@@ -110,7 +111,7 @@ function Places({ scenes, author, who, chapter, chosen, open, small = false }: {
   return (
     <ul className={small ? "gal-places small" : "gal-places"}>{scenes.map((s, at) => (
       <li key={s.image.src} className="sheet gal-scene" id={s.image.src.replace(/[/.]/g, "-")}>
-        <button type="button" className="gal-photo" aria-label={`See it large: ${s.image.alt}`} onClick={() => open(nameOf(s.place), shots, at)}><img src={`/api/images/${s.image.src}`} alt="" loading="lazy" draggable={false} /></button>
+        <button type="button" className="gal-photo" aria-label={`See it large: ${s.image.alt}`} onClick={() => open(nameOf(s.place), shots, at)}><img src={copy(s.image.src, 600)} alt="" loading="lazy" draggable={false} /></button>
         <div className="gal-words">
           <h4 className="name gal-name"><Link to={`/map${who}${who ? "&" : "?"}place=${s.place.id}`}>{nameOf(s.place)}</Link></h4>
           {s.image.onPages && <p className="gal-pages">{/[-,]/.test(s.image.onPages) ? `Pages ${s.image.onPages}` : `Page ${s.image.onPages}`}</p>}

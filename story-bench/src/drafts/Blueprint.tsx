@@ -1,3 +1,4 @@
+import { small } from "../data/picture.ts";
 import { Link } from "react-router";
 import { cluesOf, dogsIn, openingOf, pictureFor, planOf, tableKind, wantsOf, type Block, type Papers, type PlanClue, type PlanPart, type Section } from "../data/drafts.ts";
 import type { Codex } from "../data/schema.ts";
@@ -44,7 +45,7 @@ function Scenes({ plan, papers, codex, page }: { plan: PlanPart[] } & Props) {
       return (
         <li key={p.number} className="sheet dr-scene" data-phase={p.phase ?? undefined}>
           <header>
-            {picture && <img src={`/api/images/${picture.src}`} alt={picture.alt} loading="lazy" />}
+            {picture && <img src={small(picture.src, 600)} alt={picture.alt} loading="lazy" />}
             <span className="dr-number" aria-hidden="true">{p.number}</span>
             <div><h4>{title || `Part ${p.number}`}</h4><p>{p.phase && <b>{PHASE[p.phase]}{p.says?.includes(",") ? `,${p.says.split(",").slice(1).join(",")}` : ""}. </b>}<Link to={page(p.from)}>Pages {p.from} to {p.to}</Link></p>{where && <p>{where}</p>}</div>
           </header>

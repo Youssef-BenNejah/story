@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 37 |
+| Chapter 1 pages | 39-40 |
 | Story time | Thursday, about 14:30 |
 | Place on the map | The port, inside the terminal, behind the ticket desks |
 | GPS of the place | 44.4106059, 8.9087563. Middle of the staff room, 1.2 m above the sea. New choice ([what this means](gps.md)) |
@@ -36,11 +36,11 @@ Status: first version, 2026-12-31. Open to changes.
 ## 4. Fixed details, with their source
 | Detail | Source |
 |---|---|
-| A small staff room with a glass wall | Chapter, p.37 |
-| A telephone | Chapter, p.37 |
-| A bag, with an envelope and two train tickets, hidden | Chapter, p.37 |
-| A boat drawn in the breath on the glass, first with two people, then three | Chapter, p.37 |
-| Dario folds his ladder outside | Chapter, p.37 |
+| A small staff room with a glass wall | Chapter, p.40 |
+| A telephone | Chapter, p.39 |
+| A bag, with an envelope and two train tickets, hidden | Chapter, p.40 |
+| A boat drawn in the breath on the glass, first with two people, then three | Chapter, p.40 |
+| Dario folds his ladder outside | Chapter, p.39 |
 | The staff eat their lunch here | Book version |
 | It's behind the desks | Book version |
 
@@ -70,7 +70,7 @@ Size, kitchen corner, table. Lens, colours and light details are also new, unles
 | | |
 |---|---|
 | Saved image | `The staff room with the glass wall.webp` |
-| Result | Finished. Main reference for page 37 |
+| Result | Finished. Main reference for pages 39-40 |
 
 **Notes:**
 - The ship looks further away than in image 8. In close panels, show only a white wall with the blue band.

@@ -195,7 +195,7 @@ for (const width of [1920, 1280, 390]) for (const [name, path] of [["timeline", 
     await expect(page.locator(name === "wall-compare" ? ".react-flow__node" : "main").first()).toBeVisible();
     await page.evaluate(() => document.fonts.ready);
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
-    expect(await page.evaluate(() => [...document.querySelectorAll("button, select, summary, .screen, .choice, .etag, .stop a, input[type=range]")].filter((e) => e.getBoundingClientRect().height < 43.5 && !e.closest(".react-flow")).map((e) => e.textContent))).toEqual([]);
+    expect(await page.evaluate(() => [...document.querySelectorAll("button, select, summary, .screen, .choice, .etag, .stop a, input[type=range]")].filter((e) => e.getClientRects().length > 0 && e.getBoundingClientRect().height < 43.5 && !e.closest(".react-flow")).map((e) => e.textContent))).toEqual([]);
     if (name !== "wall-compare") expect(await page.evaluate(() => [...document.querySelectorAll<HTMLElement>("main *:not(svg *)")].filter((e) => e.offsetParent && !e.closest(".sr-only") && [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent!.trim()) && parseFloat(getComputedStyle(e).fontSize) < 13).map((e) => e.textContent))).toEqual([]);
     await page.screenshot({ path: `tests/screenshots/time-${name}-${width}.png`, fullPage: name !== "wall-compare" });
   });

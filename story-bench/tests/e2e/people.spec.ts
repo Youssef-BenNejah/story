@@ -104,7 +104,7 @@ for (const width of [1920, 1280, 390]) for (const [name, path] of [["cast", "peo
     await expect(page.locator("main")).toBeVisible();
     await page.evaluate(() => document.fonts.ready);
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
-    const small = await page.evaluate(() => [...document.querySelectorAll("button, select, .screen, .choice")].filter((e) => e.getBoundingClientRect().height < 43.5).map((e) => e.textContent));
+    const small = await page.evaluate(() => [...document.querySelectorAll("button, select, .screen, .choice")].filter((e) => e.getClientRects().length > 0 && e.getBoundingClientRect().height < 43.5).map((e) => e.textContent));
     expect(small).toEqual([]);
     const tiny = await page.evaluate(() => [...document.querySelectorAll<HTMLElement>("main *")].filter((e) => e.offsetParent && !e.closest(".sr-only") && [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent!.trim()) && parseFloat(getComputedStyle(e).fontSize) < 13).map((e) => e.textContent));
     expect(tiny).toEqual([]);
@@ -123,7 +123,7 @@ test("the model sheet: views and faces, and a reader never gets the hidden ones"
   ];
   h.details = [{ area: "look", title: "Hair", facts: [f("Dark", "public")] }, { area: "look", title: "Pocket", facts: [f("A zircon", "unset")] }];
   await page.route("/api/codex", (r) => r.fulfill({ json: { codex: c, version: "test", waiting: 0 } }));
-  await page.route("/api/images/**", (r) => r.fulfill({ contentType: "image/svg+xml", body: '<svg xmlns="http://www.w3.org/2000/svg" width="9" height="9"/>' }));
+  await page.route(/\/api\/(images|small)\//, (r) => r.fulfill({ contentType: "image/svg+xml", body: '<svg xmlns="http://www.w3.org/2000/svg" width="9" height="9"/>' }));
   await page.goto("/people/char_hero");
   await expect(page.locator(".views li")).toHaveCount(1); await expect(page.locator(".faces li")).toHaveCount(2);
   await expect(page.locator(".versions")).toHaveCount(0);

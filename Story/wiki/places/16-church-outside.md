@@ -9,7 +9,7 @@ Status: first version, 2026-12-31. Open to changes.
 ## 1. At a glance
 | | |
 |---|---|
-| Chapter 1 pages | 15 |
+| Chapter 1 pages | 15, 48, 63, 70 |
 | Story time | A November day, one year before |
 | Place on the map | Step 100, right side, on a small square |
 | GPS of the place | 44.4044500, 8.8986193. Church door, 16.2 m above the sea. Exact ([what this means](gps.md)) |
@@ -40,7 +40,7 @@ Status: first version, 2026-12-31. Open to changes.
 | The street full of people in black | Chapter, p.15 |
 | A church on a small square, step 100 | Map |
 | A clock on the wall of the church | Book version |
-| A church bell | Chapter, p.49 |
+| A church bell | Chapter, p.57 |
 | The lift is 10 steps lower | Map |
 
 ## 5. Light, colours and size

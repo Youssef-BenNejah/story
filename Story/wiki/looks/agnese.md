@@ -67,9 +67,9 @@ From her approved sheet: age, height, thin body, long arms, straight black hair 
 ## 6. Other versions
 | Version | What changes |
 |---|---|
-| **Past Teo's window** (chapter 1, page 40) | The main outfit. Sunglasses on her eyes, helmet under one arm |
-| **Free night** (chapter 1, page 49) | Plain dark blue cotton pyjamas, the watch pinned upside down on the left side, bare feet, no sunglasses |
-| **Called to work** (chapter 1, page 58, only mentioned) | The uniform, one arm in the coat |
+| **Past Teo's window** (chapter 1, page 44) | The main outfit. Sunglasses on her eyes, helmet under one arm |
+| **Free night** (chapter 1, page 57) | Plain dark blue cotton pyjamas, the watch pinned upside down on the left side, bare feet, no sunglasses |
+| **Called to work** (chapter 1, page 67, only mentioned) | The uniform, one arm in the coat |
 
 ## 7. Colours
 | Part | Colour | Hex |

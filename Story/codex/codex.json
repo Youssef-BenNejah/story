@@ -343,7 +343,7 @@
         "reveal": "unset"
       },
       "wound": {
-        "text": "1. One year before the story, he was repairing the engine of the Viola, Nico's boat. One clamp was missing: ten seconds of work.\n2. Gemma called for help. Osvaldo's heart had stopped inside the stuck public lift, and only Dario had the key. He put the clamp in his pocket, ran, and kept Osvaldo alive for about twenty minutes.\n3. He came back exhausted, sure that the repair was done. Nico asked, \"Is she finished?\" He shouted, \"Finished! Go!\"\n4. Nico took the boat out to save it from the storm. Dario has never used the word \"finished\" since.\n5. Dario found the clamp in his pocket and remembered.\n6. He tried the phone and radio, too late: the boat was in the storm, with no signal.\n7. He raised the alarm. The coastguard asked if the engine was in good order. He didn't answer, and has never told anyone that the repair wasn't finished.\nHelping someone was not his fault. His silence was.",
+        "text": "1. One year before the story, he was repairing the engine of the Viola, Nico's boat. One clamp was missing: ten seconds of work.\n2. Gemma called for help. Osvaldo's heart had stopped inside the stuck public lift, and only Dario had the key. He put the clamp in his pocket, ran, and kept Osvaldo alive for about twenty minutes (his heart stopped after the first seven).\n3. He came back exhausted, sure that the repair was done. Nico asked, \"Is she finished?\" He shouted, \"Finished! Go!\"\n4. Nico took the boat out to save it from the storm. Dario has never used the word \"finished\" since.\n5. Dario found the clamp in his pocket and remembered.\n6. He tried the phone and radio, too late: the boat was in the storm, with no signal.\n7. He raised the alarm, but not the reason. Later the coastguard asked if the engine was in good order. Viola, in the doorway, called out that Dario had finished it. He didn't correct her, and has never told anyone that the repair wasn't finished.",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -650,6 +650,48 @@
               "text": "Cold, quiet, controlled. When he speaks, people stop talking.",
               "status": "confirmed",
               "reveal": "public"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Sunday: five minutes about Nico",
+          "facts": [
+            {
+              "text": "On Wednesday at dawn, at the dock, Ilaria asks him to speak for five minutes about Nico. He can't say anything true without the clamp, so on Saturday he tries to tell her first.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "Later that night he writes three lines. The pencil stops after \"I said\", because he hears Elvio.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "The newspaper calls Nico careless, because \"the mechanic reported no fault in the engine\". Dario answers aloud, \"Nico wasn't careless.\"",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "He never looks bad by accident",
+          "facts": [
+            {
+              "text": "He never lies. He asks Elvio if the beef is boar and gives him until Saturday. He promises Ilaria the whole truth on Sunday morning, before the church.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "He offers Elvio the lift, though he has avoided it for a year. He hides only how Elvio was hurt, and only until the next day.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "He warns all eleven families about the meat. He ties himself to Elvio's door with the scarf.",
+              "status": "confirmed",
+              "reveal": "unset"
             }
           ]
         },
@@ -1603,6 +1645,11 @@
               "text": "The page of signatures for Carlo becomes the last trace of the whole street. One night, Dario silently signs it.",
               "status": "confirmed",
               "reveal": "unset"
+            },
+            {
+              "text": "She gets exactly thirty names.",
+              "status": "confirmed",
+              "reveal": "unset"
             }
           ]
         },
@@ -1697,6 +1744,22 @@
           "facts": [
             {
               "text": "She stays almost silent for a while. No jokes too soon. Her first question after that is a big moment for Dario and for the reader.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Sunday, for her father",
+          "facts": [
+            {
+              "text": "She is angry about the lunch for her father. \"You remember people who are gone. He's only late.\" She shouts at Gemma, then makes her write 44 chairs.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "She tells everybody that Dario repaired the engine, and means it as praise.",
               "status": "confirmed",
               "reveal": "unset"
             }
@@ -2588,6 +2651,17 @@
           ]
         },
         {
+          "area": "inside",
+          "title": "His last morning with Ilaria",
+          "facts": [
+            {
+              "text": "He spent their holiday money on the engine and told her by singing it. She didn't speak to him on his last morning. She was going to do it at dinner.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
           "area": "look",
           "title": "Body",
           "facts": [
@@ -3349,7 +3423,7 @@
               "reveal": "unset"
             },
             {
-              "text": "Day 0: she tells him, \"You look at me like you owe me money.\" He almost tells her the truth. She asks, \"Then is it for me, or for you?\" and he closes his hand. He will never have another chance.",
+              "text": "On Saturday night he comes very close to telling her the truth. She asks him without a sound: \"Tell me.\" Then Viola makes her laugh, and he closes his hand. He promises to tell her on Sunday, before the church. He never can.",
               "status": "confirmed",
               "reveal": "unset"
             }
@@ -3392,6 +3466,32 @@
             },
             {
               "text": "After: Viola sees her mother through the glass. She has turned.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Sunday, for Nico",
+          "facts": [
+            {
+              "text": "On Wednesday at the dock she asks Dario to speak about Nico. On Thursday she asks again, quickly, like a small thing. On Saturday she finds the sheet empty.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "On Saturday she learns that he knows about Bologna. She wants to tell Viola on Monday.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "She asks Dario if Nico was careless. \"No. Never.\" He promises to tell her everything on Sunday, before the church. She never hears it.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "He says only that Nico asked if Osvaldo was alive. \"There's your five minutes. Say that.\"",
               "status": "confirmed",
               "reveal": "unset"
             }
@@ -4252,7 +4352,7 @@
           "title": "Chapter 1",
           "facts": [
             {
-              "text": "\"Nobody ever asks her anything\": he says it about Agnese, the night nurse, and also means himself.\nSix customers don't pay. It looks like a joke. It's why the bar is closing.\nA letter from the bank, folded, stops the coffee machine from shaking. One line can be read: \"before 30 November\".\nAn old man wants to pay for eleven coffees with everything in his pocket. Teo looks at the letter, and pushes the coins back: \"Tomorrow.\"",
+              "text": "\"Nobody ever asks her anything\": he says it about Agnese, the night nurse, and also means himself.\nSix customers don't pay. It looks like a joke. It's why the bar is closing.\nA letter from the bank, folded, stops the coffee machine from shaking. One line can be read: \"before 30 November\".\nAn old man wants to pay for eleven coffees with everything in his pocket. Teo looks at the letter, and pushes the coins back: \"He pulled out four. You don't get to keep that one for yourself.\" The old man wants to owe nobody on Sunday: on the day of the storm, Nico pulled his boat out first.",
               "status": "confirmed",
               "reveal": "unset"
             }
@@ -4288,6 +4388,11 @@
               "text": "On Thursday she asks, \"And you? What do you drink?\" Nobody had ever asked. \"Water. I hate coffee.\" She keeps it secret.",
               "status": "confirmed",
               "reveal": "unset"
+            },
+            {
+              "text": "He carries Nico's big chair to the church with her, and wipes its arms.",
+              "status": "confirmed",
+              "reveal": "unset"
             }
           ]
         },
@@ -4297,6 +4402,11 @@
           "facts": [
             {
               "text": "He brings her scooter to be repaired and cleans the mirrors. She doesn't know who did it.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "On Thursday he opens the door, says \"Ag—\", and hides behind the coffee machine.",
               "status": "confirmed",
               "reveal": "unset"
             }
@@ -6641,6 +6751,28 @@
           ]
         },
         {
+          "area": "inside",
+          "title": "The padlock",
+          "facts": [
+            {
+              "text": "On Thursday he comes to Dario's workshop for a padlock. Dario sees the dog's hairs on his jacket, and gives him the padlock for nothing. That padlock later closes the kitchen with the meat.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "The promise about the leg",
+          "facts": [
+            {
+              "text": "Elvio asks him not to mention the leg: \"If they see the leg, they'll know.\" Dario gives his word.",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
           "area": "look",
           "title": "Body",
           "facts": [
@@ -8067,7 +8199,12 @@
               "reveal": "unset"
             },
             {
-              "text": "Saturday night: she asks him her three questions. He hides the leg, so she says that Elvio can wait.",
+              "text": "Saturday night: she asks him if Elvio is hurt. He says that Elvio has a fever, can't drink, and is hurt, but he has given his word not to say how. So she says that she's calling Dr Ferri.",
+              "status": "confirmed",
+              "reveal": "unset"
+            },
+            {
+              "text": "She asks him to sit next to her on Sunday, in Samuele's place.",
               "status": "confirmed",
               "reveal": "unset"
             }
@@ -8078,7 +8215,7 @@
           "title": "Samuele",
           "facts": [
             {
-              "text": "On Wednesday he writes that he can't come on Sunday. \"Good! I hadn't cooked anything anyway.\" She lays the new tablecloth for one.",
+              "text": "He was coming on Sunday, for Nico's lunch. On Wednesday he writes that he can't. \"Good! I hadn't cooked anything anyway.\" She lays the new tablecloth for one.",
               "status": "confirmed",
               "reveal": "unset"
             }
@@ -8086,10 +8223,10 @@
         },
         {
           "area": "inside",
-          "title": "Fabio",
+          "title": "Luca",
           "facts": [
             {
-              "text": "A new operator. On her day off he calls her at home when a child won't talk to him. In chapter 1, she helps Luca, whose mother fell from a ladder. \"When it's coming, I'll tell you, and it'll be true.\" Afterwards she tells Dario that it was \"nobody\".",
+              "text": "A boy of the city. His mother, Elena, is her friend, and Loredana's number is on their fridge. In chapter 1 his mother falls from a ladder, and he calls that number. Dario calls the ambulance on his own phone. \"When it's coming, I'll tell you, and it'll be true.\" Afterwards she tells Dario that it was \"nobody\".",
               "status": "confirmed",
               "reveal": "unset"
             }
@@ -8114,6 +8251,28 @@
               "text": "The ferry stranded on Day 7 could be Samuele's.",
               "status": "proposed",
               "reveal": "author"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "Elvio",
+          "facts": [
+            {
+              "text": "She smells bleach from his house and thinks he's cleaning for Nico. On Saturday he answers her with one knock. She tells Dario: \"If he stops, you break that door!\"",
+              "status": "confirmed",
+              "reveal": "unset"
+            }
+          ]
+        },
+        {
+          "area": "inside",
+          "title": "The note on the scooter",
+          "facts": [
+            {
+              "text": "Teo brought Agnese's scooter to Dario at night with a note, \"She coughs\". Loredana guesses who wrote it.",
+              "status": "confirmed",
+              "reveal": "unset"
             }
           ]
         },
@@ -8713,7 +8872,7 @@
           "learnsInChapter": null
         },
         {
-          "text": "Who cleaned her mirrors. She suspects Osvaldo, because he polishes everything.",
+          "text": "Who had her scooter repaired and cleaned her mirrors. Viola knows that it was Teo, and doesn't tell. She suspects Osvaldo, because he polishes everything.",
           "status": "confirmed",
           "reveal": "unset",
           "learnsInChapter": null
@@ -8812,7 +8971,7 @@
           "title": "Chapter 1",
           "facts": [
             {
-              "text": "On Thursday evening she walks past Teo's bar in sunglasses, with her helmet. He watches her go.\nWhen Viola rings on Saturday at seven, she says good morning and cries.\nSaturday is her free night. At nine she's wide awake, doing a crossword. Then she's called in, and runs up to her scooter with one arm in her coat.",
+              "text": "On Thursday evening she walks past Teo's bar in sunglasses, with her helmet. He watches her go.\nWhen Viola rings on Saturday at seven, she examines Viola first: \"You don't sleep.\" Then Viola asks her the same question, and she answers \"No\" and cries.\nUnder her cup lies the unsigned request for day work.\nSaturday is her free night. At nine she's wide awake, doing a crossword. Then she's called in, and runs up to her scooter with one arm in her coat.",
               "status": "confirmed",
               "reveal": "unset"
             }
@@ -9838,7 +9997,7 @@
       "to": "char_bruna",
       "type": "hides-from",
       "text": {
-        "text": "Loredana asks, \"Is he hurt anywhere?\" and he says only, \"He has a fever.\"",
+        "text": "Loredana asks if Elvio is hurt. \"He has a fever. He can't drink. And he's hurt. I gave him my word not to say how.\"",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -9969,7 +10128,9 @@
         "reveal": "unset"
       },
       "arcId": null,
-      "chapters": [],
+      "chapters": [
+        1
+      ],
       "placeId": null,
       "storyLineId": null,
       "people": [
@@ -10031,7 +10192,9 @@
       "order": 20,
       "dateText": null,
       "arcId": null,
-      "chapters": [],
+      "chapters": [
+        1
+      ],
       "placeId": "place_sea",
       "storyLineId": null,
       "people": [
@@ -10084,13 +10247,15 @@
       "name": null,
       "status": "confirmed",
       "reveal": "unset",
-      "source": "Round 4: PEOPLE",
+      "source": "characters.md: 3. The wound. 01-blueprint.md, version 14",
       "images": [],
       "sample": false,
       "order": 30,
       "dateText": null,
       "arcId": null,
-      "chapters": [],
+      "chapters": [
+        1
+      ],
       "placeId": null,
       "storyLineId": null,
       "people": [
@@ -10106,7 +10271,7 @@
         }
       ],
       "action": {
-        "text": "Dario raised the alarm, but never says that he forgot to finish the repair.",
+        "text": "Dario raised the alarm, but not the reason. Later the coastguard asks if the engine was in good order. Viola, in the doorway, calls out that Dario finished it. He doesn't correct her. The report says \"no known fault\", and he never tells anyone that the repair wasn't finished.",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -11074,18 +11239,20 @@
       "name": null,
       "status": "confirmed",
       "reveal": "unset",
-      "source": "characters.md: ILARIA PARODI, 5. Relationships",
+      "source": "characters.md: ILARIA PARODI, 5. Relationships. 01-blueprint.md, version 14",
       "images": [],
       "sample": false,
       "order": 60,
       "dateText": {
-        "text": "Day 0",
+        "text": "Day 0, Saturday evening",
         "status": "confirmed",
         "reveal": "unset"
       },
       "arcId": "arc_1",
-      "chapters": [],
-      "placeId": null,
+      "chapters": [
+        1
+      ],
+      "placeId": "place_dock",
       "storyLineId": null,
       "people": [
         {
@@ -11105,7 +11272,7 @@
         }
       ],
       "action": {
-        "text": "Ilaria tells Dario, \"You look at me like you owe me money.\" He almost tells her the truth. She asks, \"Then is it for me, or for you?\" and he closes his hand. He will never have another chance.",
+        "text": "Ilaria tells Dario, \"You look at me like you owe me money.\" She asks if Nico was careless. \"No. Never.\" He begins to tell her. Viola runs in, happy: Carlo has thirty names. Ilaria still asks, without a sound: \"Tell me.\" He sees them laugh, and closes his hand. He promises: \"Tomorrow. Before the church. I'll tell you everything.\" He never can.",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -11189,7 +11356,8 @@
       },
       "causeIds": [
         "event_dog",
-        "event_elvio_turns"
+        "event_elvio_turns",
+        "event_ferri_call"
       ],
       "resultIds": [
         "event_mother"
@@ -11200,7 +11368,7 @@
         "reveal": "unset"
       },
       "truth": {
-        "text": "Elvio finished turning during the night. On Day 0, Dario let him in and told Loredana only about the fever, not about the leg. Loredana called Dr Ferri herself, so nobody told him about the leg.",
+        "text": "Elvio finished turning during the night. On Day 0, Dario let him in and told Loredana about the fever, and that Elvio was hurt, but not how. He had given his word until tomorrow.",
         "status": "confirmed",
         "reveal": "unset"
       },
@@ -11261,6 +11429,124 @@
         "status": "confirmed",
         "reveal": "unset"
       },
+      "readerBelieves": null,
+      "clueIds": [],
+      "weaponIds": [],
+      "structure": {
+        "classic": null,
+        "tryFail": null
+      }
+    },
+    {
+      "id": "event_nico_lunch",
+      "label": "The street prepares Nico's lunch",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "unset",
+      "source": "world.md: Sunday: the service and the lunch. 01-blueprint.md, version 14",
+      "images": [],
+      "sample": false,
+      "order": 55,
+      "dateText": {
+        "text": "All week, until Saturday at three",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "arcId": "arc_1",
+      "chapters": [
+        1
+      ],
+      "placeId": "place_church",
+      "storyLineId": null,
+      "people": [
+        {
+          "characterId": "char_spouse_hiding",
+          "role": "acts",
+          "want": null
+        },
+        {
+          "characterId": "char_girl",
+          "role": "acts",
+          "want": null
+        },
+        {
+          "characterId": "char_friend",
+          "role": "acts",
+          "want": null
+        },
+        {
+          "characterId": "char_hero",
+          "role": "affected",
+          "want": null
+        },
+        {
+          "characterId": "char_father",
+          "role": "affected",
+          "want": null
+        }
+      ],
+      "action": {
+        "text": "On Sunday, one year after, the street will remember Nico: church at 11:00, then lunch in the church. Everybody brings a chair. Viola makes Gemma write 44 chairs instead of 43, and puts the big one for her father next to the door. Ilaria asks Dario to speak for five minutes.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "causeIds": [],
+      "resultIds": [],
+      "peopleBelieve": null,
+      "truth": {
+        "text": "It never happens. Chapter 2 starts that same Sunday at 7:00.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "readerLearns": null,
+      "readerBelieves": null,
+      "clueIds": [],
+      "weaponIds": [],
+      "structure": {
+        "classic": null,
+        "tryFail": null
+      }
+    },
+    {
+      "id": "event_ferri_call",
+      "label": "Loredana calls Dr Ferri",
+      "name": null,
+      "status": "confirmed",
+      "reveal": "unset",
+      "source": "events.md: D0-1",
+      "images": [],
+      "sample": false,
+      "order": 66,
+      "dateText": {
+        "text": "Saturday night, after Loredana runs to work",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "arcId": "arc_1",
+      "chapters": [
+        2
+      ],
+      "placeId": null,
+      "storyLineId": null,
+      "people": [
+        {
+          "characterId": "char_bruna",
+          "role": "acts",
+          "want": null
+        }
+      ],
+      "action": {
+        "text": "Loredana calls Dr Ferri. Chapter 1 ends before the reader knows if he answers. It is the first scene of chapter 2. Not written yet.",
+        "status": "confirmed",
+        "reveal": "unset"
+      },
+      "causeIds": [],
+      "resultIds": [
+        "event_mother_bite"
+      ],
+      "peopleBelieve": null,
+      "truth": null,
+      "readerLearns": null,
       "readerBelieves": null,
       "clueIds": [],
       "weaponIds": [],
@@ -11424,7 +11710,7 @@
       "name": "Ten Seconds",
       "status": "confirmed",
       "reveal": "public",
-      "source": "final/chapter-01-manga.md. final/chapter-01-book.md. 01-blueprint.md, version 10",
+      "source": "final/chapter-01-manga.md. final/chapter-01-book.md. 01-blueprint.md, version 14",
       "images": [],
       "sample": false,
       "number": 1,
@@ -11440,7 +11726,7 @@
       },
       "tension": null,
       "state": "approved",
-      "pages": 61,
+      "pages": 70,
       "rhythm": {
         "introduce": null,
         "develop": null,
@@ -11656,7 +11942,7 @@
               }
             }
           ],
-          "onPages": "49-50"
+          "onPages": "57-58"
         }
       ],
       "sample": false,
@@ -11689,11 +11975,6 @@
         },
         {
           "text": "The church is at step 100, right side, on a small square.",
-          "status": "confirmed",
-          "reveal": "unset"
-        },
-        {
-          "text": "The man in the suit lives at step 120, left side, behind the blue door.",
           "status": "confirmed",
           "reveal": "unset"
         },
@@ -11790,7 +12071,7 @@
               }
             }
           ],
-          "onPages": "34-36"
+          "onPages": "36-38"
         },
         {
           "src": "place_port/ferry.webp",
@@ -11816,7 +12097,7 @@
               }
             }
           ],
-          "onPages": "34-35"
+          "onPages": "36-37"
         },
         {
           "src": "place_port/staff-room.webp",
@@ -11858,7 +12139,7 @@
               }
             }
           ],
-          "onPages": "37"
+          "onPages": "39-40"
         }
       ],
       "sample": false,
@@ -12073,9 +12354,17 @@
                 "status": "confirmed",
                 "reveal": 1
               }
+            },
+            {
+              "characterId": "char_mother",
+              "how": {
+                "text": "She changes the flowers, hangs up the notice for Sunday, and asks Dario to speak about Nico.",
+                "status": "confirmed",
+                "reveal": 1
+              }
             }
           ],
-          "onPages": "15"
+          "onPages": "16"
         },
         {
           "src": "place_dock/workshop-looking-in.webp",
@@ -12125,7 +12414,7 @@
               }
             }
           ],
-          "onPages": "14, 17, 20-22, 50"
+          "onPages": "14, 17, 22-23, 35, 58-59"
         },
         {
           "src": "place_dock/dario-room.webp",
@@ -12175,7 +12464,7 @@
               }
             }
           ],
-          "onPages": "15-16, 43-48"
+          "onPages": "15, 17, 32, 50-52, 54-56"
         },
         {
           "src": "place_dock/before-the-storm.webp",
@@ -12249,9 +12538,25 @@
                 "status": "confirmed",
                 "reveal": 1
               }
+            },
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "On Thursday she carries the other end of the ladder, with an orange in each pocket.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He walks to the port with his ladder, and comes home with Viola.",
+                "status": "confirmed",
+                "reveal": 1
+              }
             }
           ],
-          "onPages": "22, 52, 58"
+          "onPages": "23, 35, 41, 61, 67"
         },
         {
           "src": "place_dock/nico-boat.webp",
@@ -12378,6 +12683,16 @@
           "text": "The workshop is 7 m along the sea and 5 m deep. A small yellow house, 6 m by 6 m, stands on the left side of the dock.",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "Under the plaque hangs a notice for Sunday, in a plastic cover. Gemma wrote it.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "On Dario's table: a sheet of white paper, almost empty, and a new pencil.",
+          "status": "confirmed",
+          "reveal": "unset"
         }
       ],
       "x": 52,
@@ -12432,9 +12747,25 @@
                 "status": "confirmed",
                 "reveal": 1
               }
+            },
+            {
+              "characterId": "char_girl",
+              "how": {
+                "text": "On Thursday she carries the other end of the ladder, with an orange in each pocket.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "He walks to the port with his ladder, and comes home with Viola.",
+                "status": "confirmed",
+                "reveal": 1
+              }
             }
           ],
-          "onPages": "22, 52, 58"
+          "onPages": "23, 35, 41, 61, 67"
         }
       ],
       "sample": false,
@@ -12521,7 +12852,7 @@
               }
             }
           ],
-          "onPages": "51-54"
+          "onPages": "60-62"
         }
       ],
       "sample": false,
@@ -12607,7 +12938,7 @@
               }
             }
           ],
-          "onPages": "21"
+          "onPages": "22"
         },
         {
           "src": "place_rooftops/opposite-elvio.webp",
@@ -12659,13 +12990,13 @@
             {
               "characterId": "char_hero",
               "how": {
-                "text": "On Saturday night, he claps his hands. They come straight back.",
+                "text": "On Saturday night, he claps his hands. They fly up, screaming, and go away over the roofs.",
                 "status": "confirmed",
                 "reveal": 1
               }
             }
           ],
-          "onPages": "41, 59"
+          "onPages": "45, 68"
         }
       ],
       "sample": false,
@@ -12749,7 +13080,7 @@
               }
             }
           ],
-          "onPages": "1, 8-10, 38"
+          "onPages": "1, 8-10, 18, 42"
         },
         {
           "src": "place_lift/open-shaft.webp",
@@ -12986,7 +13317,7 @@
               }
             }
           ],
-          "onPages": "49"
+          "onPages": "57"
         },
         {
           "src": "place_flat/viola-window.webp",
@@ -13044,7 +13375,7 @@
               }
             }
           ],
-          "onPages": "60"
+          "onPages": "69"
         }
       ],
       "sample": false,
@@ -13166,7 +13497,7 @@
               }
             }
           ],
-          "onPages": "23-26, 41-42"
+          "onPages": "24-26, 45-46, 47"
         },
         {
           "src": "place_neighbour_home/night.webp",
@@ -13216,7 +13547,7 @@
               }
             }
           ],
-          "onPages": "33, 55-61"
+          "onPages": "34, 64-70"
         },
         {
           "src": "place_neighbour_home/kitchen-through-shutter.webp",
@@ -13242,7 +13573,7 @@
               }
             }
           ],
-          "onPages": "61"
+          "onPages": "70"
         }
       ],
       "sample": false,
@@ -13314,7 +13645,7 @@
       "name": null,
       "status": "confirmed",
       "reveal": "public",
-      "source": "01-draft.md: pages 28 to 34. characters.md: GEMMA COSTA and OSVALDO COSTA. world.md: Who lives where. places/00-master-map.md, places/25 to 28",
+      "source": "01-draft.md: pages 28 to 33 and 43. characters.md: GEMMA COSTA and OSVALDO COSTA. world.md: Who lives where. places/00-master-map.md, places/25 to 28",
       "images": [
         {
           "src": "place_costa_home/living-room.webp",
@@ -13348,7 +13679,7 @@
               }
             }
           ],
-          "onPages": "28"
+          "onPages": "28-29, 43"
         },
         {
           "src": "place_costa_home/bathroom.webp",
@@ -13398,7 +13729,7 @@
               }
             }
           ],
-          "onPages": "28-30"
+          "onPages": "29-30"
         },
         {
           "src": "place_costa_home/stairs.webp",
@@ -13474,7 +13805,7 @@
               }
             }
           ],
-          "onPages": "32"
+          "onPages": "33"
         }
       ],
       "sample": false,
@@ -13561,7 +13892,7 @@
             {
               "characterId": "char_friend",
               "how": {
-                "text": "It's his bar. He gives the coins back: \"Tomorrow.\"",
+                "text": "It's his bar. He pushes the old man's coins back.",
                 "status": "confirmed",
                 "reveal": 1
               }
@@ -13583,7 +13914,7 @@
               }
             }
           ],
-          "onPages": "40"
+          "onPages": "44"
         },
         {
           "src": "place_bar/outside.webp",
@@ -13649,7 +13980,7 @@
               }
             }
           ],
-          "onPages": "40-42"
+          "onPages": "44-46"
         }
       ],
       "sample": false,
@@ -13740,7 +14071,7 @@
               }
             }
           ],
-          "onPages": "18"
+          "onPages": "19, 21"
         },
         {
           "src": "place_green_door/kitchen.webp",
@@ -13774,7 +14105,7 @@
               }
             }
           ],
-          "onPages": "19"
+          "onPages": "20"
         }
       ],
       "sample": false,
@@ -13831,7 +14162,7 @@
       "name": null,
       "status": "confirmed",
       "reveal": 1,
-      "source": "world.md: Who lives where. places/00-master-map.md, places/16, 17",
+      "source": "world.md: Who lives where. places/00-master-map.md, places/16, 17. world.md: Sunday: the service and the lunch",
       "images": [
         {
           "src": "place_church/outside.webp",
@@ -13851,13 +14182,21 @@
             {
               "characterId": "char_girl",
               "how": {
-                "text": "She waits alone on the steps, in case her father is late.",
+                "text": "One year before, she waits alone on the steps: \"He won't know where to look.\"",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_neighbour_hills",
+              "how": {
+                "text": "On Saturday night, he counts the chairs through the open door, and gets lost.",
                 "status": "confirmed",
                 "reveal": 1
               }
             }
           ],
-          "onPages": "15"
+          "onPages": "15, 48, 63, 70"
         },
         {
           "src": "place_church/inside.webp",
@@ -13893,13 +14232,37 @@
             {
               "characterId": "char_girl",
               "how": {
-                "text": "She's outside, at the door.",
+                "text": "One year before, she's outside, at the door. Now she brings the big chair for her father.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_friend",
+              "how": {
+                "text": "He carries Nico's big chair, and wipes its arms.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_spouse_hiding",
+              "how": {
+                "text": "She goes along the table with her list of chairs.",
+                "status": "confirmed",
+                "reveal": 1
+              }
+            },
+            {
+              "characterId": "char_hero",
+              "how": {
+                "text": "On Saturday he stands alone at the microphone, in front of the big chair.",
                 "status": "confirmed",
                 "reveal": 1
               }
             }
           ],
-          "onPages": "15"
+          "onPages": "15, 48-49"
         }
       ],
       "sample": false,
@@ -13929,6 +14292,21 @@
           "text": "8 m wide, 12 m deep and 11 m high, 7 m back from the street. The tower is 14 m high, plus its dome.",
           "status": "confirmed",
           "reveal": "unset"
+        },
+        {
+          "text": "On Sunday, one year after, the street remembers Nico here: church at 11:00, then lunch in the church, because it's November. Everybody brings a chair.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "One long table of nine small ones goes from the altar to the door, and the last half metre sticks out. So the door can't close.",
+          "status": "confirmed",
+          "reveal": "unset"
+        },
+        {
+          "text": "Gemma's list has 43 chairs, the whole street. Viola makes her write 44.",
+          "status": "confirmed",
+          "reveal": "unset"
         }
       ],
       "x": 69,
@@ -13951,38 +14329,27 @@
           "reveal": 1,
           "label": null,
           "note": {
-            "text": "The only door that closes in Viola's face. The man in the suit lives here.",
+            "text": "An ordinary house on the street. Not in chapter 1.",
             "status": "confirmed",
             "reveal": 1
           },
-          "chapters": [
-            1
-          ],
-          "people": [
-            {
-              "characterId": "char_girl",
-              "how": {
-                "text": "She asks for a signature, then pushes a note under the door.",
-                "status": "confirmed",
-                "reveal": 1
-              }
-            }
-          ],
-          "onPages": "39, 48"
+          "chapters": [],
+          "people": [],
+          "onPages": null
         }
       ],
       "sample": false,
       "kind": "home",
       "facts": [
         {
-          "text": "Step 120, left side. The man in the suit lives here.",
+          "text": "Step 120, left side. An ordinary house: nobody in the story lives behind this door yet.",
           "status": "confirmed",
           "reveal": "unset"
         },
         {
-          "text": "There is a gap under the door, wide enough to push a scrap of paper through.",
+          "text": "There is a thin gap under the door.",
           "status": "confirmed",
-          "reveal": 1
+          "reveal": "unset"
         },
         {
           "text": "The house is 8 m wide, with 4 floors.",
@@ -16552,7 +16919,7 @@
       "sample": false,
       "kind": "author",
       "question": {
-        "text": "Teo opens at five, 13 steps from Dario on Elvio's step. What happens when he sees him?",
+        "text": "Teo opens at five, 13 steps from Dario on Elvio's step. What happens when he sees him? In chapter 1, his light goes out just before they arrive.",
         "status": "open",
         "reveal": "author"
       },
@@ -16566,7 +16933,7 @@
       "id": "question_032",
       "label": "Why did Loredana, almost opposite Elvio, say nothing about the smell or the closed shutter?",
       "name": null,
-      "status": "open",
+      "status": "confirmed",
       "reveal": "author",
       "source": "events.md: Two gaps that chapter 2 must answer",
       "images": [],
@@ -16574,14 +16941,16 @@
       "kind": "author",
       "question": {
         "text": "Why did Loredana, almost opposite Elvio, say nothing about the smell or the closed shutter?",
-        "status": "open",
+        "status": "confirmed",
         "reveal": "author"
       },
       "options": [],
-      "blocks": [
-        "EVENTS"
-      ],
-      "answer": null
+      "blocks": [],
+      "answer": {
+        "text": "She smelled the bleach and was proud of him: she thinks he's cleaning for Nico. Answered in chapter 1.",
+        "status": "confirmed",
+        "reveal": "author"
+      }
     },
     {
       "id": "question_033",
@@ -16629,7 +16998,7 @@
       "id": "question_035",
       "label": "What is the name of the man in the suit?",
       "name": null,
-      "status": "open",
+      "status": "confirmed",
       "reveal": "author",
       "source": "world.md: Who lives where, Still open",
       "images": [],
@@ -16637,14 +17006,16 @@
       "kind": "author",
       "question": {
         "text": "What is the name of the man in the suit?",
-        "status": "open",
+        "status": "confirmed",
         "reveal": "author"
       },
       "options": [],
-      "blocks": [
-        "CHARACTER"
-      ],
-      "answer": null
+      "blocks": [],
+      "answer": {
+        "text": "Nobody: the man in the suit is removed from the whole story.",
+        "status": "confirmed",
+        "reveal": "author"
+      }
     },
     {
       "id": "question_036",
@@ -16679,6 +17050,27 @@
       "kind": "author",
       "question": {
         "text": "How do they escape by the funicular when the power fails on Day 3?",
+        "status": "open",
+        "reveal": "author"
+      },
+      "options": [],
+      "blocks": [
+        "EVENTS"
+      ],
+      "answer": null
+    },
+    {
+      "id": "question_038",
+      "label": "Who finds Dario's paper under the lamp?",
+      "name": null,
+      "status": "open",
+      "reveal": "author",
+      "source": "events.md: What chapter 1, version 14, leaves for chapter 2",
+      "images": [],
+      "sample": false,
+      "kind": "author",
+      "question": {
+        "text": "Who finds Dario's paper under the lamp? It lies on the open bench and stops at \"I said\".",
         "status": "open",
         "reveal": "author"
       },
@@ -16933,6 +17325,120 @@
           "reveal": "author"
         }
       ]
+    },
+    {
+      "id": "decision_007",
+      "label": "Chapter 1 is closed",
+      "name": null,
+      "images": [],
+      "sample": false,
+      "status": "confirmed",
+      "reveal": "author",
+      "source": "project.md",
+      "decision": {
+        "text": "Chapter 1 is version 14, 70 pages.",
+        "status": "confirmed",
+        "reveal": "author"
+      },
+      "date": "2027-01-02",
+      "replaces": [
+        {
+          "text": "Version 10, 61 pages.",
+          "status": "confirmed",
+          "reveal": "author"
+        }
+      ]
+    },
+    {
+      "id": "decision_008",
+      "label": "Dario must never look bad",
+      "name": null,
+      "images": [],
+      "sample": false,
+      "status": "confirmed",
+      "reveal": "author",
+      "source": "project.md",
+      "decision": {
+        "text": "Dario is the hero and must never look bad. He doesn't lie, and he doesn't know about any virus.",
+        "status": "confirmed",
+        "reveal": "author"
+      },
+      "date": "2027-01-02",
+      "replaces": []
+    },
+    {
+      "id": "decision_009",
+      "label": "The man in the suit is removed",
+      "name": null,
+      "images": [],
+      "sample": false,
+      "status": "confirmed",
+      "reveal": "author",
+      "source": "project.md",
+      "decision": {
+        "text": "The man in the suit is removed from the whole story.",
+        "status": "confirmed",
+        "reveal": "author"
+      },
+      "date": "2027-01-02",
+      "replaces": [
+        {
+          "text": "He lives behind the blue door, at step 120.",
+          "status": "confirmed",
+          "reveal": "author"
+        }
+      ]
+    },
+    {
+      "id": "decision_010",
+      "label": "Chapter 2 starts with the call to Dr Ferri",
+      "name": null,
+      "images": [],
+      "sample": false,
+      "status": "confirmed",
+      "reveal": "author",
+      "source": "project.md",
+      "decision": {
+        "text": "Chapter 2 starts with the call to Dr Ferri.",
+        "status": "confirmed",
+        "reveal": "author"
+      },
+      "date": "2027-01-02",
+      "replaces": []
+    },
+    {
+      "id": "decision_011",
+      "label": "The middle of chapter 1 is for attachment",
+      "name": null,
+      "images": [],
+      "sample": false,
+      "status": "confirmed",
+      "reveal": "author",
+      "source": "project.md",
+      "decision": {
+        "text": "The middle is there so that readers get attached to the characters, so no character scene is cut. When Dario goes from one person to the next, there must be a real transition, never a sudden jump.",
+        "status": "confirmed",
+        "reveal": "author"
+      },
+      "date": "2027-01-01",
+      "replaces": []
+    },
+    {
+      "id": "decision_012",
+      "label": "The week leads to a Sunday that never happens",
+      "name": null,
+      "images": [],
+      "sample": false,
+      "status": "confirmed",
+      "reveal": "author",
+      "source": "project.md",
+      "decision": {
+        "text": "The whole week leads to Sunday, when the street will remember Nico. The service never happens, because chapter 2 starts that morning.",
+        "status": "confirmed",
+        "reveal": "author"
+      },
+      "date": "2027-01-01",
+      "replaces": []
     }
   ],
   "contradictions": []

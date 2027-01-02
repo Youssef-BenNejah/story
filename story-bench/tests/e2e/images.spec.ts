@@ -14,7 +14,7 @@ const give = async (page: Page) => {
     shot("place_a/zircon.webp", { reveal: "author", onPages: "50", people: [{ characterId: "char_hero", how: say("The zircon") }] }),
     shot("place_a/next.webp", { chapters: [2], reveal: 2 }), shot("place_a/model.webp", { chapters: [] })];
   await page.route("/api/codex", (r) => r.fulfill({ json: { codex, version: "test", waiting: 0 } }));
-  await page.route("/api/images/**", (r) => r.fulfill({ contentType: "image/svg+xml", body: '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450"><rect width="800" height="450" fill="teal"/></svg>' }));
+  await page.route(/\/api\/(images|small)\//, (r) => r.fulfill({ contentType: "image/svg+xml", body: '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450"><rect width="800" height="450" fill="teal"/></svg>' }));
   return problems;
 };
 const notes = (page: Page) => page.locator(".gal-note").allInnerTexts();

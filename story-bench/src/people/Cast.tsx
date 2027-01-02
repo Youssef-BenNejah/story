@@ -45,7 +45,7 @@ export function Cast() {
       {seen && (
         <main className="px-4 pt-6 pb-24 lg:px-8">
           <h2 className="sr-only">People</h2>
-          <div className="flex flex-wrap items-end gap-x-6 gap-y-3">
+          <div className="asks flex flex-wrap items-end gap-x-6 gap-y-3">
             <label className="ask">Sort by<select value={sort} onChange={(e) => choose("sort", e.target.value === "group" ? "" : e.target.value)}>{sorts.map((s) => <option key={s} value={s}>{SORT_NAMES[s]}</option>)}</select></label>
             {filters.map((f) => f.options.length > 1 && <label key={f.key} className="ask">{f.label}<select value={f.value} onChange={(e) => choose(f.key, e.target.value)}><option value="">All</option>{f.options.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}</select></label>)}
             <p role="status" className={shown.length === rows.length && rows.length > 0 ? "sr-only" : "pb-2.5 text-steel"}>{shown.length === 0 ? (rows.length ? "Nobody fits these filters. Choose All in one of them." : "No people yet. They appear when the story has them.") : shown.length === 1 ? "1 person" : `${shown.length} people`}</p>
